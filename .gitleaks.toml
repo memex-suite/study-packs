@@ -1,0 +1,11 @@
+# The secret scan uses its default rules. The one exception is the entry key of a names pack: a lowercase
+# slug made from a printed name, such as "cygne-de-la-croix-2", which the generic API key rule mistakes for a key.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Entry keys of names packs"
+condition = "AND"
+paths = ['''^names/[a-z0-9-]+\.names\.json$''']
+regexTarget = "line"
+regexes = ['''^\s*"key": "[a-z0-9_-]+",?$''']
