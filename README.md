@@ -17,7 +17,7 @@ The same files are also in this repository, so you can read them here before you
 
 | Folder | Contents |
 |---|---|
-| `texts/<work>/` | The text, `measurement.json` (the source scan, its rights, the readings used and the measured error rate), `decisions.jsonl` (every place where the two readings differed, and how it was decided) and `checked/` (the pages checked word by word against the scan) |
+| `texts/<work>/` | The text, `measurement.json` (the source scan, its rights, the readings used and the measured error rate) and `decisions.jsonl` (every place where the two readings differed, and how it was decided) |
 | `names/` | The names packs of the current release |
 
 ## Rights
