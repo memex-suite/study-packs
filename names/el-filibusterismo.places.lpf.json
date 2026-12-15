@@ -1,0 +1,6491 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#manila",
+      "type": "Feature",
+      "properties": {
+        "title": "Manila"
+      },
+      "names": [
+        {
+          "toponym": "Manila",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.97722222222222,
+          14.595833333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1461"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#philippines",
+      "type": "Feature",
+      "properties": {
+        "title": "Philippines"
+      },
+      "names": [
+        {
+          "toponym": "the Philippines",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Philippines",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123,
+          12
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q928"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#spain",
+      "type": "Feature",
+      "properties": {
+        "title": "Spain"
+      },
+      "names": [
+        {
+          "toponym": "Spain",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5,
+          40.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1044536"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#europe",
+      "type": "Feature",
+      "properties": {
+        "title": "Europe"
+      },
+      "names": [
+        {
+          "toponym": "Europe",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14062,
+          48.690959
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q46"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#tiani",
+      "type": "Feature",
+      "properties": {
+        "title": "Tiani"
+      },
+      "names": [
+        {
+          "toponym": "Tiani",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#san-diego",
+      "type": "Feature",
+      "properties": {
+        "title": "San Diego"
+      },
+      "names": [
+        {
+          "toponym": "San Diego",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#madrid",
+      "type": "Feature",
+      "properties": {
+        "title": "Madrid"
+      },
+      "names": [
+        {
+          "toponym": "Madrid",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.703333333333333,
+          40.41694444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2807"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#pasig",
+      "type": "Feature",
+      "properties": {
+        "title": "Pasig"
+      },
+      "names": [
+        {
+          "toponym": "Pasig",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0765,
+          14.5605
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1624"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#hongkong",
+      "type": "Feature",
+      "properties": {
+        "title": "Hongkong"
+      },
+      "names": [
+        {
+          "toponym": "Hongkong",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16032722949979,
+          22.28006825390999
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1054923"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#escolta",
+      "type": "Feature",
+      "properties": {
+        "title": "Escolta"
+      },
+      "names": [
+        {
+          "toponym": "Escolta",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.97851,
+          14.59778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15216775"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#los-baños",
+      "type": "Feature",
+      "properties": {
+        "title": "Los Baños"
+      },
+      "names": [
+        {
+          "toponym": "Los Baños",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.21666666667,
+          14.166666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q69793"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#st-clara",
+      "type": "Feature",
+      "properties": {
+        "title": "St. Clara"
+      },
+      "names": [
+        {
+          "toponym": "St. Clara",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#calle-anloague",
+      "type": "Feature",
+      "properties": {
+        "title": "Calle Anloague"
+      },
+      "names": [
+        {
+          "toponym": "Calle Anloague",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#malecon",
+      "type": "Feature",
+      "properties": {
+        "title": "Malecon"
+      },
+      "names": [
+        {
+          "toponym": "Malecon",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#bridge-of-spain",
+      "type": "Feature",
+      "properties": {
+        "title": "Bridge of Spain"
+      },
+      "names": [
+        {
+          "toponym": "Bridge of Spain",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.97788889,
+          14.59611111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q7258510"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#carolines",
+      "type": "Feature",
+      "properties": {
+        "title": "Carolines"
+      },
+      "names": [
+        {
+          "toponym": "Carolines",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.0375,
+          7.3825
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q118350"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#sagpang",
+      "type": "Feature",
+      "properties": {
+        "title": "Sagpang"
+      },
+      "names": [
+        {
+          "toponym": "Sagpang",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#san-juan-de-letran",
+      "type": "Feature",
+      "properties": {
+        "title": "San Juan de Letran"
+      },
+      "names": [
+        {
+          "toponym": "San Juan de Letran",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#walled-city",
+      "type": "Feature",
+      "properties": {
+        "title": "Walled City"
+      },
+      "names": [
+        {
+          "toponym": "Walled City",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#america",
+      "type": "Feature",
+      "properties": {
+        "title": "America"
+      },
+      "names": [
+        {
+          "toponym": "America",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96,
+          19
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q828"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#ateneo",
+      "type": "Feature",
+      "properties": {
+        "title": "Ateneo"
+      },
+      "names": [
+        {
+          "toponym": "Ateneo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#china",
+      "type": "Feature",
+      "properties": {
+        "title": "China"
+      },
+      "names": [
+        {
+          "toponym": "China",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#india",
+      "type": "Feature",
+      "properties": {
+        "title": "India"
+      },
+      "names": [
+        {
+          "toponym": "India",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83,
+          22.8
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q668"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#luneta",
+      "type": "Feature",
+      "properties": {
+        "title": "Luneta"
+      },
+      "names": [
+        {
+          "toponym": "Luneta",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.976694,
+          14.581667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2306339"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#pacific",
+      "type": "Feature",
+      "properties": {
+        "title": "Pacific"
+      },
+      "names": [
+        {
+          "toponym": "Pacific",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160,
+          0
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q98"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#palace",
+      "type": "Feature",
+      "properties": {
+        "title": "Palace"
+      },
+      "names": [
+        {
+          "toponym": "Palace",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#paris",
+      "type": "Feature",
+      "properties": {
+        "title": "Paris"
+      },
+      "names": [
+        {
+          "toponym": "Paris",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.352222222222222,
+          48.85666666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q90"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#peninsula",
+      "type": "Feature",
+      "properties": {
+        "title": "Peninsula"
+      },
+      "names": [
+        {
+          "toponym": "Peninsula",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#philippine-islands",
+      "type": "Feature",
+      "properties": {
+        "title": "Philippine Islands"
+      },
+      "names": [
+        {
+          "toponym": "Philippine Islands",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123,
+          12
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q928"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#abydos",
+      "type": "Feature",
+      "properties": {
+        "title": "Abydos"
+      },
+      "names": [
+        {
+          "toponym": "Abydos",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#anda-monument",
+      "type": "Feature",
+      "properties": {
+        "title": "Anda monument"
+      },
+      "names": [
+        {
+          "toponym": "Anda monument",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#ateneo-municipal",
+      "type": "Feature",
+      "properties": {
+        "title": "Ateneo Municipal"
+      },
+      "names": [
+        {
+          "toponym": "Ateneo Municipal",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#batangas",
+      "type": "Feature",
+      "properties": {
+        "title": "Batangas"
+      },
+      "names": [
+        {
+          "toponym": "Batangas",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121,
+          13.833333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q13744"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#england",
+      "type": "Feature",
+      "properties": {
+        "title": "England"
+      },
+      "names": [
+        {
+          "toponym": "England",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1,
+          53
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q21"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#filipinas",
+      "type": "Feature",
+      "properties": {
+        "title": "Filipinas"
+      },
+      "names": [
+        {
+          "toponym": "Filipinas",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123,
+          12
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q928"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#germany",
+      "type": "Feature",
+      "properties": {
+        "title": "Germany"
+      },
+      "names": [
+        {
+          "toponym": "Germany",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.375,
+          52.52
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1206012"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#havana",
+      "type": "Feature",
+      "properties": {
+        "title": "Havana"
+      },
+      "names": [
+        {
+          "toponym": "Havana",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.358888888889,
+          23.136666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1563"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#jerusalem",
+      "type": "Feature",
+      "properties": {
+        "title": "Jerusalem"
+      },
+      "names": [
+        {
+          "toponym": "Jerusalem",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#kalamba",
+      "type": "Feature",
+      "properties": {
+        "title": "Kalamba"
+      },
+      "names": [
+        {
+          "toponym": "Kalamba",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#lake",
+      "type": "Feature",
+      "properties": {
+        "title": "Lake"
+      },
+      "names": [
+        {
+          "toponym": "Lake",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#lake-moeris",
+      "type": "Feature",
+      "properties": {
+        "title": "Lake Moeris"
+      },
+      "names": [
+        {
+          "toponym": "Lake Moeris",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.614166666667,
+          29.472222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1330952"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#pangasinan",
+      "type": "Feature",
+      "properties": {
+        "title": "Pangasinan"
+      },
+      "names": [
+        {
+          "toponym": "Pangasinan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33333333333,
+          15.916666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q13871"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#persia",
+      "type": "Feature",
+      "properties": {
+        "title": "Persia"
+      },
+      "names": [
+        {
+          "toponym": "Persia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#quiroga-s-bazaar",
+      "type": "Feature",
+      "properties": {
+        "title": "Quiroga’s bazaar"
+      },
+      "names": [
+        {
+          "toponym": "Quiroga’s bazaar",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#rome",
+      "type": "Feature",
+      "properties": {
+        "title": "Rome"
+      },
+      "names": [
+        {
+          "toponym": "Rome",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.482777777778,
+          41.893055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q220"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#san-mateo",
+      "type": "Feature",
+      "properties": {
+        "title": "San Mateo"
+      },
+      "names": [
+        {
+          "toponym": "San Mateo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.121944,
+          14.696944
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q106832"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#santa-mesa",
+      "type": "Feature",
+      "properties": {
+        "title": "Santa Mesa"
+      },
+      "names": [
+        {
+          "toponym": "Santa Mesa",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.01666666667,
+          14.6
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q7419776"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#santo-domingo",
+      "type": "Feature",
+      "properties": {
+        "title": "Santo Domingo"
+      },
+      "names": [
+        {
+          "toponym": "Santo Domingo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#south-america",
+      "type": "Feature",
+      "properties": {
+        "title": "South America"
+      },
+      "names": [
+        {
+          "toponym": "South America",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59,
+          -21
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q18"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#talim-island",
+      "type": "Feature",
+      "properties": {
+        "title": "Talim Island"
+      },
+      "names": [
+        {
+          "toponym": "Talim Island",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.23333333333,
+          14.35
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q7679518"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#academy",
+      "type": "Feature",
+      "properties": {
+        "title": "Academy"
+      },
+      "names": [
+        {
+          "toponym": "Academy",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#albay",
+      "type": "Feature",
+      "properties": {
+        "title": "Albay"
+      },
+      "names": [
+        {
+          "toponym": "Albay",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.63333333333,
+          13.233333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q13726"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#alexandrian-library",
+      "type": "Feature",
+      "properties": {
+        "title": "Alexandrian library"
+      },
+      "names": [
+        {
+          "toponym": "Alexandrian library",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#assyria",
+      "type": "Feature",
+      "properties": {
+        "title": "Assyria"
+      },
+      "names": [
+        {
+          "toponym": "Assyria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#babylonia",
+      "type": "Feature",
+      "properties": {
+        "title": "Babylonia"
+      },
+      "names": [
+        {
+          "toponym": "Babylonia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#bagumbayan-field",
+      "type": "Feature",
+      "properties": {
+        "title": "Bagumbayan Field"
+      },
+      "names": [
+        {
+          "toponym": "Bagumbayan Field",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#balabak",
+      "type": "Feature",
+      "properties": {
+        "title": "Balabak"
+      },
+      "names": [
+        {
+          "toponym": "Balabak",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#batangan",
+      "type": "Feature",
+      "properties": {
+        "title": "Batangan"
+      },
+      "names": [
+        {
+          "toponym": "Batangan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#beaterio",
+      "type": "Feature",
+      "properties": {
+        "title": "Beaterio"
+      },
+      "names": [
+        {
+          "toponym": "Beaterio",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#bilibid",
+      "type": "Feature",
+      "properties": {
+        "title": "Bilibid"
+      },
+      "names": [
+        {
+          "toponym": "Bilibid",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#bosoboso",
+      "type": "Feature",
+      "properties": {
+        "title": "Bosoboso"
+      },
+      "names": [
+        {
+          "toponym": "Bosoboso",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2388888888889,
+          14.639722222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q113874678"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#british-india",
+      "type": "Feature",
+      "properties": {
+        "title": "British India"
+      },
+      "names": [
+        {
+          "toponym": "British India",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.337777777778,
+          22.541111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q129286"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#calle-hospital",
+      "type": "Feature",
+      "properties": {
+        "title": "Calle Hospital"
+      },
+      "names": [
+        {
+          "toponym": "Calle Hospital",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#calle-iris",
+      "type": "Feature",
+      "properties": {
+        "title": "Calle Iris"
+      },
+      "names": [
+        {
+          "toponym": "Calle Iris",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#calle-legazpi",
+      "type": "Feature",
+      "properties": {
+        "title": "Calle Legazpi"
+      },
+      "names": [
+        {
+          "toponym": "Calle Legazpi",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#calle-rosario",
+      "type": "Feature",
+      "properties": {
+        "title": "Calle Rosario"
+      },
+      "names": [
+        {
+          "toponym": "Calle Rosario",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#calle-solana",
+      "type": "Feature",
+      "properties": {
+        "title": "Calle Solana"
+      },
+      "names": [
+        {
+          "toponym": "Calle Solana",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#canton",
+      "type": "Feature",
+      "properties": {
+        "title": "Canton"
+      },
+      "names": [
+        {
+          "toponym": "Canton",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.26,
+          23.13
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q16572"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#cape",
+      "type": "Feature",
+      "properties": {
+        "title": "Cape"
+      },
+      "names": [
+        {
+          "toponym": "Cape",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#carthage",
+      "type": "Feature",
+      "properties": {
+        "title": "Carthage"
+      },
+      "names": [
+        {
+          "toponym": "Carthage",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#cavite",
+      "type": "Feature",
+      "properties": {
+        "title": "Cavite"
+      },
+      "names": [
+        {
+          "toponym": "Cavite",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9,
+          14.483333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1482"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#ceylon",
+      "type": "Feature",
+      "properties": {
+        "title": "Ceylon"
+      },
+      "names": [
+        {
+          "toponym": "Ceylon",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.75,
+          7.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q4526612"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#colosseum",
+      "type": "Feature",
+      "properties": {
+        "title": "Colosseum"
+      },
+      "names": [
+        {
+          "toponym": "Colosseum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.492222222222,
+          41.890277777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10285"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#constantinople",
+      "type": "Feature",
+      "properties": {
+        "title": "Constantinople"
+      },
+      "names": [
+        {
+          "toponym": "Constantinople",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.976018,
+          41.01224
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q16869"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#cuba",
+      "type": "Feature",
+      "properties": {
+        "title": "Cuba"
+      },
+      "names": [
+        {
+          "toponym": "Cuba",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5,
+          22
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q241"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#cytherea",
+      "type": "Feature",
+      "properties": {
+        "title": "Cytherea"
+      },
+      "names": [
+        {
+          "toponym": "Cytherea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#dampalit",
+      "type": "Feature",
+      "properties": {
+        "title": "Dampalit"
+      },
+      "names": [
+        {
+          "toponym": "Dampalit",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#domingo",
+      "type": "Feature",
+      "properties": {
+        "title": "Domingo"
+      },
+      "names": [
+        {
+          "toponym": "Domingo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#dulumbayan",
+      "type": "Feature",
+      "properties": {
+        "title": "Dulumbayan"
+      },
+      "names": [
+        {
+          "toponym": "Dulumbayan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#egypt",
+      "type": "Feature",
+      "properties": {
+        "title": "Egypt"
+      },
+      "names": [
+        {
+          "toponym": "Egypt",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#ermita",
+      "type": "Feature",
+      "properties": {
+        "title": "Ermita"
+      },
+      "names": [
+        {
+          "toponym": "Ermita",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.983,
+          14.583
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1111831"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#frailandia",
+      "type": "Feature",
+      "properties": {
+        "title": "Frailandia"
+      },
+      "names": [
+        {
+          "toponym": "Frailandia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#golconda",
+      "type": "Feature",
+      "properties": {
+        "title": "Golconda"
+      },
+      "names": [
+        {
+          "toponym": "Golconda",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#grand-opera-house",
+      "type": "Feature",
+      "properties": {
+        "title": "Grand Opera House"
+      },
+      "names": [
+        {
+          "toponym": "Grand Opera House",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#greece",
+      "type": "Feature",
+      "properties": {
+        "title": "Greece"
+      },
+      "names": [
+        {
+          "toponym": "Greece",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23,
+          38.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q41"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#home",
+      "type": "Feature",
+      "properties": {
+        "title": "Home"
+      },
+      "names": [
+        {
+          "toponym": "Home",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#iloilo",
+      "type": "Feature",
+      "properties": {
+        "title": "Iloilo"
+      },
+      "names": [
+        {
+          "toponym": "Iloilo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.66666666667,
+          11
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q13825"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#islands",
+      "type": "Feature",
+      "properties": {
+        "title": "Islands"
+      },
+      "names": [
+        {
+          "toponym": "Islands",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#japan",
+      "type": "Feature",
+      "properties": {
+        "title": "Japan"
+      },
+      "names": [
+        {
+          "toponym": "Japan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#kaffirland",
+      "type": "Feature",
+      "properties": {
+        "title": "Kaffirland"
+      },
+      "names": [
+        {
+          "toponym": "Kaffirland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#kagayan",
+      "type": "Feature",
+      "properties": {
+        "title": "Kagayan"
+      },
+      "names": [
+        {
+          "toponym": "Kagayan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#kinabutasan",
+      "type": "Feature",
+      "properties": {
+        "title": "Kinabutasan"
+      },
+      "names": [
+        {
+          "toponym": "Kinabutasan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#la-sabana",
+      "type": "Feature",
+      "properties": {
+        "title": "La Sabana"
+      },
+      "names": [
+        {
+          "toponym": "La Sabana",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#lamayan",
+      "type": "Feature",
+      "properties": {
+        "title": "Lamayan"
+      },
+      "names": [
+        {
+          "toponym": "Lamayan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#libya",
+      "type": "Feature",
+      "properties": {
+        "title": "Libya"
+      },
+      "names": [
+        {
+          "toponym": "Libya",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#luzon",
+      "type": "Feature",
+      "properties": {
+        "title": "Luzon"
+      },
+      "names": [
+        {
+          "toponym": "Luzon",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121,
+          15
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2673519"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#makiling",
+      "type": "Feature",
+      "properties": {
+        "title": "Makiling"
+      },
+      "names": [
+        {
+          "toponym": "Makiling",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2,
+          14.13
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1551536"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#malacañang",
+      "type": "Feature",
+      "properties": {
+        "title": "Malacañang"
+      },
+      "names": [
+        {
+          "toponym": "Malacañang",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#malapad-na-bato",
+      "type": "Feature",
+      "properties": {
+        "title": "Malapad-na-bato"
+      },
+      "names": [
+        {
+          "toponym": "Malapad-na-bato",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#malolos",
+      "type": "Feature",
+      "properties": {
+        "title": "Malolos"
+      },
+      "names": [
+        {
+          "toponym": "Malolos",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.81138888888889,
+          14.84361111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2180"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#manzanares",
+      "type": "Feature",
+      "properties": {
+        "title": "Manzanares"
+      },
+      "names": [
+        {
+          "toponym": "Manzanares",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#maria-cristina",
+      "type": "Feature",
+      "properties": {
+        "title": "Maria Cristina"
+      },
+      "names": [
+        {
+          "toponym": "Maria Cristina",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#mariveles",
+      "type": "Feature",
+      "properties": {
+        "title": "Mariveles"
+      },
+      "names": [
+        {
+          "toponym": "Mariveles",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48333333333,
+          14.433333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q54460"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#mindanao",
+      "type": "Feature",
+      "properties": {
+        "title": "Mindanao"
+      },
+      "names": [
+        {
+          "toponym": "Mindanao",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125,
+          7.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q124873"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#moluccas",
+      "type": "Feature",
+      "properties": {
+        "title": "Moluccas"
+      },
+      "names": [
+        {
+          "toponym": "Moluccas",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128,
+          -2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3827"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#new-zion",
+      "type": "Feature",
+      "properties": {
+        "title": "New Zion"
+      },
+      "names": [
+        {
+          "toponym": "New Zion",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#north-america",
+      "type": "Feature",
+      "properties": {
+        "title": "North America"
+      },
+      "names": [
+        {
+          "toponym": "North America",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#olympus",
+      "type": "Feature",
+      "properties": {
+        "title": "Olympus"
+      },
+      "names": [
+        {
+          "toponym": "Olympus",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#pacific-coast",
+      "type": "Feature",
+      "properties": {
+        "title": "Pacific coast"
+      },
+      "names": [
+        {
+          "toponym": "Pacific coast",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#pansiteria-macanista-de-buen-gusto",
+      "type": "Feature",
+      "properties": {
+        "title": "Pansiteria Macanista de Buen Gusto"
+      },
+      "names": [
+        {
+          "toponym": "Pansiteria Macanista de Buen Gusto",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#parian",
+      "type": "Feature",
+      "properties": {
+        "title": "Parian"
+      },
+      "names": [
+        {
+          "toponym": "Parian",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#paseo-de-magallanes",
+      "type": "Feature",
+      "properties": {
+        "title": "Paseo de Magallanes"
+      },
+      "names": [
+        {
+          "toponym": "Paseo de Magallanes",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#pateros",
+      "type": "Feature",
+      "properties": {
+        "title": "Pateros"
+      },
+      "names": [
+        {
+          "toponym": "Pateros",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0671,
+          14.5448
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1017325"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#peru",
+      "type": "Feature",
+      "properties": {
+        "title": "Peru"
+      },
+      "names": [
+        {
+          "toponym": "Peru",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76,
+          -9.4
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q419"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#philae",
+      "type": "Feature",
+      "properties": {
+        "title": "Philae"
+      },
+      "names": [
+        {
+          "toponym": "Philae",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#philippine-archipelago",
+      "type": "Feature",
+      "properties": {
+        "title": "Philippine Archipelago"
+      },
+      "names": [
+        {
+          "toponym": "Philippine Archipelago",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#plaza-santa-cruz",
+      "type": "Feature",
+      "properties": {
+        "title": "Plaza Santa Cruz"
+      },
+      "names": [
+        {
+          "toponym": "Plaza Santa Cruz",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#plaza-vivac",
+      "type": "Feature",
+      "properties": {
+        "title": "Plaza Vivac"
+      },
+      "names": [
+        {
+          "toponym": "Plaza Vivac",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#poland",
+      "type": "Feature",
+      "properties": {
+        "title": "Poland"
+      },
+      "names": [
+        {
+          "toponym": "Poland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19,
+          52
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q36"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#pompeii",
+      "type": "Feature",
+      "properties": {
+        "title": "Pompeii"
+      },
+      "names": [
+        {
+          "toponym": "Pompeii",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.489722222222222,
+          40.75055555555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q43332"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#portugal",
+      "type": "Feature",
+      "properties": {
+        "title": "Portugal"
+      },
+      "names": [
+        {
+          "toponym": "Portugal",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.183333333333334,
+          38.7
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q45"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#quiapo",
+      "type": "Feature",
+      "properties": {
+        "title": "Quiapo"
+      },
+      "names": [
+        {
+          "toponym": "Quiapo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.983,
+          14.6
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1075125"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#quiapo-plaza",
+      "type": "Feature",
+      "properties": {
+        "title": "Quiapo Plaza"
+      },
+      "names": [
+        {
+          "toponym": "Quiapo Plaza",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#san-fernando",
+      "type": "Feature",
+      "properties": {
+        "title": "San Fernando"
+      },
+      "names": [
+        {
+          "toponym": "San Fernando",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#san-juan-de-dios",
+      "type": "Feature",
+      "properties": {
+        "title": "San Juan de Dios"
+      },
+      "names": [
+        {
+          "toponym": "San Juan de Dios",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#san-mateo-river",
+      "type": "Feature",
+      "properties": {
+        "title": "San Mateo River"
+      },
+      "names": [
+        {
+          "toponym": "San Mateo River",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#san-nicolas",
+      "type": "Feature",
+      "properties": {
+        "title": "San Nicolas"
+      },
+      "names": [
+        {
+          "toponym": "San Nicolas",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.762,
+          16.069
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q42043"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#san-pedro-makati",
+      "type": "Feature",
+      "properties": {
+        "title": "San Pedro Makati"
+      },
+      "names": [
+        {
+          "toponym": "San Pedro Makati",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#santa-cruz",
+      "type": "Feature",
+      "properties": {
+        "title": "Santa Cruz"
+      },
+      "names": [
+        {
+          "toponym": "Santa Cruz",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#santo-cristo",
+      "type": "Feature",
+      "properties": {
+        "title": "Santo Cristo"
+      },
+      "names": [
+        {
+          "toponym": "Santo Cristo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#santo-tomas",
+      "type": "Feature",
+      "properties": {
+        "title": "Santo Tomas"
+      },
+      "names": [
+        {
+          "toponym": "Santo Tomas",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#sèvres",
+      "type": "Feature",
+      "properties": {
+        "title": "Sèvres"
+      },
+      "names": [
+        {
+          "toponym": "Sèvres",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#sibakong",
+      "type": "Feature",
+      "properties": {
+        "title": "Sibakong"
+      },
+      "names": [
+        {
+          "toponym": "Sibakong",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#sungay",
+      "type": "Feature",
+      "properties": {
+        "title": "Sungay"
+      },
+      "names": [
+        {
+          "toponym": "Sungay",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#switzerland",
+      "type": "Feature",
+      "properties": {
+        "title": "Switzerland"
+      },
+      "names": [
+        {
+          "toponym": "Switzerland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#tanawan",
+      "type": "Feature",
+      "properties": {
+        "title": "Tanawan"
+      },
+      "names": [
+        {
+          "toponym": "Tanawan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#tayabas",
+      "type": "Feature",
+      "properties": {
+        "title": "Tayabas"
+      },
+      "names": [
+        {
+          "toponym": "Tayabas",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.58333333333,
+          14.016666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q104113"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#teatro-de-variedades",
+      "type": "Feature",
+      "properties": {
+        "title": "Teatro de Variedades"
+      },
+      "names": [
+        {
+          "toponym": "Teatro de Variedades",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#tondo",
+      "type": "Feature",
+      "properties": {
+        "title": "Tondo"
+      },
+      "names": [
+        {
+          "toponym": "Tondo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.967,
+          14.617
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1287698"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#trozo",
+      "type": "Feature",
+      "properties": {
+        "title": "Trozo"
+      },
+      "names": [
+        {
+          "toponym": "Trozo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#united-states",
+      "type": "Feature",
+      "properties": {
+        "title": "United States"
+      },
+      "names": [
+        {
+          "toponym": "United States",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/el-filibusterismo.names.tei.xml#visayas",
+      "type": "Feature",
+      "properties": {
+        "title": "Visayas"
+      },
+      "names": [
+        {
+          "toponym": "Visayas",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "El Filibusterismo, Project Gutenberg, eBook #10676 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/10676"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1880"
+                },
+                "end": {
+                  "in": "1891"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    }
+  ]
+}
