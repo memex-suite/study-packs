@@ -1,0 +1,7000 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#rome",
+      "type": "Feature",
+      "properties": {
+        "title": "Rome"
+      },
+      "names": [
+        {
+          "toponym": "Rome",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.482777777778,
+          41.893055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q220"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#aix",
+      "type": "Feature",
+      "properties": {
+        "title": "Aix"
+      },
+      "names": [
+        {
+          "toponym": "Aix",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#frankland",
+      "type": "Feature",
+      "properties": {
+        "title": "Frankland"
+      },
+      "names": [
+        {
+          "toponym": "Frankland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.02,
+          47.24
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q146246"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#germany",
+      "type": "Feature",
+      "properties": {
+        "title": "Germany"
+      },
+      "names": [
+        {
+          "toponym": "Germany",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#italy",
+      "type": "Feature",
+      "properties": {
+        "title": "Italy"
+      },
+      "names": [
+        {
+          "toponym": "Italy",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#gaul",
+      "type": "Feature",
+      "properties": {
+        "title": "Gaul"
+      },
+      "names": [
+        {
+          "toponym": "Gaul",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9,
+          46.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q38060"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#saint-gall",
+      "type": "Feature",
+      "properties": {
+        "title": "Saint Gall"
+      },
+      "names": [
+        {
+          "toponym": "Saint Gall",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3772222222222,
+          47.423333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q25607"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#constantinople",
+      "type": "Feature",
+      "properties": {
+        "title": "Constantinople"
+      },
+      "names": [
+        {
+          "toponym": "Constantinople",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.976018,
+          41.01224
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q16869"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#aquitania",
+      "type": "Feature",
+      "properties": {
+        "title": "Aquitania"
+      },
+      "names": [
+        {
+          "toponym": "Aquitania",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.579444,
+          44.837778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q715376"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#europe",
+      "type": "Feature",
+      "properties": {
+        "title": "Europe"
+      },
+      "names": [
+        {
+          "toponym": "Europe",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#rhine",
+      "type": "Feature",
+      "properties": {
+        "title": "Rhine"
+      },
+      "names": [
+        {
+          "toponym": "Rhine",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0930555555556,
+          51.980833333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q584"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#pannonia",
+      "type": "Feature",
+      "properties": {
+        "title": "Pannonia"
+      },
+      "names": [
+        {
+          "toponym": "Pannonia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.02,
+          44.9
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q28914708"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#pavia",
+      "type": "Feature",
+      "properties": {
+        "title": "Pavia"
+      },
+      "names": [
+        {
+          "toponym": "Pavia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.155,
+          45.185280555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6259"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#mainz",
+      "type": "Feature",
+      "properties": {
+        "title": "Mainz"
+      },
+      "names": [
+        {
+          "toponym": "Mainz",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.26882,
+          50.00098
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q32067943"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#saxony",
+      "type": "Feature",
+      "properties": {
+        "title": "Saxony"
+      },
+      "names": [
+        {
+          "toponym": "Saxony",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#spain",
+      "type": "Feature",
+      "properties": {
+        "title": "Spain"
+      },
+      "names": [
+        {
+          "toponym": "Spain",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#tours",
+      "type": "Feature",
+      "properties": {
+        "title": "Tours"
+      },
+      "names": [
+        {
+          "toponym": "Tours",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.68833333333333,
+          47.392777777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q288"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#alps",
+      "type": "Feature",
+      "properties": {
+        "title": "Alps"
+      },
+      "names": [
+        {
+          "toponym": "Alps",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.615,
+          46.57805555555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1286"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#bavaria",
+      "type": "Feature",
+      "properties": {
+        "title": "Bavaria"
+      },
+      "names": [
+        {
+          "toponym": "Bavaria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#friuli",
+      "type": "Feature",
+      "properties": {
+        "title": "Friuli"
+      },
+      "names": [
+        {
+          "toponym": "Friuli",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13,
+          46.166388888889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q160570"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#greece",
+      "type": "Feature",
+      "properties": {
+        "title": "Greece"
+      },
+      "names": [
+        {
+          "toponym": "Greece",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#monastery-of-saint-gall",
+      "type": "Feature",
+      "properties": {
+        "title": "Monastery of Saint Gall"
+      },
+      "names": [
+        {
+          "toponym": "Monastery of Saint Gall",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#ravenna",
+      "type": "Feature",
+      "properties": {
+        "title": "Ravenna"
+      },
+      "names": [
+        {
+          "toponym": "Ravenna",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.201666666666666,
+          44.416111111111114
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q13364"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#africa",
+      "type": "Feature",
+      "properties": {
+        "title": "Africa"
+      },
+      "names": [
+        {
+          "toponym": "Africa",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.74,
+          31.8
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q181238"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#britain",
+      "type": "Feature",
+      "properties": {
+        "title": "Britain"
+      },
+      "names": [
+        {
+          "toponym": "Britain",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4166666666667,
+          53.833333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23666"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#campania",
+      "type": "Feature",
+      "properties": {
+        "title": "Campania"
+      },
+      "names": [
+        {
+          "toponym": "Campania",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.95,
+          40.75
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1438"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#france",
+      "type": "Feature",
+      "properties": {
+        "title": "France"
+      },
+      "names": [
+        {
+          "toponym": "France",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#francia",
+      "type": "Feature",
+      "properties": {
+        "title": "Francia"
+      },
+      "names": [
+        {
+          "toponym": "Francia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.02,
+          47.24
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q146246"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#frisia",
+      "type": "Feature",
+      "properties": {
+        "title": "Frisia"
+      },
+      "names": [
+        {
+          "toponym": "Frisia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.661937033915739,
+          53.08408875833201
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q4492881"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#fulda",
+      "type": "Feature",
+      "properties": {
+        "title": "Fulda"
+      },
+      "names": [
+        {
+          "toponym": "Fulda",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6775,
+          50.552777777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3963"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#gascony",
+      "type": "Feature",
+      "properties": {
+        "title": "Gascony"
+      },
+      "names": [
+        {
+          "toponym": "Gascony",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5,
+          44
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q191085"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#ionian-sea",
+      "type": "Feature",
+      "properties": {
+        "title": "Ionian Sea"
+      },
+      "names": [
+        {
+          "toponym": "Ionian Sea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#jerusalem",
+      "type": "Feature",
+      "properties": {
+        "title": "Jerusalem"
+      },
+      "names": [
+        {
+          "toponym": "Jerusalem",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.234156,
+          31.776679
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1218"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#liburnia",
+      "type": "Feature",
+      "properties": {
+        "title": "Liburnia"
+      },
+      "names": [
+        {
+          "toponym": "Liburnia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#narbonne",
+      "type": "Feature",
+      "properties": {
+        "title": "Narbonne"
+      },
+      "names": [
+        {
+          "toponym": "Narbonne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0036111111111,
+          43.184722222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6555"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#noricum",
+      "type": "Feature",
+      "properties": {
+        "title": "Noricum"
+      },
+      "names": [
+        {
+          "toponym": "Noricum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#rhætia",
+      "type": "Feature",
+      "properties": {
+        "title": "Rhætia"
+      },
+      "names": [
+        {
+          "toponym": "Rhætia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#rouen",
+      "type": "Feature",
+      "properties": {
+        "title": "Rouen"
+      },
+      "names": [
+        {
+          "toponym": "Rouen",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1025,
+          49.443055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q30974"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#st-gall",
+      "type": "Feature",
+      "properties": {
+        "title": "St Gall"
+      },
+      "names": [
+        {
+          "toponym": "St Gall",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#trèves",
+      "type": "Feature",
+      "properties": {
+        "title": "Trèves"
+      },
+      "names": [
+        {
+          "toponym": "Trèves",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#adalung",
+      "type": "Feature",
+      "properties": {
+        "title": "Adalung"
+      },
+      "names": [
+        {
+          "toponym": "Adalung",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#alexandria",
+      "type": "Feature",
+      "properties": {
+        "title": "Alexandria"
+      },
+      "names": [
+        {
+          "toponym": "Alexandria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.91667,
+          31.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q29943"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#arles",
+      "type": "Feature",
+      "properties": {
+        "title": "Arles"
+      },
+      "names": [
+        {
+          "toponym": "Arles",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6286111111111,
+          43.676944444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q48292"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#asturica",
+      "type": "Feature",
+      "properties": {
+        "title": "Asturica"
+      },
+      "names": [
+        {
+          "toponym": "Asturica",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#augusta-prætoria",
+      "type": "Feature",
+      "properties": {
+        "title": "Augusta Prætoria"
+      },
+      "names": [
+        {
+          "toponym": "Augusta Prætoria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#balearic-sea",
+      "type": "Feature",
+      "properties": {
+        "title": "Balearic Sea"
+      },
+      "names": [
+        {
+          "toponym": "Balearic Sea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#beneventum",
+      "type": "Feature",
+      "properties": {
+        "title": "Beneventum"
+      },
+      "names": [
+        {
+          "toponym": "Beneventum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.781161,
+          41.130437
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q105706880"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#besançon",
+      "type": "Feature",
+      "properties": {
+        "title": "Besançon"
+      },
+      "names": [
+        {
+          "toponym": "Besançon",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0213888888889,
+          47.242222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q37776"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#birra",
+      "type": "Feature",
+      "properties": {
+        "title": "Birra"
+      },
+      "names": [
+        {
+          "toponym": "Birra",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7025,
+          42.9491
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2332816"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#bobbio",
+      "type": "Feature",
+      "properties": {
+        "title": "Bobbio"
+      },
+      "names": [
+        {
+          "toponym": "Bobbio",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#bordeaux",
+      "type": "Feature",
+      "properties": {
+        "title": "Bordeaux"
+      },
+      "names": [
+        {
+          "toponym": "Bordeaux",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.57944444444444,
+          44.837777777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1479"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#bourges",
+      "type": "Feature",
+      "properties": {
+        "title": "Bourges"
+      },
+      "names": [
+        {
+          "toponym": "Bourges",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3958333333333335,
+          47.07944444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q132404"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#burgundy",
+      "type": "Feature",
+      "properties": {
+        "title": "Burgundy"
+      },
+      "names": [
+        {
+          "toponym": "Burgundy",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6,
+          45
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q530670"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#calabria",
+      "type": "Feature",
+      "properties": {
+        "title": "Calabria"
+      },
+      "names": [
+        {
+          "toponym": "Calabria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5,
+          39
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1458"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#capua",
+      "type": "Feature",
+      "properties": {
+        "title": "Capua"
+      },
+      "names": [
+        {
+          "toponym": "Capua",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.25,
+          41.083333333333336
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3136685"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#carthage",
+      "type": "Feature",
+      "properties": {
+        "title": "Carthage"
+      },
+      "names": [
+        {
+          "toponym": "Carthage",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.323461,
+          36.852558
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6343"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#cathedral-of-st-peter",
+      "type": "Feature",
+      "properties": {
+        "title": "Cathedral of St Peter"
+      },
+      "names": [
+        {
+          "toponym": "Cathedral of St Peter",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#centumcellæ",
+      "type": "Feature",
+      "properties": {
+        "title": "Centumcellæ"
+      },
+      "names": [
+        {
+          "toponym": "Centumcellæ",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#cologne",
+      "type": "Feature",
+      "properties": {
+        "title": "Cologne"
+      },
+      "names": [
+        {
+          "toponym": "Cologne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9577777777778,
+          50.942222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q365"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#constance",
+      "type": "Feature",
+      "properties": {
+        "title": "Constance"
+      },
+      "names": [
+        {
+          "toponym": "Constance",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1752777777778,
+          47.663333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3834"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#county-down",
+      "type": "Feature",
+      "properties": {
+        "title": "County Down"
+      },
+      "names": [
+        {
+          "toponym": "County Down",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#court-of-charlemagne",
+      "type": "Feature",
+      "properties": {
+        "title": "Court of Charlemagne"
+      },
+      "names": [
+        {
+          "toponym": "Court of Charlemagne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#court-of-charles",
+      "type": "Feature",
+      "properties": {
+        "title": "Court of Charles"
+      },
+      "names": [
+        {
+          "toponym": "Court of Charles",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#crediton",
+      "type": "Feature",
+      "properties": {
+        "title": "Crediton"
+      },
+      "names": [
+        {
+          "toponym": "Crediton",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6514,
+          50.7924
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1139440"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#dacia",
+      "type": "Feature",
+      "properties": {
+        "title": "Dacia"
+      },
+      "names": [
+        {
+          "toponym": "Dacia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#dalmatia",
+      "type": "Feature",
+      "properties": {
+        "title": "Dalmatia"
+      },
+      "names": [
+        {
+          "toponym": "Dalmatia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.21666667,
+          43.81666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1071751"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#danube",
+      "type": "Feature",
+      "properties": {
+        "title": "Danube"
+      },
+      "names": [
+        {
+          "toponym": "Danube",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.743333333333332,
+          45.221944444444446
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1653"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#darantasia",
+      "type": "Feature",
+      "properties": {
+        "title": "Darantasia"
+      },
+      "names": [
+        {
+          "toponym": "Darantasia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.53444444,
+          45.48583333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q86724886"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#detmold",
+      "type": "Feature",
+      "properties": {
+        "title": "Detmold"
+      },
+      "names": [
+        {
+          "toponym": "Detmold",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8833333333333,
+          51.937777777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3922"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#devonshire",
+      "type": "Feature",
+      "properties": {
+        "title": "Devonshire"
+      },
+      "names": [
+        {
+          "toponym": "Devonshire",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.81774157841,
+          50.7528672576
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q67393660"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#dura",
+      "type": "Feature",
+      "properties": {
+        "title": "Dura"
+      },
+      "names": [
+        {
+          "toponym": "Dura",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#ebro",
+      "type": "Feature",
+      "properties": {
+        "title": "Ebro"
+      },
+      "names": [
+        {
+          "toponym": "Ebro",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.869293,
+          40.728527
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10965"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#egypt",
+      "type": "Feature",
+      "properties": {
+        "title": "Egypt"
+      },
+      "names": [
+        {
+          "toponym": "Egypt",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29,
+          27
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q79"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#elbe",
+      "type": "Feature",
+      "properties": {
+        "title": "Elbe"
+      },
+      "names": [
+        {
+          "toponym": "Elbe",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.722222222222221,
+          53.922222222222224
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1644"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#embrun",
+      "type": "Feature",
+      "properties": {
+        "title": "Embrun"
+      },
+      "names": [
+        {
+          "toponym": "Embrun",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4952777777778,
+          44.565
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q207610"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#emilia",
+      "type": "Feature",
+      "properties": {
+        "title": "Emilia"
+      },
+      "names": [
+        {
+          "toponym": "Emilia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11,
+          44.75
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1135779"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#etruria",
+      "type": "Feature",
+      "properties": {
+        "title": "Etruria"
+      },
+      "names": [
+        {
+          "toponym": "Etruria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#forum-julii",
+      "type": "Feature",
+      "properties": {
+        "title": "Forum Julii"
+      },
+      "names": [
+        {
+          "toponym": "Forum Julii",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7369,
+          43.4329
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3078607"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#frankfurt",
+      "type": "Feature",
+      "properties": {
+        "title": "Frankfurt"
+      },
+      "names": [
+        {
+          "toponym": "Frankfurt",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.682222222222222,
+          50.11055555555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1794"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#fréjus",
+      "type": "Feature",
+      "properties": {
+        "title": "Fréjus"
+      },
+      "names": [
+        {
+          "toponym": "Fréjus",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7355555555556,
+          43.433055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q215155"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#gall",
+      "type": "Feature",
+      "properties": {
+        "title": "Gall"
+      },
+      "names": [
+        {
+          "toponym": "Gall",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#gallæcia",
+      "type": "Feature",
+      "properties": {
+        "title": "Gallæcia"
+      },
+      "names": [
+        {
+          "toponym": "Gallæcia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#garonne",
+      "type": "Feature",
+      "properties": {
+        "title": "Garonne"
+      },
+      "names": [
+        {
+          "toponym": "Garonne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.9689,
+          42.6178
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5077"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#gilgal",
+      "type": "Feature",
+      "properties": {
+        "title": "Gilgal"
+      },
+      "names": [
+        {
+          "toponym": "Gilgal",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#grado",
+      "type": "Feature",
+      "properties": {
+        "title": "Grado"
+      },
+      "names": [
+        {
+          "toponym": "Grado",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          45.683333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q53130"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#hasa",
+      "type": "Feature",
+      "properties": {
+        "title": "Hasa"
+      },
+      "names": [
+        {
+          "toponym": "Hasa",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#histria",
+      "type": "Feature",
+      "properties": {
+        "title": "Histria"
+      },
+      "names": [
+        {
+          "toponym": "Histria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#holy-land",
+      "type": "Feature",
+      "properties": {
+        "title": "Holy Land"
+      },
+      "names": [
+        {
+          "toponym": "Holy Land",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.22972222222222,
+          31.778333333333332
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q48175"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#india",
+      "type": "Feature",
+      "properties": {
+        "title": "India"
+      },
+      "names": [
+        {
+          "toponym": "India",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#ingelheim",
+      "type": "Feature",
+      "properties": {
+        "title": "Ingelheim"
+      },
+      "names": [
+        {
+          "toponym": "Ingelheim",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0563888888889,
+          49.974722222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q159548"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#ireland",
+      "type": "Feature",
+      "properties": {
+        "title": "Ireland"
+      },
+      "names": [
+        {
+          "toponym": "Ireland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.921,
+          53.351
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q22890"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#italian-alps",
+      "type": "Feature",
+      "properties": {
+        "title": "Italian Alps"
+      },
+      "names": [
+        {
+          "toponym": "Italian Alps",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#judea",
+      "type": "Feature",
+      "properties": {
+        "title": "Judea"
+      },
+      "names": [
+        {
+          "toponym": "Judea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#juvavum",
+      "type": "Feature",
+      "properties": {
+        "title": "Juvavum"
+      },
+      "names": [
+        {
+          "toponym": "Juvavum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#lech",
+      "type": "Feature",
+      "properties": {
+        "title": "Lech"
+      },
+      "names": [
+        {
+          "toponym": "Lech",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.003888888889,
+          47.173611111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q155841"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#liguria",
+      "type": "Feature",
+      "properties": {
+        "title": "Liguria"
+      },
+      "names": [
+        {
+          "toponym": "Liguria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7666666666667,
+          44.45
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1256"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#loire",
+      "type": "Feature",
+      "properties": {
+        "title": "Loire"
+      },
+      "names": [
+        {
+          "toponym": "Loire",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2186111111111,
+          44.841666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1469"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#luneburg",
+      "type": "Feature",
+      "properties": {
+        "title": "Luneburg"
+      },
+      "names": [
+        {
+          "toponym": "Luneburg",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#lyons",
+      "type": "Feature",
+      "properties": {
+        "title": "Lyons"
+      },
+      "names": [
+        {
+          "toponym": "Lyons",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.835,
+          45.7675
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q456"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#mettisc",
+      "type": "Feature",
+      "properties": {
+        "title": "Mettisc"
+      },
+      "names": [
+        {
+          "toponym": "Mettisc",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#metz",
+      "type": "Feature",
+      "properties": {
+        "title": "Metz"
+      },
+      "names": [
+        {
+          "toponym": "Metz",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1769444444444,
+          49.119722222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q22690"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#milan",
+      "type": "Feature",
+      "properties": {
+        "title": "Milan"
+      },
+      "names": [
+        {
+          "toponym": "Milan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19,
+          45.466944444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q490"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#moingewi",
+      "type": "Feature",
+      "properties": {
+        "title": "Moingewi"
+      },
+      "names": [
+        {
+          "toponym": "Moingewi",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#moselle",
+      "type": "Feature",
+      "properties": {
+        "title": "Moselle"
+      },
+      "names": [
+        {
+          "toponym": "Moselle",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8928,
+          47.8894
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1667"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#mount-cassino",
+      "type": "Feature",
+      "properties": {
+        "title": "Mount Cassino"
+      },
+      "names": [
+        {
+          "toponym": "Mount Cassino",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#mount-soracte",
+      "type": "Feature",
+      "properties": {
+        "title": "Mount Soracte"
+      },
+      "names": [
+        {
+          "toponym": "Mount Soracte",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#mulinheim",
+      "type": "Feature",
+      "properties": {
+        "title": "Mulinheim"
+      },
+      "names": [
+        {
+          "toponym": "Mulinheim",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#narbonensian-gaul",
+      "type": "Feature",
+      "properties": {
+        "title": "Narbonensian Gaul"
+      },
+      "names": [
+        {
+          "toponym": "Narbonensian Gaul",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#navarre",
+      "type": "Feature",
+      "properties": {
+        "title": "Navarre"
+      },
+      "names": [
+        {
+          "toponym": "Navarre",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#nimeguen",
+      "type": "Feature",
+      "properties": {
+        "title": "Nimeguen"
+      },
+      "names": [
+        {
+          "toponym": "Nimeguen",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8625,
+          51.8475
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q47887"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#osning",
+      "type": "Feature",
+      "properties": {
+        "title": "Osning"
+      },
+      "names": [
+        {
+          "toponym": "Osning",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3776730555556,
+          52.072803055556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q62093376"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#paradise",
+      "type": "Feature",
+      "properties": {
+        "title": "Paradise"
+      },
+      "names": [
+        {
+          "toponym": "Paradise",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#persia",
+      "type": "Feature",
+      "properties": {
+        "title": "Persia"
+      },
+      "names": [
+        {
+          "toponym": "Persia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#po",
+      "type": "Feature",
+      "properties": {
+        "title": "Po"
+      },
+      "names": [
+        {
+          "toponym": "Po",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0930555555556,
+          44.701444444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q643"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#poitiers",
+      "type": "Feature",
+      "properties": {
+        "title": "Poitiers"
+      },
+      "names": [
+        {
+          "toponym": "Poitiers",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.33527777777778,
+          46.581111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6616"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#prumia",
+      "type": "Feature",
+      "properties": {
+        "title": "Prumia"
+      },
+      "names": [
+        {
+          "toponym": "Prumia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4258333333333,
+          50.206388888889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q334114"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#purgatory",
+      "type": "Feature",
+      "properties": {
+        "title": "Purgatory"
+      },
+      "names": [
+        {
+          "toponym": "Purgatory",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#pyrenean-range",
+      "type": "Feature",
+      "properties": {
+        "title": "Pyrenean range"
+      },
+      "names": [
+        {
+          "toponym": "Pyrenean range",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#pyrenees",
+      "type": "Feature",
+      "properties": {
+        "title": "Pyrenees"
+      },
+      "names": [
+        {
+          "toponym": "Pyrenees",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.6,
+          42.7
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q12431"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#regensburg",
+      "type": "Feature",
+      "properties": {
+        "title": "Regensburg"
+      },
+      "names": [
+        {
+          "toponym": "Regensburg",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.083333333333334,
+          49.016666666666666
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2978"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#rheims",
+      "type": "Feature",
+      "properties": {
+        "title": "Rheims"
+      },
+      "names": [
+        {
+          "toponym": "Rheims",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0286111111111,
+          49.265277777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q41876"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#saal",
+      "type": "Feature",
+      "properties": {
+        "title": "Saal"
+      },
+      "names": [
+        {
+          "toponym": "Saal",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#saint-hemmeramm",
+      "type": "Feature",
+      "properties": {
+        "title": "Saint Hemmeramm"
+      },
+      "names": [
+        {
+          "toponym": "Saint Hemmeramm",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#salsburg",
+      "type": "Feature",
+      "properties": {
+        "title": "Salsburg"
+      },
+      "names": [
+        {
+          "toponym": "Salsburg",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#samaria",
+      "type": "Feature",
+      "properties": {
+        "title": "Samaria"
+      },
+      "names": [
+        {
+          "toponym": "Samaria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.195,
+          32.276111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1757438"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#samnium",
+      "type": "Feature",
+      "properties": {
+        "title": "Samnium"
+      },
+      "names": [
+        {
+          "toponym": "Samnium",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#seligenstadt",
+      "type": "Feature",
+      "properties": {
+        "title": "Seligenstadt"
+      },
+      "names": [
+        {
+          "toponym": "Seligenstadt",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9753472222222,
+          50.044097222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q516529"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#sens",
+      "type": "Feature",
+      "properties": {
+        "title": "Sens"
+      },
+      "names": [
+        {
+          "toponym": "Sens",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2833333333333,
+          48.197222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q212420"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#septimania",
+      "type": "Feature",
+      "properties": {
+        "title": "Septimania"
+      },
+      "names": [
+        {
+          "toponym": "Septimania",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2,
+          43.6
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q723580"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#spains",
+      "type": "Feature",
+      "properties": {
+        "title": "Spains"
+      },
+      "names": [
+        {
+          "toponym": "Spains",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#st-denys",
+      "type": "Feature",
+      "properties": {
+        "title": "St Denys"
+      },
+      "names": [
+        {
+          "toponym": "St Denys",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#switzerland",
+      "type": "Feature",
+      "properties": {
+        "title": "Switzerland"
+      },
+      "names": [
+        {
+          "toponym": "Switzerland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#syria",
+      "type": "Feature",
+      "properties": {
+        "title": "Syria"
+      },
+      "names": [
+        {
+          "toponym": "Syria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#tharsatica",
+      "type": "Feature",
+      "properties": {
+        "title": "Tharsatica"
+      },
+      "names": [
+        {
+          "toponym": "Tharsatica",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.433333333333334,
+          45.333333333333336
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1647"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#thurgau",
+      "type": "Feature",
+      "properties": {
+        "title": "Thurgau"
+      },
+      "names": [
+        {
+          "toponym": "Thurgau",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#ticino",
+      "type": "Feature",
+      "properties": {
+        "title": "Ticino"
+      },
+      "names": [
+        {
+          "toponym": "Ticino",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.40398,
+          46.4864
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q14366"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#tortosa",
+      "type": "Feature",
+      "properties": {
+        "title": "Tortosa"
+      },
+      "names": [
+        {
+          "toponym": "Tortosa",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.52111111111111,
+          40.8125
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q12812"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#tuscany",
+      "type": "Feature",
+      "properties": {
+        "title": "Tuscany"
+      },
+      "names": [
+        {
+          "toponym": "Tuscany",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2,
+          43.45
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1273"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#vienna",
+      "type": "Feature",
+      "properties": {
+        "title": "Vienna"
+      },
+      "names": [
+        {
+          "toponym": "Vienna",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#vienne",
+      "type": "Feature",
+      "properties": {
+        "title": "Vienne"
+      },
+      "names": [
+        {
+          "toponym": "Vienne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8747222222222,
+          45.525555555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q26849"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#vistula",
+      "type": "Feature",
+      "properties": {
+        "title": "Vistula"
+      },
+      "names": [
+        {
+          "toponym": "Vistula",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.003611111111113,
+          49.60583333333334
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q548"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#waal",
+      "type": "Feature",
+      "properties": {
+        "title": "Waal"
+      },
+      "names": [
+        {
+          "toponym": "Waal",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.513605059892678,
+          51.889855420045926
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q216171"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/early-lives-of-charlemagne.names.tei.xml#western-frankland",
+      "type": "Feature",
+      "properties": {
+        "title": "Western Frankland"
+      },
+      "names": [
+        {
+          "toponym": "Western Frankland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Early Lives of Charlemagne, Project Gutenberg, eBook #48870 as HTML, read on 2026-12-13",
+              "@id": "https://www.gutenberg.org/ebooks/48870"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0742"
+                },
+                "end": {
+                  "in": "0814"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    }
+  ]
+}

@@ -1,0 +1,1913 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>People, places, events and groups named in Beowulf</title>
+      </titleStmt>
+      <extent>
+        <measure unit="person" quantity="94"/>
+        <measure unit="place" quantity="22"/>
+        <measure unit="event" quantity="0"/>
+        <measure unit="group" quantity="56"/>
+        <measure unit="identified" quantity="5"/>
+        <measure unit="located" quantity="0"/>
+      </extent>
+      <publicationStmt>
+        <publisher>Memex Study</publisher>
+        <idno type="workId">beowulf</idno>
+        <idno type="editionId">gummere-gutenberg-beowulf</idno>
+        <idno type="release">names-2026-12-15</idno>
+        <idno type="URI">https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/beowulf.names.tei.xml</idno>
+        <date when="2026-12-15"/>
+        <availability status="free">
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>The people and places list was made by Memex from the text and holds no text of the book; its locations and identities come from Wikidata (CC0 1.0).</p>
+          <p>People and places: Wikidata contributors.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">
+          <title type="main">Beowulf</title>
+          <author>Anonymous</author>
+          <edition>eBook #981 as plain text, read on 2026-12-14</edition>
+          <publisher>Project Gutenberg</publisher>
+          <idno type="editionId">gummere-gutenberg-beowulf</idno>
+          <ref target="https://www.gutenberg.org/ebooks/981">https://www.gutenberg.org/ebooks/981</ref>
+          <note type="attribution">Beowulf, translated by Francis B. Gummere (1909); electronic text from Project Gutenberg.</note>
+          <relatedItem type="file"><bibl><ref target="https://gutenberg.pglaf.org/9/8/981/981.txt">https://gutenberg.pglaf.org/9/8/981/981.txt</ref><idno type="sha256">a0127ffd91c5d831c5744e7ecb206336cf7044cda91da42ffd956b9f310a97e8</idno><measure unit="byte" quantity="147352"/></bibl></relatedItem>
+        </bibl>
+        <listBibl type="data">
+          <bibl xml:id="data-wikidata">
+            <title>Wikidata</title>
+            <edition>items as read on or before 2026-12-15</edition>
+            <ref target="https://www.wikidata.org/">https://www.wikidata.org/</ref>
+            <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence></availability>
+            <note type="attribution">Wikidata contributors.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="memex-work-names" version="2">
+          <label>Memex names builder, format memex.work-names/2</label>
+          <p>Names read by the model gemma-4-26b-a4b-it through Memex Node.</p>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <interpretation>
+          <p>An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.</p>
+          <p>Chapters measured: <ref cRef="prelude"/> <ref cRef="c21"/> <ref cRef="footnotes"/></p>
+          <p><measure type="coverage" quantity="1"/><measure type="correctness" quantity="0.9718"/><measure type="checkedEntries" quantity="71"/><measure type="referenceNames" quantity="56"/><measure type="referenceRecurring" quantity="35"/></p>
+        </interpretation>
+        <normalization>
+          <p>Each xml:id in the standOff is the key of the entry in the names pack; a character an XML name does not allow there, and _ itself, is written as _, its Unicode code point in hexadecimal, and _.</p>
+          <p>The printed forms are the names exactly as the edition prints them, a line-break hyphen included.</p>
+        </normalization>
+      </editorialDecl>
+      <refsDecl>
+        <p>An occurrence is given as a cRef of the form division/paragraph: the division path as Memex Study divides the pinned files of the edition (#edition), then the number of the paragraph in that division, counting from 1. A cRef is not an address inside a source file.</p>
+      </refsDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q\d+)" replacementPattern="http://www.wikidata.org/entity/$1"><p>A Wikidata item.</p></prefixDef>
+      </listPrefixDef>
+      <geoDecl datum="WGS84">Each geo gives latitude, then longitude, in decimal degrees.</geoDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="en">The names are printed in the language of the edition (en).</language></langUsage>
+      <settingDesc>
+        <setting><date from="0500" to="0550">500 to 550</date></setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="beowulf">
+        <persName type="main" xml:lang="en">Beowulf</persName>
+        <persName type="printed" xml:lang="en">Beowulf</persName>
+        <persName type="printed" xml:lang="en">BEOWULF</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="prelude/1"/>
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c8/2"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c14/1"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c16/1"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c26/2"/>
+          <ptr cRef="c27/1"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c29/2"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c35/1"/>
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c37/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c40/1"/>
+          <ptr cRef="c41/1"/>
+          <ptr cRef="footnotes/3"/>
+          <ptr cRef="footnotes/16"/>
+          <ptr cRef="footnotes/20"/>
+          <ptr cRef="footnotes/28"/>
+          <ptr cRef="footnotes/30"/>
+          <ptr cRef="footnotes/34"/>
+          <ptr cRef="footnotes/36"/>
+          <ptr cRef="footnotes/40"/>
+          <ptr cRef="footnotes/41"/>
+          <ptr cRef="footnotes/42"/>
+          <ptr cRef="footnotes/47"/>
+          <ptr cRef="footnotes/55"/>
+          <ptr cRef="footnotes/70"/>
+          <ptr cRef="footnotes/73"/>
+          <ptr cRef="footnotes/75"/>
+          <ptr cRef="footnotes/77"/>
+          <ptr cRef="footnotes/81"/>
+          <ptr cRef="footnotes/86"/>
+          <ptr cRef="footnotes/91"/>
+          <ptr cRef="footnotes/105"/>
+          <ptr cRef="footnotes/120"/>
+          <ptr cRef="footnotes/121"/>
+          <ptr cRef="footnotes/123"/>
+        </listRef>
+      </person>
+      <person xml:id="hrothgar">
+        <persName type="main" xml:lang="en">Hrothgar</persName>
+        <persName type="printed" xml:lang="en">Hrothgar</persName>
+        <persName type="printed" xml:lang="en">Scyldings'-friend</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c11/1"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c23/2"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c26/2"/>
+          <ptr cRef="c27/1"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="footnotes/3"/>
+          <ptr cRef="footnotes/13"/>
+          <ptr cRef="footnotes/19"/>
+          <ptr cRef="footnotes/28"/>
+          <ptr cRef="footnotes/44"/>
+          <ptr cRef="footnotes/48"/>
+          <ptr cRef="footnotes/58"/>
+          <ptr cRef="footnotes/61"/>
+          <ptr cRef="footnotes/62"/>
+          <ptr cRef="footnotes/67"/>
+          <ptr cRef="footnotes/77"/>
+        </listRef>
+      </person>
+      <person xml:id="grendel">
+        <persName type="main" xml:lang="en">Grendel</persName>
+        <persName type="printed" xml:lang="en">Grendel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c3/2"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c11/1"/>
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c14/1"/>
+          <ptr cRef="c16/1"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c23/2"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="footnotes/7"/>
+          <ptr cRef="footnotes/11"/>
+          <ptr cRef="footnotes/41"/>
+          <ptr cRef="footnotes/66"/>
+        </listRef>
+      </person>
+      <person xml:id="hygelac">
+        <persName type="main" xml:lang="en">Hygelac</persName>
+        <persName type="printed" xml:lang="en">Hygelac-thane</persName>
+        <persName type="printed" xml:lang="en">Hygelac</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c11/2"/>
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c29/2"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c38/2"/>
+          <ptr cRef="c39/1"/>
+          <ptr cRef="footnotes/75"/>
+          <ptr cRef="footnotes/77"/>
+          <ptr cRef="footnotes/83"/>
+          <ptr cRef="footnotes/89"/>
+          <ptr cRef="footnotes/96"/>
+        </listRef>
+      </person>
+      <person xml:id="ecgtheow">
+        <persName type="main" xml:lang="en">Ecgtheow</persName>
+        <persName type="printed" xml:lang="en">Ecgtheow</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c8/2"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c14/1"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="footnotes/30"/>
+        </listRef>
+      </person>
+      <person xml:id="healfdene">
+        <persName type="main" xml:lang="en">Healfdene</persName>
+        <persName type="printed" xml:lang="en">Healfdene</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c3/1"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hrethel">
+        <persName type="main" xml:lang="en">Hrethel</persName>
+        <persName type="printed" xml:lang="en">Hrethel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c39/1"/>
+        </listRef>
+      </person>
+      <person xml:id="ongentheow">
+        <persName type="main" xml:lang="en">Ongentheow</persName>
+        <persName type="printed" xml:lang="en">Ongentheow</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q940593</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c39/1"/>
+          <ptr cRef="footnotes/90"/>
+          <ptr cRef="footnotes/95"/>
+          <ptr cRef="footnotes/112"/>
+        </listRef>
+      </person>
+      <person xml:id="finn">
+        <persName type="main" xml:lang="en">Finn</persName>
+        <persName type="printed" xml:lang="en">Finn</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="footnotes/49"/>
+          <ptr cRef="footnotes/50"/>
+          <ptr cRef="footnotes/52"/>
+          <ptr cRef="footnotes/53"/>
+          <ptr cRef="footnotes/57"/>
+        </listRef>
+      </person>
+      <person xml:id="hnaef">
+        <persName type="main" xml:lang="en">Hnaef</persName>
+        <persName type="printed" xml:lang="en">Hnaef</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c16/3"/>
+          <ptr cRef="footnotes/50"/>
+          <ptr cRef="footnotes/52"/>
+          <ptr cRef="footnotes/53"/>
+          <ptr cRef="footnotes/54"/>
+          <ptr cRef="footnotes/57"/>
+        </listRef>
+      </person>
+      <person xml:id="wealhtheow">
+        <persName type="main" xml:lang="en">Wealhtheow</persName>
+        <persName type="printed" xml:lang="en">Wealhtheow</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="footnotes/58"/>
+        </listRef>
+      </person>
+      <person xml:id="wiglaf">
+        <persName type="main" xml:lang="en">Wiglaf</persName>
+        <persName type="printed" xml:lang="en">Wiglaf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c35/1"/>
+          <ptr cRef="c37/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c40/1"/>
+          <ptr cRef="footnotes/100"/>
+          <ptr cRef="footnotes/102"/>
+        </listRef>
+      </person>
+      <person xml:id="weohstan">
+        <persName type="main" xml:lang="en">Weohstan</persName>
+        <persName type="printed" xml:lang="en">Weohstan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c37/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c40/1"/>
+          <ptr cRef="footnotes/99"/>
+        </listRef>
+      </person>
+      <person xml:id="ecglaf">
+        <persName type="main" xml:lang="en">Ecglaf</persName>
+        <persName type="printed" xml:lang="en">Ecglaf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c14/2"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </person>
+      <person xml:id="haethcyn">
+        <persName type="main" xml:lang="en">Haethcyn</persName>
+        <persName type="printed" xml:lang="en">Haethcyn</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="footnotes/95"/>
+          <ptr cRef="footnotes/113"/>
+        </listRef>
+      </person>
+      <person xml:id="hengest">
+        <persName type="main" xml:lang="en">Hengest</persName>
+        <persName type="printed" xml:lang="en">Hengest</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="footnotes/50"/>
+          <ptr cRef="footnotes/52"/>
+          <ptr cRef="footnotes/57"/>
+        </listRef>
+      </person>
+      <person xml:id="heremod">
+        <persName type="main" xml:lang="en">Heremod</persName>
+        <persName type="printed" xml:lang="en">Heremod</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="footnotes/38"/>
+          <ptr cRef="footnotes/49"/>
+          <ptr cRef="footnotes/75"/>
+        </listRef>
+      </person>
+      <person xml:id="breca">
+        <persName type="main" xml:lang="en">Breca</persName>
+        <persName type="printed" xml:lang="en">Breca</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c8/2"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="footnotes/32"/>
+        </listRef>
+      </person>
+      <person xml:id="eofor">
+        <persName type="main" xml:lang="en">Eofor</persName>
+        <persName type="printed" xml:lang="en">Eofor</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q5381664</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c39/1"/>
+          <ptr cRef="footnotes/95"/>
+          <ptr cRef="footnotes/115"/>
+        </listRef>
+      </person>
+      <person xml:id="healfdene-s-son">
+        <persName type="main" xml:lang="en">Healfdene's son</persName>
+        <persName type="printed" xml:lang="en">Healfdene's son</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c26/2"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hrothgar-2">
+        <persName type="main" xml:lang="en">HROTHGAR</persName>
+        <persName type="printed" xml:lang="en">HROTHGAR</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c14/1"/>
+          <ptr cRef="c20/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hygd">
+        <persName type="main" xml:lang="en">Hygd</persName>
+        <persName type="printed" xml:lang="en">Hygd</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="footnotes/123"/>
+        </listRef>
+      </person>
+      <person xml:id="ingeld">
+        <persName type="main" xml:lang="en">Ingeld</persName>
+        <persName type="printed" xml:lang="en">Ingeld</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+          <ptr cRef="footnotes/5"/>
+          <ptr cRef="footnotes/77"/>
+          <ptr cRef="footnotes/78"/>
+        </listRef>
+      </person>
+      <person xml:id="ohtere">
+        <persName type="main" xml:lang="en">Ohtere</persName>
+        <persName type="printed" xml:lang="en">Ohtere</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c38/1"/>
+        </listRef>
+      </person>
+      <person xml:id="onela">
+        <persName type="main" xml:lang="en">Onela</persName>
+        <persName type="printed" xml:lang="en">Onela</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q2293179</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="footnotes/91"/>
+          <ptr cRef="footnotes/99"/>
+        </listRef>
+      </person>
+      <person xml:id="unferth">
+        <persName type="main" xml:lang="en">Unferth</persName>
+        <persName type="printed" xml:lang="en">Unferth</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/2"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="footnotes/40"/>
+        </listRef>
+      </person>
+      <person xml:id="aeschere">
+        <persName type="main" xml:lang="en">Aeschere</persName>
+        <persName type="printed" xml:lang="en">Aeschere</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="cain">
+        <persName type="main" xml:lang="en">Cain</persName>
+        <persName type="printed" xml:lang="en">Cain</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="footnotes/8"/>
+        </listRef>
+      </person>
+      <person xml:id="eadgils">
+        <persName type="main" xml:lang="en">Eadgils</persName>
+        <persName type="printed" xml:lang="en">Eadgils</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c32/1"/>
+          <ptr cRef="footnotes/90"/>
+          <ptr cRef="footnotes/91"/>
+        </listRef>
+      </person>
+      <person xml:id="eanmund">
+        <persName type="main" xml:lang="en">Eanmund</persName>
+        <persName type="printed" xml:lang="en">Eanmund</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/1"/>
+          <ptr cRef="footnotes/90"/>
+          <ptr cRef="footnotes/99"/>
+        </listRef>
+      </person>
+      <person xml:id="froda">
+        <persName type="main" xml:lang="en">Froda</persName>
+        <persName type="printed" xml:lang="en">Froda</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+          <ptr cRef="footnotes/77"/>
+          <ptr cRef="footnotes/78"/>
+        </listRef>
+      </person>
+      <person xml:id="grendel-s-mother">
+        <persName type="main" xml:lang="en">Grendel's mother</persName>
+        <persName type="printed" xml:lang="en">Grendel's mother</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c22/3"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="heardred">
+        <persName type="main" xml:lang="en">Heardred</persName>
+        <persName type="printed" xml:lang="en">Heardred</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c29/2"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="footnotes/90"/>
+        </listRef>
+      </person>
+      <person xml:id="heorogar">
+        <persName type="main" xml:lang="en">Heorogar</persName>
+        <persName type="printed" xml:lang="en">Heorogar</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q2879562</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c29/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hildeburh">
+        <persName type="main" xml:lang="en">Hildeburh</persName>
+        <persName type="printed" xml:lang="en">Hildeburh</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c16/3"/>
+          <ptr cRef="footnotes/50"/>
+        </listRef>
+      </person>
+      <person xml:id="hrothulf">
+        <persName type="main" xml:lang="en">Hrothulf</persName>
+        <persName type="printed" xml:lang="en">Hrothulf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="footnotes/58"/>
+        </listRef>
+      </person>
+      <person xml:id="scylfing">
+        <persName type="main" xml:lang="en">Scylfing</persName>
+        <persName type="printed" xml:lang="en">Scylfing</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c39/1"/>
+          <ptr cRef="footnotes/95"/>
+        </listRef>
+      </person>
+      <person xml:id="ten-brink">
+        <persName type="main" xml:lang="en">Ten Brink</persName>
+        <persName type="printed" xml:lang="en">Ten Brink</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/22"/>
+          <ptr cRef="footnotes/119"/>
+          <ptr cRef="footnotes/121"/>
+        </listRef>
+      </person>
+      <person xml:id="bugge">
+        <persName type="main" xml:lang="en">Bugge</persName>
+        <persName type="printed" xml:lang="en">Bugge</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/22"/>
+          <ptr cRef="footnotes/123"/>
+        </listRef>
+      </person>
+      <person xml:id="ecgtheow-s-son">
+        <persName type="main" xml:lang="en">Ecgtheow's son</persName>
+        <persName type="printed" xml:lang="en">Ecgtheow's son</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/3"/>
+          <ptr cRef="c31/2"/>
+        </listRef>
+      </person>
+      <person xml:id="folcwald">
+        <persName type="main" xml:lang="en">Folcwald</persName>
+        <persName type="printed" xml:lang="en">Folcwald</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/2"/>
+          <ptr cRef="footnotes/52"/>
+        </listRef>
+      </person>
+      <person xml:id="freawaru">
+        <persName type="main" xml:lang="en">Freawaru</persName>
+        <persName type="printed" xml:lang="en">Freawaru</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+          <ptr cRef="footnotes/78"/>
+        </listRef>
+      </person>
+      <person xml:id="gering">
+        <persName type="main" xml:lang="en">Gering</persName>
+        <persName type="printed" xml:lang="en">Gering</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/103"/>
+          <ptr cRef="footnotes/119"/>
+        </listRef>
+      </person>
+      <person xml:id="guthlaf">
+        <persName type="main" xml:lang="en">Guthlaf</persName>
+        <persName type="printed" xml:lang="en">Guthlaf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/1"/>
+          <ptr cRef="footnotes/50"/>
+        </listRef>
+      </person>
+      <person xml:id="haereth-s-daughter">
+        <persName type="main" xml:lang="en">Haereth's daughter</persName>
+        <persName type="printed" xml:lang="en">Haereth's daughter</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="herebeald">
+        <persName type="main" xml:lang="en">Herebeald</persName>
+        <persName type="printed" xml:lang="en">Herebeald</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q3785199</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c33/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hrethric">
+        <persName type="main" xml:lang="en">Hrethric</persName>
+        <persName type="printed" xml:lang="en">Hrethric</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c26/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hygelac-s-kinsman">
+        <persName type="main" xml:lang="en">Hygelac's kinsman</persName>
+        <persName type="printed" xml:lang="en">Hygelac's kinsman</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/2"/>
+          <ptr cRef="c22/3"/>
+        </listRef>
+      </person>
+      <person xml:id="oslaf">
+        <persName type="main" xml:lang="en">Oslaf</persName>
+        <persName type="printed" xml:lang="en">Oslaf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/1"/>
+          <ptr cRef="footnotes/50"/>
+        </listRef>
+      </person>
+      <person xml:id="scyld">
+        <persName type="main" xml:lang="en">Scyld</persName>
+        <persName type="printed" xml:lang="en">Scyld</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="prelude/1"/>
+          <ptr cRef="prelude/2"/>
+        </listRef>
+      </person>
+      <person xml:id="sigemund">
+        <persName type="main" xml:lang="en">Sigemund</persName>
+        <persName type="printed" xml:lang="en">Sigemund</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/1"/>
+          <ptr cRef="footnotes/49"/>
+        </listRef>
+      </person>
+      <person xml:id="thryth">
+        <persName type="main" xml:lang="en">Thryth</persName>
+        <persName type="printed" xml:lang="en">Thryth</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+          <ptr cRef="footnotes/75"/>
+        </listRef>
+      </person>
+      <person xml:id="wulf">
+        <persName type="main" xml:lang="en">Wulf</persName>
+        <persName type="printed" xml:lang="en">Wulf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/1"/>
+          <ptr cRef="footnotes/95"/>
+        </listRef>
+      </person>
+      <person xml:id="wulf-wonreding">
+        <persName type="main" xml:lang="en">Wulf Wonreding</persName>
+        <persName type="printed" xml:lang="en">Wulf Wonreding</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/1"/>
+          <ptr cRef="footnotes/115"/>
+        </listRef>
+      </person>
+      <person xml:id="wulfgar">
+        <persName type="main" xml:lang="en">Wulfgar</persName>
+        <persName type="printed" xml:lang="en">Wulfgar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c6/1"/>
+        </listRef>
+      </person>
+      <person xml:id="abel">
+        <persName type="main" xml:lang="en">Abel</persName>
+        <persName type="printed" xml:lang="en">Abel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+        </listRef>
+      </person>
+      <person xml:id="aelfhere">
+        <persName type="main" xml:lang="en">Aelfhere</persName>
+        <persName type="printed" xml:lang="en">Aelfhere</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/1"/>
+        </listRef>
+      </person>
+      <person xml:id="beanstan">
+        <persName type="main" xml:lang="en">Beanstan</persName>
+        <persName type="printed" xml:lang="en">Beanstan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/1"/>
+        </listRef>
+      </person>
+      <person xml:id="beowulf-the-great">
+        <persName type="main" xml:lang="en">Beowulf the Great</persName>
+        <persName type="printed" xml:lang="en">Beowulf the Great</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/1"/>
+        </listRef>
+      </person>
+      <person xml:id="chaucer">
+        <persName type="main" xml:lang="en">Chaucer</persName>
+        <persName type="printed" xml:lang="en">Chaucer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/45"/>
+        </listRef>
+      </person>
+      <person xml:id="chocilaicus">
+        <persName type="main" xml:lang="en">Chocilaicus</persName>
+        <persName type="printed" xml:lang="en">Chocilaicus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/89"/>
+        </listRef>
+      </person>
+      <person xml:id="daeghrefn">
+        <persName type="main" xml:lang="en">Daeghrefn</persName>
+        <persName type="printed" xml:lang="en">Daeghrefn</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/1"/>
+        </listRef>
+      </person>
+      <person xml:id="darling-of-danes">
+        <persName type="main" xml:lang="en">Darling of Danes</persName>
+        <persName type="printed" xml:lang="en">Darling of Danes</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </person>
+      <person xml:id="eomer">
+        <persName type="main" xml:lang="en">Eomer</persName>
+        <persName type="printed" xml:lang="en">Eomer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+        </listRef>
+      </person>
+      <person xml:id="eormenric">
+        <persName type="main" xml:lang="en">Eormenric</persName>
+        <persName type="printed" xml:lang="en">Eormenric</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/1"/>
+        </listRef>
+      </person>
+      <person xml:id="estmere">
+        <persName type="main" xml:lang="en">Estmere</persName>
+        <persName type="printed" xml:lang="en">Estmere</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/45"/>
+        </listRef>
+      </person>
+      <person xml:id="fitela">
+        <persName type="main" xml:lang="en">Fitela</persName>
+        <persName type="printed" xml:lang="en">Fitela</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/1"/>
+        </listRef>
+      </person>
+      <person xml:id="freyr">
+        <persName type="main" xml:lang="en">Freyr</persName>
+        <persName type="printed" xml:lang="en">Freyr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/20"/>
+        </listRef>
+      </person>
+      <person xml:id="garmund">
+        <persName type="main" xml:lang="en">Garmund</persName>
+        <persName type="printed" xml:lang="en">Garmund</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+        </listRef>
+      </person>
+      <person xml:id="halga">
+        <persName type="main" xml:lang="en">Halga</persName>
+        <persName type="printed" xml:lang="en">Halga</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hama">
+        <persName type="main" xml:lang="en">Hama</persName>
+        <persName type="printed" xml:lang="en">Hama</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/1"/>
+        </listRef>
+      </person>
+      <person xml:id="healfdene-s-heir">
+        <persName type="main" xml:lang="en">Healfdene's heir</persName>
+        <persName type="printed" xml:lang="en">Healfdene's heir</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c29/1"/>
+        </listRef>
+      </person>
+      <person xml:id="heathobard">
+        <persName type="main" xml:lang="en">Heathobard</persName>
+        <persName type="printed" xml:lang="en">Heathobard</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="heatholaf">
+        <persName type="main" xml:lang="en">Heatholaf</persName>
+        <persName type="printed" xml:lang="en">Heatholaf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hemming">
+        <persName type="main" xml:lang="en">Hemming</persName>
+        <persName type="printed" xml:lang="en">Hemming</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+        </listRef>
+      </person>
+      <person xml:id="heoroweard">
+        <persName type="main" xml:lang="en">Heoroweard</persName>
+        <persName type="printed" xml:lang="en">Heoroweard</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c29/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hereric">
+        <persName type="main" xml:lang="en">Hereric</persName>
+        <persName type="printed" xml:lang="en">Hereric</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c29/2"/>
+        </listRef>
+      </person>
+      <person xml:id="hoc">
+        <persName type="main" xml:lang="en">Hoc</persName>
+        <persName type="printed" xml:lang="en">Hoc</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/2"/>
+        </listRef>
+      </person>
+      <person xml:id="hondscio">
+        <persName type="main" xml:lang="en">Hondscio</persName>
+        <persName type="printed" xml:lang="en">Hondscio</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hrothgar-s-henchman">
+        <persName type="main" xml:lang="en">Hrothgar's henchman</persName>
+        <persName type="printed" xml:lang="en">Hrothgar's henchman</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/2"/>
+        </listRef>
+      </person>
+      <person xml:id="hrothmund">
+        <persName type="main" xml:lang="en">Hrothmund</persName>
+        <persName type="printed" xml:lang="en">Hrothmund</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/2"/>
+        </listRef>
+      </person>
+      <person xml:id="hygelac-hrethling">
+        <persName type="main" xml:lang="en">Hygelac Hrethling</persName>
+        <persName type="printed" xml:lang="en">Hygelac Hrethling</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hygelac-s-thane">
+        <persName type="main" xml:lang="en">Hygelac's thane</persName>
+        <persName type="printed" xml:lang="en">Hygelac's thane</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/2"/>
+        </listRef>
+      </person>
+      <person xml:id="lafing">
+        <persName type="main" xml:lang="en">Lafing</persName>
+        <persName type="printed" xml:lang="en">Lafing</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/1"/>
+        </listRef>
+      </person>
+      <person xml:id="old-nick">
+        <persName type="main" xml:lang="en">Old Nick</persName>
+        <persName type="printed" xml:lang="en">Old Nick</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/22"/>
+        </listRef>
+      </person>
+      <person xml:id="onla">
+        <persName type="main" xml:lang="en">Onla</persName>
+        <persName type="printed" xml:lang="en">Onla</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/90"/>
+        </listRef>
+      </person>
+      <person xml:id="scyld-the-scefing">
+        <persName type="main" xml:lang="en">Scyld the Scefing</persName>
+        <persName type="printed" xml:lang="en">Scyld the Scefing</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="prelude/1"/>
+        </listRef>
+      </person>
+      <person xml:id="scylding-s-friend">
+        <persName type="main" xml:lang="en">Scylding's-friend</persName>
+        <persName type="printed" xml:lang="en">Scylding's-friend</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="swerting">
+        <persName type="main" xml:lang="en">Swerting</persName>
+        <persName type="printed" xml:lang="en">Swerting</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/1"/>
+        </listRef>
+      </person>
+      <person xml:id="waels">
+        <persName type="main" xml:lang="en">Waels</persName>
+        <persName type="printed" xml:lang="en">Waels</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/1"/>
+        </listRef>
+      </person>
+      <person xml:id="waelsing">
+        <persName type="main" xml:lang="en">Waelsing</persName>
+        <persName type="printed" xml:lang="en">Waelsing</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/1"/>
+        </listRef>
+      </person>
+      <person xml:id="wayland">
+        <persName type="main" xml:lang="en">Wayland</persName>
+        <persName type="printed" xml:lang="en">Wayland</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/1"/>
+        </listRef>
+      </person>
+      <person xml:id="withergild">
+        <persName type="main" xml:lang="en">Withergild</persName>
+        <persName type="printed" xml:lang="en">Withergild</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="wonred">
+        <persName type="main" xml:lang="en">Wonred</persName>
+        <persName type="printed" xml:lang="en">Wonred</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/1"/>
+        </listRef>
+      </person>
+    </listPerson>
+    <listPlace>
+      <place xml:id="heorot">
+        <placeName type="main" xml:lang="en">Heorot</placeName>
+        <placeName type="printed" xml:lang="en">Heorot</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c7/2"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c11/2"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </place>
+      <place xml:id="hrothgar-s-hall">
+        <placeName type="main" xml:lang="en">Hrothgar's hall</placeName>
+        <placeName type="printed" xml:lang="en">Hrothgar's hall</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="footnotes/5"/>
+        </listRef>
+      </place>
+      <place xml:id="daneland">
+        <placeName type="main" xml:lang="en">Daneland</placeName>
+        <placeName type="printed" xml:lang="en">Daneland</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c27/1"/>
+        </listRef>
+      </place>
+      <place xml:id="frisia">
+        <placeName type="main" xml:lang="en">Frisia</placeName>
+        <placeName type="printed" xml:lang="en">Frisia</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/50"/>
+          <ptr cRef="footnotes/57"/>
+        </listRef>
+      </place>
+      <place xml:id="baltic">
+        <placeName type="main" xml:lang="en">Baltic</placeName>
+        <placeName type="printed" xml:lang="en">Baltic</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/20"/>
+        </listRef>
+      </place>
+      <place xml:id="battling-reamas">
+        <placeName type="main" xml:lang="en">Battling Reamas</placeName>
+        <placeName type="printed" xml:lang="en">Battling Reamas</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/1"/>
+        </listRef>
+      </place>
+      <place xml:id="beowulf-s-barrow">
+        <placeName type="main" xml:lang="en">Beowulf's Barrow</placeName>
+        <placeName type="printed" xml:lang="en">Beowulf's Barrow</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/1"/>
+        </listRef>
+      </place>
+      <place xml:id="brondings">
+        <placeName type="main" xml:lang="en">Brondings</placeName>
+        <placeName type="printed" xml:lang="en">Brondings</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/1"/>
+        </listRef>
+      </place>
+      <place xml:id="cliff-of-eagles">
+        <placeName type="main" xml:lang="en">Cliff-of-Eagles</placeName>
+        <placeName type="printed" xml:lang="en">Cliff-of-Eagles</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/3"/>
+        </listRef>
+      </place>
+      <place xml:id="dane-hall">
+        <placeName type="main" xml:lang="en">Dane-Hall</placeName>
+        <placeName type="printed" xml:lang="en">Dane-Hall</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/2"/>
+        </listRef>
+      </place>
+      <place xml:id="danish-land">
+        <placeName type="main" xml:lang="en">Danish land</placeName>
+        <placeName type="printed" xml:lang="en">Danish land</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/2"/>
+        </listRef>
+      </place>
+      <place xml:id="england">
+        <placeName type="main" xml:lang="en">England</placeName>
+        <placeName type="printed" xml:lang="en">England</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/84"/>
+        </listRef>
+      </place>
+      <place xml:id="hrones-headland">
+        <placeName type="main" xml:lang="en">Hrones Headland</placeName>
+        <placeName type="printed" xml:lang="en">Hrones Headland</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/1"/>
+        </listRef>
+      </place>
+      <place xml:id="hrones-ness">
+        <placeName type="main" xml:lang="en">Hrones-Ness</placeName>
+        <placeName type="printed" xml:lang="en">Hrones-Ness</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c40/1"/>
+        </listRef>
+      </place>
+      <place xml:id="nicors">
+        <placeName type="main" xml:lang="en">Nicors</placeName>
+        <placeName type="printed" xml:lang="en">Nicors</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/1"/>
+        </listRef>
+      </place>
+      <place xml:id="north-sea">
+        <placeName type="main" xml:lang="en">North Sea</placeName>
+        <placeName type="printed" xml:lang="en">North Sea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/20"/>
+        </listRef>
+      </place>
+      <place xml:id="offa">
+        <placeName type="main" xml:lang="en">Offa</placeName>
+        <placeName type="printed" xml:lang="en">Offa</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+        </listRef>
+      </place>
+      <place xml:id="ravenswood">
+        <placeName type="main" xml:lang="en">Ravenswood</placeName>
+        <placeName type="printed" xml:lang="en">Ravenswood</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c38/1"/>
+        </listRef>
+      </place>
+      <place xml:id="scandia">
+        <placeName type="main" xml:lang="en">Scandia</placeName>
+        <placeName type="printed" xml:lang="en">Scandia</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/1"/>
+        </listRef>
+      </place>
+      <place xml:id="scandian-lands">
+        <placeName type="main" xml:lang="en">Scandian lands</placeName>
+        <placeName type="printed" xml:lang="en">Scandian lands</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="prelude/1"/>
+        </listRef>
+      </place>
+      <place xml:id="stone-bright">
+        <placeName type="main" xml:lang="en">STONE-BRIGHT</placeName>
+        <placeName type="printed" xml:lang="en">STONE-BRIGHT</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/1"/>
+        </listRef>
+      </place>
+      <place xml:id="swedish-land">
+        <placeName type="main" xml:lang="en">Swedish land</placeName>
+        <placeName type="printed" xml:lang="en">Swedish land</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c31/2"/>
+        </listRef>
+      </place>
+    </listPlace>
+    <listOrg>
+      <org xml:id="geats">
+        <orgName type="main" xml:lang="en">Geats</orgName>
+        <orgName type="printed" xml:lang="en">Geats</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/2"/>
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c22/3"/>
+          <ptr cRef="c23/2"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c39/1"/>
+          <ptr cRef="c41/1"/>
+          <ptr cRef="footnotes/17"/>
+          <ptr cRef="footnotes/23"/>
+          <ptr cRef="footnotes/114"/>
+        </listRef>
+      </org>
+      <org xml:id="danes">
+        <orgName type="main" xml:lang="en">Danes</orgName>
+        <orgName type="printed" xml:lang="en">Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="prelude/1"/>
+          <ptr cRef="c3/2"/>
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c11/2"/>
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c24/2"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="footnotes/6"/>
+          <ptr cRef="footnotes/50"/>
+          <ptr cRef="footnotes/57"/>
+          <ptr cRef="footnotes/77"/>
+        </listRef>
+      </org>
+      <org xml:id="scyldings">
+        <orgName type="main" xml:lang="en">Scyldings</orgName>
+        <orgName type="printed" xml:lang="en">Scyldings'</orgName>
+        <orgName type="printed" xml:lang="en">Scyldings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c11/2"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c26/2"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c29/1"/>
+        </listRef>
+      </org>
+      <org xml:id="danish">
+        <orgName type="main" xml:lang="en">Danish</orgName>
+        <orgName type="printed" xml:lang="en">Danish</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="footnotes/28"/>
+          <ptr cRef="footnotes/50"/>
+          <ptr cRef="footnotes/53"/>
+          <ptr cRef="footnotes/57"/>
+          <ptr cRef="footnotes/77"/>
+          <ptr cRef="footnotes/78"/>
+        </listRef>
+      </org>
+      <org xml:id="weders">
+        <orgName type="main" xml:lang="en">Weders</orgName>
+        <orgName type="printed" xml:lang="en">Weders</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/2"/>
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c35/1"/>
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c39/3"/>
+          <ptr cRef="c41/1"/>
+        </listRef>
+      </org>
+      <org xml:id="geat">
+        <orgName type="main" xml:lang="en">Geat</orgName>
+        <orgName type="printed" xml:lang="en">Geat</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c26/2"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c33/1"/>
+        </listRef>
+      </org>
+      <org xml:id="geatish">
+        <orgName type="main" xml:lang="en">Geatish</orgName>
+        <orgName type="printed" xml:lang="en">Geatish</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c7/2"/>
+          <ptr cRef="c22/3"/>
+          <ptr cRef="c27/1"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c39/1"/>
+          <ptr cRef="c39/2"/>
+        </listRef>
+      </org>
+      <org xml:id="scylding">
+        <orgName type="main" xml:lang="en">Scylding</orgName>
+        <orgName type="printed" xml:lang="en">Scylding</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/2"/>
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c16/3"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </org>
+      <org xml:id="frisian">
+        <orgName type="main" xml:lang="en">Frisian</orgName>
+        <orgName type="printed" xml:lang="en">Frisian</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="footnotes/50"/>
+        </listRef>
+      </org>
+      <org xml:id="dane">
+        <orgName type="main" xml:lang="en">Dane</orgName>
+        <orgName type="printed" xml:lang="en">Dane</orgName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/2"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="footnotes/78"/>
+        </listRef>
+      </org>
+      <org xml:id="frisians">
+        <orgName type="main" xml:lang="en">Frisians</orgName>
+        <orgName type="printed" xml:lang="en">Frisians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="footnotes/51"/>
+          <ptr cRef="footnotes/53"/>
+        </listRef>
+      </org>
+      <org xml:id="geatland">
+        <orgName type="main" xml:lang="en">Geatland</orgName>
+        <orgName type="printed" xml:lang="en">Geatland</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c41/2"/>
+        </listRef>
+      </org>
+      <org xml:id="weder">
+        <orgName type="main" xml:lang="en">Weder</orgName>
+        <orgName type="printed" xml:lang="en">Weder</orgName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c7/2"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c38/1"/>
+        </listRef>
+      </org>
+      <org xml:id="spear-dane">
+        <orgName type="main" xml:lang="en">Spear-Dane</orgName>
+        <orgName type="printed" xml:lang="en">Spear-Dane</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c26/2"/>
+          <ptr cRef="c33/1"/>
+        </listRef>
+      </org>
+      <org xml:id="swedish">
+        <orgName type="main" xml:lang="en">Swedish</orgName>
+        <orgName type="printed" xml:lang="en">Swedish</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c39/2"/>
+        </listRef>
+      </org>
+      <org xml:id="danish-clan">
+        <orgName type="main" xml:lang="en">Danish clan</orgName>
+        <orgName type="printed" xml:lang="en">Danish clan</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c10/1"/>
+        </listRef>
+      </org>
+      <org xml:id="east-danes">
+        <orgName type="main" xml:lang="en">East-Danes</orgName>
+        <orgName type="printed" xml:lang="en">East-Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c9/1"/>
+        </listRef>
+      </org>
+      <org xml:id="franks">
+        <orgName type="main" xml:lang="en">Franks</orgName>
+        <orgName type="printed" xml:lang="en">Franks</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/1"/>
+          <ptr cRef="footnotes/111"/>
+        </listRef>
+      </org>
+      <org xml:id="heathobards">
+        <orgName type="main" xml:lang="en">Heathobards</orgName>
+        <orgName type="printed" xml:lang="en">Heathobards</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+          <ptr cRef="footnotes/77"/>
+        </listRef>
+      </org>
+      <org xml:id="hetwaras">
+        <orgName type="main" xml:lang="en">Hetwaras</orgName>
+        <orgName type="printed" xml:lang="en">Hetwaras</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c38/1"/>
+        </listRef>
+      </org>
+      <org xml:id="honor-scyldings">
+        <orgName type="main" xml:lang="en">Honor-Scyldings</orgName>
+        <orgName type="printed" xml:lang="en">Honor-Scyldings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c24/1"/>
+        </listRef>
+      </org>
+      <org xml:id="hrethelings">
+        <orgName type="main" xml:lang="en">Hrethelings</orgName>
+        <orgName type="printed" xml:lang="en">Hrethelings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/1"/>
+          <ptr cRef="footnotes/114"/>
+        </listRef>
+      </org>
+      <org xml:id="hugas">
+        <orgName type="main" xml:lang="en">Hugas</orgName>
+        <orgName type="printed" xml:lang="en">Hugas</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c38/1"/>
+        </listRef>
+      </org>
+      <org xml:id="ring-danes">
+        <orgName type="main" xml:lang="en">Ring-Danes</orgName>
+        <orgName type="printed" xml:lang="en">Ring-Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </org>
+      <org xml:id="scylfings">
+        <orgName type="main" xml:lang="en">Scylfings</orgName>
+        <orgName type="printed" xml:lang="en">Scylfings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c31/2"/>
+          <ptr cRef="c34/1"/>
+        </listRef>
+      </org>
+      <org xml:id="sea-geats">
+        <orgName type="main" xml:lang="en">Sea-Geats</orgName>
+        <orgName type="printed" xml:lang="en">Sea-Geats</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </org>
+      <org xml:id="waegmunding">
+        <orgName type="main" xml:lang="en">Waegmunding</orgName>
+        <orgName type="printed" xml:lang="en">Waegmunding</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c36/1"/>
+        </listRef>
+      </org>
+      <org xml:id="weder-geat">
+        <orgName type="main" xml:lang="en">Weder-Geat</orgName>
+        <orgName type="printed" xml:lang="en">Weder-Geat</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/2"/>
+          <ptr cRef="c33/1"/>
+        </listRef>
+      </org>
+      <org xml:id="angle">
+        <orgName type="main" xml:lang="en">Angle</orgName>
+        <orgName type="printed" xml:lang="en">Angle</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/77"/>
+        </listRef>
+      </org>
+      <org xml:id="bright-danes">
+        <orgName type="main" xml:lang="en">Bright-Danes</orgName>
+        <orgName type="printed" xml:lang="en">Bright-Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/1"/>
+        </listRef>
+      </org>
+      <org xml:id="chattuarii">
+        <orgName type="main" xml:lang="en">Chattuarii</orgName>
+        <orgName type="printed" xml:lang="en">Chattuarii</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/89"/>
+        </listRef>
+      </org>
+      <org xml:id="danishmen">
+        <orgName type="main" xml:lang="en">Danishmen</orgName>
+        <orgName type="printed" xml:lang="en">Danishmen</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/1"/>
+        </listRef>
+      </org>
+      <org xml:id="eastern-danes">
+        <orgName type="main" xml:lang="en">Eastern Danes</orgName>
+        <orgName type="printed" xml:lang="en">Eastern Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/1"/>
+        </listRef>
+      </org>
+      <org xml:id="ecgwela">
+        <orgName type="main" xml:lang="en">Ecgwela</orgName>
+        <orgName type="printed" xml:lang="en">Ecgwela</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/1"/>
+        </listRef>
+      </org>
+      <org xml:id="frank">
+        <orgName type="main" xml:lang="en">Frank</orgName>
+        <orgName type="printed" xml:lang="en">Frank</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c38/1"/>
+        </listRef>
+      </org>
+      <org xml:id="gifths">
+        <orgName type="main" xml:lang="en">Gifths</orgName>
+        <orgName type="printed" xml:lang="en">Gifths</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/1"/>
+        </listRef>
+      </org>
+      <org xml:id="heatho-scilfings">
+        <orgName type="main" xml:lang="en">Heatho-Scilfings</orgName>
+        <orgName type="printed" xml:lang="en">Heatho-Scilfings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c29/2"/>
+        </listRef>
+      </org>
+      <org xml:id="heathoscylfing">
+        <orgName type="main" xml:lang="en">Heathoscylfing</orgName>
+        <orgName type="printed" xml:lang="en">Heathoscylfing</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+        </listRef>
+      </org>
+      <org xml:id="helmings">
+        <orgName type="main" xml:lang="en">Helmings</orgName>
+        <orgName type="printed" xml:lang="en">Helmings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/2"/>
+        </listRef>
+      </org>
+      <org xml:id="ingwines">
+        <orgName type="main" xml:lang="en">Ingwines</orgName>
+        <orgName type="printed" xml:lang="en">Ingwines</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c19/1"/>
+        </listRef>
+      </org>
+      <org xml:id="langobards">
+        <orgName type="main" xml:lang="en">Langobards</orgName>
+        <orgName type="printed" xml:lang="en">Langobards</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/77"/>
+        </listRef>
+      </org>
+      <org xml:id="merowings">
+        <orgName type="main" xml:lang="en">Merowings</orgName>
+        <orgName type="printed" xml:lang="en">Merowings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c38/1"/>
+        </listRef>
+      </org>
+      <org xml:id="romans">
+        <orgName type="main" xml:lang="en">Romans</orgName>
+        <orgName type="printed" xml:lang="en">Romans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="footnotes/21"/>
+        </listRef>
+      </org>
+      <org xml:id="scylding-victors">
+        <orgName type="main" xml:lang="en">Scylding-Victors</orgName>
+        <orgName type="printed" xml:lang="en">Scylding-Victors</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </org>
+      <org xml:id="shining-danes">
+        <orgName type="main" xml:lang="en">Shining-Danes</orgName>
+        <orgName type="printed" xml:lang="en">Shining-Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/1"/>
+        </listRef>
+      </org>
+      <org xml:id="south-dane">
+        <orgName type="main" xml:lang="en">South-Dane</orgName>
+        <orgName type="printed" xml:lang="en">South-Dane</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/1"/>
+        </listRef>
+      </org>
+      <org xml:id="south-danes">
+        <orgName type="main" xml:lang="en">South-Danes</orgName>
+        <orgName type="printed" xml:lang="en">South-Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </org>
+      <org xml:id="swede">
+        <orgName type="main" xml:lang="en">Swede</orgName>
+        <orgName type="printed" xml:lang="en">Swede</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/1"/>
+        </listRef>
+      </org>
+      <org xml:id="swedes">
+        <orgName type="main" xml:lang="en">Swedes</orgName>
+        <orgName type="printed" xml:lang="en">Swedes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/1"/>
+        </listRef>
+      </org>
+      <org xml:id="victor-scyldings">
+        <orgName type="main" xml:lang="en">Victor-Scyldings</orgName>
+        <orgName type="printed" xml:lang="en">Victor-Scyldings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/1"/>
+        </listRef>
+      </org>
+      <org xml:id="warlike-scylfings">
+        <orgName type="main" xml:lang="en">Warlike-Scylfings</orgName>
+        <orgName type="printed" xml:lang="en">Warlike-Scylfings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c38/1"/>
+        </listRef>
+      </org>
+      <org xml:id="weder-clan">
+        <orgName type="main" xml:lang="en">Weder clan</orgName>
+        <orgName type="printed" xml:lang="en">Weder clan</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+        </listRef>
+      </org>
+      <org xml:id="weder-geats">
+        <orgName type="main" xml:lang="en">Weder-Geats</orgName>
+        <orgName type="printed" xml:lang="en">Weder-Geats</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c31/2"/>
+        </listRef>
+      </org>
+      <org xml:id="wendles">
+        <orgName type="main" xml:lang="en">Wendles</orgName>
+        <orgName type="printed" xml:lang="en">Wendles</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/1"/>
+        </listRef>
+      </org>
+      <org xml:id="western-danes">
+        <orgName type="main" xml:lang="en">Western-Danes</orgName>
+        <orgName type="printed" xml:lang="en">Western-Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/1"/>
+        </listRef>
+      </org>
+      <org xml:id="wylfings">
+        <orgName type="main" xml:lang="en">Wylfings</orgName>
+        <orgName type="printed" xml:lang="en">Wylfings</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/1"/>
+        </listRef>
+      </org>
+    </listOrg>
+  </standOff>
+</TEI>

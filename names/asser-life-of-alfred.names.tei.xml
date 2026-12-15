@@ -1,0 +1,3099 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>People, places, events and groups named in Asser’s Life of King Alfred</title>
+      </titleStmt>
+      <extent>
+        <measure unit="person" quantity="140"/>
+        <measure unit="place" quantity="115"/>
+        <measure unit="event" quantity="18"/>
+        <measure unit="group" quantity="35"/>
+        <measure unit="identified" quantity="27"/>
+        <measure unit="located" quantity="71"/>
+      </extent>
+      <publicationStmt>
+        <publisher>Memex Study</publisher>
+        <idno type="workId">asser-life-of-alfred</idno>
+        <idno type="editionId">cook-gutenberg-asser-life-of-alfred</idno>
+        <idno type="release">names-2026-12-15</idno>
+        <idno type="URI">https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml</idno>
+        <date when="2026-12-15"/>
+        <availability status="free">
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>The people and places list was made by Memex from the text and holds no text of the book; its locations and identities come from Wikidata (CC0 1.0).</p>
+          <p>People and places: Wikidata contributors.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">
+          <title type="main">Asser’s Life of King Alfred</title>
+          <title type="alt">Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook</title>
+          <author>Asser</author>
+          <edition>eBook #63384 as HTML, read on 2026-12-14</edition>
+          <publisher>Project Gutenberg</publisher>
+          <idno type="editionId">cook-gutenberg-asser-life-of-alfred</idno>
+          <ref target="https://www.gutenberg.org/ebooks/63384">https://www.gutenberg.org/ebooks/63384</ref>
+          <note type="attribution">Asser’s Life of King Alfred, translated from the text of Stevenson’s edition by Albert S. Cook (1906); electronic text from Project Gutenberg.</note>
+          <relatedItem type="file"><bibl><ref target="https://www.gutenberg.org/files/63384/63384-h/63384-h.htm">https://www.gutenberg.org/files/63384/63384-h/63384-h.htm</ref><idno type="sha256">45620b7fc64c0f8dfa344a62c50bddbdc832b4387ed11e5a710be9f5f321d66f</idno><measure unit="byte" quantity="261964"/></bibl></relatedItem>
+        </bibl>
+        <listBibl type="data">
+          <bibl xml:id="data-wikidata">
+            <title>Wikidata</title>
+            <edition>items as read on or before 2026-12-15</edition>
+            <ref target="https://www.wikidata.org/">https://www.wikidata.org/</ref>
+            <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence></availability>
+            <note type="attribution">Wikidata contributors.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="memex-work-names" version="2">
+          <label>Memex names builder, format memex.work-names/2</label>
+          <p>Names read by the model gemma-4-26b-a4b-it through Memex Node.</p>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <interpretation>
+          <p>An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.</p>
+          <p>Chapters measured: <ref cRef="preface"/> <ref cRef="appendix-i-alfred-s-preface-to"/> <ref cRef="appendix-ii-letter-from-fulco-archbishop"/></p>
+          <p><measure type="coverage" quantity="0.9411"/><measure type="correctness" quantity="0.9772"/><measure type="checkedEntries" quantity="44"/><measure type="referenceNames" quantity="42"/><measure type="referenceRecurring" quantity="17"/></p>
+        </interpretation>
+        <normalization>
+          <p>Each xml:id in the standOff is the key of the entry in the names pack; a character an XML name does not allow there, and _ itself, is written as _, its Unicode code point in hexadecimal, and _.</p>
+          <p>The printed forms are the names exactly as the edition prints them, a line-break hyphen included.</p>
+        </normalization>
+      </editorialDecl>
+      <refsDecl>
+        <p>An occurrence is given as a cRef of the form division/paragraph: the division path as Memex Study divides the pinned files of the edition (#edition), then the number of the paragraph in that division, counting from 1. A cRef is not an address inside a source file.</p>
+      </refsDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q\d+)" replacementPattern="http://www.wikidata.org/entity/$1"><p>A Wikidata item.</p></prefixDef>
+      </listPrefixDef>
+      <geoDecl datum="WGS84">Each geo gives latitude, then longitude, in decimal degrees.</geoDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="en">The names are printed in the language of the edition (en).</language></langUsage>
+      <settingDesc>
+        <setting><date from="0849" to="0893">849 to 893</date></setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="alfred">
+        <persName type="main" xml:lang="en">Alfred</persName>
+        <persName type="printed" xml:lang="en">Alfred</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q83476</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/1"/>
+          <ptr cRef="preface/3"/>
+          <ptr cRef="preface/4"/>
+          <ptr cRef="preface/7"/>
+          <ptr cRef="preface/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/1"/>
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+          <ptr cRef="asser-s-life-of-king-alfred/10"/>
+          <ptr cRef="asser-s-life-of-king-alfred/11"/>
+          <ptr cRef="asser-s-life-of-king-alfred/14"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/24"/>
+          <ptr cRef="asser-s-life-of-king-alfred/25"/>
+          <ptr cRef="asser-s-life-of-king-alfred/26"/>
+          <ptr cRef="asser-s-life-of-king-alfred/27"/>
+          <ptr cRef="asser-s-life-of-king-alfred/28"/>
+          <ptr cRef="asser-s-life-of-king-alfred/29"/>
+          <ptr cRef="asser-s-life-of-king-alfred/32"/>
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/34"/>
+          <ptr cRef="asser-s-life-of-king-alfred/35"/>
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/39"/>
+          <ptr cRef="asser-s-life-of-king-alfred/40"/>
+          <ptr cRef="asser-s-life-of-king-alfred/41"/>
+          <ptr cRef="asser-s-life-of-king-alfred/43"/>
+          <ptr cRef="asser-s-life-of-king-alfred/45"/>
+          <ptr cRef="asser-s-life-of-king-alfred/47"/>
+          <ptr cRef="asser-s-life-of-king-alfred/48"/>
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+          <ptr cRef="asser-s-life-of-king-alfred/51"/>
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+          <ptr cRef="asser-s-life-of-king-alfred/55"/>
+          <ptr cRef="asser-s-life-of-king-alfred/56"/>
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+          <ptr cRef="asser-s-life-of-king-alfred/59"/>
+          <ptr cRef="asser-s-life-of-king-alfred/60"/>
+          <ptr cRef="asser-s-life-of-king-alfred/63"/>
+          <ptr cRef="asser-s-life-of-king-alfred/65"/>
+          <ptr cRef="asser-s-life-of-king-alfred/66"/>
+          <ptr cRef="asser-s-life-of-king-alfred/67"/>
+          <ptr cRef="asser-s-life-of-king-alfred/68"/>
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+          <ptr cRef="asser-s-life-of-king-alfred/70"/>
+          <ptr cRef="asser-s-life-of-king-alfred/74"/>
+          <ptr cRef="asser-s-life-of-king-alfred/75"/>
+          <ptr cRef="asser-s-life-of-king-alfred/76"/>
+          <ptr cRef="asser-s-life-of-king-alfred/77"/>
+          <ptr cRef="asser-s-life-of-king-alfred/78"/>
+          <ptr cRef="asser-s-life-of-king-alfred/79"/>
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+          <ptr cRef="asser-s-life-of-king-alfred/84"/>
+          <ptr cRef="asser-s-life-of-king-alfred/85"/>
+          <ptr cRef="asser-s-life-of-king-alfred/86"/>
+          <ptr cRef="asser-s-life-of-king-alfred/87"/>
+          <ptr cRef="asser-s-life-of-king-alfred/89"/>
+          <ptr cRef="asser-s-life-of-king-alfred/90"/>
+          <ptr cRef="asser-s-life-of-king-alfred/91"/>
+          <ptr cRef="asser-s-life-of-king-alfred/92"/>
+          <ptr cRef="asser-s-life-of-king-alfred/96"/>
+          <ptr cRef="asser-s-life-of-king-alfred/99"/>
+          <ptr cRef="asser-s-life-of-king-alfred/100"/>
+          <ptr cRef="asser-s-life-of-king-alfred/106"/>
+          <ptr cRef="asser-s-life-of-king-alfred/110"/>
+          <ptr cRef="asser-s-life-of-king-alfred/111"/>
+          <ptr cRef="asser-s-life-of-king-alfred/112"/>
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/1"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelwulf">
+        <persName type="main" xml:lang="en">Æthelwulf</persName>
+        <persName type="printed" xml:lang="en">Æthelwulf, King of the West Saxons</persName>
+        <persName type="printed" xml:lang="en">Æthelwulf</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q272326</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+          <ptr cRef="asser-s-life-of-king-alfred/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/10"/>
+          <ptr cRef="asser-s-life-of-king-alfred/11"/>
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+          <ptr cRef="asser-s-life-of-king-alfred/14"/>
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+          <ptr cRef="asser-s-life-of-king-alfred/19"/>
+          <ptr cRef="asser-s-life-of-king-alfred/20"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/39"/>
+          <ptr cRef="asser-s-life-of-king-alfred/71"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelred">
+        <persName type="main" xml:lang="en">Æthelred</persName>
+        <persName type="printed" xml:lang="en">Æthelred</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q272233</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/4"/>
+          <ptr cRef="asser-s-life-of-king-alfred/24"/>
+          <ptr cRef="asser-s-life-of-king-alfred/32"/>
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/39"/>
+          <ptr cRef="asser-s-life-of-king-alfred/40"/>
+          <ptr cRef="asser-s-life-of-king-alfred/41"/>
+          <ptr cRef="asser-s-life-of-king-alfred/43"/>
+          <ptr cRef="asser-s-life-of-king-alfred/44"/>
+          <ptr cRef="asser-s-life-of-king-alfred/78"/>
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+          <ptr cRef="asser-s-life-of-king-alfred/86"/>
+        </listRef>
+      </person>
+      <person xml:id="asser">
+        <persName type="main" xml:lang="en">Asser</persName>
+        <persName type="printed" xml:lang="en">Bishop Asser</persName>
+        <persName type="printed" xml:lang="en">Asser</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q113040349</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/1"/>
+          <ptr cRef="preface/3"/>
+          <ptr cRef="preface/4"/>
+          <ptr cRef="preface/6"/>
+          <ptr cRef="preface/7"/>
+          <ptr cRef="preface/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/1"/>
+          <ptr cRef="asser-s-life-of-king-alfred/76"/>
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+        </listRef>
+      </person>
+      <person xml:id="jesus-christ">
+        <persName type="main" xml:lang="en">Jesus Christ</persName>
+        <persName type="printed" xml:lang="en">Jesus Christ</persName>
+        <persName type="printed" xml:lang="en">Christ</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q302</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/3"/>
+          <ptr cRef="asser-s-life-of-king-alfred/14"/>
+          <ptr cRef="asser-s-life-of-king-alfred/74"/>
+          <ptr cRef="asser-s-life-of-king-alfred/92"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/4"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/5"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/7"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/10"/>
+        </listRef>
+      </person>
+      <person xml:id="charles">
+        <persName type="main" xml:lang="en">Charles</persName>
+        <persName type="printed" xml:lang="en">Charles</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/14"/>
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+          <ptr cRef="asser-s-life-of-king-alfred/18"/>
+          <ptr cRef="asser-s-life-of-king-alfred/20"/>
+          <ptr cRef="asser-s-life-of-king-alfred/71"/>
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelbald">
+        <persName type="main" xml:lang="en">Æthelbald</persName>
+        <persName type="printed" xml:lang="en">Æthelbald</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q272157</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+          <ptr cRef="asser-s-life-of-king-alfred/20"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+        </listRef>
+      </person>
+      <person xml:id="john">
+        <persName type="main" xml:lang="en">John</persName>
+        <persName type="printed" xml:lang="en">John</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/81"/>
+          <ptr cRef="asser-s-life-of-king-alfred/101"/>
+          <ptr cRef="asser-s-life-of-king-alfred/103"/>
+          <ptr cRef="asser-s-life-of-king-alfred/104"/>
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+        </listRef>
+      </person>
+      <person xml:id="judith">
+        <persName type="main" xml:lang="en">Judith</persName>
+        <persName type="printed" xml:lang="en">Judith</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q429927</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/14"/>
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+          <ptr cRef="asser-s-life-of-king-alfred/20"/>
+          <ptr cRef="asser-s-life-of-king-alfred/71"/>
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+        </listRef>
+      </person>
+      <person xml:id="stevenson">
+        <persName type="main" xml:lang="en">Stevenson</persName>
+        <persName type="printed" xml:lang="en">Stevenson</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/1"/>
+          <ptr cRef="preface/2"/>
+          <ptr cRef="preface/4"/>
+          <ptr cRef="preface/8"/>
+          <ptr cRef="preface/9"/>
+        </listRef>
+      </person>
+      <person xml:id="burgred">
+        <persName type="main" xml:lang="en">Burgred</persName>
+        <persName type="printed" xml:lang="en">Burgred, King of the Mercians</persName>
+        <persName type="printed" xml:lang="en">Burgred</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/10"/>
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelbert">
+        <persName type="main" xml:lang="en">Æthelbert</persName>
+        <persName type="printed" xml:lang="en">Æthelbert</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/22"/>
+          <ptr cRef="asser-s-life-of-king-alfred/24"/>
+        </listRef>
+      </person>
+      <person xml:id="eadburh">
+        <persName type="main" xml:lang="en">Eadburh</persName>
+        <persName type="printed" xml:lang="en">Eadburh</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/17"/>
+          <ptr cRef="asser-s-life-of-king-alfred/18"/>
+          <ptr cRef="asser-s-life-of-king-alfred/32"/>
+        </listRef>
+      </person>
+      <person xml:id="grimbald">
+        <persName type="main" xml:lang="en">Grimbald</persName>
+        <persName type="printed" xml:lang="en">Grimbald</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q324914</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/81"/>
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/7"/>
+        </listRef>
+      </person>
+      <person xml:id="halfdene">
+        <persName type="main" xml:lang="en">Halfdene</persName>
+        <persName type="printed" xml:lang="en">Halfdene</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+          <ptr cRef="asser-s-life-of-king-alfred/53"/>
+          <ptr cRef="asser-s-life-of-king-alfred/57"/>
+        </listRef>
+      </person>
+      <person xml:id="peter">
+        <persName type="main" xml:lang="en">Peter</persName>
+        <persName type="printed" xml:lang="en">St. Peter</persName>
+        <persName type="printed" xml:lang="en">Peter</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/19"/>
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/4"/>
+        </listRef>
+      </person>
+      <person xml:id="st-remigius">
+        <persName type="main" xml:lang="en">St. Remigius</persName>
+        <persName type="printed" xml:lang="en">St. Remigius</persName>
+        <persName type="printed" xml:lang="en">Remigius</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q367208</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/3"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/5"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/8"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelgivu">
+        <persName type="main" xml:lang="en">Æthelgivu</persName>
+        <persName type="printed" xml:lang="en">Æthelgivu</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/78"/>
+          <ptr cRef="asser-s-life-of-king-alfred/105"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelstan">
+        <persName type="main" xml:lang="en">Æthelstan</persName>
+        <persName type="printed" xml:lang="en">Æthelstan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/9"/>
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+        </listRef>
+      </person>
+      <person xml:id="beorhtric">
+        <persName type="main" xml:lang="en">Beorhtric</persName>
+        <persName type="printed" xml:lang="en">Beorhtric</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q470860</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/17"/>
+          <ptr cRef="asser-s-life-of-king-alfred/18"/>
+        </listRef>
+      </person>
+      <person xml:id="ceolwulf">
+        <persName type="main" xml:lang="en">Ceolwulf</persName>
+        <persName type="printed" xml:lang="en">Ceolwulf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+          <ptr cRef="asser-s-life-of-king-alfred/54"/>
+        </listRef>
+      </person>
+      <person xml:id="cerdic">
+        <persName type="main" xml:lang="en">Cerdic</persName>
+        <persName type="printed" xml:lang="en">Cerdic</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </person>
+      <person xml:id="cynric">
+        <persName type="main" xml:lang="en">Cynric</persName>
+        <persName type="printed" xml:lang="en">Cynric</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </person>
+      <person xml:id="ealhere">
+        <persName type="main" xml:lang="en">Ealhere</persName>
+        <persName type="printed" xml:lang="en">Ealhere</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q107736819</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/9"/>
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+        </listRef>
+      </person>
+      <person xml:id="ealhstan">
+        <persName type="main" xml:lang="en">Ealhstan</persName>
+        <persName type="printed" xml:lang="en">Ealhstan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+          <ptr cRef="asser-s-life-of-king-alfred/31"/>
+        </listRef>
+      </person>
+      <person xml:id="guthrum">
+        <persName type="main" xml:lang="en">Guthrum</persName>
+        <persName type="printed" xml:lang="en">Guthrum</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+          <ptr cRef="asser-s-life-of-king-alfred/59"/>
+        </listRef>
+      </person>
+      <person xml:id="hemeid">
+        <persName type="main" xml:lang="en">Hemeid</persName>
+        <persName type="printed" xml:lang="en">Hemeid</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="louis">
+        <persName type="main" xml:lang="en">Louis</persName>
+        <persName type="printed" xml:lang="en">Louis</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/71"/>
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+        </listRef>
+      </person>
+      <person xml:id="paul">
+        <persName type="main" xml:lang="en">Paul</persName>
+        <persName type="printed" xml:lang="en">St. Paul</persName>
+        <persName type="printed" xml:lang="en">Paul</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q9200</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/19"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/4"/>
+        </listRef>
+      </person>
+      <person xml:id="plegmund">
+        <persName type="main" xml:lang="en">Plegmund</persName>
+        <persName type="printed" xml:lang="en">Plegmund</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q1260961</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+        </listRef>
+      </person>
+      <person xml:id="plummer">
+        <persName type="main" xml:lang="en">Plummer</persName>
+        <persName type="printed" xml:lang="en">Plummer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/2"/>
+          <ptr cRef="preface/4"/>
+        </listRef>
+      </person>
+      <person xml:id="pope-gregory">
+        <persName type="main" xml:lang="en">Pope Gregory</persName>
+        <persName type="printed" xml:lang="en">Pope Gregory</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+        </listRef>
+      </person>
+      <person xml:id="solomon">
+        <persName type="main" xml:lang="en">Solomon</persName>
+        <persName type="printed" xml:lang="en">Solomon</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/79"/>
+          <ptr cRef="asser-s-life-of-king-alfred/106"/>
+        </listRef>
+      </person>
+      <person xml:id="adam">
+        <persName type="main" xml:lang="en">Adam</persName>
+        <persName type="printed" xml:lang="en">Adam</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="ælfthryth">
+        <persName type="main" xml:lang="en">Ælfthryth</persName>
+        <persName type="printed" xml:lang="en">Ælfthryth</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/78"/>
+        </listRef>
+      </person>
+      <person xml:id="ælla">
+        <persName type="main" xml:lang="en">Ælla</persName>
+        <persName type="printed" xml:lang="en">Ælla</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/30"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelflæd">
+        <persName type="main" xml:lang="en">Æthelflæd</persName>
+        <persName type="printed" xml:lang="en">Æthelflæd</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/78"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelhelm">
+        <persName type="main" xml:lang="en">Æthelhelm</persName>
+        <persName type="printed" xml:lang="en">Æthelhelm</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q56368082</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/89"/>
+        </listRef>
+      </person>
+      <person xml:id="æthelward">
+        <persName type="main" xml:lang="en">Æthelward</persName>
+        <persName type="printed" xml:lang="en">Æthelward</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/78"/>
+        </listRef>
+      </person>
+      <person xml:id="aldhelm">
+        <persName type="main" xml:lang="en">Aldhelm</persName>
+        <persName type="printed" xml:lang="en">Aldhelm</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/5"/>
+        </listRef>
+      </person>
+      <person xml:id="alfred-the-great">
+        <persName type="main" xml:lang="en">Alfred the Great</persName>
+        <persName type="printed" xml:lang="en">Alfred the Great</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q83476</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/3"/>
+        </listRef>
+      </person>
+      <person xml:id="alfred-the-truth-teller">
+        <persName type="main" xml:lang="en">Alfred the truth-teller</persName>
+        <persName type="printed" xml:lang="en">Alfred the truth-teller</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+        </listRef>
+      </person>
+      <person xml:id="anarawd">
+        <persName type="main" xml:lang="en">Anarawd</persName>
+        <persName type="printed" xml:lang="en">Anarawd</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="anwind">
+        <persName type="main" xml:lang="en">Anwind</persName>
+        <persName type="printed" xml:lang="en">Anwind</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+        </listRef>
+      </person>
+      <person xml:id="archbishop-parker">
+        <persName type="main" xml:lang="en">Archbishop Parker</persName>
+        <persName type="printed" xml:lang="en">Archbishop Parker</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/8"/>
+        </listRef>
+      </person>
+      <person xml:id="arnolf">
+        <persName type="main" xml:lang="en">Arnolf</persName>
+        <persName type="printed" xml:lang="en">Arnolf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+        </listRef>
+      </person>
+      <person xml:id="augustine">
+        <persName type="main" xml:lang="en">Augustine</persName>
+        <persName type="printed" xml:lang="en">Augustine</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q8018</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/4"/>
+        </listRef>
+      </person>
+      <person xml:id="bagsecg">
+        <persName type="main" xml:lang="en">Bagsecg</persName>
+        <persName type="printed" xml:lang="en">Bagsecg</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q922769</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/42"/>
+        </listRef>
+      </person>
+      <person xml:id="barnabas">
+        <persName type="main" xml:lang="en">Barnabas</persName>
+        <persName type="printed" xml:lang="en">Barnabas</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/4"/>
+        </listRef>
+      </person>
+      <person xml:id="beaw">
+        <persName type="main" xml:lang="en">Beaw</persName>
+        <persName type="printed" xml:lang="en">Beaw</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="bedwig">
+        <persName type="main" xml:lang="en">Bedwig</persName>
+        <persName type="printed" xml:lang="en">Bedwig</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="beldeag">
+        <persName type="main" xml:lang="en">Beldeag</persName>
+        <persName type="printed" xml:lang="en">Beldeag</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="beorhtwulf">
+        <persName type="main" xml:lang="en">Beorhtwulf</persName>
+        <persName type="printed" xml:lang="en">Beorhtwulf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+        </listRef>
+      </person>
+      <person xml:id="berengar">
+        <persName type="main" xml:lang="en">Berengar</persName>
+        <persName type="printed" xml:lang="en">Berengar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+        </listRef>
+      </person>
+      <person xml:id="brochmail">
+        <persName type="main" xml:lang="en">Brochmail</persName>
+        <persName type="printed" xml:lang="en">Brochmail</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="brond">
+        <persName type="main" xml:lang="en">Brond</persName>
+        <persName type="printed" xml:lang="en">Brond</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="carloman">
+        <persName type="main" xml:lang="en">Carloman</persName>
+        <persName type="printed" xml:lang="en">Carloman</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q192846</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/71"/>
+        </listRef>
+      </person>
+      <person xml:id="ceolnoth">
+        <persName type="main" xml:lang="en">Ceolnoth</persName>
+        <persName type="printed" xml:lang="en">Ceolnoth</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q2946312</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/37"/>
+        </listRef>
+      </person>
+      <person xml:id="ceorl">
+        <persName type="main" xml:lang="en">Ceorl</persName>
+        <persName type="printed" xml:lang="en">Ceorl</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+        </listRef>
+      </person>
+      <person xml:id="charlemagne">
+        <persName type="main" xml:lang="en">Charlemagne</persName>
+        <persName type="printed" xml:lang="en">Charlemagne</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3044</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+        </listRef>
+      </person>
+      <person xml:id="charles-king-of-the-alemanni">
+        <persName type="main" xml:lang="en">Charles, King of the Alemanni</persName>
+        <persName type="printed" xml:lang="en">Charles, King of the Alemanni</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+        </listRef>
+      </person>
+      <person xml:id="david">
+        <persName type="main" xml:lang="en">David</persName>
+        <persName type="printed" xml:lang="en">David</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/3"/>
+        </listRef>
+      </person>
+      <person xml:id="death-of-carloman-of-louis-ii-and-of-louis-iii">
+        <persName type="main" xml:lang="en">Death of Carloman, of Louis II, and of Louis III</persName>
+        <persName type="printed" xml:lang="en">Death of Carloman, of Louis II, and of Louis III</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/71"/>
+        </listRef>
+      </person>
+      <person xml:id="eanwulf">
+        <persName type="main" xml:lang="en">Eanwulf</persName>
+        <persName type="printed" xml:lang="en">Eanwulf</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q75451563</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+        </listRef>
+      </person>
+      <person xml:id="edmund">
+        <persName type="main" xml:lang="en">Edmund</persName>
+        <persName type="printed" xml:lang="en">Edmund</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q381815</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/36"/>
+        </listRef>
+      </person>
+      <person xml:id="edward">
+        <persName type="main" xml:lang="en">Edward</persName>
+        <persName type="printed" xml:lang="en">Edward</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/78"/>
+        </listRef>
+      </person>
+      <person xml:id="edward-conybeare">
+        <persName type="main" xml:lang="en">Edward Conybeare</persName>
+        <persName type="printed" xml:lang="en">Edward Conybeare</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/7"/>
+        </listRef>
+      </person>
+      <person xml:id="elias">
+        <persName type="main" xml:lang="en">Elias</persName>
+        <persName type="printed" xml:lang="en">Elias</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/97"/>
+        </listRef>
+      </person>
+      <person xml:id="enoch">
+        <persName type="main" xml:lang="en">Enoch</persName>
+        <persName type="printed" xml:lang="en">Enoch</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="enosh">
+        <persName type="main" xml:lang="en">Enosh</persName>
+        <persName type="printed" xml:lang="en">Enosh</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="fernmail">
+        <persName type="main" xml:lang="en">Fernmail</persName>
+        <persName type="printed" xml:lang="en">Fernmail</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="finn">
+        <persName type="main" xml:lang="en">Finn</persName>
+        <persName type="printed" xml:lang="en">Finn</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="fræna">
+        <persName type="main" xml:lang="en">Fræna</persName>
+        <persName type="printed" xml:lang="en">Fræna</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/42"/>
+        </listRef>
+      </person>
+      <person xml:id="frealaf">
+        <persName type="main" xml:lang="en">Frealaf</persName>
+        <persName type="printed" xml:lang="en">Frealaf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="freawine">
+        <persName type="main" xml:lang="en">Freawine</persName>
+        <persName type="printed" xml:lang="en">Freawine</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="freeman">
+        <persName type="main" xml:lang="en">Freeman</persName>
+        <persName type="printed" xml:lang="en">Freeman</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/3"/>
+        </listRef>
+      </person>
+      <person xml:id="freothegar">
+        <persName type="main" xml:lang="en">Freothegar</persName>
+        <persName type="printed" xml:lang="en">Freothegar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="frithowald">
+        <persName type="main" xml:lang="en">Frithowald</persName>
+        <persName type="printed" xml:lang="en">Frithowald</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="frithuwulf">
+        <persName type="main" xml:lang="en">Frithuwulf</persName>
+        <persName type="printed" xml:lang="en">Frithuwulf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="godwulf">
+        <persName type="main" xml:lang="en">Godwulf</persName>
+        <persName type="printed" xml:lang="en">Godwulf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="gregory">
+        <persName type="main" xml:lang="en">Gregory</persName>
+        <persName type="printed" xml:lang="en">Gregory</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q42827</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/4"/>
+        </listRef>
+      </person>
+      <person xml:id="h-a-strong">
+        <persName type="main" xml:lang="en">H. A. Strong</persName>
+        <persName type="printed" xml:lang="en">H. A. Strong</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/5"/>
+        </listRef>
+      </person>
+      <person xml:id="harold">
+        <persName type="main" xml:lang="en">Harold</persName>
+        <persName type="printed" xml:lang="en">Harold</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/42"/>
+        </listRef>
+      </person>
+      <person xml:id="hathra">
+        <persName type="main" xml:lang="en">Hathra</persName>
+        <persName type="printed" xml:lang="en">Hathra</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="helised">
+        <persName type="main" xml:lang="en">Helised</persName>
+        <persName type="printed" xml:lang="en">Helised</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="henry-howorth">
+        <persName type="main" xml:lang="en">Henry Howorth</persName>
+        <persName type="printed" xml:lang="en">Henry Howorth</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/2"/>
+        </listRef>
+      </person>
+      <person xml:id="heremod">
+        <persName type="main" xml:lang="en">Heremod</persName>
+        <persName type="printed" xml:lang="en">Heremod</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="howel">
+        <persName type="main" xml:lang="en">Howel</persName>
+        <persName type="printed" xml:lang="en">Howel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="huda">
+        <persName type="main" xml:lang="en">Huda</persName>
+        <persName type="printed" xml:lang="en">Huda</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+        </listRef>
+      </person>
+      <person xml:id="hwala">
+        <persName type="main" xml:lang="en">Hwala</persName>
+        <persName type="printed" xml:lang="en">Hwala</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="inwar">
+        <persName type="main" xml:lang="en">Inwar</persName>
+        <persName type="printed" xml:lang="en">Inwar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/57"/>
+        </listRef>
+      </person>
+      <person xml:id="itermod">
+        <persName type="main" xml:lang="en">Itermod</persName>
+        <persName type="printed" xml:lang="en">Itermod</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="j-a-giles">
+        <persName type="main" xml:lang="en">J. A. Giles</persName>
+        <persName type="printed" xml:lang="en">J. A. Giles</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/7"/>
+        </listRef>
+      </person>
+      <person xml:id="james">
+        <persName type="main" xml:lang="en">James</persName>
+        <persName type="printed" xml:lang="en">James</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/4"/>
+        </listRef>
+      </person>
+      <person xml:id="jared">
+        <persName type="main" xml:lang="en">Jared</persName>
+        <persName type="printed" xml:lang="en">Jared</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="john-the-old-saxon">
+        <persName type="main" xml:lang="en">John, the Old Saxon</persName>
+        <persName type="printed" xml:lang="en">John, the Old Saxon</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/81"/>
+        </listRef>
+      </person>
+      <person xml:id="joseph-stevenson">
+        <persName type="main" xml:lang="en">Joseph Stevenson</persName>
+        <persName type="printed" xml:lang="en">Joseph Stevenson</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/7"/>
+        </listRef>
+      </person>
+      <person xml:id="kemble">
+        <persName type="main" xml:lang="en">Kemble</persName>
+        <persName type="printed" xml:lang="en">Kemble</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/3"/>
+        </listRef>
+      </person>
+      <person xml:id="kenan">
+        <persName type="main" xml:lang="en">Kenan</persName>
+        <persName type="printed" xml:lang="en">Kenan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="lamech">
+        <persName type="main" xml:lang="en">Lamech</persName>
+        <persName type="printed" xml:lang="en">Lamech</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="leo">
+        <persName type="main" xml:lang="en">Leo</persName>
+        <persName type="printed" xml:lang="en">Leo</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/11"/>
+        </listRef>
+      </person>
+      <person xml:id="mahalalel">
+        <persName type="main" xml:lang="en">Mahalalel</persName>
+        <persName type="printed" xml:lang="en">Mahalalel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="marinus">
+        <persName type="main" xml:lang="en">Marinus</persName>
+        <persName type="printed" xml:lang="en">Marinus</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q227721</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/74"/>
+        </listRef>
+      </person>
+      <person xml:id="methuselah">
+        <persName type="main" xml:lang="en">Methuselah</persName>
+        <persName type="printed" xml:lang="en">Methuselah</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="mouric">
+        <persName type="main" xml:lang="en">Mouric</persName>
+        <persName type="printed" xml:lang="en">Mouric</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="mucill">
+        <persName type="main" xml:lang="en">Mucill</persName>
+        <persName type="printed" xml:lang="en">Mucill</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/32"/>
+        </listRef>
+      </person>
+      <person xml:id="noah">
+        <persName type="main" xml:lang="en">Noah</persName>
+        <persName type="printed" xml:lang="en">Noah</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="nobis">
+        <persName type="main" xml:lang="en">Nobis</persName>
+        <persName type="printed" xml:lang="en">Nobis</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q7045672</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+        </listRef>
+      </person>
+      <person xml:id="offa">
+        <persName type="main" xml:lang="en">Offa</persName>
+        <persName type="printed" xml:lang="en">Offa</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/17"/>
+        </listRef>
+      </person>
+      <person xml:id="osbern">
+        <persName type="main" xml:lang="en">Osbern</persName>
+        <persName type="printed" xml:lang="en">Osbern</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/42"/>
+        </listRef>
+      </person>
+      <person xml:id="osbert">
+        <persName type="main" xml:lang="en">Osbert</persName>
+        <persName type="printed" xml:lang="en">Osbert</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/30"/>
+        </listRef>
+      </person>
+      <person xml:id="osburh">
+        <persName type="main" xml:lang="en">Osburh</persName>
+        <persName type="printed" xml:lang="en">Osburh</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q2296250</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </person>
+      <person xml:id="oscytel">
+        <persName type="main" xml:lang="en">Oscytel</persName>
+        <persName type="printed" xml:lang="en">Oscytel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+        </listRef>
+      </person>
+      <person xml:id="oslac">
+        <persName type="main" xml:lang="en">Oslac</persName>
+        <persName type="printed" xml:lang="en">Oslac</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </person>
+      <person xml:id="osric">
+        <persName type="main" xml:lang="en">Osric</persName>
+        <persName type="printed" xml:lang="en">Osric</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+        </listRef>
+      </person>
+      <person xml:id="pauli">
+        <persName type="main" xml:lang="en">Pauli</persName>
+        <persName type="printed" xml:lang="en">Pauli</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/3"/>
+        </listRef>
+      </person>
+      <person xml:id="pepin">
+        <persName type="main" xml:lang="en">Pepin</persName>
+        <persName type="printed" xml:lang="en">Pepin</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q81212</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+        </listRef>
+      </person>
+      <person xml:id="piercie-shafton">
+        <persName type="main" xml:lang="en">Piercie Shafton</persName>
+        <persName type="printed" xml:lang="en">Piercie Shafton</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/5"/>
+        </listRef>
+      </person>
+      <person xml:id="rhodri">
+        <persName type="main" xml:lang="en">Rhodri</persName>
+        <persName type="printed" xml:lang="en">Rhodri</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="ris">
+        <persName type="main" xml:lang="en">Ris</persName>
+        <persName type="printed" xml:lang="en">Ris</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="rudolf">
+        <persName type="main" xml:lang="en">Rudolf</persName>
+        <persName type="printed" xml:lang="en">Rudolf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+        </listRef>
+      </person>
+      <person xml:id="saint-gueriir">
+        <persName type="main" xml:lang="en">Saint Gueriir</persName>
+        <persName type="printed" xml:lang="en">Saint Gueriir</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/77"/>
+        </listRef>
+      </person>
+      <person xml:id="sceaf">
+        <persName type="main" xml:lang="en">Sceaf</persName>
+        <persName type="printed" xml:lang="en">Sceaf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="sceldwea">
+        <persName type="main" xml:lang="en">Sceldwea</persName>
+        <persName type="printed" xml:lang="en">Sceldwea</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="scott">
+        <persName type="main" xml:lang="en">Scott</persName>
+        <persName type="printed" xml:lang="en">Scott</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/5"/>
+        </listRef>
+      </person>
+      <person xml:id="sedulius">
+        <persName type="main" xml:lang="en">Sedulius</persName>
+        <persName type="printed" xml:lang="en">Sedulius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+      <person xml:id="seth">
+        <persName type="main" xml:lang="en">Seth</persName>
+        <persName type="printed" xml:lang="en">Seth</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="sidroc-the-elder">
+        <persName type="main" xml:lang="en">Sidroc the Elder</persName>
+        <persName type="printed" xml:lang="en">Sidroc the Elder</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/42"/>
+        </listRef>
+      </person>
+      <person xml:id="sidroc-the-younger">
+        <persName type="main" xml:lang="en">Sidroc the Younger</persName>
+        <persName type="printed" xml:lang="en">Sidroc the Younger</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/42"/>
+        </listRef>
+      </person>
+      <person xml:id="st-martin">
+        <persName type="main" xml:lang="en">St. Martin</persName>
+        <persName type="printed" xml:lang="en">St. Martin</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/92"/>
+        </listRef>
+      </person>
+      <person xml:id="st-neot">
+        <persName type="main" xml:lang="en">St. Neot</persName>
+        <persName type="printed" xml:lang="en">St. Neot</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/77"/>
+        </listRef>
+      </person>
+      <person xml:id="stubbs">
+        <persName type="main" xml:lang="en">Stubbs</persName>
+        <persName type="printed" xml:lang="en">Stubbs</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/3"/>
+        </listRef>
+      </person>
+      <person xml:id="stuf">
+        <persName type="main" xml:lang="en">Stuf</persName>
+        <persName type="printed" xml:lang="en">Stuf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </person>
+      <person xml:id="tætwa">
+        <persName type="main" xml:lang="en">Tætwa</persName>
+        <persName type="printed" xml:lang="en">Tætwa</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/4"/>
+        </listRef>
+      </person>
+      <person xml:id="teudubr">
+        <persName type="main" xml:lang="en">Teudubr</persName>
+        <persName type="printed" xml:lang="en">Teudubr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </person>
+      <person xml:id="thomas-wright">
+        <persName type="main" xml:lang="en">Thomas Wright</persName>
+        <persName type="printed" xml:lang="en">Thomas Wright</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/2"/>
+        </listRef>
+      </person>
+      <person xml:id="werfrith">
+        <persName type="main" xml:lang="en">Werfrith</persName>
+        <persName type="printed" xml:lang="en">Werfrith</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+        </listRef>
+      </person>
+      <person xml:id="werwulf">
+        <persName type="main" xml:lang="en">Werwulf</persName>
+        <persName type="printed" xml:lang="en">Werwulf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+        </listRef>
+      </person>
+      <person xml:id="wihtgar">
+        <persName type="main" xml:lang="en">Wihtgar</persName>
+        <persName type="printed" xml:lang="en">Wihtgar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </person>
+      <person xml:id="woden">
+        <persName type="main" xml:lang="en">Woden</persName>
+        <persName type="printed" xml:lang="en">Woden</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+        </listRef>
+      </person>
+    </listPerson>
+    <listPlace>
+      <place xml:id="rome">
+        <placeName type="main" xml:lang="en">Rome</placeName>
+        <placeName type="printed" xml:lang="en">Rome</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q220" cert="medium"><geo>41.893055555556 12.482777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q220</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/11"/>
+          <ptr cRef="asser-s-life-of-king-alfred/14"/>
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+          <ptr cRef="asser-s-life-of-king-alfred/19"/>
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+          <ptr cRef="asser-s-life-of-king-alfred/74"/>
+          <ptr cRef="asser-s-life-of-king-alfred/89"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/7"/>
+        </listRef>
+      </place>
+      <place xml:id="kent">
+        <placeName type="main" xml:lang="en">Kent</placeName>
+        <placeName type="printed" xml:lang="en">Kent</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q328818" cert="medium"><geo>51.26666667 1.08333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q328818</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+          <ptr cRef="asser-s-life-of-king-alfred/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/9"/>
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/23"/>
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+          <ptr cRef="asser-s-life-of-king-alfred/70"/>
+        </listRef>
+      </place>
+      <place xml:id="east-anglia">
+        <placeName type="main" xml:lang="en">East Anglia</placeName>
+        <placeName type="printed" xml:lang="en">East Anglia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q837998" cert="medium"><geo>52.5 1</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q837998</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/24"/>
+          <ptr cRef="asser-s-life-of-king-alfred/29"/>
+          <ptr cRef="asser-s-life-of-king-alfred/35"/>
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/63"/>
+          <ptr cRef="asser-s-life-of-king-alfred/70"/>
+          <ptr cRef="asser-s-life-of-king-alfred/75"/>
+        </listRef>
+      </place>
+      <place xml:id="northumbria">
+        <placeName type="main" xml:lang="en">Northumbria</placeName>
+        <placeName type="printed" xml:lang="en">Northumbria</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q107299" cert="medium"><geo>55 -2.5</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q107299</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/34"/>
+          <ptr cRef="asser-s-life-of-king-alfred/48"/>
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+          <ptr cRef="asser-s-life-of-king-alfred/53"/>
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+        </listRef>
+      </place>
+      <place xml:id="thames">
+        <placeName type="main" xml:lang="en">Thames</placeName>
+        <placeName type="printed" xml:lang="en">Thames</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q19686" cert="medium"><geo>51.5 0.61</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q19686</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+          <ptr cRef="asser-s-life-of-king-alfred/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/61"/>
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+        </listRef>
+      </place>
+      <place xml:id="britain">
+        <placeName type="main" xml:lang="en">Britain</placeName>
+        <placeName type="printed" xml:lang="en">Britain</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23666" cert="medium"><geo>53.833333333333 -2.4166666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23666</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/1"/>
+          <ptr cRef="asser-s-life-of-king-alfred/24"/>
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+          <ptr cRef="asser-s-life-of-king-alfred/64"/>
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+        </listRef>
+      </place>
+      <place xml:id="london">
+        <placeName type="main" xml:lang="en">London</placeName>
+        <placeName type="printed" xml:lang="en">London</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q84" cert="medium"><geo>51.507222222222 -0.1275</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q84</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/7"/>
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+          <ptr cRef="asser-s-life-of-king-alfred/47"/>
+          <ptr cRef="asser-s-life-of-king-alfred/48"/>
+          <ptr cRef="asser-s-life-of-king-alfred/86"/>
+        </listRef>
+      </place>
+      <place xml:id="athelney">
+        <placeName type="main" xml:lang="en">Athelney</placeName>
+        <placeName type="printed" xml:lang="en">Athelney</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3496233" cert="medium"><geo>51.0555 -2.931</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3496233</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+          <ptr cRef="asser-s-life-of-king-alfred/59"/>
+          <ptr cRef="asser-s-life-of-king-alfred/99"/>
+          <ptr cRef="asser-s-life-of-king-alfred/102"/>
+        </listRef>
+      </place>
+      <place xml:id="gaul">
+        <placeName type="main" xml:lang="en">Gaul</placeName>
+        <placeName type="printed" xml:lang="en">Gaul</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q38060" cert="medium"><geo>46.5 2.9</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q38060</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+          <ptr cRef="asser-s-life-of-king-alfred/81"/>
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/5"/>
+        </listRef>
+      </place>
+      <place xml:id="sherborne">
+        <placeName type="main" xml:lang="en">Sherborne</placeName>
+        <placeName type="printed" xml:lang="en">Sherborne</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q586895" cert="medium"><geo>50.9491 -2.5183</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q586895</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/22"/>
+          <ptr cRef="asser-s-life-of-king-alfred/31"/>
+        </listRef>
+      </place>
+      <place xml:id="wales">
+        <placeName type="main" xml:lang="en">Wales</placeName>
+        <placeName type="printed" xml:lang="en">Wales</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q25" cert="medium"><geo>52.35 -3.6333333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q25</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/10"/>
+          <ptr cRef="asser-s-life-of-king-alfred/17"/>
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+        </listRef>
+      </place>
+      <place xml:id="berkshire">
+        <placeName type="main" xml:lang="en">Berkshire</placeName>
+        <placeName type="printed" xml:lang="en">Berkshire</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q67284726" cert="medium"><geo>51.5138315912 -1.20881068417</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q67284726</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+        </listRef>
+      </place>
+      <place xml:id="canterbury">
+        <placeName type="main" xml:lang="en">Canterbury</placeName>
+        <placeName type="printed" xml:lang="en">Canterbury</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q29303" cert="medium"><geo>51.278333333333 1.0775</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q29303</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+          <ptr cRef="asser-s-life-of-king-alfred/37"/>
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+        </listRef>
+      </place>
+      <place xml:id="chippenham">
+        <placeName type="main" xml:lang="en">Chippenham</placeName>
+        <placeName type="printed" xml:lang="en">Chippenham</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q775299" cert="medium"><geo>51.4585 -2.1158</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q775299</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+          <ptr cRef="asser-s-life-of-king-alfred/55"/>
+          <ptr cRef="asser-s-life-of-king-alfred/60"/>
+        </listRef>
+      </place>
+      <place xml:id="cornwall">
+        <placeName type="main" xml:lang="en">Cornwall</placeName>
+        <placeName type="printed" xml:lang="en">Cornwall</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23148" cert="medium"><geo>50.3 -4.9</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23148</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/77"/>
+          <ptr cRef="asser-s-life-of-king-alfred/84"/>
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+        </listRef>
+      </place>
+      <place xml:id="england">
+        <placeName type="main" xml:lang="en">England</placeName>
+        <placeName type="printed" xml:lang="en">England</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q179876" cert="medium"><geo>52.066666666667 -1.3166666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q179876</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/5"/>
+          <ptr cRef="asser-s-life-of-king-alfred/64"/>
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+        </listRef>
+      </place>
+      <place xml:id="frankland">
+        <placeName type="main" xml:lang="en">Frankland</placeName>
+        <placeName type="printed" xml:lang="en">Frankland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q146246" cert="medium"><geo>47.24 6.02</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q146246</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/65"/>
+          <ptr cRef="asser-s-life-of-king-alfred/66"/>
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+        </listRef>
+      </place>
+      <place xml:id="paris">
+        <placeName type="main" xml:lang="en">Paris</placeName>
+        <placeName type="printed" xml:lang="en">Paris</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q90" cert="medium"><geo>48.85666666666667 2.352222222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q90</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/85"/>
+          <ptr cRef="asser-s-life-of-king-alfred/87"/>
+          <ptr cRef="asser-s-life-of-king-alfred/89"/>
+        </listRef>
+      </place>
+      <place xml:id="surrey">
+        <placeName type="main" xml:lang="en">Surrey</placeName>
+        <placeName type="printed" xml:lang="en">Surrey</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23276" cert="medium"><geo>51.25 -0.45</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23276</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+        </listRef>
+      </place>
+      <place xml:id="wiltshire">
+        <placeName type="main" xml:lang="en">Wiltshire</placeName>
+        <placeName type="printed" xml:lang="en">Wiltshire</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q67575300" cert="medium"><geo>51.3146111812 -1.92980645382</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q67575300</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/55"/>
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+          <ptr cRef="asser-s-life-of-king-alfred/89"/>
+        </listRef>
+      </place>
+      <place xml:id="york">
+        <placeName type="main" xml:lang="en">York</placeName>
+        <placeName type="printed" xml:lang="en">York</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q42462" cert="medium"><geo>53.95 -1.0833333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q42462</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/29"/>
+          <ptr cRef="asser-s-life-of-king-alfred/30"/>
+          <ptr cRef="asser-s-life-of-king-alfred/34"/>
+        </listRef>
+      </place>
+      <place xml:id="cambridge">
+        <placeName type="main" xml:lang="en">Cambridge</placeName>
+        <placeName type="printed" xml:lang="en">Cambridge</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q350" cert="medium"><geo>52.208055555556 0.1225</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q350</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="chézy">
+        <placeName type="main" xml:lang="en">Chézy</placeName>
+        <placeName type="printed" xml:lang="en">Chézy</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/87"/>
+          <ptr cRef="asser-s-life-of-king-alfred/89"/>
+        </listRef>
+      </place>
+      <place xml:id="cirencester">
+        <placeName type="main" xml:lang="en">Cirencester</placeName>
+        <placeName type="printed" xml:lang="en">Cirencester</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q852772" cert="medium"><geo>51.719 -1.968</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q852772</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/60"/>
+          <ptr cRef="asser-s-life-of-king-alfred/63"/>
+        </listRef>
+      </place>
+      <place xml:id="devon">
+        <placeName type="main" xml:lang="en">Devon</placeName>
+        <placeName type="printed" xml:lang="en">Devon</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23156" cert="medium"><geo>50.7 -3.8</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23156</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+          <ptr cRef="asser-s-life-of-king-alfred/57"/>
+        </listRef>
+      </place>
+      <place xml:id="dyfed">
+        <placeName type="main" xml:lang="en">Dyfed</placeName>
+        <placeName type="printed" xml:lang="en">Dyfed</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q956451" cert="medium"><geo>51.9 -4.7</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q956451</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/57"/>
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </place>
+      <place xml:id="east-frankland">
+        <placeName type="main" xml:lang="en">East Frankland</placeName>
+        <placeName type="printed" xml:lang="en">East Frankland</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/64"/>
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+        </listRef>
+      </place>
+      <place xml:id="essex">
+        <placeName type="main" xml:lang="en">Essex</placeName>
+        <placeName type="printed" xml:lang="en">Essex</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+        </listRef>
+      </place>
+      <place xml:id="exeter">
+        <placeName type="main" xml:lang="en">Exeter</placeName>
+        <placeName type="printed" xml:lang="en">Exeter</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q134672" cert="medium"><geo>50.72555555555556 -3.526944444444444</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q134672</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/55"/>
+          <ptr cRef="asser-s-life-of-king-alfred/84"/>
+        </listRef>
+      </place>
+      <place xml:id="fulham">
+        <placeName type="main" xml:lang="en">Fulham</placeName>
+        <placeName type="printed" xml:lang="en">Fulham</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3367868" cert="medium"><geo>51.4767 -0.2138</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3367868</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/61"/>
+          <ptr cRef="asser-s-life-of-king-alfred/64"/>
+        </listRef>
+      </place>
+      <place xml:id="hampshire">
+        <placeName type="main" xml:lang="en">Hampshire</placeName>
+        <placeName type="printed" xml:lang="en">Hampshire</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23204" cert="medium"><geo>51.0575 -1.3075</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23204</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+        </listRef>
+      </place>
+      <place xml:id="humber">
+        <placeName type="main" xml:lang="en">Humber</placeName>
+        <placeName type="printed" xml:lang="en">Humber</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q550995" cert="medium"><geo>53.70055555555555 -0.6902777777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q550995</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/29"/>
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+        </listRef>
+      </place>
+      <place xml:id="ireland">
+        <placeName type="main" xml:lang="en">Ireland</placeName>
+        <placeName type="printed" xml:lang="en">Ireland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q22890" cert="medium"><geo>53.351 -7.921</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q22890</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/97"/>
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+        </listRef>
+      </place>
+      <place xml:id="lindsey">
+        <placeName type="main" xml:lang="en">Lindsey</placeName>
+        <placeName type="printed" xml:lang="en">Lindsey</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q441499" cert="medium"><geo>53.43333333 -0.25</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q441499</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/48"/>
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+        </listRef>
+      </place>
+      <place xml:id="reading">
+        <placeName type="main" xml:lang="en">Reading</placeName>
+        <placeName type="printed" xml:lang="en">Reading</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q161491" cert="medium"><geo>51.454166666667 -0.97305555555556</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q161491</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/39"/>
+        </listRef>
+      </place>
+      <place xml:id="repton">
+        <placeName type="main" xml:lang="en">Repton</placeName>
+        <placeName type="printed" xml:lang="en">Repton</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1018787" cert="medium"><geo>52.838 -1.549</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1018787</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+        </listRef>
+      </place>
+      <place xml:id="seine">
+        <placeName type="main" xml:lang="en">Seine</placeName>
+        <placeName type="printed" xml:lang="en">Seine</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1471" cert="medium"><geo>49.434722222222 0.1175</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1471</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/85"/>
+          <ptr cRef="asser-s-life-of-king-alfred/87"/>
+        </listRef>
+      </place>
+      <place xml:id="sheppey">
+        <placeName type="main" xml:lang="en">Sheppey</placeName>
+        <placeName type="printed" xml:lang="en">Sheppey</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1500299" cert="medium"><geo>51.390833333333 0.83083333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1500299</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+          <ptr cRef="asser-s-life-of-king-alfred/13"/>
+        </listRef>
+      </place>
+      <place xml:id="somerset">
+        <placeName type="main" xml:lang="en">Somerset</placeName>
+        <placeName type="printed" xml:lang="en">Somerset</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23157" cert="medium"><geo>51.3 -3</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23157</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+        </listRef>
+      </place>
+      <place xml:id="somersetshire">
+        <placeName type="main" xml:lang="en">Somersetshire</placeName>
+        <placeName type="printed" xml:lang="en">Somersetshire</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q67461071" cert="medium"><geo>51.1499346516 -2.87813661946</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q67461071</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/56"/>
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+        </listRef>
+      </place>
+      <place xml:id="sussex">
+        <placeName type="main" xml:lang="en">Sussex</placeName>
+        <placeName type="printed" xml:lang="en">Sussex</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q676184" cert="medium"><geo>50.91666667 -0.5</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q676184</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+        </listRef>
+      </place>
+      <place xml:id="tyrrhene-sea">
+        <placeName type="main" xml:lang="en">Tyrrhene Sea</placeName>
+        <placeName type="printed" xml:lang="en">Tyrrhene Sea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+          <ptr cRef="asser-s-life-of-king-alfred/97"/>
+        </listRef>
+      </place>
+      <place xml:id="winchester">
+        <placeName type="main" xml:lang="en">Winchester</placeName>
+        <placeName type="printed" xml:lang="en">Winchester</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q172157" cert="medium"><geo>51.063333333333 -1.3086111111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q172157</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/20"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+        </listRef>
+      </place>
+      <place xml:id="æglea">
+        <placeName type="main" xml:lang="en">Æglea</placeName>
+        <placeName type="printed" xml:lang="en">Æglea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+        </listRef>
+      </place>
+      <place xml:id="aller">
+        <placeName type="main" xml:lang="en">Aller</placeName>
+        <placeName type="printed" xml:lang="en">Aller</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2525972" cert="medium"><geo>51.059444444444445 -2.857222222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2525972</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/59"/>
+        </listRef>
+      </place>
+      <place xml:id="armorica">
+        <placeName type="main" xml:lang="en">Armorica</placeName>
+        <placeName type="printed" xml:lang="en">Armorica</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+        </listRef>
+      </place>
+      <place xml:id="avon">
+        <placeName type="main" xml:lang="en">Avon</placeName>
+        <placeName type="printed" xml:lang="en">Avon</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/55"/>
+        </listRef>
+      </place>
+      <place xml:id="banwell">
+        <placeName type="main" xml:lang="en">Banwell</placeName>
+        <placeName type="printed" xml:lang="en">Banwell</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2229524" cert="medium"><geo>51.327 -2.864</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2229524</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/84"/>
+        </listRef>
+      </place>
+      <place xml:id="basing">
+        <placeName type="main" xml:lang="en">Basing</placeName>
+        <placeName type="printed" xml:lang="en">Basing</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/43"/>
+        </listRef>
+      </place>
+      <place xml:id="brecknock">
+        <placeName type="main" xml:lang="en">Brecknock</placeName>
+        <placeName type="printed" xml:lang="en">Brecknock</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q4946332" cert="medium"><geo>51.947 -3.391</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q4946332</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </place>
+      <place xml:id="brittany">
+        <placeName type="main" xml:lang="en">Brittany</placeName>
+        <placeName type="printed" xml:lang="en">Brittany</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q11832360" cert="medium"><geo>48.21666667 -2.98333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q11832360</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+        </listRef>
+      </place>
+      <place xml:id="cærwent">
+        <placeName type="main" xml:lang="en">Cærwent</placeName>
+        <placeName type="printed" xml:lang="en">Cærwent</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+        </listRef>
+      </place>
+      <place xml:id="cairceri">
+        <placeName type="main" xml:lang="en">Cairceri</placeName>
+        <placeName type="printed" xml:lang="en">Cairceri</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/60"/>
+        </listRef>
+      </place>
+      <place xml:id="cairwisc">
+        <placeName type="main" xml:lang="en">Cairwisc</placeName>
+        <placeName type="printed" xml:lang="en">Cairwisc</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="coit-maur">
+        <placeName type="main" xml:lang="en">Coit Maur</placeName>
+        <placeName type="printed" xml:lang="en">Coit Maur</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+        </listRef>
+      </place>
+      <place xml:id="colony-of-the-saxons">
+        <placeName type="main" xml:lang="en">Colony of the Saxons</placeName>
+        <placeName type="printed" xml:lang="en">Colony of the Saxons</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+        </listRef>
+      </place>
+      <place xml:id="condé">
+        <placeName type="main" xml:lang="en">Condé</placeName>
+        <placeName type="printed" xml:lang="en">Condé</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/68"/>
+        </listRef>
+      </place>
+      <place xml:id="congresbury">
+        <placeName type="main" xml:lang="en">Congresbury</placeName>
+        <placeName type="printed" xml:lang="en">Congresbury</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1975999" cert="medium"><geo>51.3677 -2.8109</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1975999</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/84"/>
+        </listRef>
+      </place>
+      <place xml:id="danube">
+        <placeName type="main" xml:lang="en">Danube</placeName>
+        <placeName type="printed" xml:lang="en">Danube</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/24"/>
+        </listRef>
+      </place>
+      <place xml:id="dene">
+        <placeName type="main" xml:lang="en">Dene</placeName>
+        <placeName type="printed" xml:lang="en">Dene</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+        </listRef>
+      </place>
+      <place xml:id="dorubernia">
+        <placeName type="main" xml:lang="en">Dorubernia</placeName>
+        <placeName type="printed" xml:lang="en">Dorubernia</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+        </listRef>
+      </place>
+      <place xml:id="durngueir">
+        <placeName type="main" xml:lang="en">Durngueir</placeName>
+        <placeName type="printed" xml:lang="en">Durngueir</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="eald-seaxum">
+        <placeName type="main" xml:lang="en">Eald-Seaxum</placeName>
+        <placeName type="printed" xml:lang="en">Eald-Seaxum</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/72"/>
+        </listRef>
+      </place>
+      <place xml:id="edington">
+        <placeName type="main" xml:lang="en">Edington</placeName>
+        <placeName type="printed" xml:lang="en">Edington</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1018659" cert="medium"><geo>51.277 -2.106</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1018659</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/59"/>
+        </listRef>
+      </place>
+      <place xml:id="egbert-s-stone">
+        <placeName type="main" xml:lang="en">Egbert’s Stone</placeName>
+        <placeName type="printed" xml:lang="en">Egbert’s Stone</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+        </listRef>
+      </place>
+      <place xml:id="englefield">
+        <placeName type="main" xml:lang="en">Englefield</placeName>
+        <placeName type="printed" xml:lang="en">Englefield</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3854052" cert="medium"><geo>51.443 -1.1</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3854052</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+        </listRef>
+      </place>
+      <place xml:id="exanceastre">
+        <placeName type="main" xml:lang="en">Exanceastre</placeName>
+        <placeName type="printed" xml:lang="en">Exanceastre</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="exe">
+        <placeName type="main" xml:lang="en">Exe</placeName>
+        <placeName type="printed" xml:lang="en">Exe</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1238790" cert="medium"><geo>51.159166666667 -3.7866666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1238790</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="froom">
+        <placeName type="main" xml:lang="en">Froom</placeName>
+        <placeName type="printed" xml:lang="en">Froom</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="germany">
+        <placeName type="main" xml:lang="en">Germany</placeName>
+        <placeName type="printed" xml:lang="en">Germany</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/72"/>
+        </listRef>
+      </place>
+      <place xml:id="ghent">
+        <placeName type="main" xml:lang="en">Ghent</placeName>
+        <placeName type="printed" xml:lang="en">Ghent</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1296" cert="medium"><geo>51.05361111111111 3.725277777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1296</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/64"/>
+        </listRef>
+      </place>
+      <place xml:id="glywyssing">
+        <placeName type="main" xml:lang="en">Glywyssing</placeName>
+        <placeName type="printed" xml:lang="en">Glywyssing</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </place>
+      <place xml:id="isle-of-wight">
+        <placeName type="main" xml:lang="en">Isle of Wight</placeName>
+        <placeName type="printed" xml:lang="en">Isle of Wight</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q9679" cert="medium"><geo>50.7 -1.3</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q9679</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </place>
+      <place xml:id="jerusalem">
+        <placeName type="main" xml:lang="en">Jerusalem</placeName>
+        <placeName type="printed" xml:lang="en">Jerusalem</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1218" cert="medium"><geo>31.776679 35.234156</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1218</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/97"/>
+        </listRef>
+      </place>
+      <place xml:id="kennet">
+        <placeName type="main" xml:lang="en">Kennet</placeName>
+        <placeName type="printed" xml:lang="en">Kennet</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2987365" cert="medium"><geo>51.50276 -1.84507</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2987365</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+        </listRef>
+      </place>
+      <place xml:id="leonaford">
+        <placeName type="main" xml:lang="en">Leonaford</placeName>
+        <placeName type="printed" xml:lang="en">Leonaford</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/84"/>
+        </listRef>
+      </place>
+      <place xml:id="lombardy">
+        <placeName type="main" xml:lang="en">Lombardy</placeName>
+        <placeName type="printed" xml:lang="en">Lombardy</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q25617977" cert="medium"><geo>45.65 9.95</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q25617977</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+        </listRef>
+      </place>
+      <place xml:id="marne">
+        <placeName type="main" xml:lang="en">Marne</placeName>
+        <placeName type="printed" xml:lang="en">Marne</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q41983" cert="medium"><geo>47.818333333333 5.35</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q41983</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/87"/>
+        </listRef>
+      </place>
+      <place xml:id="medway">
+        <placeName type="main" xml:lang="en">Medway</placeName>
+        <placeName type="printed" xml:lang="en">Medway</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1434222" cert="medium"><geo>51.4492 0.738333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1434222</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+        </listRef>
+      </place>
+      <place xml:id="meuse">
+        <placeName type="main" xml:lang="en">Meuse</placeName>
+        <placeName type="printed" xml:lang="en">Meuse</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/66"/>
+        </listRef>
+      </place>
+      <place xml:id="middlesex">
+        <placeName type="main" xml:lang="en">Middlesex</placeName>
+        <placeName type="printed" xml:lang="en">Middlesex</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q19186" cert="medium"><geo>51.54 -0.26999999999999996</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q19186</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+        </listRef>
+      </place>
+      <place xml:id="nottingham">
+        <placeName type="main" xml:lang="en">Nottingham</placeName>
+        <placeName type="printed" xml:lang="en">Nottingham</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q41262" cert="medium"><geo>52.95333333333333 -1.15</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q41262</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+        </listRef>
+      </place>
+      <place xml:id="odo">
+        <placeName type="main" xml:lang="en">Odo</placeName>
+        <placeName type="printed" xml:lang="en">Odo</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+        </listRef>
+      </place>
+      <place xml:id="old-saxony">
+        <placeName type="main" xml:lang="en">Old Saxony</placeName>
+        <placeName type="printed" xml:lang="en">Old Saxony</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/72"/>
+        </listRef>
+      </place>
+      <place xml:id="pavia">
+        <placeName type="main" xml:lang="en">Pavia</placeName>
+        <placeName type="printed" xml:lang="en">Pavia</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/18"/>
+        </listRef>
+      </place>
+      <place xml:id="rhine">
+        <placeName type="main" xml:lang="en">Rhine</placeName>
+        <placeName type="printed" xml:lang="en">Rhine</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+        </listRef>
+      </place>
+      <place xml:id="rochester">
+        <placeName type="main" xml:lang="en">Rochester</placeName>
+        <placeName type="printed" xml:lang="en">Rochester</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q507517" cert="medium"><geo>51.38764 0.50546</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q507517</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+        </listRef>
+      </place>
+      <place xml:id="ruim">
+        <placeName type="main" xml:lang="en">Ruim</placeName>
+        <placeName type="printed" xml:lang="en">Ruim</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+        </listRef>
+      </place>
+      <place xml:id="sandwich">
+        <placeName type="main" xml:lang="en">Sandwich</placeName>
+        <placeName type="printed" xml:lang="en">Sandwich</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q26163" cert="medium"><geo>51.274722222222 1.3388888888889</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q26163</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/9"/>
+        </listRef>
+      </place>
+      <place xml:id="scheldt">
+        <placeName type="main" xml:lang="en">Scheldt</placeName>
+        <placeName type="printed" xml:lang="en">Scheldt</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q37620" cert="medium"><geo>49.9864 3.2664</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q37620</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/68"/>
+        </listRef>
+      </place>
+      <place xml:id="selwood-forest">
+        <placeName type="main" xml:lang="en">Selwood Forest</placeName>
+        <placeName type="printed" xml:lang="en">Selwood Forest</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/58"/>
+        </listRef>
+      </place>
+      <place xml:id="severn">
+        <placeName type="main" xml:lang="en">Severn</placeName>
+        <placeName type="printed" xml:lang="en">Severn</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q19682" cert="medium"><geo>51.685277777778 -2.5436111111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q19682</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+        </listRef>
+      </place>
+      <place xml:id="shaftesbury">
+        <placeName type="main" xml:lang="en">Shaftesbury</placeName>
+        <placeName type="printed" xml:lang="en">Shaftesbury</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q631444" cert="medium"><geo>51.0066 -2.198</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q631444</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/105"/>
+        </listRef>
+      </place>
+      <place xml:id="south-wales">
+        <placeName type="main" xml:lang="en">South Wales</placeName>
+        <placeName type="printed" xml:lang="en">South Wales</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1286223" cert="medium"><geo>51.7 -3.4</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1286223</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </place>
+      <place xml:id="st-davids">
+        <placeName type="main" xml:lang="en">St. Davids</placeName>
+        <placeName type="printed" xml:lang="en">St. Davids</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q648732" cert="medium"><geo>51.882222222222 -5.2686111111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q648732</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+        </listRef>
+      </place>
+      <place xml:id="st-mary-s-church">
+        <placeName type="main" xml:lang="en">St. Mary’s church</placeName>
+        <placeName type="printed" xml:lang="en">St. Mary’s church</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+        </listRef>
+      </place>
+      <place xml:id="stour">
+        <placeName type="main" xml:lang="en">Stour</placeName>
+        <placeName type="printed" xml:lang="en">Stour</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q26488824" cert="medium"><geo>51.970513 1.011326</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q26488824</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/70"/>
+        </listRef>
+      </place>
+      <place xml:id="tarrant">
+        <placeName type="main" xml:lang="en">Tarrant</placeName>
+        <placeName type="printed" xml:lang="en">Tarrant</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="tenet">
+        <placeName type="main" xml:lang="en">Tenet</placeName>
+        <placeName type="printed" xml:lang="en">Tenet</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+        </listRef>
+      </place>
+      <place xml:id="thanet">
+        <placeName type="main" xml:lang="en">Thanet</placeName>
+        <placeName type="printed" xml:lang="en">Thanet</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q590422" cert="medium"><geo>51.35 1.3833333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q590422</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/23"/>
+        </listRef>
+      </place>
+      <place xml:id="thetford">
+        <placeName type="main" xml:lang="en">Thetford</placeName>
+        <placeName type="printed" xml:lang="en">Thetford</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q237250" cert="medium"><geo>52.41 0.74</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q237250</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/35"/>
+        </listRef>
+      </place>
+      <place xml:id="thornsæta">
+        <placeName type="main" xml:lang="en">Thornsæta</placeName>
+        <placeName type="printed" xml:lang="en">Thornsæta</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="tigguocobauc">
+        <placeName type="main" xml:lang="en">Tigguocobauc</placeName>
+        <placeName type="printed" xml:lang="en">Tigguocobauc</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+        </listRef>
+      </place>
+      <place xml:id="tyne">
+        <placeName type="main" xml:lang="en">Tyne</placeName>
+        <placeName type="printed" xml:lang="en">Tyne</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q216373" cert="medium"><geo>55.010277777778 -1.4188888888889</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q216373</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+        </listRef>
+      </place>
+      <place xml:id="wareham">
+        <placeName type="main" xml:lang="en">Wareham</placeName>
+        <placeName type="printed" xml:lang="en">Wareham</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q387419" cert="medium"><geo>50.685 -2.108</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q387419</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="wedmore">
+        <placeName type="main" xml:lang="en">Wedmore</placeName>
+        <placeName type="printed" xml:lang="en">Wedmore</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/59"/>
+        </listRef>
+      </place>
+      <place xml:id="western-wales">
+        <placeName type="main" xml:lang="en">Western Wales</placeName>
+        <placeName type="printed" xml:lang="en">Western Wales</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+        </listRef>
+      </place>
+      <place xml:id="wicganbeorg">
+        <placeName type="main" xml:lang="en">Wicganbeorg</placeName>
+        <placeName type="printed" xml:lang="en">Wicganbeorg</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+        </listRef>
+      </place>
+      <place xml:id="wido">
+        <placeName type="main" xml:lang="en">Wido</placeName>
+        <placeName type="printed" xml:lang="en">Wido</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+        </listRef>
+      </place>
+      <place xml:id="wihtgaraburg">
+        <placeName type="main" xml:lang="en">Wihtgaraburg</placeName>
+        <placeName type="printed" xml:lang="en">Wihtgaraburg</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </place>
+      <place xml:id="wiley">
+        <placeName type="main" xml:lang="en">Wiley</placeName>
+        <placeName type="printed" xml:lang="en">Wiley</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/45"/>
+        </listRef>
+      </place>
+      <place xml:id="wimborne-minster">
+        <placeName type="main" xml:lang="en">Wimborne Minster</placeName>
+        <placeName type="printed" xml:lang="en">Wimborne Minster</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q535233" cert="medium"><geo>50.804 -1.978</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q535233</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/44"/>
+        </listRef>
+      </place>
+      <place xml:id="wisc">
+        <placeName type="main" xml:lang="en">Wisc</placeName>
+        <placeName type="printed" xml:lang="en">Wisc</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+        </listRef>
+      </place>
+      <place xml:id="worcester">
+        <placeName type="main" xml:lang="en">Worcester</placeName>
+        <placeName type="printed" xml:lang="en">Worcester</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1646181" cert="medium"><geo>52.19111111111111 -2.2205555555555554</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1646181</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+        </listRef>
+      </place>
+      <place xml:id="yonne">
+        <placeName type="main" xml:lang="en">Yonne</placeName>
+        <placeName type="printed" xml:lang="en">Yonne</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q213967" cert="medium"><geo>46.956111111111 4.0108333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q213967</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/87"/>
+        </listRef>
+      </place>
+    </listPlace>
+    <listEvent>
+      <event xml:id="ashdown">
+        <eventName type="main" xml:lang="en">Ashdown</eventName>
+        <eventName type="printed" xml:lang="en">Ashdown</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/40"/>
+          <ptr cRef="asser-s-life-of-king-alfred/42"/>
+        </listRef>
+      </event>
+      <event xml:id="aclea">
+        <eventName type="main" xml:lang="en">Aclea</eventName>
+        <eventName type="printed" xml:lang="en">Aclea</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/8"/>
+        </listRef>
+      </event>
+      <event xml:id="æthelred-s-death">
+        <eventName type="main" xml:lang="en">Æthelred’s Death</eventName>
+        <eventName type="printed" xml:lang="en">Æthelred’s Death</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/44"/>
+        </listRef>
+      </event>
+      <event xml:id="alfred-begins-the-attack">
+        <eventName type="main" xml:lang="en">Alfred begins the Attack</eventName>
+        <eventName type="printed" xml:lang="en">Alfred begins the Attack</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/41"/>
+        </listRef>
+      </event>
+      <event xml:id="alfred-s-battle-at-sea">
+        <eventName type="main" xml:lang="en">Alfred’s Battle at Sea</eventName>
+        <eventName type="printed" xml:lang="en">Alfred’s Battle at Sea</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/51"/>
+        </listRef>
+      </event>
+      <event xml:id="alfred-s-naval-battle-at-the-mouth-of-the-stour">
+        <eventName type="main" xml:lang="en">Alfred’s Naval Battle at the Mouth of the Stour</eventName>
+        <eventName type="printed" xml:lang="en">Alfred’s Naval Battle at the Mouth of the Stour</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/70"/>
+        </listRef>
+      </event>
+      <event xml:id="alfred-s-naval-battle-with-the-danes">
+        <eventName type="main" xml:lang="en">Alfred’s Naval Battle with the Danes</eventName>
+        <eventName type="printed" xml:lang="en">Alfred’s Naval Battle with the Danes</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/67"/>
+        </listRef>
+      </event>
+      <event xml:id="battle-of-ashdown">
+        <eventName type="main" xml:lang="en">Battle of Ashdown</eventName>
+        <eventName type="printed" xml:lang="en">Battle of Ashdown</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/40"/>
+        </listRef>
+      </event>
+      <event xml:id="battle-of-basing">
+        <eventName type="main" xml:lang="en">Battle of Basing</eventName>
+        <eventName type="printed" xml:lang="en">Battle of Basing</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/43"/>
+        </listRef>
+      </event>
+      <event xml:id="battle-of-edington">
+        <eventName type="main" xml:lang="en">Battle of Edington</eventName>
+        <eventName type="printed" xml:lang="en">Battle of Edington</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/59"/>
+        </listRef>
+      </event>
+      <event xml:id="battle-of-reading">
+        <eventName type="main" xml:lang="en">Battle of Reading</eventName>
+        <eventName type="printed" xml:lang="en">Battle of Reading</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/39"/>
+        </listRef>
+      </event>
+      <event xml:id="battle-of-wilton">
+        <eventName type="main" xml:lang="en">Battle of Wilton</eventName>
+        <eventName type="printed" xml:lang="en">Battle of Wilton</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/45"/>
+        </listRef>
+      </event>
+      <event xml:id="cynwit">
+        <eventName type="main" xml:lang="en">Cynwit</eventName>
+        <eventName type="printed" xml:lang="en">Cynwit</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/57"/>
+        </listRef>
+      </event>
+      <event xml:id="death-of-pope-marinus">
+        <eventName type="main" xml:lang="en">Death of Pope Marinus</eventName>
+        <eventName type="printed" xml:lang="en">Death of Pope Marinus</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/74"/>
+        </listRef>
+      </event>
+      <event xml:id="deliverance-of-rochester">
+        <eventName type="main" xml:lang="en">Deliverance of Rochester</eventName>
+        <eventName type="printed" xml:lang="en">Deliverance of Rochester</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+        </listRef>
+      </event>
+      <event xml:id="norman-conquest">
+        <eventName type="main" xml:lang="en">Norman Conquest</eventName>
+        <eventName type="printed" xml:lang="en">Norman Conquest</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/5"/>
+        </listRef>
+      </event>
+      <event xml:id="rebellion-of-æthelbald">
+        <eventName type="main" xml:lang="en">Rebellion of Æthelbald</eventName>
+        <eventName type="printed" xml:lang="en">Rebellion of Æthelbald</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+        </listRef>
+      </event>
+      <event xml:id="wilton">
+        <eventName type="main" xml:lang="en">Wilton</eventName>
+        <eventName type="printed" xml:lang="en">Wilton</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/45"/>
+        </listRef>
+      </event>
+    </listEvent>
+    <listOrg>
+      <org xml:id="danes">
+        <orgName type="main" xml:lang="en">Danes</orgName>
+        <orgName type="printed" xml:lang="en">Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+          <ptr cRef="asser-s-life-of-king-alfred/9"/>
+          <ptr cRef="asser-s-life-of-king-alfred/23"/>
+          <ptr cRef="asser-s-life-of-king-alfred/29"/>
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/34"/>
+          <ptr cRef="asser-s-life-of-king-alfred/35"/>
+          <ptr cRef="asser-s-life-of-king-alfred/36"/>
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+          <ptr cRef="asser-s-life-of-king-alfred/52"/>
+          <ptr cRef="asser-s-life-of-king-alfred/55"/>
+          <ptr cRef="asser-s-life-of-king-alfred/57"/>
+          <ptr cRef="asser-s-life-of-king-alfred/60"/>
+          <ptr cRef="asser-s-life-of-king-alfred/61"/>
+          <ptr cRef="asser-s-life-of-king-alfred/63"/>
+          <ptr cRef="asser-s-life-of-king-alfred/65"/>
+          <ptr cRef="asser-s-life-of-king-alfred/66"/>
+          <ptr cRef="asser-s-life-of-king-alfred/72"/>
+          <ptr cRef="asser-s-life-of-king-alfred/87"/>
+        </listRef>
+      </org>
+      <org xml:id="christians">
+        <orgName type="main" xml:lang="en">Christians</orgName>
+        <orgName type="printed" xml:lang="en">Christians</orgName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/1"/>
+          <ptr cRef="asser-s-life-of-king-alfred/6"/>
+          <ptr cRef="asser-s-life-of-king-alfred/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/12"/>
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+          <ptr cRef="asser-s-life-of-king-alfred/21"/>
+          <ptr cRef="asser-s-life-of-king-alfred/30"/>
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/39"/>
+          <ptr cRef="asser-s-life-of-king-alfred/40"/>
+          <ptr cRef="asser-s-life-of-king-alfred/41"/>
+          <ptr cRef="asser-s-life-of-king-alfred/42"/>
+          <ptr cRef="asser-s-life-of-king-alfred/45"/>
+          <ptr cRef="asser-s-life-of-king-alfred/56"/>
+          <ptr cRef="asser-s-life-of-king-alfred/57"/>
+          <ptr cRef="asser-s-life-of-king-alfred/72"/>
+        </listRef>
+      </org>
+      <org xml:id="mercia">
+        <orgName type="main" xml:lang="en">Mercia</orgName>
+        <orgName type="printed" xml:lang="en">Mercian</orgName>
+        <orgName type="printed" xml:lang="en">Mercia</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/7"/>
+          <ptr cRef="asser-s-life-of-king-alfred/10"/>
+          <ptr cRef="asser-s-life-of-king-alfred/17"/>
+          <ptr cRef="asser-s-life-of-king-alfred/32"/>
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/35"/>
+          <ptr cRef="asser-s-life-of-king-alfred/49"/>
+          <ptr cRef="asser-s-life-of-king-alfred/54"/>
+          <ptr cRef="asser-s-life-of-king-alfred/76"/>
+          <ptr cRef="asser-s-life-of-king-alfred/77"/>
+          <ptr cRef="asser-s-life-of-king-alfred/78"/>
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+          <ptr cRef="asser-s-life-of-king-alfred/86"/>
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+        </listRef>
+      </org>
+      <org xml:id="anglo-saxons">
+        <orgName type="main" xml:lang="en">Anglo-Saxons</orgName>
+        <orgName type="printed" xml:lang="en">Anglo-Saxons</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/1"/>
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+          <ptr cRef="asser-s-life-of-king-alfred/24"/>
+          <ptr cRef="asser-s-life-of-king-alfred/67"/>
+          <ptr cRef="asser-s-life-of-king-alfred/70"/>
+          <ptr cRef="asser-s-life-of-king-alfred/74"/>
+          <ptr cRef="asser-s-life-of-king-alfred/76"/>
+          <ptr cRef="asser-s-life-of-king-alfred/86"/>
+          <ptr cRef="asser-s-life-of-king-alfred/90"/>
+        </listRef>
+      </org>
+      <org xml:id="franks">
+        <orgName type="main" xml:lang="en">Franks</orgName>
+        <orgName type="printed" xml:lang="en">Franks</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/14"/>
+          <ptr cRef="asser-s-life-of-king-alfred/18"/>
+          <ptr cRef="asser-s-life-of-king-alfred/20"/>
+          <ptr cRef="asser-s-life-of-king-alfred/65"/>
+          <ptr cRef="asser-s-life-of-king-alfred/71"/>
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+          <ptr cRef="asser-s-life-of-king-alfred/79"/>
+          <ptr cRef="asser-s-life-of-king-alfred/88"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/3"/>
+        </listRef>
+      </org>
+      <org xml:id="saxons">
+        <orgName type="main" xml:lang="en">Saxons</orgName>
+        <orgName type="printed" xml:lang="en">Saxons</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/8"/>
+          <ptr cRef="asser-s-life-of-king-alfred/18"/>
+          <ptr cRef="asser-s-life-of-king-alfred/45"/>
+          <ptr cRef="asser-s-life-of-king-alfred/46"/>
+          <ptr cRef="asser-s-life-of-king-alfred/69"/>
+          <ptr cRef="asser-s-life-of-king-alfred/72"/>
+          <ptr cRef="asser-s-life-of-king-alfred/86"/>
+          <ptr cRef="asser-s-life-of-king-alfred/89"/>
+        </listRef>
+      </org>
+      <org xml:id="west-saxons">
+        <orgName type="main" xml:lang="en">West Saxons</orgName>
+        <orgName type="printed" xml:lang="en">West Saxons</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/2"/>
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+          <ptr cRef="asser-s-life-of-king-alfred/17"/>
+          <ptr cRef="asser-s-life-of-king-alfred/20"/>
+          <ptr cRef="asser-s-life-of-king-alfred/27"/>
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+        </listRef>
+      </org>
+      <org xml:id="mercians">
+        <orgName type="main" xml:lang="en">Mercians</orgName>
+        <orgName type="printed" xml:lang="en">Mercians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/33"/>
+          <ptr cRef="asser-s-life-of-king-alfred/47"/>
+          <ptr cRef="asser-s-life-of-king-alfred/48"/>
+          <ptr cRef="asser-s-life-of-king-alfred/54"/>
+          <ptr cRef="asser-s-life-of-king-alfred/80"/>
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </org>
+      <org xml:id="wessex">
+        <orgName type="main" xml:lang="en">Wessex</orgName>
+        <orgName type="printed" xml:lang="en">Wessex</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/15"/>
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+          <ptr cRef="asser-s-life-of-king-alfred/84"/>
+          <ptr cRef="asser-s-life-of-king-alfred/109"/>
+        </listRef>
+      </org>
+      <org xml:id="angles">
+        <orgName type="main" xml:lang="en">Angles</orgName>
+        <orgName type="printed" xml:lang="en">Angles</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/38"/>
+          <ptr cRef="asser-s-life-of-king-alfred/86"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/1"/>
+          <ptr cRef="appendix-ii-letter-from-fulco-archbishop/3"/>
+        </listRef>
+      </org>
+      <org xml:id="gauls">
+        <orgName type="main" xml:lang="en">Gauls</orgName>
+        <orgName type="printed" xml:lang="en">Gauls</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+          <ptr cRef="asser-s-life-of-king-alfred/79"/>
+          <ptr cRef="asser-s-life-of-king-alfred/103"/>
+        </listRef>
+      </org>
+      <org xml:id="west-franks">
+        <orgName type="main" xml:lang="en">West Franks</orgName>
+        <orgName type="printed" xml:lang="en">West Franks</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/71"/>
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+          <ptr cRef="asser-s-life-of-king-alfred/85"/>
+        </listRef>
+      </org>
+      <org xml:id="frisians">
+        <orgName type="main" xml:lang="en">Frisians</orgName>
+        <orgName type="printed" xml:lang="en">Frisians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/72"/>
+          <ptr cRef="asser-s-life-of-king-alfred/79"/>
+        </listRef>
+      </org>
+      <org xml:id="northumbrians">
+        <orgName type="main" xml:lang="en">Northumbrians</orgName>
+        <orgName type="printed" xml:lang="en">Northumbrians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/30"/>
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </org>
+      <org xml:id="old-saxons">
+        <orgName type="main" xml:lang="en">Old Saxons</orgName>
+        <orgName type="printed" xml:lang="en">Old Saxons</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/72"/>
+          <ptr cRef="asser-s-life-of-king-alfred/73"/>
+        </listRef>
+      </org>
+      <org xml:id="bretons">
+        <orgName type="main" xml:lang="en">Bretons</orgName>
+        <orgName type="printed" xml:lang="en">Bretons</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/79"/>
+        </listRef>
+      </org>
+      <org xml:id="danes-at-condé">
+        <orgName type="main" xml:lang="en">Danes at Condé</orgName>
+        <orgName type="printed" xml:lang="en">Danes at Condé</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/68"/>
+        </listRef>
+      </org>
+      <org xml:id="east-angles">
+        <orgName type="main" xml:lang="en">East Angles</orgName>
+        <orgName type="printed" xml:lang="en">East Angles</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/36"/>
+        </listRef>
+      </org>
+      <org xml:id="east-saxons">
+        <orgName type="main" xml:lang="en">East Saxons</orgName>
+        <orgName type="printed" xml:lang="en">East Saxons</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/24"/>
+        </listRef>
+      </org>
+      <org xml:id="gaini">
+        <orgName type="main" xml:lang="en">Gaini</orgName>
+        <orgName type="printed" xml:lang="en">Gaini</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/32"/>
+        </listRef>
+      </org>
+      <org xml:id="germanic-peoples">
+        <orgName type="main" xml:lang="en">Germanic peoples</orgName>
+        <orgName type="printed" xml:lang="en">Germanic peoples</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/16"/>
+        </listRef>
+      </org>
+      <org xml:id="goth">
+        <orgName type="main" xml:lang="en">Goth</orgName>
+        <orgName type="printed" xml:lang="en">Goth</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </org>
+      <org xml:id="greeks">
+        <orgName type="main" xml:lang="en">Greeks</orgName>
+        <orgName type="printed" xml:lang="en">Greeks</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+        </listRef>
+      </org>
+      <org xml:id="gwent">
+        <orgName type="main" xml:lang="en">Gwent</orgName>
+        <orgName type="printed" xml:lang="en">Gwent</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/83"/>
+        </listRef>
+      </org>
+      <org xml:id="hebrews">
+        <orgName type="main" xml:lang="en">Hebrews</orgName>
+        <orgName type="printed" xml:lang="en">Hebrews</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/79"/>
+        </listRef>
+      </org>
+      <org xml:id="hwicce">
+        <orgName type="main" xml:lang="en">Hwicce</orgName>
+        <orgName type="printed" xml:lang="en">Hwicce</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/60"/>
+        </listRef>
+      </org>
+      <org xml:id="irish">
+        <orgName type="main" xml:lang="en">Irish</orgName>
+        <orgName type="printed" xml:lang="en">Irish</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/79"/>
+        </listRef>
+      </org>
+      <org xml:id="jutes">
+        <orgName type="main" xml:lang="en">Jutes</orgName>
+        <orgName type="printed" xml:lang="en">Jutes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/5"/>
+        </listRef>
+      </org>
+      <org xml:id="picts">
+        <orgName type="main" xml:lang="en">Picts</orgName>
+        <orgName type="printed" xml:lang="en">Picts</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+        </listRef>
+      </org>
+      <org xml:id="romans">
+        <orgName type="main" xml:lang="en">Romans</orgName>
+        <orgName type="printed" xml:lang="en">Romans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="appendix-i-alfred-s-preface-to/1"/>
+        </listRef>
+      </org>
+      <org xml:id="saxon-colony">
+        <orgName type="main" xml:lang="en">Saxon Colony</orgName>
+        <orgName type="printed" xml:lang="en">Saxon Colony</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/74"/>
+        </listRef>
+      </org>
+      <org xml:id="south-saxons">
+        <orgName type="main" xml:lang="en">South Saxons</orgName>
+        <orgName type="printed" xml:lang="en">South Saxons</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/82"/>
+        </listRef>
+      </org>
+      <org xml:id="strathclyde">
+        <orgName type="main" xml:lang="en">Strathclyde</orgName>
+        <orgName type="printed" xml:lang="en">Strathclyde</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/50"/>
+        </listRef>
+      </org>
+      <org xml:id="the-danes-break-their-treaty">
+        <orgName type="main" xml:lang="en">The Danes break their Treaty</orgName>
+        <orgName type="printed" xml:lang="en">The Danes break their Treaty</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="asser-s-life-of-king-alfred/75"/>
+        </listRef>
+      </org>
+      <org xml:id="yale-university">
+        <orgName type="main" xml:lang="en">Yale University</orgName>
+        <orgName type="printed" xml:lang="en">Yale University</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="preface/10"/>
+        </listRef>
+      </org>
+    </listOrg>
+  </standOff>
+</TEI>

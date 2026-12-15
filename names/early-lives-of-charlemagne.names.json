@@ -1,0 +1,6880 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "early-lives-of-charlemagne",
+ "editionId": "grant-gutenberg-early-lives-of-charlemagne",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-15",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-15",
+ "setting": {
+  "startYear": 742,
+  "endYear": 814
+ },
+ "counts": {
+  "people": 188,
+  "places": 143,
+  "events": 5,
+  "groups": 67,
+  "identified": 26,
+  "located": 82
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "introduction",
+   "life-of-charlemagne-by-eginhard/p2",
+   "life-of-charlemagne-by-the-monk/b2"
+  ],
+  "reference": {
+   "names": 275,
+   "recurring": 68
+  },
+  "coverage": 0.9411,
+  "correctness": 0.9642,
+  "checkedEntries": 280
+ },
+ "people": [
+  {
+   "key": "charles",
+   "label": "Charles",
+   "matchNames": [
+    "Charles, the Hammer",
+    "Emperor Charles",
+    "Charles"
+   ],
+   "notNames": [
+    "Shrine of Charles"
+   ],
+   "units": [
+    "introduction/2",
+    "introduction/4",
+    "introduction/5",
+    "introduction/6",
+    "introduction/7",
+    "introduction/10",
+    "introduction/11",
+    "introduction/14",
+    "introduction/16",
+    "introduction/17",
+    "introduction/18",
+    "introduction/19",
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/1",
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/2",
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/3",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/1",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-eginhard/p1/1",
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/4",
+    "life-of-charlemagne-by-eginhard/p1/10",
+    "life-of-charlemagne-by-eginhard/p1/11",
+    "life-of-charlemagne-by-eginhard/p1/14",
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p1/18",
+    "life-of-charlemagne-by-eginhard/p1/19",
+    "life-of-charlemagne-by-eginhard/p1/20",
+    "life-of-charlemagne-by-eginhard/p1/21",
+    "life-of-charlemagne-by-eginhard/p1/23",
+    "life-of-charlemagne-by-eginhard/p2/1",
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-eginhard/p2/3",
+    "life-of-charlemagne-by-eginhard/p2/4",
+    "life-of-charlemagne-by-eginhard/p2/6",
+    "life-of-charlemagne-by-eginhard/p2/9",
+    "life-of-charlemagne-by-eginhard/p2/19",
+    "life-of-charlemagne-by-eginhard/p2/28",
+    "life-of-charlemagne-by-eginhard/p2/30",
+    "life-of-charlemagne-by-eginhard/p2/31",
+    "life-of-charlemagne-by-eginhard/p2/33",
+    "life-of-charlemagne-by-the-monk/b1/1",
+    "life-of-charlemagne-by-the-monk/b1/2",
+    "life-of-charlemagne-by-the-monk/b1/4",
+    "life-of-charlemagne-by-the-monk/b1/5",
+    "life-of-charlemagne-by-the-monk/b1/6",
+    "life-of-charlemagne-by-the-monk/b1/7",
+    "life-of-charlemagne-by-the-monk/b1/8",
+    "life-of-charlemagne-by-the-monk/b1/10",
+    "life-of-charlemagne-by-the-monk/b1/11",
+    "life-of-charlemagne-by-the-monk/b1/15",
+    "life-of-charlemagne-by-the-monk/b1/16",
+    "life-of-charlemagne-by-the-monk/b1/18",
+    "life-of-charlemagne-by-the-monk/b1/19",
+    "life-of-charlemagne-by-the-monk/b1/20",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/22",
+    "life-of-charlemagne-by-the-monk/b1/23",
+    "life-of-charlemagne-by-the-monk/b1/24",
+    "life-of-charlemagne-by-the-monk/b1/25",
+    "life-of-charlemagne-by-the-monk/b1/26",
+    "life-of-charlemagne-by-the-monk/b1/27",
+    "life-of-charlemagne-by-the-monk/b1/28",
+    "life-of-charlemagne-by-the-monk/b1/29",
+    "life-of-charlemagne-by-the-monk/b1/30",
+    "life-of-charlemagne-by-the-monk/b1/31",
+    "life-of-charlemagne-by-the-monk/b1/32",
+    "life-of-charlemagne-by-the-monk/b1/33",
+    "life-of-charlemagne-by-the-monk/b1/36",
+    "life-of-charlemagne-by-the-monk/b1/37",
+    "life-of-charlemagne-by-the-monk/b1/39",
+    "life-of-charlemagne-by-the-monk/b1/40",
+    "life-of-charlemagne-by-the-monk/b1/41",
+    "life-of-charlemagne-by-the-monk/b1/43",
+    "life-of-charlemagne-by-the-monk/b1/44",
+    "life-of-charlemagne-by-the-monk/b1/45",
+    "life-of-charlemagne-by-the-monk/b1/46",
+    "life-of-charlemagne-by-the-monk/b1/49",
+    "life-of-charlemagne-by-the-monk/b1/50",
+    "life-of-charlemagne-by-the-monk/b1/51",
+    "life-of-charlemagne-by-the-monk/b1/55",
+    "life-of-charlemagne-by-the-monk/b1/56",
+    "life-of-charlemagne-by-the-monk/b2/2",
+    "life-of-charlemagne-by-the-monk/b2/3",
+    "life-of-charlemagne-by-the-monk/b2/4",
+    "life-of-charlemagne-by-the-monk/b2/5",
+    "life-of-charlemagne-by-the-monk/b2/6",
+    "life-of-charlemagne-by-the-monk/b2/9",
+    "life-of-charlemagne-by-the-monk/b2/10",
+    "life-of-charlemagne-by-the-monk/b2/11",
+    "life-of-charlemagne-by-the-monk/b2/12",
+    "life-of-charlemagne-by-the-monk/b2/13",
+    "life-of-charlemagne-by-the-monk/b2/14",
+    "life-of-charlemagne-by-the-monk/b2/15",
+    "life-of-charlemagne-by-the-monk/b2/18",
+    "life-of-charlemagne-by-the-monk/b2/20",
+    "life-of-charlemagne-by-the-monk/b2/22",
+    "life-of-charlemagne-by-the-monk/b2/26",
+    "life-of-charlemagne-by-the-monk/b2/27",
+    "life-of-charlemagne-by-the-monk/b2/29",
+    "life-of-charlemagne-by-the-monk/b2/31",
+    "life-of-charlemagne-by-the-monk/b2/32",
+    "life-of-charlemagne-by-the-monk/b2/33",
+    "life-of-charlemagne-by-the-monk/b2/34",
+    "life-of-charlemagne-by-the-monk/b2/35",
+    "life-of-charlemagne-by-the-monk/b2/36",
+    "life-of-charlemagne-by-the-monk/b2/37",
+    "life-of-charlemagne-by-the-monk/b2/39",
+    "life-of-charlemagne-by-the-monk/b2/40",
+    "life-of-charlemagne-by-the-monk/b2/41",
+    "life-of-charlemagne-by-the-monk/b2/45",
+    "life-of-charlemagne-by-the-monk/b2/46",
+    "life-of-charlemagne-by-the-monk/b2/47",
+    "life-of-charlemagne-by-the-monk/b2/48",
+    "life-of-charlemagne-by-the-monk/b2/49",
+    "life-of-charlemagne-by-the-monk/b2/50",
+    "life-of-charlemagne-by-the-monk/b2/54",
+    "life-of-charlemagne-by-the-monk/b2/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pippin",
+   "label": "Pippin",
+   "matchNames": [
+    "Pippin"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-eginhard/p2/6",
+    "life-of-charlemagne-by-eginhard/p2/9",
+    "life-of-charlemagne-by-the-monk/b2/31",
+    "life-of-charlemagne-by-the-monk/b2/33",
+    "life-of-charlemagne-by-the-monk/b2/34",
+    "life-of-charlemagne-by-the-monk/b2/36",
+    "life-of-charlemagne-by-the-monk/b2/41",
+    "life-of-charlemagne-by-the-monk/b2/42",
+    "life-of-charlemagne-by-the-monk/b2/43",
+    "life-of-charlemagne-by-the-monk/b2/44",
+    "life-of-charlemagne-by-the-monk/b2/45",
+    "life-of-charlemagne-by-the-monk/b2/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lewis",
+   "label": "Lewis",
+   "matchNames": [
+    "Lewis"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/3",
+    "life-of-charlemagne-by-eginhard/p2/27",
+    "life-of-charlemagne-by-eginhard/p2/59",
+    "life-of-charlemagne-by-the-monk/b2/26",
+    "life-of-charlemagne-by-the-monk/b2/27",
+    "life-of-charlemagne-by-the-monk/b2/28",
+    "life-of-charlemagne-by-the-monk/b2/29",
+    "life-of-charlemagne-by-the-monk/b2/41",
+    "life-of-charlemagne-by-the-monk/b2/45",
+    "life-of-charlemagne-by-the-monk/b2/52",
+    "life-of-charlemagne-by-the-monk/b2/54",
+    "life-of-charlemagne-by-the-monk/b2/57",
+    "life-of-charlemagne-by-the-monk/b2/58",
+    "life-of-charlemagne-by-the-monk/b2/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eginhard",
+   "label": "Eginhard",
+   "matchNames": [
+    "Eginhard"
+   ],
+   "notNames": [
+    "Eginhard’s Life"
+   ],
+   "units": [
+    "introduction/1",
+    "introduction/2",
+    "introduction/3",
+    "introduction/4",
+    "introduction/5",
+    "introduction/7",
+    "introduction/8",
+    "introduction/9",
+    "introduction/11",
+    "introduction/12",
+    "introduction/20",
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q154526"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "charlemagne",
+   "label": "Charlemagne",
+   "matchNames": [
+    "Charlemagne"
+   ],
+   "notNames": [
+    "Life and Reign of Charlemagne",
+    "Life of Charlemagne"
+   ],
+   "units": [
+    "introduction/1",
+    "introduction/3",
+    "introduction/6",
+    "introduction/7",
+    "introduction/11",
+    "introduction/12",
+    "introduction/16",
+    "introduction/18"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3044"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "hildigard",
+   "label": "Hildigard",
+   "matchNames": [
+    "Hildigard"
+   ],
+   "units": [
+    "introduction/16",
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-eginhard/p2/3",
+    "life-of-charlemagne-by-eginhard/p2/27",
+    "life-of-charlemagne-by-the-monk/b1/8",
+    "life-of-charlemagne-by-the-monk/b1/24",
+    "life-of-charlemagne-by-the-monk/b1/28",
+    "life-of-charlemagne-by-the-monk/b2/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "desiderius",
+   "label": "Desiderius",
+   "matchNames": [
+    "Desiderius"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/11",
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-eginhard/p2/3",
+    "life-of-charlemagne-by-the-monk/b2/46",
+    "life-of-charlemagne-by-the-monk/b2/47"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q297520"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "monk-of-saint-gall",
+   "label": "Monk of Saint Gall",
+   "matchNames": [
+    "Monk of Saint Gall",
+    "Monk"
+   ],
+   "units": [
+    "introduction/1",
+    "introduction/2",
+    "introduction/13",
+    "introduction/17",
+    "introduction/18",
+    "introduction/19",
+    "introduction/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-peter",
+   "label": "Saint Peter",
+   "matchNames": [
+    "Saint Peter"
+   ],
+   "notNames": [
+    "History of the Translation of the Relics of Saint Peter and Saint Marcellinus"
+   ],
+   "units": [
+    "introduction/7",
+    "life-of-charlemagne-by-eginhard/p2/22",
+    "life-of-charlemagne-by-the-monk/b1/35",
+    "life-of-charlemagne-by-the-monk/b1/36",
+    "life-of-charlemagne-by-the-monk/b2/33",
+    "life-of-charlemagne-by-the-monk/b2/42",
+    "life-of-charlemagne-by-the-monk/b2/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alcuin",
+   "label": "Alcuin",
+   "matchNames": [
+    "Alcuin"
+   ],
+   "units": [
+    "introduction/5",
+    "life-of-charlemagne-by-eginhard/p2/19",
+    "life-of-charlemagne-by-the-monk/b1/4",
+    "life-of-charlemagne-by-the-monk/b1/17",
+    "life-of-charlemagne-by-the-monk/b1/18"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q154332"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "augustus",
+   "label": "Augustus",
+   "matchNames": [
+    "Augustus"
+   ],
+   "notNames": [
+    "Life of Augustus"
+   ],
+   "units": [
+    "introduction/9",
+    "life-of-charlemagne-by-eginhard/p2/23",
+    "life-of-charlemagne-by-eginhard/p2/27",
+    "life-of-charlemagne-by-the-monk/b1/36",
+    "life-of-charlemagne-by-the-monk/b1/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "david",
+   "label": "David",
+   "matchNames": [
+    "David"
+   ],
+   "units": [
+    "introduction/5",
+    "life-of-charlemagne-by-the-monk/b2/11",
+    "life-of-charlemagne-by-the-monk/b2/32",
+    "life-of-charlemagne-by-the-monk/b2/43",
+    "life-of-charlemagne-by-the-monk/b2/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peter",
+   "label": "Peter",
+   "matchNames": [
+    "Peter"
+   ],
+   "notNames": [
+    "History of the Translation of the Relics of Saint Peter and Saint Marcellinus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/22",
+    "life-of-charlemagne-by-eginhard/p2/38",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/35",
+    "life-of-charlemagne-by-the-monk/b1/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hilderich",
+   "label": "Hilderich",
+   "matchNames": [
+    "Hilderich"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/6",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8",
+    "life-of-charlemagne-by-the-monk/b1/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "liutfrid",
+   "label": "Liutfrid",
+   "matchNames": [
+    "Liutfrid"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/44",
+    "life-of-charlemagne-by-the-monk/b1/45",
+    "life-of-charlemagne-by-the-monk/b1/46",
+    "life-of-charlemagne-by-the-monk/b1/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pope-leo",
+   "label": "Pope Leo",
+   "matchNames": [
+    "Pope Leo"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/14",
+    "life-of-charlemagne-by-eginhard/p2/23",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "adalbert",
+   "label": "Adalbert",
+   "matchNames": [
+    "Adalbert"
+   ],
+   "units": [
+    "introduction/16",
+    "life-of-charlemagne-by-the-monk/b1/56",
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bernard",
+   "label": "Bernard",
+   "matchNames": [
+    "Bernard"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/6",
+    "life-of-charlemagne-by-the-monk/b2/36",
+    "life-of-charlemagne-by-the-monk/b2/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carloman",
+   "label": "Carloman",
+   "matchNames": [
+    "Carloman"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-the-monk/b2/41"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q310440"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "charles-the-great",
+   "label": "Charles the Great",
+   "matchNames": [
+    "Charles the Great"
+   ],
+   "units": [
+    "introduction/1",
+    "introduction/10",
+    "introduction/14"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3044"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "cicero",
+   "label": "Cicero",
+   "matchNames": [
+    "Cicero"
+   ],
+   "units": [
+    "introduction/3",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/3",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/4"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1541"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "hadrian",
+   "label": "Hadrian",
+   "matchNames": [
+    "Hadrian"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p2/7",
+    "life-of-charlemagne-by-eginhard/p2/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "haroun",
+   "label": "Haroun",
+   "matchNames": [
+    "Haroun"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/19",
+    "life-of-charlemagne-by-the-monk/b2/22",
+    "life-of-charlemagne-by-the-monk/b2/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joshua",
+   "label": "Joshua",
+   "matchNames": [
+    "Joshua"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/50",
+    "life-of-charlemagne-by-the-monk/b2/11",
+    "life-of-charlemagne-by-the-monk/b2/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kerold",
+   "label": "Kerold",
+   "matchNames": [
+    "Kerold"
+   ],
+   "units": [
+    "introduction/16",
+    "life-of-charlemagne-by-the-monk/b1/56",
+    "life-of-charlemagne-by-the-monk/b2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "leo",
+   "label": "Leo",
+   "matchNames": [
+    "Leo"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/21",
+    "life-of-charlemagne-by-the-monk/b1/36",
+    "life-of-charlemagne-by-the-monk/b1/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paris",
+   "label": "Paris",
+   "matchNames": [
+    "Paris"
+   ],
+   "units": [
+    "introduction/18",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-the-monk/b1/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "solomon",
+   "label": "Solomon",
+   "matchNames": [
+    "Solomon"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/22",
+    "life-of-charlemagne-by-the-monk/b1/39",
+    "life-of-charlemagne-by-the-monk/b2/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stephen",
+   "label": "Stephen",
+   "matchNames": [
+    "Stephen"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/6",
+    "life-of-charlemagne-by-eginhard/p2/54",
+    "life-of-charlemagne-by-the-monk/b1/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "werinbert",
+   "label": "Werinbert",
+   "matchNames": [
+    "Werinbert"
+   ],
+   "units": [
+    "introduction/16",
+    "life-of-charlemagne-by-the-monk/b1/55",
+    "life-of-charlemagne-by-the-monk/b1/56"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abraham",
+   "label": "Abraham",
+   "matchNames": [
+    "Abraham"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/27",
+    "life-of-charlemagne-by-the-monk/b2/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "albinus",
+   "label": "Albinus",
+   "matchNames": [
+    "Albinus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/19",
+    "life-of-charlemagne-by-the-monk/b1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anselm",
+   "label": "Anselm",
+   "matchNames": [
+    "Anselm"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/8",
+    "life-of-charlemagne-by-the-monk/b2/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "augustine",
+   "label": "Augustine",
+   "matchNames": [
+    "Augustine"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/18",
+    "life-of-charlemagne-by-the-monk/b2/54"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q8018"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "bede",
+   "label": "Bede",
+   "matchNames": [
+    "Bede"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/4",
+    "life-of-charlemagne-by-the-monk/b2/45"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q154938"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "clement",
+   "label": "Clement",
+   "matchNames": [
+    "Clement"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/3",
+    "life-of-charlemagne-by-the-monk/b1/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fastrada",
+   "label": "Fastrada",
+   "matchNames": [
+    "Fastrada"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-eginhard/p2/11"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q241165"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "gerold",
+   "label": "Gerold",
+   "matchNames": [
+    "Gerold"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-eginhard/p2/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gisla",
+   "label": "Gisla",
+   "matchNames": [
+    "Gisla"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-eginhard/p2/4"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q124354914"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "godofrid",
+   "label": "Godofrid",
+   "matchNames": [
+    "Godofrid"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p2/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grimald",
+   "label": "Grimald",
+   "matchNames": [
+    "Grimald"
+   ],
+   "units": [
+    "introduction/14",
+    "life-of-charlemagne-by-the-monk/b1/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hartmuth",
+   "label": "Hartmuth",
+   "matchNames": [
+    "Hartmuth"
+   ],
+   "units": [
+    "introduction/14",
+    "life-of-charlemagne-by-the-monk/b2/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hugo",
+   "label": "Hugo",
+   "matchNames": [
+    "Hugo"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-the-monk/b2/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "imma",
+   "label": "Imma",
+   "matchNames": [
+    "Imma"
+   ],
+   "units": [
+    "introduction/6",
+    "introduction/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john",
+   "label": "John",
+   "matchNames": [
+    "John"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/41",
+    "life-of-charlemagne-by-the-monk/b1/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pope-stephen",
+   "label": "Pope Stephen",
+   "matchNames": [
+    "Pope Stephen"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-the-monk/b1/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "saint-augustine",
+   "label": "Saint Augustine",
+   "matchNames": [
+    "Saint Augustine"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/15",
+    "life-of-charlemagne-by-the-monk/b1/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-benedict",
+   "label": "Saint Benedict",
+   "matchNames": [
+    "Saint Benedict"
+   ],
+   "units": [
+    "introduction/15",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-columban",
+   "label": "Saint Columban",
+   "matchNames": [
+    "Saint Columban"
+   ],
+   "units": [
+    "introduction/15",
+    "life-of-charlemagne-by-the-monk/b1/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stracholf",
+   "label": "Stracholf",
+   "matchNames": [
+    "Stracholf"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/60",
+    "life-of-charlemagne-by-the-monk/b2/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "theoderada",
+   "label": "Theoderada",
+   "matchNames": [
+    "Theoderada"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-eginhard/p2/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "waifar",
+   "label": "Waifar",
+   "matchNames": [
+    "Waifar"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-eginhard/p1/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q728283"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "aaron",
+   "label": "Aaron",
+   "matchNames": [
+    "Aaron"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/20"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q131002"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "adalgis",
+   "label": "Adalgis",
+   "matchNames": [
+    "Adalgis"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adalheid",
+   "label": "Adalheid",
+   "matchNames": [
+    "Adalheid"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adallinda",
+   "label": "Adallinda",
+   "matchNames": [
+    "Adallinda"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adolthrud",
+   "label": "Adolthrud",
+   "matchNames": [
+    "Adolthrud"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alcuin-of-york",
+   "label": "Alcuin of York",
+   "matchNames": [
+    "Alcuin of York",
+    "Flaccus"
+   ],
+   "units": [
+    "introduction/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q154332"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "aldefonsus",
+   "label": "Aldefonsus",
+   "matchNames": [
+    "Aldefonsus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alexander",
+   "label": "Alexander",
+   "matchNames": [
+    "Alexander"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ambrose",
+   "label": "Ambrose",
+   "matchNames": [
+    "Ambrose"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ansegisus",
+   "label": "Ansegisus",
+   "matchNames": [
+    "Ansegisus"
+   ],
+   "units": [
+    "introduction/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aragis",
+   "label": "Aragis",
+   "matchNames": [
+    "Aragis"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ariosto",
+   "label": "Ariosto",
+   "matchNames": [
+    "Ariosto"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arno",
+   "label": "Arno",
+   "matchNames": [
+    "Arno"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arnulf",
+   "label": "Arnulf",
+   "matchNames": [
+    "Arnulf"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asser-s-alfred",
+   "label": "Asser’s Alfred",
+   "matchNames": [
+    "Asser’s Alfred"
+   ],
+   "units": [
+    "introduction/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atto",
+   "label": "Atto",
+   "matchNames": [
+    "Atto"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atula",
+   "label": "Atula",
+   "matchNames": [
+    "Atula"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barchard",
+   "label": "Barchard",
+   "matchNames": [
+    "Barchard"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/56"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "baugolf",
+   "label": "Baugolf",
+   "matchNames": [
+    "Baugolf"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "baugulfus",
+   "label": "Baugulfus",
+   "matchNames": [
+    "Baugulfus"
+   ],
+   "units": [
+    "introduction/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beatrice",
+   "label": "Beatrice",
+   "matchNames": [
+    "Beatrice"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bernoin",
+   "label": "Bernoin",
+   "matchNames": [
+    "Bernoin"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bero",
+   "label": "Bero",
+   "matchNames": [
+    "Bero"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bertha",
+   "label": "Bertha",
+   "matchNames": [
+    "Bertha"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q827676"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "berthaid",
+   "label": "Berthaid",
+   "matchNames": [
+    "Berthaid"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bertrada",
+   "label": "Bertrada",
+   "matchNames": [
+    "Bertrada"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bezaleel",
+   "label": "Bezaleel",
+   "matchNames": [
+    "Bezaleel"
+   ],
+   "units": [
+    "introduction/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boccaccio-s-dante",
+   "label": "Boccaccio’s Dante",
+   "matchNames": [
+    "Boccaccio’s Dante"
+   ],
+   "units": [
+    "introduction/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boiardo",
+   "label": "Boiardo",
+   "matchNames": [
+    "Boiardo"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boniface",
+   "label": "Boniface",
+   "matchNames": [
+    "Boniface"
+   ],
+   "units": [
+    "introduction/4"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q125962277"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "boniface-the-martyr",
+   "label": "Boniface the Martyr",
+   "matchNames": [
+    "Boniface the Martyr"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bury",
+   "label": "Bury",
+   "matchNames": [
+    "Bury"
+   ],
+   "units": [
+    "introduction/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carolus-princeps",
+   "label": "Carolus Princeps",
+   "matchNames": [
+    "Carolus Princeps"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charles-iii",
+   "label": "Charles III",
+   "matchNames": [
+    "Charles III"
+   ],
+   "units": [
+    "introduction/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "columban",
+   "label": "Columban",
+   "matchNames": [
+    "Columban"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q319653"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "constantine",
+   "label": "Constantine",
+   "matchNames": [
+    "Constantine"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/6"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3960993"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "dante",
+   "label": "Dante",
+   "matchNames": [
+    "Dante"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "darius",
+   "label": "Darius",
+   "matchNames": [
+    "Darius"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "didier",
+   "label": "Didier",
+   "matchNames": [
+    "Didier"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dis",
+   "label": "Dis",
+   "matchNames": [
+    "Dis"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-hodgkin",
+   "label": "Dr Hodgkin",
+   "matchNames": [
+    "Dr Hodgkin"
+   ],
+   "units": [
+    "introduction/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "drogo",
+   "label": "Drogo",
+   "matchNames": [
+    "Drogo"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/21"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q723791"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "drogot",
+   "label": "Drogot",
+   "matchNames": [
+    "Drogot"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "edo",
+   "label": "Edo",
+   "matchNames": [
+    "Edo"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/52"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eggihard",
+   "label": "Eggihard",
+   "matchNames": [
+    "Eggihard"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eishere",
+   "label": "Eishere",
+   "matchNames": [
+    "Eishere"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eleasar",
+   "label": "Eleasar",
+   "matchNames": [
+    "Eleasar"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "engilbert",
+   "label": "Engilbert",
+   "matchNames": [
+    "Engilbert"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ercangar",
+   "label": "Ercangar",
+   "matchNames": [
+    "Ercangar"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eric",
+   "label": "Eric",
+   "matchNames": [
+    "Eric"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "esau",
+   "label": "Esau",
+   "matchNames": [
+    "Esau"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fridugisius",
+   "label": "Fridugisius",
+   "matchNames": [
+    "Fridugisius"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gaston-paris",
+   "label": "Gaston Paris",
+   "matchNames": [
+    "Gaston Paris"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gersuinda",
+   "label": "Gersuinda",
+   "matchNames": [
+    "Gersuinda"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gibbon",
+   "label": "Gibbon",
+   "matchNames": [
+    "Gibbon"
+   ],
+   "units": [
+    "introduction/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goliath",
+   "label": "Goliath",
+   "matchNames": [
+    "Goliath"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gotefrid",
+   "label": "Gotefrid",
+   "matchNames": [
+    "Gotefrid"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "great-charles",
+   "label": "Great Charles",
+   "matchNames": [
+    "Great Charles"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grimold",
+   "label": "Grimold",
+   "matchNames": [
+    "Grimold"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gundrada",
+   "label": "Gundrada",
+   "matchNames": [
+    "Gundrada"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/6"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q23979512"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "haistulf",
+   "label": "Haistulf",
+   "matchNames": [
+    "Haistulf"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q312504"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "hatto",
+   "label": "Hatto",
+   "matchNames": [
+    "Hatto"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/58"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "heito",
+   "label": "Heito",
+   "matchNames": [
+    "Heito"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "heitto",
+   "label": "Heitto",
+   "matchNames": [
+    "Heitto"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hildibald",
+   "label": "Hildibald",
+   "matchNames": [
+    "Hildibald"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hildigern",
+   "label": "Hildigern",
+   "matchNames": [
+    "Hildigern"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/56"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hiltrud",
+   "label": "Hiltrud",
+   "matchNames": [
+    "Hiltrud"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q269392"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "holofernes",
+   "label": "Holofernes",
+   "matchNames": [
+    "Holofernes"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hrotrud",
+   "label": "Hrotrud",
+   "matchNames": [
+    "Hrotrud"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hruodgausus",
+   "label": "Hruodgausus",
+   "matchNames": [
+    "Hruodgausus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hruodhaid",
+   "label": "Hruodhaid",
+   "matchNames": [
+    "Hruodhaid"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hruotrud",
+   "label": "Hruotrud",
+   "matchNames": [
+    "Hruotrud"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hunold",
+   "label": "Hunold",
+   "matchNames": [
+    "Hunold"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "irmin",
+   "label": "Irmin",
+   "matchNames": [
+    "Irmin"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isambard",
+   "label": "Isambard",
+   "matchNames": [
+    "Isambard"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jerome",
+   "label": "Jerome",
+   "matchNames": [
+    "Jerome"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jesse",
+   "label": "Jesse",
+   "matchNames": [
+    "Jesse"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-the-baptist",
+   "label": "John the Baptist",
+   "matchNames": [
+    "John the Baptist"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "julian",
+   "label": "Julian",
+   "matchNames": [
+    "Julian"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q33941"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "julius",
+   "label": "Julius",
+   "matchNames": [
+    "Julius"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "laidrad",
+   "label": "Laidrad",
+   "matchNames": [
+    "Laidrad"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lewis-the-pious",
+   "label": "Lewis the Pious",
+   "matchNames": [
+    "Lewis the Pious"
+   ],
+   "units": [
+    "introduction/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "liutgard",
+   "label": "Liutgard",
+   "matchNames": [
+    "Liutgard"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ludovicus",
+   "label": "Ludovicus",
+   "matchNames": [
+    "Ludovicus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lupus",
+   "label": "Lupus",
+   "matchNames": [
+    "Lupus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q983527"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "madelgarda",
+   "label": "Madelgarda",
+   "matchNames": [
+    "Madelgarda"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "meginhard",
+   "label": "Meginhard",
+   "matchNames": [
+    "Meginhard"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "meginher",
+   "label": "Meginher",
+   "matchNames": [
+    "Meginher"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/52"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "michael",
+   "label": "Michael",
+   "matchNames": [
+    "Michael"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "michael-emperor-of-constantinople",
+   "label": "Michael, Emperor of Constantinople",
+   "matchNames": [
+    "Michael, Emperor of Constantinople"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moses",
+   "label": "Moses",
+   "matchNames": [
+    "Moses"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-carless-davis",
+   "label": "Mr Carless Davis",
+   "matchNames": [
+    "Mr Carless Davis"
+   ],
+   "units": [
+    "introduction/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nicephorus",
+   "label": "Nicephorus",
+   "matchNames": [
+    "Nicephorus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "notker",
+   "label": "Notker",
+   "matchNames": [
+    "Notker"
+   ],
+   "units": [
+    "introduction/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "othmar",
+   "label": "Othmar",
+   "matchNames": [
+    "Othmar"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otker",
+   "label": "Otker",
+   "matchNames": [
+    "Otker"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otolf",
+   "label": "Otolf",
+   "matchNames": [
+    "Otolf"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paul",
+   "label": "Paul",
+   "matchNames": [
+    "Paul"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pertz",
+   "label": "Pertz",
+   "matchNames": [
+    "Pertz"
+   ],
+   "units": [
+    "introduction/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peter-of-pisa",
+   "label": "Peter of Pisa",
+   "matchNames": [
+    "Peter of Pisa"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pippin-the-younger",
+   "label": "Pippin the younger",
+   "matchNames": [
+    "Pippin the younger"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pluto",
+   "label": "Pluto",
+   "matchNames": [
+    "Pluto"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "polyphemus",
+   "label": "Polyphemus",
+   "matchNames": [
+    "Polyphemus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pulci",
+   "label": "Pulci",
+   "matchNames": [
+    "Pulci"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "regina",
+   "label": "Regina",
+   "matchNames": [
+    "Regina"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q4995102"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "richolf",
+   "label": "Richolf",
+   "matchNames": [
+    "Richolf"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rihwin",
+   "label": "Rihwin",
+   "matchNames": [
+    "Rihwin"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roccolf",
+   "label": "Roccolf",
+   "matchNames": [
+    "Roccolf"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roland",
+   "label": "Roland",
+   "matchNames": [
+    "Roland"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rumold",
+   "label": "Rumold",
+   "matchNames": [
+    "Rumold"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ruothild",
+   "label": "Ruothild",
+   "matchNames": [
+    "Ruothild"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-anthony",
+   "label": "Saint Anthony",
+   "matchNames": [
+    "Saint Anthony"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-comgel",
+   "label": "Saint Comgel",
+   "matchNames": [
+    "Saint Comgel"
+   ],
+   "units": [
+    "introduction/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-gregory",
+   "label": "Saint Gregory",
+   "matchNames": [
+    "Saint Gregory"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-marcellinus",
+   "label": "Saint Marcellinus",
+   "matchNames": [
+    "Saint Marcellinus"
+   ],
+   "notNames": [
+    "History of the Translation of the Relics of Saint Peter and Saint Marcellinus"
+   ],
+   "units": [
+    "introduction/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-peter-of-ghent",
+   "label": "Saint Peter of Ghent",
+   "matchNames": [
+    "Saint Peter of Ghent"
+   ],
+   "units": [
+    "introduction/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-wandrille",
+   "label": "Saint Wandrille",
+   "matchNames": [
+    "Saint Wandrille"
+   ],
+   "units": [
+    "introduction/6"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1373694"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "st-martin",
+   "label": "St Martin",
+   "matchNames": [
+    "St Martin"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-pancras",
+   "label": "St Pancras",
+   "matchNames": [
+    "St Pancras"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-peter",
+   "label": "St Peter",
+   "matchNames": [
+    "St Peter"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "strabo",
+   "label": "Strabo",
+   "matchNames": [
+    "Strabo"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "suetonius",
+   "label": "Suetonius",
+   "matchNames": [
+    "Suetonius"
+   ],
+   "units": [
+    "introduction/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tancho",
+   "label": "Tancho",
+   "matchNames": [
+    "Tancho"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tassilo",
+   "label": "Tassilo",
+   "matchNames": [
+    "Tassilo"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "theoderic",
+   "label": "Theoderic",
+   "matchNames": [
+    "Theoderic"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "theodo",
+   "label": "Theodo",
+   "matchNames": [
+    "Theodo"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "theodolf",
+   "label": "Theodolf",
+   "matchNames": [
+    "Theodolf"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tithonus",
+   "label": "Tithonus",
+   "matchNames": [
+    "Tithonus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turpin",
+   "label": "Turpin",
+   "matchNames": [
+    "Turpin"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "udalric",
+   "label": "Udalric",
+   "matchNames": [
+    "Udalric"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "unruoc",
+   "label": "Unruoc",
+   "matchNames": [
+    "Unruoc"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "virgil",
+   "label": "Virgil",
+   "matchNames": [
+    "Virgil"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "walatho",
+   "label": "Walatho",
+   "matchNames": [
+    "Walatho"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "waltgaud",
+   "label": "Waltgaud",
+   "matchNames": [
+    "Waltgaud"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "warin",
+   "label": "Warin",
+   "matchNames": [
+    "Warin"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wolphar",
+   "label": "Wolphar",
+   "matchNames": [
+    "Wolphar"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "rome",
+   "label": "Rome",
+   "matchNames": [
+    "Rome"
+   ],
+   "units": [
+    "introduction/7",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8",
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/10",
+    "life-of-charlemagne-by-eginhard/p1/23",
+    "life-of-charlemagne-by-eginhard/p2/14",
+    "life-of-charlemagne-by-eginhard/p2/20",
+    "life-of-charlemagne-by-eginhard/p2/22",
+    "life-of-charlemagne-by-eginhard/p2/23",
+    "life-of-charlemagne-by-eginhard/p2/35",
+    "life-of-charlemagne-by-eginhard/p2/38",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/36",
+    "life-of-charlemagne-by-the-monk/b1/37",
+    "life-of-charlemagne-by-the-monk/b2/14",
+    "life-of-charlemagne-by-the-monk/b2/42",
+    "life-of-charlemagne-by-the-monk/b2/46"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220"
+   },
+   "point": {
+    "lon": 12.482777777778,
+    "lat": 41.893055555556,
+    "featureId": "wikidata:Q220",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "aix",
+   "label": "Aix",
+   "matchNames": [
+    "Aix"
+   ],
+   "units": [
+    "introduction/5",
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p1/22",
+    "life-of-charlemagne-by-eginhard/p2/13",
+    "life-of-charlemagne-by-eginhard/p2/20",
+    "life-of-charlemagne-by-eginhard/p2/28",
+    "life-of-charlemagne-by-eginhard/p2/31",
+    "life-of-charlemagne-by-the-monk/b1/26",
+    "life-of-charlemagne-by-the-monk/b1/39",
+    "life-of-charlemagne-by-the-monk/b1/43",
+    "life-of-charlemagne-by-the-monk/b2/14",
+    "life-of-charlemagne-by-the-monk/b2/31",
+    "life-of-charlemagne-by-the-monk/b2/44",
+    "life-of-charlemagne-by-the-monk/b2/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frankland",
+   "label": "Frankland",
+   "matchNames": [
+    "Frankland"
+   ],
+   "units": [
+    "introduction/15",
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/2",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8",
+    "life-of-charlemagne-by-eginhard/p2/33",
+    "life-of-charlemagne-by-the-monk/b1/19",
+    "life-of-charlemagne-by-the-monk/b1/20",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/53",
+    "life-of-charlemagne-by-the-monk/b2/14",
+    "life-of-charlemagne-by-the-monk/b2/15",
+    "life-of-charlemagne-by-the-monk/b2/21",
+    "life-of-charlemagne-by-the-monk/b2/31",
+    "life-of-charlemagne-by-the-monk/b2/42"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q146246"
+   },
+   "point": {
+    "lon": 6.02,
+    "lat": 47.24,
+    "featureId": "wikidata:Q146246",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "matchNames": [
+    "Germany"
+   ],
+   "units": [
+    "introduction/4",
+    "life-of-charlemagne-by-eginhard/p1/3",
+    "life-of-charlemagne-by-eginhard/p1/5",
+    "life-of-charlemagne-by-eginhard/p1/11",
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p1/23",
+    "life-of-charlemagne-by-eginhard/p2/10",
+    "life-of-charlemagne-by-the-monk/b1/28",
+    "life-of-charlemagne-by-the-monk/b2/26",
+    "life-of-charlemagne-by-the-monk/b2/29",
+    "life-of-charlemagne-by-the-monk/b2/32",
+    "life-of-charlemagne-by-the-monk/b2/53"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "italy",
+   "label": "Italy",
+   "matchNames": [
+    "Italy"
+   ],
+   "notNames": [
+    "Italy and her Invaders"
+   ],
+   "units": [
+    "introduction/10",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/7",
+    "life-of-charlemagne-by-eginhard/p1/10",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p1/23",
+    "life-of-charlemagne-by-eginhard/p2/6",
+    "life-of-charlemagne-by-eginhard/p2/33",
+    "life-of-charlemagne-by-the-monk/b1/3",
+    "life-of-charlemagne-by-the-monk/b1/17",
+    "life-of-charlemagne-by-the-monk/b2/14",
+    "life-of-charlemagne-by-the-monk/b2/46"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gaul",
+   "label": "Gaul",
+   "matchNames": [
+    "Gaul"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7",
+    "life-of-charlemagne-by-eginhard/p1/5",
+    "life-of-charlemagne-by-eginhard/p1/10",
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p1/23",
+    "life-of-charlemagne-by-the-monk/b1/1",
+    "life-of-charlemagne-by-the-monk/b1/3",
+    "life-of-charlemagne-by-the-monk/b1/5",
+    "life-of-charlemagne-by-the-monk/b1/17",
+    "life-of-charlemagne-by-the-monk/b2/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q38060"
+   },
+   "point": {
+    "lon": 2.9,
+    "lat": 46.5,
+    "featureId": "wikidata:Q38060",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "saint-gall",
+   "label": "Saint Gall",
+   "matchNames": [
+    "Saint Gall"
+   ],
+   "units": [
+    "introduction/1",
+    "introduction/15",
+    "introduction/16",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/53",
+    "life-of-charlemagne-by-the-monk/b2/28",
+    "life-of-charlemagne-by-the-monk/b2/33",
+    "life-of-charlemagne-by-the-monk/b2/37",
+    "life-of-charlemagne-by-the-monk/b2/60"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q25607"
+   },
+   "point": {
+    "lon": 9.3772222222222,
+    "lat": 47.423333333333,
+    "featureId": "wikidata:Q25607",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "constantinople",
+   "label": "Constantinople",
+   "matchNames": [
+    "Constantinople"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p1/21",
+    "life-of-charlemagne-by-eginhard/p2/38",
+    "life-of-charlemagne-by-the-monk/b1/37",
+    "life-of-charlemagne-by-the-monk/b2/6",
+    "life-of-charlemagne-by-the-monk/b2/8",
+    "life-of-charlemagne-by-the-monk/b2/11",
+    "life-of-charlemagne-by-the-monk/b2/42"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q16869"
+   },
+   "point": {
+    "lon": 28.976018,
+    "lat": 41.01224,
+    "featureId": "wikidata:Q16869",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "aquitania",
+   "label": "Aquitania",
+   "matchNames": [
+    "Aquitania"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-eginhard/p1/1",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p2/27",
+    "life-of-charlemagne-by-eginhard/p2/28",
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q715376"
+   },
+   "point": {
+    "lon": -0.579444,
+    "lat": 44.837778,
+    "featureId": "wikidata:Q715376",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "matchNames": [
+    "Europe"
+   ],
+   "units": [
+    "introduction/15",
+    "life-of-charlemagne-by-the-monk/b1/28",
+    "life-of-charlemagne-by-the-monk/b1/42",
+    "life-of-charlemagne-by-the-monk/b2/15",
+    "life-of-charlemagne-by-the-monk/b2/20",
+    "life-of-charlemagne-by-the-monk/b2/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rhine",
+   "label": "Rhine",
+   "matchNames": [
+    "Rhine"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p1/22",
+    "life-of-charlemagne-by-eginhard/p2/31",
+    "life-of-charlemagne-by-the-monk/b1/31",
+    "life-of-charlemagne-by-the-monk/b2/3",
+    "life-of-charlemagne-by-the-monk/b2/26"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q584"
+   },
+   "point": {
+    "lon": 4.0930555555556,
+    "lat": 51.980833333333,
+    "featureId": "wikidata:Q584",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pannonia",
+   "label": "Pannonia",
+   "matchNames": [
+    "Pannonia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-the-monk/b2/1",
+    "life-of-charlemagne-by-the-monk/b2/2",
+    "life-of-charlemagne-by-the-monk/b2/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q28914708"
+   },
+   "point": {
+    "lon": 19.02,
+    "lat": 44.9,
+    "featureId": "wikidata:Q28914708",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pavia",
+   "label": "Pavia",
+   "matchNames": [
+    "Pavia"
+   ],
+   "units": [
+    "introduction/18",
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-the-monk/b1/3",
+    "life-of-charlemagne-by-the-monk/b2/46",
+    "life-of-charlemagne-by-the-monk/b2/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6259"
+   },
+   "point": {
+    "lon": 9.155,
+    "lat": 45.185280555556,
+    "featureId": "wikidata:Q6259",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mainz",
+   "label": "Mainz",
+   "matchNames": [
+    "Mainz"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/22",
+    "life-of-charlemagne-by-eginhard/p2/31",
+    "life-of-charlemagne-by-eginhard/p2/35",
+    "life-of-charlemagne-by-the-monk/b1/42"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q32067943"
+   },
+   "point": {
+    "lon": 8.26882,
+    "lat": 50.00098,
+    "featureId": "wikidata:Q32067943",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "saxony",
+   "label": "Saxony",
+   "matchNames": [
+    "Saxony"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p2/31",
+    "life-of-charlemagne-by-the-monk/b2/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spain",
+   "label": "Spain",
+   "matchNames": [
+    "Spain"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7",
+    "life-of-charlemagne-by-eginhard/p1/8",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-the-monk/b2/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tours",
+   "label": "Tours",
+   "matchNames": [
+    "Tours"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35",
+    "life-of-charlemagne-by-the-monk/b1/4",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q288"
+   },
+   "point": {
+    "lon": 0.68833333333333,
+    "lat": 47.392777777778,
+    "featureId": "wikidata:Q288",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "alps",
+   "label": "Alps",
+   "matchNames": [
+    "Alps"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-the-monk/b1/20",
+    "life-of-charlemagne-by-the-monk/b2/46"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1286"
+   },
+   "point": {
+    "lon": 8.615,
+    "lat": 46.57805555555556,
+    "featureId": "wikidata:Q1286",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bavaria",
+   "label": "Bavaria",
+   "matchNames": [
+    "Bavaria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/11",
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-eginhard/p2/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "friuli",
+   "label": "Friuli",
+   "matchNames": [
+    "Friuli"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-the-monk/b2/49"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q160570"
+   },
+   "point": {
+    "lon": 13,
+    "lat": 46.166388888889,
+    "featureId": "wikidata:Q160570",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "greece",
+   "label": "Greece",
+   "matchNames": [
+    "Greece"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/39",
+    "life-of-charlemagne-by-the-monk/b2/7",
+    "life-of-charlemagne-by-the-monk/b2/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "monastery-of-saint-gall",
+   "label": "Monastery of Saint Gall",
+   "matchNames": [
+    "Monastery of Saint Gall"
+   ],
+   "units": [
+    "introduction/1",
+    "introduction/14",
+    "introduction/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ravenna",
+   "label": "Ravenna",
+   "matchNames": [
+    "Ravenna"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/20",
+    "life-of-charlemagne-by-eginhard/p2/35",
+    "life-of-charlemagne-by-eginhard/p2/38"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13364"
+   },
+   "point": {
+    "lon": 12.201666666666666,
+    "lat": 44.416111111111114,
+    "featureId": "wikidata:Q13364",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "matchNames": [
+    "Africa"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/21",
+    "life-of-charlemagne-by-the-monk/b2/20"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q181238"
+   },
+   "point": {
+    "lon": 12.74,
+    "lat": 31.8,
+    "featureId": "wikidata:Q181238",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "britain",
+   "label": "Britain",
+   "matchNames": [
+    "Britain"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/19",
+    "life-of-charlemagne-by-the-monk/b1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23666"
+   },
+   "point": {
+    "lon": -2.4166666666667,
+    "lat": 53.833333333333,
+    "featureId": "wikidata:Q23666",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "campania",
+   "label": "Campania",
+   "matchNames": [
+    "Campania"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/10",
+    "life-of-charlemagne-by-the-monk/b2/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1438"
+   },
+   "point": {
+    "lon": 14.95,
+    "lat": 40.75,
+    "featureId": "wikidata:Q1438",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "matchNames": [
+    "France"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/9",
+    "life-of-charlemagne-by-the-monk/b2/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "francia",
+   "label": "Francia",
+   "matchNames": [
+    "Francia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1",
+    "life-of-charlemagne-by-the-monk/b2/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q146246"
+   },
+   "point": {
+    "lon": 6.02,
+    "lat": 47.24,
+    "featureId": "wikidata:Q146246",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "frisia",
+   "label": "Frisia",
+   "matchNames": [
+    "Frisia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p1/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4492881"
+   },
+   "point": {
+    "lon": 5.661937033915739,
+    "lat": 53.08408875833201,
+    "featureId": "wikidata:Q4492881",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "fulda",
+   "label": "Fulda",
+   "matchNames": [
+    "Fulda"
+   ],
+   "units": [
+    "introduction/4",
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3963"
+   },
+   "point": {
+    "lon": 9.6775,
+    "lat": 50.552777777778,
+    "featureId": "wikidata:Q3963",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gascony",
+   "label": "Gascony",
+   "matchNames": [
+    "Gascony"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/1",
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q191085"
+   },
+   "point": {
+    "lon": -0.5,
+    "lat": 44,
+    "featureId": "wikidata:Q191085",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ionian-sea",
+   "label": "Ionian Sea",
+   "matchNames": [
+    "Ionian Sea"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/46",
+    "life-of-charlemagne-by-the-monk/b2/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jerusalem",
+   "label": "Jerusalem",
+   "matchNames": [
+    "Jerusalem"
+   ],
+   "units": [
+    "introduction/18",
+    "life-of-charlemagne-by-eginhard/p2/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1218"
+   },
+   "point": {
+    "lon": 35.234156,
+    "lat": 31.776679,
+    "featureId": "wikidata:Q1218",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "liburnia",
+   "label": "Liburnia",
+   "matchNames": [
+    "Liburnia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "narbonne",
+   "label": "Narbonne",
+   "matchNames": [
+    "Narbonne"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7",
+    "life-of-charlemagne-by-eginhard/p1/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6555"
+   },
+   "point": {
+    "lon": 3.0036111111111,
+    "lat": 43.184722222222,
+    "featureId": "wikidata:Q6555",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "noricum",
+   "label": "Noricum",
+   "matchNames": [
+    "Noricum"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1",
+    "life-of-charlemagne-by-the-monk/b2/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rhætia",
+   "label": "Rhætia",
+   "matchNames": [
+    "Rhætia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1",
+    "life-of-charlemagne-by-the-monk/b2/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rouen",
+   "label": "Rouen",
+   "matchNames": [
+    "Rouen"
+   ],
+   "units": [
+    "introduction/6",
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q30974"
+   },
+   "point": {
+    "lon": 1.1025,
+    "lat": 49.443055555556,
+    "featureId": "wikidata:Q30974",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-gall",
+   "label": "St Gall",
+   "matchNames": [
+    "St Gall"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/41"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "trèves",
+   "label": "Trèves",
+   "matchNames": [
+    "Trèves"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35",
+    "life-of-charlemagne-by-the-monk/b1/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adalung",
+   "label": "Adalung",
+   "matchNames": [
+    "Adalung"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/49"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alexandria",
+   "label": "Alexandria",
+   "matchNames": [
+    "Alexandria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q29943"
+   },
+   "point": {
+    "lon": 29.91667,
+    "lat": 31.2,
+    "featureId": "wikidata:Q29943",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "arles",
+   "label": "Arles",
+   "matchNames": [
+    "Arles"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q48292"
+   },
+   "point": {
+    "lon": 4.6286111111111,
+    "lat": 43.676944444444,
+    "featureId": "wikidata:Q48292",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "asturica",
+   "label": "Asturica",
+   "matchNames": [
+    "Asturica"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "augusta-prætoria",
+   "label": "Augusta Prætoria",
+   "matchNames": [
+    "Augusta Prætoria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "balearic-sea",
+   "label": "Balearic Sea",
+   "matchNames": [
+    "Balearic Sea"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beneventum",
+   "label": "Beneventum",
+   "matchNames": [
+    "Beneventum"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/10"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q105706880"
+   },
+   "point": {
+    "lon": 14.781161,
+    "lat": 41.130437,
+    "featureId": "wikidata:Q105706880",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "besançon",
+   "label": "Besançon",
+   "matchNames": [
+    "Besançon"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q37776"
+   },
+   "point": {
+    "lon": 6.0213888888889,
+    "lat": 47.242222222222,
+    "featureId": "wikidata:Q37776",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "birra",
+   "label": "Birra",
+   "matchNames": [
+    "Birra"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2332816"
+   },
+   "point": {
+    "lon": 2.7025,
+    "lat": 42.9491,
+    "featureId": "wikidata:Q2332816",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bobbio",
+   "label": "Bobbio",
+   "matchNames": [
+    "Bobbio"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bordeaux",
+   "label": "Bordeaux",
+   "matchNames": [
+    "Bordeaux"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1479"
+   },
+   "point": {
+    "lon": -0.57944444444444,
+    "lat": 44.837777777778,
+    "featureId": "wikidata:Q1479",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bourges",
+   "label": "Bourges",
+   "matchNames": [
+    "Bourges"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q132404"
+   },
+   "point": {
+    "lon": 2.3958333333333335,
+    "lat": 47.07944444444445,
+    "featureId": "wikidata:Q132404",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "burgundy",
+   "label": "Burgundy",
+   "matchNames": [
+    "Burgundy"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q530670"
+   },
+   "point": {
+    "lon": 6,
+    "lat": 45,
+    "featureId": "wikidata:Q530670",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "calabria",
+   "label": "Calabria",
+   "matchNames": [
+    "Calabria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1458"
+   },
+   "point": {
+    "lon": 16.5,
+    "lat": 39,
+    "featureId": "wikidata:Q1458",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "capua",
+   "label": "Capua",
+   "matchNames": [
+    "Capua"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/10"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3136685"
+   },
+   "point": {
+    "lon": 14.25,
+    "lat": 41.083333333333336,
+    "featureId": "wikidata:Q3136685",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "carthage",
+   "label": "Carthage",
+   "matchNames": [
+    "Carthage"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6343"
+   },
+   "point": {
+    "lon": 10.323461,
+    "lat": 36.852558,
+    "featureId": "wikidata:Q6343",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cathedral-of-st-peter",
+   "label": "Cathedral of St Peter",
+   "matchNames": [
+    "Cathedral of St Peter"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "centumcellæ",
+   "label": "Centumcellæ",
+   "matchNames": [
+    "Centumcellæ"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cologne",
+   "label": "Cologne",
+   "matchNames": [
+    "Cologne"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q365"
+   },
+   "point": {
+    "lon": 6.9577777777778,
+    "lat": 50.942222222222,
+    "featureId": "wikidata:Q365",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "constance",
+   "label": "Constance",
+   "matchNames": [
+    "Constance"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3834"
+   },
+   "point": {
+    "lon": 9.1752777777778,
+    "lat": 47.663333333333,
+    "featureId": "wikidata:Q3834",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "county-down",
+   "label": "County Down",
+   "matchNames": [
+    "County Down"
+   ],
+   "units": [
+    "introduction/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "court-of-charlemagne",
+   "label": "Court of Charlemagne",
+   "matchNames": [
+    "Court of Charlemagne"
+   ],
+   "units": [
+    "introduction/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "court-of-charles",
+   "label": "Court of Charles",
+   "matchNames": [
+    "Court of Charles"
+   ],
+   "units": [
+    "introduction/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crediton",
+   "label": "Crediton",
+   "matchNames": [
+    "Crediton"
+   ],
+   "units": [
+    "introduction/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1139440"
+   },
+   "point": {
+    "lon": -3.6514,
+    "lat": 50.7924,
+    "featureId": "wikidata:Q1139440",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "dacia",
+   "label": "Dacia",
+   "matchNames": [
+    "Dacia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dalmatia",
+   "label": "Dalmatia",
+   "matchNames": [
+    "Dalmatia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1071751"
+   },
+   "point": {
+    "lon": 16.21666667,
+    "lat": 43.81666667,
+    "featureId": "wikidata:Q1071751",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "danube",
+   "label": "Danube",
+   "matchNames": [
+    "Danube"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1653"
+   },
+   "point": {
+    "lon": 29.743333333333332,
+    "lat": 45.221944444444446,
+    "featureId": "wikidata:Q1653",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "darantasia",
+   "label": "Darantasia",
+   "matchNames": [
+    "Darantasia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q86724886"
+   },
+   "point": {
+    "lon": 6.53444444,
+    "lat": 45.48583333,
+    "featureId": "wikidata:Q86724886",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "detmold",
+   "label": "Detmold",
+   "matchNames": [
+    "Detmold"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3922"
+   },
+   "point": {
+    "lon": 8.8833333333333,
+    "lat": 51.937777777778,
+    "featureId": "wikidata:Q3922",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "devonshire",
+   "label": "Devonshire",
+   "matchNames": [
+    "Devonshire"
+   ],
+   "units": [
+    "introduction/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q67393660"
+   },
+   "point": {
+    "lon": -3.81774157841,
+    "lat": 50.7528672576,
+    "featureId": "wikidata:Q67393660",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "dura",
+   "label": "Dura",
+   "matchNames": [
+    "Dura"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/37"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ebro",
+   "label": "Ebro",
+   "matchNames": [
+    "Ebro"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q10965"
+   },
+   "point": {
+    "lon": 0.869293,
+    "lat": 40.728527,
+    "featureId": "wikidata:Q10965",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "matchNames": [
+    "Egypt"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q79"
+   },
+   "point": {
+    "lon": 29,
+    "lat": 27,
+    "featureId": "wikidata:Q79",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "elbe",
+   "label": "Elbe",
+   "matchNames": [
+    "Elbe"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1644"
+   },
+   "point": {
+    "lon": 8.722222222222221,
+    "lat": 53.922222222222224,
+    "featureId": "wikidata:Q1644",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "embrun",
+   "label": "Embrun",
+   "matchNames": [
+    "Embrun"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q207610"
+   },
+   "point": {
+    "lon": 6.4952777777778,
+    "lat": 44.565,
+    "featureId": "wikidata:Q207610",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "emilia",
+   "label": "Emilia",
+   "matchNames": [
+    "Emilia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1135779"
+   },
+   "point": {
+    "lon": 11,
+    "lat": 44.75,
+    "featureId": "wikidata:Q1135779",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "etruria",
+   "label": "Etruria",
+   "matchNames": [
+    "Etruria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "forum-julii",
+   "label": "Forum Julii",
+   "matchNames": [
+    "Forum Julii"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/49"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3078607"
+   },
+   "point": {
+    "lon": 6.7369,
+    "lat": 43.4329,
+    "featureId": "wikidata:Q3078607",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "frankfurt",
+   "label": "Frankfurt",
+   "matchNames": [
+    "Frankfurt"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1794"
+   },
+   "point": {
+    "lon": 8.682222222222222,
+    "lat": 50.11055555555556,
+    "featureId": "wikidata:Q1794",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "fréjus",
+   "label": "Fréjus",
+   "matchNames": [
+    "Fréjus"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q215155"
+   },
+   "point": {
+    "lon": 6.7355555555556,
+    "lat": 43.433055555556,
+    "featureId": "wikidata:Q215155",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gall",
+   "label": "Gall",
+   "matchNames": [
+    "Gall"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallæcia",
+   "label": "Gallæcia",
+   "matchNames": [
+    "Gallæcia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "garonne",
+   "label": "Garonne",
+   "matchNames": [
+    "Garonne"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5077"
+   },
+   "point": {
+    "lon": 0.9689,
+    "lat": 42.6178,
+    "featureId": "wikidata:Q5077",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gilgal",
+   "label": "Gilgal",
+   "matchNames": [
+    "Gilgal"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grado",
+   "label": "Grado",
+   "matchNames": [
+    "Grado"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q53130"
+   },
+   "point": {
+    "lon": 13.4,
+    "lat": 45.683333,
+    "featureId": "wikidata:Q53130",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hasa",
+   "label": "Hasa",
+   "matchNames": [
+    "Hasa"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "histria",
+   "label": "Histria",
+   "matchNames": [
+    "Histria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "holy-land",
+   "label": "Holy Land",
+   "matchNames": [
+    "Holy Land"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/26"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q48175"
+   },
+   "point": {
+    "lon": 35.22972222222222,
+    "lat": 31.778333333333332,
+    "featureId": "wikidata:Q48175",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "matchNames": [
+    "India"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ingelheim",
+   "label": "Ingelheim",
+   "matchNames": [
+    "Ingelheim"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q159548"
+   },
+   "point": {
+    "lon": 8.0563888888889,
+    "lat": 49.974722222222,
+    "featureId": "wikidata:Q159548",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ireland",
+   "label": "Ireland",
+   "matchNames": [
+    "Ireland"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22890"
+   },
+   "point": {
+    "lon": -7.921,
+    "lat": 53.351,
+    "featureId": "wikidata:Q22890",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "italian-alps",
+   "label": "Italian Alps",
+   "matchNames": [
+    "Italian Alps"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "judea",
+   "label": "Judea",
+   "matchNames": [
+    "Judea"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/27"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "juvavum",
+   "label": "Juvavum",
+   "matchNames": [
+    "Juvavum"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lech",
+   "label": "Lech",
+   "matchNames": [
+    "Lech"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q155841"
+   },
+   "point": {
+    "lon": 10.003888888889,
+    "lat": 47.173611111111,
+    "featureId": "wikidata:Q155841",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "liguria",
+   "label": "Liguria",
+   "matchNames": [
+    "Liguria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1256"
+   },
+   "point": {
+    "lon": 8.7666666666667,
+    "lat": 44.45,
+    "featureId": "wikidata:Q1256",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "loire",
+   "label": "Loire",
+   "matchNames": [
+    "Loire"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1469"
+   },
+   "point": {
+    "lon": 4.2186111111111,
+    "lat": 44.841666666667,
+    "featureId": "wikidata:Q1469",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "luneburg",
+   "label": "Luneburg",
+   "matchNames": [
+    "Luneburg"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lyons",
+   "label": "Lyons",
+   "matchNames": [
+    "Lyons"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q456"
+   },
+   "point": {
+    "lon": 4.835,
+    "lat": 45.7675,
+    "featureId": "wikidata:Q456",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mettisc",
+   "label": "Mettisc",
+   "matchNames": [
+    "Mettisc"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "metz",
+   "label": "Metz",
+   "matchNames": [
+    "Metz"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22690"
+   },
+   "point": {
+    "lon": 6.1769444444444,
+    "lat": 49.119722222222,
+    "featureId": "wikidata:Q22690",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "milan",
+   "label": "Milan",
+   "matchNames": [
+    "Milan"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q490"
+   },
+   "point": {
+    "lon": 9.19,
+    "lat": 45.466944444444,
+    "featureId": "wikidata:Q490",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "moingewi",
+   "label": "Moingewi",
+   "matchNames": [
+    "Moingewi"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moselle",
+   "label": "Moselle",
+   "matchNames": [
+    "Moselle"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/39"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1667"
+   },
+   "point": {
+    "lon": 6.8928,
+    "lat": 47.8894,
+    "featureId": "wikidata:Q1667",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mount-cassino",
+   "label": "Mount Cassino",
+   "matchNames": [
+    "Mount Cassino"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mount-soracte",
+   "label": "Mount Soracte",
+   "matchNames": [
+    "Mount Soracte"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mulinheim",
+   "label": "Mulinheim",
+   "matchNames": [
+    "Mulinheim"
+   ],
+   "units": [
+    "introduction/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "narbonensian-gaul",
+   "label": "Narbonensian Gaul",
+   "matchNames": [
+    "Narbonensian Gaul"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/40"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "navarre",
+   "label": "Navarre",
+   "matchNames": [
+    "Navarre"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nimeguen",
+   "label": "Nimeguen",
+   "matchNames": [
+    "Nimeguen"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q47887"
+   },
+   "point": {
+    "lon": 5.8625,
+    "lat": 51.8475,
+    "featureId": "wikidata:Q47887",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "osning",
+   "label": "Osning",
+   "matchNames": [
+    "Osning"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q62093376"
+   },
+   "point": {
+    "lon": 8.3776730555556,
+    "lat": 52.072803055556,
+    "featureId": "wikidata:Q62093376",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "paradise",
+   "label": "Paradise",
+   "matchNames": [
+    "Paradise"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "persia",
+   "label": "Persia",
+   "matchNames": [
+    "Persia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "po",
+   "label": "Po",
+   "matchNames": [
+    "Po"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/47"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q643"
+   },
+   "point": {
+    "lon": 7.0930555555556,
+    "lat": 44.701444444444,
+    "featureId": "wikidata:Q643",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "poitiers",
+   "label": "Poitiers",
+   "matchNames": [
+    "Poitiers"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6616"
+   },
+   "point": {
+    "lon": 0.33527777777778,
+    "lat": 46.581111111111,
+    "featureId": "wikidata:Q6616",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "prumia",
+   "label": "Prumia",
+   "matchNames": [
+    "Prumia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q334114"
+   },
+   "point": {
+    "lon": 6.4258333333333,
+    "lat": 50.206388888889,
+    "featureId": "wikidata:Q334114",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "purgatory",
+   "label": "Purgatory",
+   "matchNames": [
+    "Purgatory"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pyrenean-range",
+   "label": "Pyrenean range",
+   "matchNames": [
+    "Pyrenean range"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pyrenees",
+   "label": "Pyrenees",
+   "matchNames": [
+    "Pyrenees"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q12431"
+   },
+   "point": {
+    "lon": 0.6,
+    "lat": 42.7,
+    "featureId": "wikidata:Q12431",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "regensburg",
+   "label": "Regensburg",
+   "matchNames": [
+    "Regensburg"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2978"
+   },
+   "point": {
+    "lon": 12.083333333333334,
+    "lat": 49.016666666666666,
+    "featureId": "wikidata:Q2978",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rheims",
+   "label": "Rheims",
+   "matchNames": [
+    "Rheims"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q41876"
+   },
+   "point": {
+    "lon": 4.0286111111111,
+    "lat": 49.265277777778,
+    "featureId": "wikidata:Q41876",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "saal",
+   "label": "Saal",
+   "matchNames": [
+    "Saal"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-hemmeramm",
+   "label": "Saint Hemmeramm",
+   "matchNames": [
+    "Saint Hemmeramm"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "salsburg",
+   "label": "Salsburg",
+   "matchNames": [
+    "Salsburg"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "samaria",
+   "label": "Samaria",
+   "matchNames": [
+    "Samaria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1757438"
+   },
+   "point": {
+    "lon": 35.195,
+    "lat": 32.276111,
+    "featureId": "wikidata:Q1757438",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "samnium",
+   "label": "Samnium",
+   "matchNames": [
+    "Samnium"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "seligenstadt",
+   "label": "Seligenstadt",
+   "matchNames": [
+    "Seligenstadt"
+   ],
+   "units": [
+    "introduction/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q516529"
+   },
+   "point": {
+    "lon": 8.9753472222222,
+    "lat": 50.044097222222,
+    "featureId": "wikidata:Q516529",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sens",
+   "label": "Sens",
+   "matchNames": [
+    "Sens"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q212420"
+   },
+   "point": {
+    "lon": 3.2833333333333,
+    "lat": 48.197222222222,
+    "featureId": "wikidata:Q212420",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "septimania",
+   "label": "Septimania",
+   "matchNames": [
+    "Septimania"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q723580"
+   },
+   "point": {
+    "lon": 3.2,
+    "lat": 43.6,
+    "featureId": "wikidata:Q723580",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "spains",
+   "label": "Spains",
+   "matchNames": [
+    "Spains"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-denys",
+   "label": "St Denys",
+   "matchNames": [
+    "St Denys"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "switzerland",
+   "label": "Switzerland",
+   "matchNames": [
+    "Switzerland"
+   ],
+   "units": [
+    "introduction/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "syria",
+   "label": "Syria",
+   "matchNames": [
+    "Syria"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tharsatica",
+   "label": "Tharsatica",
+   "matchNames": [
+    "Tharsatica"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1647"
+   },
+   "point": {
+    "lon": 14.433333333333334,
+    "lat": 45.333333333333336,
+    "featureId": "wikidata:Q1647",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "thurgau",
+   "label": "Thurgau",
+   "matchNames": [
+    "Thurgau"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/37"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ticino",
+   "label": "Ticino",
+   "matchNames": [
+    "Ticino"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/47"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q14366"
+   },
+   "point": {
+    "lon": 8.40398,
+    "lat": 46.4864,
+    "featureId": "wikidata:Q14366",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tortosa",
+   "label": "Tortosa",
+   "matchNames": [
+    "Tortosa"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q12812"
+   },
+   "point": {
+    "lon": 0.52111111111111,
+    "lat": 40.8125,
+    "featureId": "wikidata:Q12812",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tuscany",
+   "label": "Tuscany",
+   "matchNames": [
+    "Tuscany"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1273"
+   },
+   "point": {
+    "lon": 11.2,
+    "lat": 43.45,
+    "featureId": "wikidata:Q1273",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vienna",
+   "label": "Vienna",
+   "matchNames": [
+    "Vienna"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vienne",
+   "label": "Vienne",
+   "matchNames": [
+    "Vienne"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q26849"
+   },
+   "point": {
+    "lon": 4.8747222222222,
+    "lat": 45.525555555556,
+    "featureId": "wikidata:Q26849",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vistula",
+   "label": "Vistula",
+   "matchNames": [
+    "Vistula"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q548"
+   },
+   "point": {
+    "lon": 19.003611111111113,
+    "lat": 49.60583333333334,
+    "featureId": "wikidata:Q548",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "waal",
+   "label": "Waal",
+   "matchNames": [
+    "Waal"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q216171"
+   },
+   "point": {
+    "lon": 5.513605059892678,
+    "lat": 51.889855420045926,
+    "featureId": "wikidata:Q216171",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "western-frankland",
+   "label": "Western Frankland",
+   "matchNames": [
+    "Western Frankland"
+   ],
+   "units": [
+    "introduction/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "saxon-war",
+   "label": "Saxon war",
+   "matchNames": [
+    "Saxon war"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/3",
+    "life-of-charlemagne-by-eginhard/p1/7",
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-eginhard/p1/14",
+    "life-of-charlemagne-by-the-monk/b2/3",
+    "life-of-charlemagne-by-the-monk/b2/6"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saxon",
+   "label": "Saxon",
+   "matchNames": [
+    "Saxon"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-eginhard/p2/19",
+    "life-of-charlemagne-by-the-monk/b1/56",
+    "life-of-charlemagne-by-the-monk/b2/6"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aquitanian-war",
+   "label": "Aquitanian war",
+   "matchNames": [
+    "Aquitanian war"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bavarian-war",
+   "label": "Bavarian war",
+   "matchNames": [
+    "Bavarian war"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/11"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "persian-war",
+   "label": "Persian war",
+   "matchNames": [
+    "Persian war"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "franks",
+   "label": "Franks",
+   "matchNames": [
+    "Franks"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/prologue-of-walafrid/3",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/6",
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/3",
+    "life-of-charlemagne-by-eginhard/p1/4",
+    "life-of-charlemagne-by-eginhard/p1/5",
+    "life-of-charlemagne-by-eginhard/p1/7",
+    "life-of-charlemagne-by-eginhard/p1/12",
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p2/5",
+    "life-of-charlemagne-by-eginhard/p2/9",
+    "life-of-charlemagne-by-eginhard/p2/13",
+    "life-of-charlemagne-by-eginhard/p2/24",
+    "life-of-charlemagne-by-eginhard/p2/26",
+    "life-of-charlemagne-by-eginhard/p2/30",
+    "life-of-charlemagne-by-the-monk/b1/1",
+    "life-of-charlemagne-by-the-monk/b1/4",
+    "life-of-charlemagne-by-the-monk/b1/6",
+    "life-of-charlemagne-by-the-monk/b1/19",
+    "life-of-charlemagne-by-the-monk/b1/20",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/37",
+    "life-of-charlemagne-by-the-monk/b1/52",
+    "life-of-charlemagne-by-the-monk/b1/53",
+    "life-of-charlemagne-by-the-monk/b1/54",
+    "life-of-charlemagne-by-the-monk/b2/1",
+    "life-of-charlemagne-by-the-monk/b2/2",
+    "life-of-charlemagne-by-the-monk/b2/4",
+    "life-of-charlemagne-by-the-monk/b2/6",
+    "life-of-charlemagne-by-the-monk/b2/32",
+    "life-of-charlemagne-by-the-monk/b2/39",
+    "life-of-charlemagne-by-the-monk/b2/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greeks",
+   "label": "Greeks",
+   "matchNames": [
+    "Greeks"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p1/21",
+    "life-of-charlemagne-by-eginhard/p2/6",
+    "life-of-charlemagne-by-eginhard/p2/21",
+    "life-of-charlemagne-by-eginhard/p2/28",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/37",
+    "life-of-charlemagne-by-the-monk/b1/39",
+    "life-of-charlemagne-by-the-monk/b2/8",
+    "life-of-charlemagne-by-the-monk/b2/11",
+    "life-of-charlemagne-by-the-monk/b2/12",
+    "life-of-charlemagne-by-the-monk/b2/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "huns",
+   "label": "Huns",
+   "matchNames": [
+    "Huns"
+   ],
+   "units": [
+    "introduction/16",
+    "life-of-charlemagne-by-eginhard/p1/11",
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-eginhard/p2/9",
+    "life-of-charlemagne-by-the-monk/b1/28",
+    "life-of-charlemagne-by-the-monk/b1/39",
+    "life-of-charlemagne-by-the-monk/b2/1",
+    "life-of-charlemagne-by-the-monk/b2/2",
+    "life-of-charlemagne-by-the-monk/b2/31",
+    "life-of-charlemagne-by-the-monk/b2/39"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "romans",
+   "label": "Romans",
+   "matchNames": [
+    "Romans"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/21",
+    "life-of-charlemagne-by-eginhard/p2/23",
+    "life-of-charlemagne-by-the-monk/b1/1",
+    "life-of-charlemagne-by-the-monk/b1/4",
+    "life-of-charlemagne-by-the-monk/b1/21",
+    "life-of-charlemagne-by-the-monk/b1/30",
+    "life-of-charlemagne-by-the-monk/b1/36",
+    "life-of-charlemagne-by-the-monk/b1/40",
+    "life-of-charlemagne-by-the-monk/b2/42"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "northmen",
+   "label": "Northmen",
+   "matchNames": [
+    "Northmen"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/12",
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p1/23",
+    "life-of-charlemagne-by-the-monk/b2/31",
+    "life-of-charlemagne-by-the-monk/b2/39",
+    "life-of-charlemagne-by-the-monk/b2/40",
+    "life-of-charlemagne-by-the-monk/b2/52",
+    "life-of-charlemagne-by-the-monk/b2/53",
+    "life-of-charlemagne-by-the-monk/b2/54"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saxons",
+   "label": "Saxons",
+   "matchNames": [
+    "Saxons"
+   ],
+   "units": [
+    "introduction/16",
+    "life-of-charlemagne-by-eginhard/p1/3",
+    "life-of-charlemagne-by-eginhard/p1/4",
+    "life-of-charlemagne-by-eginhard/p1/7",
+    "life-of-charlemagne-by-eginhard/p1/8",
+    "life-of-charlemagne-by-eginhard/p1/12",
+    "life-of-charlemagne-by-the-monk/b2/6",
+    "life-of-charlemagne-by-the-monk/b2/21",
+    "life-of-charlemagne-by-the-monk/b2/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lombards",
+   "label": "Lombards",
+   "matchNames": [
+    "Lombards"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/9",
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-eginhard/p1/11",
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-the-monk/b2/42",
+    "life-of-charlemagne-by-the-monk/b2/46"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gauls",
+   "label": "Gauls",
+   "matchNames": [
+    "Gauls"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/4",
+    "life-of-charlemagne-by-the-monk/b1/20",
+    "life-of-charlemagne-by-the-monk/b1/54",
+    "life-of-charlemagne-by-the-monk/b2/1",
+    "life-of-charlemagne-by-the-monk/b2/39"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frankish-kingdom",
+   "label": "Frankish kingdom",
+   "matchNames": [
+    "Frankish kingdom"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-the-monk/b2/22",
+    "life-of-charlemagne-by-the-monk/b2/39",
+    "life-of-charlemagne-by-the-monk/b2/46"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "persians",
+   "label": "Persians",
+   "matchNames": [
+    "Persians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/20",
+    "life-of-charlemagne-by-the-monk/b2/14",
+    "life-of-charlemagne-by-the-monk/b2/19",
+    "life-of-charlemagne-by-the-monk/b2/21"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "slavs",
+   "label": "Slavs",
+   "matchNames": [
+    "Slavs"
+   ],
+   "units": [
+    "introduction/16",
+    "life-of-charlemagne-by-eginhard/p1/12",
+    "life-of-charlemagne-by-the-monk/b1/39",
+    "life-of-charlemagne-by-the-monk/b2/33"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abodriti",
+   "label": "Abodriti",
+   "matchNames": [
+    "Abodriti"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/12",
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "avars",
+   "label": "Avars",
+   "matchNames": [
+    "Avars"
+   ],
+   "units": [
+    "introduction/16",
+    "life-of-charlemagne-by-eginhard/p1/13",
+    "life-of-charlemagne-by-the-monk/b2/38"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bavarians",
+   "label": "Bavarians",
+   "matchNames": [
+    "Bavarians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/11",
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-the-monk/b1/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christians",
+   "label": "Christians",
+   "matchNames": [
+    "Christians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/21",
+    "life-of-charlemagne-by-eginhard/p2/33",
+    "life-of-charlemagne-by-eginhard/p2/36"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "danes",
+   "label": "Danes",
+   "matchNames": [
+    "Danes"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/12",
+    "life-of-charlemagne-by-eginhard/p1/15",
+    "life-of-charlemagne-by-eginhard/p2/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "german",
+   "label": "German",
+   "matchNames": [
+    "German"
+   ],
+   "units": [
+    "introduction/14",
+    "life-of-charlemagne-by-the-monk/b2/21",
+    "life-of-charlemagne-by-the-monk/b2/25"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "germans",
+   "label": "Germans",
+   "matchNames": [
+    "Germans"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p2/2",
+    "life-of-charlemagne-by-the-monk/b1/20",
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beneventans",
+   "label": "Beneventans",
+   "matchNames": [
+    "Beneventans"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/10",
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bohemians",
+   "label": "Bohemians",
+   "matchNames": [
+    "Bohemians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-the-monk/b2/38"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bulgarians",
+   "label": "Bulgarians",
+   "matchNames": [
+    "Bulgarians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/39",
+    "life-of-charlemagne-by-the-monk/b2/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eastern-franks",
+   "label": "eastern Franks",
+   "matchNames": [
+    "eastern Franks"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16",
+    "life-of-charlemagne-by-eginhard/p2/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gascons",
+   "label": "Gascons",
+   "matchNames": [
+    "Gascons"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/1",
+    "life-of-charlemagne-by-eginhard/p1/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jew",
+   "label": "Jew",
+   "matchNames": [
+    "Jew"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/20",
+    "life-of-charlemagne-by-the-monk/b1/27"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "moors",
+   "label": "Moors",
+   "matchNames": [
+    "Moors"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/23",
+    "life-of-charlemagne-by-the-monk/b2/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roman-church",
+   "label": "Roman Church",
+   "matchNames": [
+    "Roman Church"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/2",
+    "life-of-charlemagne-by-the-monk/b1/37"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scots",
+   "label": "Scots",
+   "matchNames": [
+    "Scots"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/19",
+    "life-of-charlemagne-by-the-monk/b1/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "welatabi",
+   "label": "Welatabi",
+   "matchNames": [
+    "Welatabi"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/12",
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "æduans",
+   "label": "Æduans",
+   "matchNames": [
+    "Æduans"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "africans",
+   "label": "Africans",
+   "matchNames": [
+    "Africans"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aisti",
+   "label": "Aisti",
+   "matchNames": [
+    "Aisti"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alamanni",
+   "label": "Alamanni",
+   "matchNames": [
+    "Alamanni"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anak",
+   "label": "Anak",
+   "matchNames": [
+    "Anak"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/37"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aquitanians",
+   "label": "Aquitanians",
+   "matchNames": [
+    "Aquitanians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "armenians",
+   "label": "Armenians",
+   "matchNames": [
+    "Armenians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "assyrians",
+   "label": "Assyrians",
+   "matchNames": [
+    "Assyrians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "athenians",
+   "label": "Athenians",
+   "matchNames": [
+    "Athenians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bohemia",
+   "label": "Bohemia",
+   "matchNames": [
+    "Bohemia"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bretons",
+   "label": "Bretons",
+   "matchNames": [
+    "Bretons"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bulgars",
+   "label": "Bulgars",
+   "matchNames": [
+    "Bulgars"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/39"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crusaders",
+   "label": "Crusaders",
+   "matchNames": [
+    "Crusaders"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egyptians",
+   "label": "Egyptians",
+   "matchNames": [
+    "Egyptians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/40"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "elamites",
+   "label": "Elamites",
+   "matchNames": [
+    "Elamites"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frisians",
+   "label": "Frisians",
+   "matchNames": [
+    "Frisians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/54"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goths",
+   "label": "Goths",
+   "matchNames": [
+    "Goths"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indians",
+   "label": "Indians",
+   "matchNames": [
+    "Indians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "israel",
+   "label": "Israel",
+   "matchNames": [
+    "Israel"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/39"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "macedonians",
+   "label": "Macedonians",
+   "matchNames": [
+    "Macedonians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "medes",
+   "label": "Medes",
+   "matchNames": [
+    "Medes"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "merovings",
+   "label": "Merovings",
+   "matchNames": [
+    "Merovings"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nordostrani",
+   "label": "Nordostrani",
+   "matchNames": [
+    "Nordostrani"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parthians",
+   "label": "Parthians",
+   "matchNames": [
+    "Parthians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roman-empire",
+   "label": "Roman Empire",
+   "matchNames": [
+    "Roman Empire"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saracens",
+   "label": "Saracens",
+   "matchNames": [
+    "Saracens"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/life-of-the-emperor-charles-written/7"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scotchmen",
+   "label": "Scotchmen",
+   "matchNames": [
+    "Scotchmen"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sorabi",
+   "label": "Sorabi",
+   "matchNames": [
+    "Sorabi"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sorabs",
+   "label": "Sorabs",
+   "matchNames": [
+    "Sorabs"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spaniards",
+   "label": "Spaniards",
+   "matchNames": [
+    "Spaniards"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b1/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swedes",
+   "label": "Swedes",
+   "matchNames": [
+    "Swedes"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "syrians",
+   "label": "Syrians",
+   "matchNames": [
+    "Syrians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thuringians",
+   "label": "Thuringians",
+   "matchNames": [
+    "Thuringians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turks",
+   "label": "Turks",
+   "matchNames": [
+    "Turks"
+   ],
+   "units": [
+    "introduction/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vandals",
+   "label": "Vandals",
+   "matchNames": [
+    "Vandals"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "venetians",
+   "label": "Venetians",
+   "matchNames": [
+    "Venetians"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wiltzes",
+   "label": "Wiltzes",
+   "matchNames": [
+    "Wiltzes"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/38"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wilzi",
+   "label": "Wilzi",
+   "matchNames": [
+    "Wilzi"
+   ],
+   "units": [
+    "life-of-charlemagne-by-eginhard/p1/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "winides",
+   "label": "Winides",
+   "matchNames": [
+    "Winides"
+   ],
+   "units": [
+    "life-of-charlemagne-by-the-monk/b2/38"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Saint Martin",
+   "kind": "other"
+  },
+  {
+   "label": "Life of Charlemagne",
+   "kind": "other"
+  },
+  {
+   "label": "Alemannic",
+   "kind": "other"
+  },
+  {
+   "label": "Annals",
+   "kind": "other"
+  },
+  {
+   "label": "Batavian",
+   "kind": "other"
+  },
+  {
+   "label": "Bibliotheca Rerum Germanicarum",
+   "kind": "other"
+  },
+  {
+   "label": "Christ",
+   "kind": "other"
+  },
+  {
+   "label": "Classical Renaissance",
+   "kind": "other"
+  },
+  {
+   "label": "Dark Ages",
+   "kind": "other"
+  },
+  {
+   "label": "Eginhard’s Life",
+   "kind": "other"
+  },
+  {
+   "label": "Frankish",
+   "kind": "other"
+  },
+  {
+   "label": "Gesta Karoli",
+   "kind": "other"
+  },
+  {
+   "label": "History of the Translation of the Relics of Saint Peter and Saint Marcellinus",
+   "kind": "other"
+  },
+  {
+   "label": "Hunnish",
+   "kind": "other"
+  },
+  {
+   "label": "Inferno",
+   "kind": "other"
+  },
+  {
+   "label": "Isaiah",
+   "kind": "other"
+  },
+  {
+   "label": "Italy and her Invaders",
+   "kind": "other"
+  },
+  {
+   "label": "Jaffe",
+   "kind": "other"
+  },
+  {
+   "label": "Joinville’s Life of St Louis",
+   "kind": "other"
+  },
+  {
+   "label": "Kagan",
+   "kind": "other"
+  },
+  {
+   "label": "Letters",
+   "kind": "other"
+  },
+  {
+   "label": "Life and Reign of Charlemagne",
+   "kind": "other"
+  },
+  {
+   "label": "Life of Augustus",
+   "kind": "other"
+  },
+  {
+   "label": "Lives of the Cæsars",
+   "kind": "other"
+  },
+  {
+   "label": "Metensian",
+   "kind": "other"
+  },
+  {
+   "label": "Mette",
+   "kind": "other"
+  },
+  {
+   "label": "Middle Ages",
+   "kind": "other"
+  },
+  {
+   "label": "Monumenta Germaniæ Historica",
+   "kind": "other"
+  },
+  {
+   "label": "Numidian",
+   "kind": "other"
+  },
+  {
+   "label": "Ocean",
+   "kind": "no name"
+  },
+  {
+   "label": "Orlando",
+   "kind": "other"
+  },
+  {
+   "label": "Persian",
+   "kind": "other"
+  },
+  {
+   "label": "Phœbus",
+   "kind": "other"
+  },
+  {
+   "label": "Renaissance",
+   "kind": "other"
+  },
+  {
+   "label": "Shrine of Charles",
+   "kind": "other"
+  },
+  {
+   "label": "Silvester",
+   "kind": "other"
+  },
+  {
+   "label": "Slavic",
+   "kind": "other"
+  },
+  {
+   "label": "Spanish",
+   "kind": "other"
+  },
+  {
+   "label": "Suabian",
+   "kind": "other"
+  },
+  {
+   "label": "Teuthiscan",
+   "kind": "other"
+  },
+  {
+   "label": "Teutonic",
+   "kind": "other"
+  },
+  {
+   "label": "The Frankish Empire",
+   "kind": "other"
+  },
+  {
+   "label": "The Frankish Invasions",
+   "kind": "other"
+  },
+  {
+   "label": "Tusculans",
+   "kind": "other"
+  },
+  {
+   "label": "Tyrian",
+   "kind": "other"
+  },
+  {
+   "label": "St Louis",
+   "kind": "printed only inside a longer name"
+  }
+ ]
+}

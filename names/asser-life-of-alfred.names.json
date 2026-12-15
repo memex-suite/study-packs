@@ -1,0 +1,5238 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "asser-life-of-alfred",
+ "editionId": "cook-gutenberg-asser-life-of-alfred",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-15",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-15",
+ "setting": {
+  "startYear": 849,
+  "endYear": 893
+ },
+ "counts": {
+  "people": 140,
+  "places": 115,
+  "events": 18,
+  "groups": 35,
+  "identified": 27,
+  "located": 71
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "preface",
+   "appendix-i-alfred-s-preface-to",
+   "appendix-ii-letter-from-fulco-archbishop"
+  ],
+  "reference": {
+   "names": 42,
+   "recurring": 17
+  },
+  "coverage": 0.9411,
+  "correctness": 0.9772,
+  "checkedEntries": 44
+ },
+ "people": [
+  {
+   "key": "alfred",
+   "label": "Alfred",
+   "matchNames": [
+    "Alfred"
+   ],
+   "units": [
+    "preface/1",
+    "preface/3",
+    "preface/4",
+    "preface/7",
+    "preface/8",
+    "asser-s-life-of-king-alfred/1",
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/5",
+    "asser-s-life-of-king-alfred/6",
+    "asser-s-life-of-king-alfred/10",
+    "asser-s-life-of-king-alfred/11",
+    "asser-s-life-of-king-alfred/14",
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/24",
+    "asser-s-life-of-king-alfred/25",
+    "asser-s-life-of-king-alfred/26",
+    "asser-s-life-of-king-alfred/27",
+    "asser-s-life-of-king-alfred/28",
+    "asser-s-life-of-king-alfred/29",
+    "asser-s-life-of-king-alfred/32",
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/34",
+    "asser-s-life-of-king-alfred/35",
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/39",
+    "asser-s-life-of-king-alfred/40",
+    "asser-s-life-of-king-alfred/41",
+    "asser-s-life-of-king-alfred/43",
+    "asser-s-life-of-king-alfred/45",
+    "asser-s-life-of-king-alfred/47",
+    "asser-s-life-of-king-alfred/48",
+    "asser-s-life-of-king-alfred/49",
+    "asser-s-life-of-king-alfred/50",
+    "asser-s-life-of-king-alfred/51",
+    "asser-s-life-of-king-alfred/52",
+    "asser-s-life-of-king-alfred/55",
+    "asser-s-life-of-king-alfred/56",
+    "asser-s-life-of-king-alfred/58",
+    "asser-s-life-of-king-alfred/59",
+    "asser-s-life-of-king-alfred/60",
+    "asser-s-life-of-king-alfred/63",
+    "asser-s-life-of-king-alfred/65",
+    "asser-s-life-of-king-alfred/66",
+    "asser-s-life-of-king-alfred/67",
+    "asser-s-life-of-king-alfred/68",
+    "asser-s-life-of-king-alfred/69",
+    "asser-s-life-of-king-alfred/70",
+    "asser-s-life-of-king-alfred/74",
+    "asser-s-life-of-king-alfred/75",
+    "asser-s-life-of-king-alfred/76",
+    "asser-s-life-of-king-alfred/77",
+    "asser-s-life-of-king-alfred/78",
+    "asser-s-life-of-king-alfred/79",
+    "asser-s-life-of-king-alfred/80",
+    "asser-s-life-of-king-alfred/82",
+    "asser-s-life-of-king-alfred/83",
+    "asser-s-life-of-king-alfred/84",
+    "asser-s-life-of-king-alfred/85",
+    "asser-s-life-of-king-alfred/86",
+    "asser-s-life-of-king-alfred/87",
+    "asser-s-life-of-king-alfred/89",
+    "asser-s-life-of-king-alfred/90",
+    "asser-s-life-of-king-alfred/91",
+    "asser-s-life-of-king-alfred/92",
+    "asser-s-life-of-king-alfred/96",
+    "asser-s-life-of-king-alfred/99",
+    "asser-s-life-of-king-alfred/100",
+    "asser-s-life-of-king-alfred/106",
+    "asser-s-life-of-king-alfred/110",
+    "asser-s-life-of-king-alfred/111",
+    "asser-s-life-of-king-alfred/112",
+    "appendix-i-alfred-s-preface-to/1",
+    "appendix-ii-letter-from-fulco-archbishop/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q83476"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "æthelwulf",
+   "label": "Æthelwulf",
+   "matchNames": [
+    "Æthelwulf, King of the West Saxons",
+    "Æthelwulf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/5",
+    "asser-s-life-of-king-alfred/8",
+    "asser-s-life-of-king-alfred/10",
+    "asser-s-life-of-king-alfred/11",
+    "asser-s-life-of-king-alfred/12",
+    "asser-s-life-of-king-alfred/14",
+    "asser-s-life-of-king-alfred/15",
+    "asser-s-life-of-king-alfred/16",
+    "asser-s-life-of-king-alfred/19",
+    "asser-s-life-of-king-alfred/20",
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/39",
+    "asser-s-life-of-king-alfred/71"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q272326"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "æthelred",
+   "label": "Æthelred",
+   "matchNames": [
+    "Æthelred"
+   ],
+   "units": [
+    "preface/4",
+    "asser-s-life-of-king-alfred/24",
+    "asser-s-life-of-king-alfred/32",
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/39",
+    "asser-s-life-of-king-alfred/40",
+    "asser-s-life-of-king-alfred/41",
+    "asser-s-life-of-king-alfred/43",
+    "asser-s-life-of-king-alfred/44",
+    "asser-s-life-of-king-alfred/78",
+    "asser-s-life-of-king-alfred/83",
+    "asser-s-life-of-king-alfred/86"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q272233"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "asser",
+   "label": "Asser",
+   "matchNames": [
+    "Bishop Asser",
+    "Asser"
+   ],
+   "units": [
+    "preface/1",
+    "preface/3",
+    "preface/4",
+    "preface/6",
+    "preface/7",
+    "preface/8",
+    "asser-s-life-of-king-alfred/1",
+    "asser-s-life-of-king-alfred/76",
+    "asser-s-life-of-king-alfred/82",
+    "appendix-i-alfred-s-preface-to/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q113040349"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "jesus-christ",
+   "label": "Jesus Christ",
+   "matchNames": [
+    "Jesus Christ",
+    "Christ"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/3",
+    "asser-s-life-of-king-alfred/14",
+    "asser-s-life-of-king-alfred/74",
+    "asser-s-life-of-king-alfred/92",
+    "appendix-ii-letter-from-fulco-archbishop/4",
+    "appendix-ii-letter-from-fulco-archbishop/5",
+    "appendix-ii-letter-from-fulco-archbishop/7",
+    "appendix-ii-letter-from-fulco-archbishop/10"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q302"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "charles",
+   "label": "Charles",
+   "matchNames": [
+    "Charles"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/14",
+    "asser-s-life-of-king-alfred/16",
+    "asser-s-life-of-king-alfred/18",
+    "asser-s-life-of-king-alfred/20",
+    "asser-s-life-of-king-alfred/71",
+    "asser-s-life-of-king-alfred/73",
+    "asser-s-life-of-king-alfred/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "æthelbald",
+   "label": "Æthelbald",
+   "matchNames": [
+    "Æthelbald"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/8",
+    "asser-s-life-of-king-alfred/15",
+    "asser-s-life-of-king-alfred/16",
+    "asser-s-life-of-king-alfred/20",
+    "asser-s-life-of-king-alfred/21"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q272157"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "john",
+   "label": "John",
+   "matchNames": [
+    "John"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/81",
+    "asser-s-life-of-king-alfred/101",
+    "asser-s-life-of-king-alfred/103",
+    "asser-s-life-of-king-alfred/104",
+    "appendix-i-alfred-s-preface-to/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "judith",
+   "label": "Judith",
+   "matchNames": [
+    "Judith"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/14",
+    "asser-s-life-of-king-alfred/16",
+    "asser-s-life-of-king-alfred/20",
+    "asser-s-life-of-king-alfred/71",
+    "asser-s-life-of-king-alfred/73"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q429927"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "stevenson",
+   "label": "Stevenson",
+   "matchNames": [
+    "Stevenson"
+   ],
+   "units": [
+    "preface/1",
+    "preface/2",
+    "preface/4",
+    "preface/8",
+    "preface/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "burgred",
+   "label": "Burgred",
+   "matchNames": [
+    "Burgred, King of the Mercians",
+    "Burgred"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/10",
+    "asser-s-life-of-king-alfred/12",
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "æthelbert",
+   "label": "Æthelbert",
+   "matchNames": [
+    "Æthelbert"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/22",
+    "asser-s-life-of-king-alfred/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eadburh",
+   "label": "Eadburh",
+   "matchNames": [
+    "Eadburh"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/17",
+    "asser-s-life-of-king-alfred/18",
+    "asser-s-life-of-king-alfred/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grimbald",
+   "label": "Grimbald",
+   "matchNames": [
+    "Grimbald"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/81",
+    "appendix-i-alfred-s-preface-to/1",
+    "appendix-ii-letter-from-fulco-archbishop/7"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q324914"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "halfdene",
+   "label": "Halfdene",
+   "matchNames": [
+    "Halfdene"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/50",
+    "asser-s-life-of-king-alfred/53",
+    "asser-s-life-of-king-alfred/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peter",
+   "label": "Peter",
+   "matchNames": [
+    "St. Peter",
+    "Peter"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/19",
+    "asser-s-life-of-king-alfred/80",
+    "appendix-ii-letter-from-fulco-archbishop/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-remigius",
+   "label": "St. Remigius",
+   "matchNames": [
+    "St. Remigius",
+    "Remigius"
+   ],
+   "units": [
+    "appendix-ii-letter-from-fulco-archbishop/3",
+    "appendix-ii-letter-from-fulco-archbishop/5",
+    "appendix-ii-letter-from-fulco-archbishop/8"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q367208"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "æthelgivu",
+   "label": "Æthelgivu",
+   "matchNames": [
+    "Æthelgivu"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/78",
+    "asser-s-life-of-king-alfred/105"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "æthelstan",
+   "label": "Æthelstan",
+   "matchNames": [
+    "Æthelstan"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/9",
+    "asser-s-life-of-king-alfred/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beorhtric",
+   "label": "Beorhtric",
+   "matchNames": [
+    "Beorhtric"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/17",
+    "asser-s-life-of-king-alfred/18"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q470860"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "ceolwulf",
+   "label": "Ceolwulf",
+   "matchNames": [
+    "Ceolwulf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/49",
+    "asser-s-life-of-king-alfred/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cerdic",
+   "label": "Cerdic",
+   "matchNames": [
+    "Cerdic"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cynric",
+   "label": "Cynric",
+   "matchNames": [
+    "Cynric"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ealhere",
+   "label": "Ealhere",
+   "matchNames": [
+    "Ealhere"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/9",
+    "asser-s-life-of-king-alfred/12"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q107736819"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "ealhstan",
+   "label": "Ealhstan",
+   "matchNames": [
+    "Ealhstan"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/15",
+    "asser-s-life-of-king-alfred/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guthrum",
+   "label": "Guthrum",
+   "matchNames": [
+    "Guthrum"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/50",
+    "asser-s-life-of-king-alfred/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hemeid",
+   "label": "Hemeid",
+   "matchNames": [
+    "Hemeid"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/82",
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "louis",
+   "label": "Louis",
+   "matchNames": [
+    "Louis"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/71",
+    "asser-s-life-of-king-alfred/73"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paul",
+   "label": "Paul",
+   "matchNames": [
+    "St. Paul",
+    "Paul"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/19",
+    "appendix-ii-letter-from-fulco-archbishop/4"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q9200"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "plegmund",
+   "label": "Plegmund",
+   "matchNames": [
+    "Plegmund"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/80",
+    "appendix-i-alfred-s-preface-to/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1260961"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "plummer",
+   "label": "Plummer",
+   "matchNames": [
+    "Plummer"
+   ],
+   "units": [
+    "preface/2",
+    "preface/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pope-gregory",
+   "label": "Pope Gregory",
+   "matchNames": [
+    "Pope Gregory"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/80",
+    "asser-s-life-of-king-alfred/109"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "solomon",
+   "label": "Solomon",
+   "matchNames": [
+    "Solomon"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/79",
+    "asser-s-life-of-king-alfred/106"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adam",
+   "label": "Adam",
+   "matchNames": [
+    "Adam"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ælfthryth",
+   "label": "Ælfthryth",
+   "matchNames": [
+    "Ælfthryth"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/78"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ælla",
+   "label": "Ælla",
+   "matchNames": [
+    "Ælla"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "æthelflæd",
+   "label": "Æthelflæd",
+   "matchNames": [
+    "Æthelflæd"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/78"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "æthelhelm",
+   "label": "Æthelhelm",
+   "matchNames": [
+    "Æthelhelm"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/89"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q56368082"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "æthelward",
+   "label": "Æthelward",
+   "matchNames": [
+    "Æthelward"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/78"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aldhelm",
+   "label": "Aldhelm",
+   "matchNames": [
+    "Aldhelm"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alfred-the-great",
+   "label": "Alfred the Great",
+   "matchNames": [
+    "Alfred the Great"
+   ],
+   "units": [
+    "preface/3"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q83476"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "alfred-the-truth-teller",
+   "label": "Alfred the truth-teller",
+   "matchNames": [
+    "Alfred the truth-teller"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anarawd",
+   "label": "Anarawd",
+   "matchNames": [
+    "Anarawd"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anwind",
+   "label": "Anwind",
+   "matchNames": [
+    "Anwind"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "archbishop-parker",
+   "label": "Archbishop Parker",
+   "matchNames": [
+    "Archbishop Parker"
+   ],
+   "units": [
+    "preface/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arnolf",
+   "label": "Arnolf",
+   "matchNames": [
+    "Arnolf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "augustine",
+   "label": "Augustine",
+   "matchNames": [
+    "Augustine"
+   ],
+   "units": [
+    "appendix-ii-letter-from-fulco-archbishop/4"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q8018"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "bagsecg",
+   "label": "Bagsecg",
+   "matchNames": [
+    "Bagsecg"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/42"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q922769"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "barnabas",
+   "label": "Barnabas",
+   "matchNames": [
+    "Barnabas"
+   ],
+   "units": [
+    "appendix-ii-letter-from-fulco-archbishop/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beaw",
+   "label": "Beaw",
+   "matchNames": [
+    "Beaw"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bedwig",
+   "label": "Bedwig",
+   "matchNames": [
+    "Bedwig"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beldeag",
+   "label": "Beldeag",
+   "matchNames": [
+    "Beldeag"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beorhtwulf",
+   "label": "Beorhtwulf",
+   "matchNames": [
+    "Beorhtwulf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "berengar",
+   "label": "Berengar",
+   "matchNames": [
+    "Berengar"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brochmail",
+   "label": "Brochmail",
+   "matchNames": [
+    "Brochmail"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brond",
+   "label": "Brond",
+   "matchNames": [
+    "Brond"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carloman",
+   "label": "Carloman",
+   "matchNames": [
+    "Carloman"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/71"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q192846"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "ceolnoth",
+   "label": "Ceolnoth",
+   "matchNames": [
+    "Ceolnoth"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/37"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q2946312"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "ceorl",
+   "label": "Ceorl",
+   "matchNames": [
+    "Ceorl"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charlemagne",
+   "label": "Charlemagne",
+   "matchNames": [
+    "Charlemagne"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/73"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3044"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "charles-king-of-the-alemanni",
+   "label": "Charles, King of the Alemanni",
+   "matchNames": [
+    "Charles, King of the Alemanni"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/73"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "david",
+   "label": "David",
+   "matchNames": [
+    "David"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "death-of-carloman-of-louis-ii-and-of-louis-iii",
+   "label": "Death of Carloman, of Louis II, and of Louis III",
+   "matchNames": [
+    "Death of Carloman, of Louis II, and of Louis III"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/71"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eanwulf",
+   "label": "Eanwulf",
+   "matchNames": [
+    "Eanwulf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/15"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q75451563"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "edmund",
+   "label": "Edmund",
+   "matchNames": [
+    "Edmund"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/36"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q381815"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "edward",
+   "label": "Edward",
+   "matchNames": [
+    "Edward"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/78"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "edward-conybeare",
+   "label": "Edward Conybeare",
+   "matchNames": [
+    "Edward Conybeare"
+   ],
+   "units": [
+    "preface/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "elias",
+   "label": "Elias",
+   "matchNames": [
+    "Elias"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/97"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "enoch",
+   "label": "Enoch",
+   "matchNames": [
+    "Enoch"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "enosh",
+   "label": "Enosh",
+   "matchNames": [
+    "Enosh"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fernmail",
+   "label": "Fernmail",
+   "matchNames": [
+    "Fernmail"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "finn",
+   "label": "Finn",
+   "matchNames": [
+    "Finn"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fræna",
+   "label": "Fræna",
+   "matchNames": [
+    "Fræna"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frealaf",
+   "label": "Frealaf",
+   "matchNames": [
+    "Frealaf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "freawine",
+   "label": "Freawine",
+   "matchNames": [
+    "Freawine"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "freeman",
+   "label": "Freeman",
+   "matchNames": [
+    "Freeman"
+   ],
+   "units": [
+    "preface/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "freothegar",
+   "label": "Freothegar",
+   "matchNames": [
+    "Freothegar"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frithowald",
+   "label": "Frithowald",
+   "matchNames": [
+    "Frithowald"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frithuwulf",
+   "label": "Frithuwulf",
+   "matchNames": [
+    "Frithuwulf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "godwulf",
+   "label": "Godwulf",
+   "matchNames": [
+    "Godwulf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gregory",
+   "label": "Gregory",
+   "matchNames": [
+    "Gregory"
+   ],
+   "units": [
+    "appendix-ii-letter-from-fulco-archbishop/4"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q42827"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "h-a-strong",
+   "label": "H. A. Strong",
+   "matchNames": [
+    "H. A. Strong"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "harold",
+   "label": "Harold",
+   "matchNames": [
+    "Harold"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hathra",
+   "label": "Hathra",
+   "matchNames": [
+    "Hathra"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helised",
+   "label": "Helised",
+   "matchNames": [
+    "Helised"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "henry-howorth",
+   "label": "Henry Howorth",
+   "matchNames": [
+    "Henry Howorth"
+   ],
+   "units": [
+    "preface/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "heremod",
+   "label": "Heremod",
+   "matchNames": [
+    "Heremod"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "howel",
+   "label": "Howel",
+   "matchNames": [
+    "Howel"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "huda",
+   "label": "Huda",
+   "matchNames": [
+    "Huda"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hwala",
+   "label": "Hwala",
+   "matchNames": [
+    "Hwala"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inwar",
+   "label": "Inwar",
+   "matchNames": [
+    "Inwar"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "itermod",
+   "label": "Itermod",
+   "matchNames": [
+    "Itermod"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "j-a-giles",
+   "label": "J. A. Giles",
+   "matchNames": [
+    "J. A. Giles"
+   ],
+   "units": [
+    "preface/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "james",
+   "label": "James",
+   "matchNames": [
+    "James"
+   ],
+   "units": [
+    "appendix-ii-letter-from-fulco-archbishop/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jared",
+   "label": "Jared",
+   "matchNames": [
+    "Jared"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-the-old-saxon",
+   "label": "John, the Old Saxon",
+   "matchNames": [
+    "John, the Old Saxon"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joseph-stevenson",
+   "label": "Joseph Stevenson",
+   "matchNames": [
+    "Joseph Stevenson"
+   ],
+   "units": [
+    "preface/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kemble",
+   "label": "Kemble",
+   "matchNames": [
+    "Kemble"
+   ],
+   "units": [
+    "preface/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kenan",
+   "label": "Kenan",
+   "matchNames": [
+    "Kenan"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lamech",
+   "label": "Lamech",
+   "matchNames": [
+    "Lamech"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "leo",
+   "label": "Leo",
+   "matchNames": [
+    "Leo"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mahalalel",
+   "label": "Mahalalel",
+   "matchNames": [
+    "Mahalalel"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marinus",
+   "label": "Marinus",
+   "matchNames": [
+    "Marinus"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/74"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q227721"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "methuselah",
+   "label": "Methuselah",
+   "matchNames": [
+    "Methuselah"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mouric",
+   "label": "Mouric",
+   "matchNames": [
+    "Mouric"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mucill",
+   "label": "Mucill",
+   "matchNames": [
+    "Mucill"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "noah",
+   "label": "Noah",
+   "matchNames": [
+    "Noah"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nobis",
+   "label": "Nobis",
+   "matchNames": [
+    "Nobis"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/82"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q7045672"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "offa",
+   "label": "Offa",
+   "matchNames": [
+    "Offa"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "osbern",
+   "label": "Osbern",
+   "matchNames": [
+    "Osbern"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "osbert",
+   "label": "Osbert",
+   "matchNames": [
+    "Osbert"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "osburh",
+   "label": "Osburh",
+   "matchNames": [
+    "Osburh"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q2296250"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "oscytel",
+   "label": "Oscytel",
+   "matchNames": [
+    "Oscytel"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oslac",
+   "label": "Oslac",
+   "matchNames": [
+    "Oslac"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "osric",
+   "label": "Osric",
+   "matchNames": [
+    "Osric"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pauli",
+   "label": "Pauli",
+   "matchNames": [
+    "Pauli"
+   ],
+   "units": [
+    "preface/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepin",
+   "label": "Pepin",
+   "matchNames": [
+    "Pepin"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/73"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q81212"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "piercie-shafton",
+   "label": "Piercie Shafton",
+   "matchNames": [
+    "Piercie Shafton"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rhodri",
+   "label": "Rhodri",
+   "matchNames": [
+    "Rhodri"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ris",
+   "label": "Ris",
+   "matchNames": [
+    "Ris"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rudolf",
+   "label": "Rudolf",
+   "matchNames": [
+    "Rudolf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-gueriir",
+   "label": "Saint Gueriir",
+   "matchNames": [
+    "Saint Gueriir"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/77"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sceaf",
+   "label": "Sceaf",
+   "matchNames": [
+    "Sceaf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sceldwea",
+   "label": "Sceldwea",
+   "matchNames": [
+    "Sceldwea"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scott",
+   "label": "Scott",
+   "matchNames": [
+    "Scott"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sedulius",
+   "label": "Sedulius",
+   "matchNames": [
+    "Sedulius"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "seth",
+   "label": "Seth",
+   "matchNames": [
+    "Seth"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sidroc-the-elder",
+   "label": "Sidroc the Elder",
+   "matchNames": [
+    "Sidroc the Elder"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sidroc-the-younger",
+   "label": "Sidroc the Younger",
+   "matchNames": [
+    "Sidroc the Younger"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-martin",
+   "label": "St. Martin",
+   "matchNames": [
+    "St. Martin"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-neot",
+   "label": "St. Neot",
+   "matchNames": [
+    "St. Neot"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/77"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stubbs",
+   "label": "Stubbs",
+   "matchNames": [
+    "Stubbs"
+   ],
+   "units": [
+    "preface/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stuf",
+   "label": "Stuf",
+   "matchNames": [
+    "Stuf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tætwa",
+   "label": "Tætwa",
+   "matchNames": [
+    "Tætwa"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "teudubr",
+   "label": "Teudubr",
+   "matchNames": [
+    "Teudubr"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thomas-wright",
+   "label": "Thomas Wright",
+   "matchNames": [
+    "Thomas Wright"
+   ],
+   "units": [
+    "preface/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "werfrith",
+   "label": "Werfrith",
+   "matchNames": [
+    "Werfrith"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "werwulf",
+   "label": "Werwulf",
+   "matchNames": [
+    "Werwulf"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wihtgar",
+   "label": "Wihtgar",
+   "matchNames": [
+    "Wihtgar"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "woden",
+   "label": "Woden",
+   "matchNames": [
+    "Woden"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "rome",
+   "label": "Rome",
+   "matchNames": [
+    "Rome"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/11",
+    "asser-s-life-of-king-alfred/14",
+    "asser-s-life-of-king-alfred/15",
+    "asser-s-life-of-king-alfred/16",
+    "asser-s-life-of-king-alfred/19",
+    "asser-s-life-of-king-alfred/49",
+    "asser-s-life-of-king-alfred/74",
+    "asser-s-life-of-king-alfred/89",
+    "appendix-ii-letter-from-fulco-archbishop/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220"
+   },
+   "point": {
+    "lon": 12.482777777778,
+    "lat": 41.893055555556,
+    "featureId": "wikidata:Q220",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kent",
+   "label": "Kent",
+   "matchNames": [
+    "Kent"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/6",
+    "asser-s-life-of-king-alfred/8",
+    "asser-s-life-of-king-alfred/9",
+    "asser-s-life-of-king-alfred/12",
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/23",
+    "asser-s-life-of-king-alfred/69",
+    "asser-s-life-of-king-alfred/70"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q328818"
+   },
+   "point": {
+    "lon": 1.08333333,
+    "lat": 51.26666667,
+    "featureId": "wikidata:Q328818",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "east-anglia",
+   "label": "East Anglia",
+   "matchNames": [
+    "East Anglia"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/24",
+    "asser-s-life-of-king-alfred/29",
+    "asser-s-life-of-king-alfred/35",
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/63",
+    "asser-s-life-of-king-alfred/70",
+    "asser-s-life-of-king-alfred/75"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q837998"
+   },
+   "point": {
+    "lon": 1,
+    "lat": 52.5,
+    "featureId": "wikidata:Q837998",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "northumbria",
+   "label": "Northumbria",
+   "matchNames": [
+    "Northumbria"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/34",
+    "asser-s-life-of-king-alfred/48",
+    "asser-s-life-of-king-alfred/50",
+    "asser-s-life-of-king-alfred/53",
+    "asser-s-life-of-king-alfred/109"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q107299"
+   },
+   "point": {
+    "lon": -2.5,
+    "lat": 55,
+    "featureId": "wikidata:Q107299",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "thames",
+   "label": "Thames",
+   "matchNames": [
+    "Thames"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/6",
+    "asser-s-life-of-king-alfred/7",
+    "asser-s-life-of-king-alfred/8",
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/61",
+    "appendix-i-alfred-s-preface-to/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q19686"
+   },
+   "point": {
+    "lon": 0.61,
+    "lat": 51.5,
+    "featureId": "wikidata:Q19686",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "britain",
+   "label": "Britain",
+   "matchNames": [
+    "Britain"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/1",
+    "asser-s-life-of-king-alfred/24",
+    "asser-s-life-of-king-alfred/52",
+    "asser-s-life-of-king-alfred/64",
+    "asser-s-life-of-king-alfred/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23666"
+   },
+   "point": {
+    "lon": -2.4166666666667,
+    "lat": 53.833333333333,
+    "featureId": "wikidata:Q23666",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "london",
+   "label": "London",
+   "matchNames": [
+    "London"
+   ],
+   "units": [
+    "preface/7",
+    "asser-s-life-of-king-alfred/7",
+    "asser-s-life-of-king-alfred/47",
+    "asser-s-life-of-king-alfred/48",
+    "asser-s-life-of-king-alfred/86"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q84"
+   },
+   "point": {
+    "lon": -0.1275,
+    "lat": 51.507222222222,
+    "featureId": "wikidata:Q84",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "athelney",
+   "label": "Athelney",
+   "matchNames": [
+    "Athelney"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/58",
+    "asser-s-life-of-king-alfred/59",
+    "asser-s-life-of-king-alfred/99",
+    "asser-s-life-of-king-alfred/102"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3496233"
+   },
+   "point": {
+    "lon": -2.931,
+    "lat": 51.0555,
+    "featureId": "wikidata:Q3496233",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gaul",
+   "label": "Gaul",
+   "matchNames": [
+    "Gaul"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52",
+    "asser-s-life-of-king-alfred/81",
+    "asser-s-life-of-king-alfred/109",
+    "appendix-ii-letter-from-fulco-archbishop/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q38060"
+   },
+   "point": {
+    "lon": 2.9,
+    "lat": 46.5,
+    "featureId": "wikidata:Q38060",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sherborne",
+   "label": "Sherborne",
+   "matchNames": [
+    "Sherborne"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/15",
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/22",
+    "asser-s-life-of-king-alfred/31"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q586895"
+   },
+   "point": {
+    "lon": -2.5183,
+    "lat": 50.9491,
+    "featureId": "wikidata:Q586895",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "wales",
+   "label": "Wales",
+   "matchNames": [
+    "Wales"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/10",
+    "asser-s-life-of-king-alfred/17",
+    "asser-s-life-of-king-alfred/82",
+    "asser-s-life-of-king-alfred/109"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q25"
+   },
+   "point": {
+    "lon": -3.6333333333333,
+    "lat": 52.35,
+    "featureId": "wikidata:Q25",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "berkshire",
+   "label": "Berkshire",
+   "matchNames": [
+    "Berkshire"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/38"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q67284726"
+   },
+   "point": {
+    "lon": -1.20881068417,
+    "lat": 51.5138315912,
+    "featureId": "wikidata:Q67284726",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "canterbury",
+   "label": "Canterbury",
+   "matchNames": [
+    "Canterbury"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/7",
+    "asser-s-life-of-king-alfred/37",
+    "asser-s-life-of-king-alfred/80"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q29303"
+   },
+   "point": {
+    "lon": 1.0775,
+    "lat": 51.278333333333,
+    "featureId": "wikidata:Q29303",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "chippenham",
+   "label": "Chippenham",
+   "matchNames": [
+    "Chippenham"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/12",
+    "asser-s-life-of-king-alfred/55",
+    "asser-s-life-of-king-alfred/60"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q775299"
+   },
+   "point": {
+    "lon": -2.1158,
+    "lat": 51.4585,
+    "featureId": "wikidata:Q775299",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cornwall",
+   "label": "Cornwall",
+   "matchNames": [
+    "Cornwall"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/77",
+    "asser-s-life-of-king-alfred/84",
+    "asser-s-life-of-king-alfred/109"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23148"
+   },
+   "point": {
+    "lon": -4.9,
+    "lat": 50.3,
+    "featureId": "wikidata:Q23148",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "england",
+   "label": "England",
+   "matchNames": [
+    "England"
+   ],
+   "notNames": [
+    "Church Historians of England"
+   ],
+   "units": [
+    "preface/5",
+    "asser-s-life-of-king-alfred/64",
+    "appendix-i-alfred-s-preface-to/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q179876"
+   },
+   "point": {
+    "lon": -1.3166666666667,
+    "lat": 52.066666666667,
+    "featureId": "wikidata:Q179876",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "frankland",
+   "label": "Frankland",
+   "matchNames": [
+    "Frankland"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/65",
+    "asser-s-life-of-king-alfred/66",
+    "asser-s-life-of-king-alfred/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q146246"
+   },
+   "point": {
+    "lon": 6.02,
+    "lat": 47.24,
+    "featureId": "wikidata:Q146246",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "paris",
+   "label": "Paris",
+   "matchNames": [
+    "Paris"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/85",
+    "asser-s-life-of-king-alfred/87",
+    "asser-s-life-of-king-alfred/89"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q90"
+   },
+   "point": {
+    "lon": 2.352222222222222,
+    "lat": 48.85666666666667,
+    "featureId": "wikidata:Q90",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "surrey",
+   "label": "Surrey",
+   "matchNames": [
+    "Surrey"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/8",
+    "asser-s-life-of-king-alfred/12",
+    "asser-s-life-of-king-alfred/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23276"
+   },
+   "point": {
+    "lon": -0.45,
+    "lat": 51.25,
+    "featureId": "wikidata:Q23276",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "wiltshire",
+   "label": "Wiltshire",
+   "matchNames": [
+    "Wiltshire"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/55",
+    "asser-s-life-of-king-alfred/58",
+    "asser-s-life-of-king-alfred/89"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q67575300"
+   },
+   "point": {
+    "lon": -1.92980645382,
+    "lat": 51.3146111812,
+    "featureId": "wikidata:Q67575300",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "york",
+   "label": "York",
+   "matchNames": [
+    "York"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/29",
+    "asser-s-life-of-king-alfred/30",
+    "asser-s-life-of-king-alfred/34"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q42462"
+   },
+   "point": {
+    "lon": -1.0833333333333,
+    "lat": 53.95,
+    "featureId": "wikidata:Q42462",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cambridge",
+   "label": "Cambridge",
+   "matchNames": [
+    "Cambridge"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/50",
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q350"
+   },
+   "point": {
+    "lon": 0.1225,
+    "lat": 52.208055555556,
+    "featureId": "wikidata:Q350",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "chézy",
+   "label": "Chézy",
+   "matchNames": [
+    "Chézy"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/87",
+    "asser-s-life-of-king-alfred/89"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cirencester",
+   "label": "Cirencester",
+   "matchNames": [
+    "Cirencester"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/60",
+    "asser-s-life-of-king-alfred/63"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q852772"
+   },
+   "point": {
+    "lon": -1.968,
+    "lat": 51.719,
+    "featureId": "wikidata:Q852772",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "devon",
+   "label": "Devon",
+   "matchNames": [
+    "Devon"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/6",
+    "asser-s-life-of-king-alfred/57"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23156"
+   },
+   "point": {
+    "lon": -3.8,
+    "lat": 50.7,
+    "featureId": "wikidata:Q23156",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "dyfed",
+   "label": "Dyfed",
+   "matchNames": [
+    "Dyfed"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/57",
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q956451"
+   },
+   "point": {
+    "lon": -4.7,
+    "lat": 51.9,
+    "featureId": "wikidata:Q956451",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "east-frankland",
+   "label": "East Frankland",
+   "matchNames": [
+    "East Frankland"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/64",
+    "asser-s-life-of-king-alfred/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "essex",
+   "label": "Essex",
+   "matchNames": [
+    "Essex"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/6",
+    "asser-s-life-of-king-alfred/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "exeter",
+   "label": "Exeter",
+   "matchNames": [
+    "Exeter"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/55",
+    "asser-s-life-of-king-alfred/84"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q134672"
+   },
+   "point": {
+    "lon": -3.526944444444444,
+    "lat": 50.72555555555556,
+    "featureId": "wikidata:Q134672",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "fulham",
+   "label": "Fulham",
+   "matchNames": [
+    "Fulham"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/61",
+    "asser-s-life-of-king-alfred/64"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3367868"
+   },
+   "point": {
+    "lon": -0.2138,
+    "lat": 51.4767,
+    "featureId": "wikidata:Q3367868",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hampshire",
+   "label": "Hampshire",
+   "matchNames": [
+    "Hampshire"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23204"
+   },
+   "point": {
+    "lon": -1.3075,
+    "lat": 51.0575,
+    "featureId": "wikidata:Q23204",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "humber",
+   "label": "Humber",
+   "matchNames": [
+    "Humber"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/29",
+    "appendix-i-alfred-s-preface-to/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q550995"
+   },
+   "point": {
+    "lon": -0.6902777777777778,
+    "lat": 53.70055555555555,
+    "featureId": "wikidata:Q550995",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ireland",
+   "label": "Ireland",
+   "matchNames": [
+    "Ireland"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/97",
+    "asser-s-life-of-king-alfred/109"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22890"
+   },
+   "point": {
+    "lon": -7.921,
+    "lat": 53.351,
+    "featureId": "wikidata:Q22890",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "lindsey",
+   "label": "Lindsey",
+   "matchNames": [
+    "Lindsey"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/48",
+    "asser-s-life-of-king-alfred/49"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q441499"
+   },
+   "point": {
+    "lon": -0.25,
+    "lat": 53.43333333,
+    "featureId": "wikidata:Q441499",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "reading",
+   "label": "Reading",
+   "matchNames": [
+    "Reading"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/39"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q161491"
+   },
+   "point": {
+    "lon": -0.97305555555556,
+    "lat": 51.454166666667,
+    "featureId": "wikidata:Q161491",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "repton",
+   "label": "Repton",
+   "matchNames": [
+    "Repton"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/49",
+    "asser-s-life-of-king-alfred/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1018787"
+   },
+   "point": {
+    "lon": -1.549,
+    "lat": 52.838,
+    "featureId": "wikidata:Q1018787",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "seine",
+   "label": "Seine",
+   "matchNames": [
+    "Seine"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/85",
+    "asser-s-life-of-king-alfred/87"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1471"
+   },
+   "point": {
+    "lon": 0.1175,
+    "lat": 49.434722222222,
+    "featureId": "wikidata:Q1471",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sheppey",
+   "label": "Sheppey",
+   "matchNames": [
+    "Sheppey"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/6",
+    "asser-s-life-of-king-alfred/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1500299"
+   },
+   "point": {
+    "lon": 0.83083333333333,
+    "lat": 51.390833333333,
+    "featureId": "wikidata:Q1500299",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "somerset",
+   "label": "Somerset",
+   "matchNames": [
+    "Somerset"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/15",
+    "asser-s-life-of-king-alfred/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23157"
+   },
+   "point": {
+    "lon": -3,
+    "lat": 51.3,
+    "featureId": "wikidata:Q23157",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "somersetshire",
+   "label": "Somersetshire",
+   "matchNames": [
+    "Somersetshire"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/56",
+    "asser-s-life-of-king-alfred/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q67461071"
+   },
+   "point": {
+    "lon": -2.87813661946,
+    "lat": 51.1499346516,
+    "featureId": "wikidata:Q67461071",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sussex",
+   "label": "Sussex",
+   "matchNames": [
+    "Sussex"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/82"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q676184"
+   },
+   "point": {
+    "lon": -0.5,
+    "lat": 50.91666667,
+    "featureId": "wikidata:Q676184",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tyrrhene-sea",
+   "label": "Tyrrhene Sea",
+   "matchNames": [
+    "Tyrrhene Sea"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/73",
+    "asser-s-life-of-king-alfred/97"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "winchester",
+   "label": "Winchester",
+   "matchNames": [
+    "Winchester"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/20",
+    "asser-s-life-of-king-alfred/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q172157"
+   },
+   "point": {
+    "lon": -1.3086111111111,
+    "lat": 51.063333333333,
+    "featureId": "wikidata:Q172157",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "æglea",
+   "label": "Æglea",
+   "matchNames": [
+    "Æglea"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aller",
+   "label": "Aller",
+   "matchNames": [
+    "Aller"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/59"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2525972"
+   },
+   "point": {
+    "lon": -2.857222222222222,
+    "lat": 51.059444444444445,
+    "featureId": "wikidata:Q2525972",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "armorica",
+   "label": "Armorica",
+   "matchNames": [
+    "Armorica"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/73"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "avon",
+   "label": "Avon",
+   "matchNames": [
+    "Avon"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/55"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "banwell",
+   "label": "Banwell",
+   "matchNames": [
+    "Banwell"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/84"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2229524"
+   },
+   "point": {
+    "lon": -2.864,
+    "lat": 51.327,
+    "featureId": "wikidata:Q2229524",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "basing",
+   "label": "Basing",
+   "matchNames": [
+    "Basing"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brecknock",
+   "label": "Brecknock",
+   "matchNames": [
+    "Brecknock"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4946332"
+   },
+   "point": {
+    "lon": -3.391,
+    "lat": 51.947,
+    "featureId": "wikidata:Q4946332",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "brittany",
+   "label": "Brittany",
+   "matchNames": [
+    "Brittany"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/109"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11832360"
+   },
+   "point": {
+    "lon": -2.98333333,
+    "lat": 48.21666667,
+    "featureId": "wikidata:Q11832360",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cærwent",
+   "label": "Cærwent",
+   "matchNames": [
+    "Cærwent"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/82"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cairceri",
+   "label": "Cairceri",
+   "matchNames": [
+    "Cairceri"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/60"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cairwisc",
+   "label": "Cairwisc",
+   "matchNames": [
+    "Cairwisc"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "coit-maur",
+   "label": "Coit Maur",
+   "matchNames": [
+    "Coit Maur"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "colony-of-the-saxons",
+   "label": "Colony of the Saxons",
+   "matchNames": [
+    "Colony of the Saxons"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/49"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "condé",
+   "label": "Condé",
+   "matchNames": [
+    "Condé"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/68"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "congresbury",
+   "label": "Congresbury",
+   "matchNames": [
+    "Congresbury"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/84"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1975999"
+   },
+   "point": {
+    "lon": -2.8109,
+    "lat": 51.3677,
+    "featureId": "wikidata:Q1975999",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "danube",
+   "label": "Danube",
+   "matchNames": [
+    "Danube"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dene",
+   "label": "Dene",
+   "matchNames": [
+    "Dene"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/82"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dorubernia",
+   "label": "Dorubernia",
+   "matchNames": [
+    "Dorubernia"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "durngueir",
+   "label": "Durngueir",
+   "matchNames": [
+    "Durngueir"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eald-seaxum",
+   "label": "Eald-Seaxum",
+   "matchNames": [
+    "Eald-Seaxum"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/72"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "edington",
+   "label": "Edington",
+   "matchNames": [
+    "Edington"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/59"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1018659"
+   },
+   "point": {
+    "lon": -2.106,
+    "lat": 51.277,
+    "featureId": "wikidata:Q1018659",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "egbert-s-stone",
+   "label": "Egbert’s Stone",
+   "matchNames": [
+    "Egbert’s Stone"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "englefield",
+   "label": "Englefield",
+   "matchNames": [
+    "Englefield"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/38"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3854052"
+   },
+   "point": {
+    "lon": -1.1,
+    "lat": 51.443,
+    "featureId": "wikidata:Q3854052",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "exanceastre",
+   "label": "Exanceastre",
+   "matchNames": [
+    "Exanceastre"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "exe",
+   "label": "Exe",
+   "matchNames": [
+    "Exe"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1238790"
+   },
+   "point": {
+    "lon": -3.7866666666667,
+    "lat": 51.159166666667,
+    "featureId": "wikidata:Q1238790",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "froom",
+   "label": "Froom",
+   "matchNames": [
+    "Froom"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "matchNames": [
+    "Germany"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/72"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ghent",
+   "label": "Ghent",
+   "matchNames": [
+    "Ghent"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/64"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1296"
+   },
+   "point": {
+    "lon": 3.725277777777778,
+    "lat": 51.05361111111111,
+    "featureId": "wikidata:Q1296",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "glywyssing",
+   "label": "Glywyssing",
+   "matchNames": [
+    "Glywyssing"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isle-of-wight",
+   "label": "Isle of Wight",
+   "matchNames": [
+    "Isle of Wight"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q9679"
+   },
+   "point": {
+    "lon": -1.3,
+    "lat": 50.7,
+    "featureId": "wikidata:Q9679",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "jerusalem",
+   "label": "Jerusalem",
+   "matchNames": [
+    "Jerusalem"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/97"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1218"
+   },
+   "point": {
+    "lon": 35.234156,
+    "lat": 31.776679,
+    "featureId": "wikidata:Q1218",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kennet",
+   "label": "Kennet",
+   "matchNames": [
+    "Kennet"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/38"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2987365"
+   },
+   "point": {
+    "lon": -1.84507,
+    "lat": 51.50276,
+    "featureId": "wikidata:Q2987365",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "leonaford",
+   "label": "Leonaford",
+   "matchNames": [
+    "Leonaford"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/84"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lombardy",
+   "label": "Lombardy",
+   "matchNames": [
+    "Lombardy"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/88"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q25617977"
+   },
+   "point": {
+    "lon": 9.95,
+    "lat": 45.65,
+    "featureId": "wikidata:Q25617977",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "marne",
+   "label": "Marne",
+   "matchNames": [
+    "Marne"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/87"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q41983"
+   },
+   "point": {
+    "lon": 5.35,
+    "lat": 47.818333333333,
+    "featureId": "wikidata:Q41983",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "medway",
+   "label": "Medway",
+   "matchNames": [
+    "Medway"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1434222"
+   },
+   "point": {
+    "lon": 0.738333,
+    "lat": 51.4492,
+    "featureId": "wikidata:Q1434222",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "meuse",
+   "label": "Meuse",
+   "matchNames": [
+    "Meuse"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/66"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "middlesex",
+   "label": "Middlesex",
+   "matchNames": [
+    "Middlesex"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q19186"
+   },
+   "point": {
+    "lon": -0.26999999999999996,
+    "lat": 51.54,
+    "featureId": "wikidata:Q19186",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "nottingham",
+   "label": "Nottingham",
+   "matchNames": [
+    "Nottingham"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/33"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q41262"
+   },
+   "point": {
+    "lon": -1.15,
+    "lat": 52.95333333333333,
+    "featureId": "wikidata:Q41262",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "odo",
+   "label": "Odo",
+   "matchNames": [
+    "Odo"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/88"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "old-saxony",
+   "label": "Old Saxony",
+   "matchNames": [
+    "Old Saxony"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/72"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pavia",
+   "label": "Pavia",
+   "matchNames": [
+    "Pavia"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rhine",
+   "label": "Rhine",
+   "matchNames": [
+    "Rhine"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/88"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rochester",
+   "label": "Rochester",
+   "matchNames": [
+    "Rochester"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q507517"
+   },
+   "point": {
+    "lon": 0.50546,
+    "lat": 51.38764,
+    "featureId": "wikidata:Q507517",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ruim",
+   "label": "Ruim",
+   "matchNames": [
+    "Ruim"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sandwich",
+   "label": "Sandwich",
+   "matchNames": [
+    "Sandwich"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q26163"
+   },
+   "point": {
+    "lon": 1.3388888888889,
+    "lat": 51.274722222222,
+    "featureId": "wikidata:Q26163",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "scheldt",
+   "label": "Scheldt",
+   "matchNames": [
+    "Scheldt"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/68"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q37620"
+   },
+   "point": {
+    "lon": 3.2664,
+    "lat": 49.9864,
+    "featureId": "wikidata:Q37620",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "selwood-forest",
+   "label": "Selwood Forest",
+   "matchNames": [
+    "Selwood Forest"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "severn",
+   "label": "Severn",
+   "matchNames": [
+    "Severn"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/82"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q19682"
+   },
+   "point": {
+    "lon": -2.5436111111111,
+    "lat": 51.685277777778,
+    "featureId": "wikidata:Q19682",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "shaftesbury",
+   "label": "Shaftesbury",
+   "matchNames": [
+    "Shaftesbury"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/105"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q631444"
+   },
+   "point": {
+    "lon": -2.198,
+    "lat": 51.0066,
+    "featureId": "wikidata:Q631444",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "south-wales",
+   "label": "South Wales",
+   "matchNames": [
+    "South Wales"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1286223"
+   },
+   "point": {
+    "lon": -3.4,
+    "lat": 51.7,
+    "featureId": "wikidata:Q1286223",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-davids",
+   "label": "St. Davids",
+   "matchNames": [
+    "St. Davids"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/82"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q648732"
+   },
+   "point": {
+    "lon": -5.2686111111111,
+    "lat": 51.882222222222,
+    "featureId": "wikidata:Q648732",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-mary-s-church",
+   "label": "St. Mary’s church",
+   "matchNames": [
+    "St. Mary’s church"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/49"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stour",
+   "label": "Stour",
+   "matchNames": [
+    "Stour"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/70"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q26488824"
+   },
+   "point": {
+    "lon": 1.011326,
+    "lat": 51.970513,
+    "featureId": "wikidata:Q26488824",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tarrant",
+   "label": "Tarrant",
+   "matchNames": [
+    "Tarrant"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tenet",
+   "label": "Tenet",
+   "matchNames": [
+    "Tenet"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thanet",
+   "label": "Thanet",
+   "matchNames": [
+    "Thanet"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q590422"
+   },
+   "point": {
+    "lon": 1.3833333333333,
+    "lat": 51.35,
+    "featureId": "wikidata:Q590422",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "thetford",
+   "label": "Thetford",
+   "matchNames": [
+    "Thetford"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q237250"
+   },
+   "point": {
+    "lon": 0.74,
+    "lat": 52.41,
+    "featureId": "wikidata:Q237250",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "thornsæta",
+   "label": "Thornsæta",
+   "matchNames": [
+    "Thornsæta"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tigguocobauc",
+   "label": "Tigguocobauc",
+   "matchNames": [
+    "Tigguocobauc"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tyne",
+   "label": "Tyne",
+   "matchNames": [
+    "Tyne"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q216373"
+   },
+   "point": {
+    "lon": -1.4188888888889,
+    "lat": 55.010277777778,
+    "featureId": "wikidata:Q216373",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "wareham",
+   "label": "Wareham",
+   "matchNames": [
+    "Wareham"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q387419"
+   },
+   "point": {
+    "lon": -2.108,
+    "lat": 50.685,
+    "featureId": "wikidata:Q387419",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "wedmore",
+   "label": "Wedmore",
+   "matchNames": [
+    "Wedmore"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "western-wales",
+   "label": "Western Wales",
+   "matchNames": [
+    "Western Wales"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/82"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wicganbeorg",
+   "label": "Wicganbeorg",
+   "matchNames": [
+    "Wicganbeorg"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wido",
+   "label": "Wido",
+   "matchNames": [
+    "Wido"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/88"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wihtgaraburg",
+   "label": "Wihtgaraburg",
+   "matchNames": [
+    "Wihtgaraburg"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wiley",
+   "label": "Wiley",
+   "matchNames": [
+    "Wiley"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wimborne-minster",
+   "label": "Wimborne Minster",
+   "matchNames": [
+    "Wimborne Minster"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/44"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q535233"
+   },
+   "point": {
+    "lon": -1.978,
+    "lat": 50.804,
+    "featureId": "wikidata:Q535233",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "wisc",
+   "label": "Wisc",
+   "matchNames": [
+    "Wisc"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "worcester",
+   "label": "Worcester",
+   "matchNames": [
+    "Worcester"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/80"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1646181"
+   },
+   "point": {
+    "lon": -2.2205555555555554,
+    "lat": 52.19111111111111,
+    "featureId": "wikidata:Q1646181",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "yonne",
+   "label": "Yonne",
+   "matchNames": [
+    "Yonne"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/87"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q213967"
+   },
+   "point": {
+    "lon": 4.0108333333333,
+    "lat": 46.956111111111,
+    "featureId": "wikidata:Q213967",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  }
+ ],
+ "events": [
+  {
+   "key": "ashdown",
+   "label": "Ashdown",
+   "matchNames": [
+    "Ashdown"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/40",
+    "asser-s-life-of-king-alfred/42"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aclea",
+   "label": "Aclea",
+   "matchNames": [
+    "Aclea"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/8"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "æthelred-s-death",
+   "label": "Æthelred’s Death",
+   "matchNames": [
+    "Æthelred’s Death"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/44"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alfred-begins-the-attack",
+   "label": "Alfred begins the Attack",
+   "matchNames": [
+    "Alfred begins the Attack"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/41"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alfred-s-battle-at-sea",
+   "label": "Alfred’s Battle at Sea",
+   "matchNames": [
+    "Alfred’s Battle at Sea"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/51"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alfred-s-naval-battle-at-the-mouth-of-the-stour",
+   "label": "Alfred’s Naval Battle at the Mouth of the Stour",
+   "matchNames": [
+    "Alfred’s Naval Battle at the Mouth of the Stour"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/70"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alfred-s-naval-battle-with-the-danes",
+   "label": "Alfred’s Naval Battle with the Danes",
+   "matchNames": [
+    "Alfred’s Naval Battle with the Danes"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/67"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "battle-of-ashdown",
+   "label": "Battle of Ashdown",
+   "matchNames": [
+    "Battle of Ashdown"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/40"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "battle-of-basing",
+   "label": "Battle of Basing",
+   "matchNames": [
+    "Battle of Basing"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/43"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "battle-of-edington",
+   "label": "Battle of Edington",
+   "matchNames": [
+    "Battle of Edington"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/59"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "battle-of-reading",
+   "label": "Battle of Reading",
+   "matchNames": [
+    "Battle of Reading"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/39"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "battle-of-wilton",
+   "label": "Battle of Wilton",
+   "matchNames": [
+    "Battle of Wilton"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/45"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cynwit",
+   "label": "Cynwit",
+   "matchNames": [
+    "Cynwit"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/57"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "death-of-pope-marinus",
+   "label": "Death of Pope Marinus",
+   "matchNames": [
+    "Death of Pope Marinus"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/74"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "deliverance-of-rochester",
+   "label": "Deliverance of Rochester",
+   "matchNames": [
+    "Deliverance of Rochester"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/69"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norman-conquest",
+   "label": "Norman Conquest",
+   "matchNames": [
+    "Norman Conquest"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rebellion-of-æthelbald",
+   "label": "Rebellion of Æthelbald",
+   "matchNames": [
+    "Rebellion of Æthelbald"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/15"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wilton",
+   "label": "Wilton",
+   "matchNames": [
+    "Wilton"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/45"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "danes",
+   "label": "Danes",
+   "matchNames": [
+    "Danes"
+   ],
+   "units": [
+    "preface/8",
+    "asser-s-life-of-king-alfred/6",
+    "asser-s-life-of-king-alfred/7",
+    "asser-s-life-of-king-alfred/9",
+    "asser-s-life-of-king-alfred/23",
+    "asser-s-life-of-king-alfred/29",
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/34",
+    "asser-s-life-of-king-alfred/35",
+    "asser-s-life-of-king-alfred/36",
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/49",
+    "asser-s-life-of-king-alfred/50",
+    "asser-s-life-of-king-alfred/52",
+    "asser-s-life-of-king-alfred/55",
+    "asser-s-life-of-king-alfred/57",
+    "asser-s-life-of-king-alfred/60",
+    "asser-s-life-of-king-alfred/61",
+    "asser-s-life-of-king-alfred/63",
+    "asser-s-life-of-king-alfred/65",
+    "asser-s-life-of-king-alfred/66",
+    "asser-s-life-of-king-alfred/72",
+    "asser-s-life-of-king-alfred/87"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christians",
+   "label": "Christians",
+   "matchNames": [
+    "Christians"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/1",
+    "asser-s-life-of-king-alfred/6",
+    "asser-s-life-of-king-alfred/8",
+    "asser-s-life-of-king-alfred/12",
+    "asser-s-life-of-king-alfred/15",
+    "asser-s-life-of-king-alfred/21",
+    "asser-s-life-of-king-alfred/30",
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/39",
+    "asser-s-life-of-king-alfred/40",
+    "asser-s-life-of-king-alfred/41",
+    "asser-s-life-of-king-alfred/42",
+    "asser-s-life-of-king-alfred/45",
+    "asser-s-life-of-king-alfred/56",
+    "asser-s-life-of-king-alfred/57",
+    "asser-s-life-of-king-alfred/72"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "mercia",
+   "label": "Mercia",
+   "matchNames": [
+    "Mercian",
+    "Mercia"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/7",
+    "asser-s-life-of-king-alfred/10",
+    "asser-s-life-of-king-alfred/17",
+    "asser-s-life-of-king-alfred/32",
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/35",
+    "asser-s-life-of-king-alfred/49",
+    "asser-s-life-of-king-alfred/54",
+    "asser-s-life-of-king-alfred/76",
+    "asser-s-life-of-king-alfred/77",
+    "asser-s-life-of-king-alfred/78",
+    "asser-s-life-of-king-alfred/80",
+    "asser-s-life-of-king-alfred/86",
+    "asser-s-life-of-king-alfred/109"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anglo-saxons",
+   "label": "Anglo-Saxons",
+   "matchNames": [
+    "Anglo-Saxons"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/1",
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/16",
+    "asser-s-life-of-king-alfred/24",
+    "asser-s-life-of-king-alfred/67",
+    "asser-s-life-of-king-alfred/70",
+    "asser-s-life-of-king-alfred/74",
+    "asser-s-life-of-king-alfred/76",
+    "asser-s-life-of-king-alfred/86",
+    "asser-s-life-of-king-alfred/90"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "franks",
+   "label": "Franks",
+   "matchNames": [
+    "Franks"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/14",
+    "asser-s-life-of-king-alfred/18",
+    "asser-s-life-of-king-alfred/20",
+    "asser-s-life-of-king-alfred/65",
+    "asser-s-life-of-king-alfred/71",
+    "asser-s-life-of-king-alfred/73",
+    "asser-s-life-of-king-alfred/79",
+    "asser-s-life-of-king-alfred/88",
+    "appendix-ii-letter-from-fulco-archbishop/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saxons",
+   "label": "Saxons",
+   "matchNames": [
+    "Saxons"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/8",
+    "asser-s-life-of-king-alfred/18",
+    "asser-s-life-of-king-alfred/45",
+    "asser-s-life-of-king-alfred/46",
+    "asser-s-life-of-king-alfred/69",
+    "asser-s-life-of-king-alfred/72",
+    "asser-s-life-of-king-alfred/86",
+    "asser-s-life-of-king-alfred/89"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "west-saxons",
+   "label": "West Saxons",
+   "matchNames": [
+    "West Saxons"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/2",
+    "asser-s-life-of-king-alfred/16",
+    "asser-s-life-of-king-alfred/17",
+    "asser-s-life-of-king-alfred/20",
+    "asser-s-life-of-king-alfred/27",
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/80"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mercians",
+   "label": "Mercians",
+   "matchNames": [
+    "Mercians"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/33",
+    "asser-s-life-of-king-alfred/47",
+    "asser-s-life-of-king-alfred/48",
+    "asser-s-life-of-king-alfred/54",
+    "asser-s-life-of-king-alfred/80",
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wessex",
+   "label": "Wessex",
+   "matchNames": [
+    "Wessex"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/15",
+    "asser-s-life-of-king-alfred/16",
+    "asser-s-life-of-king-alfred/82",
+    "asser-s-life-of-king-alfred/84",
+    "asser-s-life-of-king-alfred/109"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "angles",
+   "label": "Angles",
+   "matchNames": [
+    "Angles"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/38",
+    "asser-s-life-of-king-alfred/86",
+    "appendix-ii-letter-from-fulco-archbishop/1",
+    "appendix-ii-letter-from-fulco-archbishop/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gauls",
+   "label": "Gauls",
+   "matchNames": [
+    "Gauls"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/73",
+    "asser-s-life-of-king-alfred/79",
+    "asser-s-life-of-king-alfred/103"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "west-franks",
+   "label": "West Franks",
+   "matchNames": [
+    "West Franks"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/71",
+    "asser-s-life-of-king-alfred/73",
+    "asser-s-life-of-king-alfred/85"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frisians",
+   "label": "Frisians",
+   "matchNames": [
+    "Frisians"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/72",
+    "asser-s-life-of-king-alfred/79"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "northumbrians",
+   "label": "Northumbrians",
+   "matchNames": [
+    "Northumbrians"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/30",
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "old-saxons",
+   "label": "Old Saxons",
+   "matchNames": [
+    "Old Saxons"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/72",
+    "asser-s-life-of-king-alfred/73"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bretons",
+   "label": "Bretons",
+   "matchNames": [
+    "Bretons"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/79"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "danes-at-condé",
+   "label": "Danes at Condé",
+   "matchNames": [
+    "Danes at Condé"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/68"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "east-angles",
+   "label": "East Angles",
+   "matchNames": [
+    "East Angles"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/36"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "east-saxons",
+   "label": "East Saxons",
+   "matchNames": [
+    "East Saxons"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gaini",
+   "label": "Gaini",
+   "matchNames": [
+    "Gaini"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "germanic-peoples",
+   "label": "Germanic peoples",
+   "matchNames": [
+    "Germanic peoples"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goth",
+   "label": "Goth",
+   "matchNames": [
+    "Goth"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greeks",
+   "label": "Greeks",
+   "matchNames": [
+    "Greeks"
+   ],
+   "units": [
+    "appendix-i-alfred-s-preface-to/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gwent",
+   "label": "Gwent",
+   "matchNames": [
+    "Gwent"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/83"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hebrews",
+   "label": "Hebrews",
+   "matchNames": [
+    "Hebrews"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/79"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hwicce",
+   "label": "Hwicce",
+   "matchNames": [
+    "Hwicce"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "irish",
+   "label": "Irish",
+   "matchNames": [
+    "Irish"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/79"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jutes",
+   "label": "Jutes",
+   "matchNames": [
+    "Jutes"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "picts",
+   "label": "Picts",
+   "matchNames": [
+    "Picts"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "romans",
+   "label": "Romans",
+   "matchNames": [
+    "Romans"
+   ],
+   "units": [
+    "appendix-i-alfred-s-preface-to/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saxon-colony",
+   "label": "Saxon Colony",
+   "matchNames": [
+    "Saxon Colony"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/74"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "south-saxons",
+   "label": "South Saxons",
+   "matchNames": [
+    "South Saxons"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/82"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "strathclyde",
+   "label": "Strathclyde",
+   "matchNames": [
+    "Strathclyde"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-danes-break-their-treaty",
+   "label": "The Danes break their Treaty",
+   "matchNames": [
+    "The Danes break their Treaty"
+   ],
+   "units": [
+    "asser-s-life-of-king-alfred/75"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yale-university",
+   "label": "Yale University",
+   "matchNames": [
+    "Yale University"
+   ],
+   "units": [
+    "preface/10"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Saxon",
+   "kind": "other"
+  },
+  {
+   "label": "American Journal of Philology",
+   "kind": "other"
+  },
+  {
+   "label": "Bohn’s Six Old English Chronicles",
+   "kind": "other"
+  },
+  {
+   "label": "Church Historians of England",
+   "kind": "other"
+  },
+  {
+   "label": "Enchiridion",
+   "kind": "other"
+  },
+  {
+   "label": "Frankish",
+   "kind": "other"
+  },
+  {
+   "label": "Geata",
+   "kind": "other"
+  },
+  {
+   "label": "Geta",
+   "kind": "other"
+  },
+  {
+   "label": "Handbook",
+   "kind": "other"
+  },
+  {
+   "label": "Hebrew",
+   "kind": "other"
+  },
+  {
+   "label": "Jews",
+   "kind": "other"
+  },
+  {
+   "label": "Monastery",
+   "kind": "other"
+  },
+  {
+   "label": "Oxford",
+   "kind": "other"
+  },
+  {
+   "label": "Paschal Poem",
+   "kind": "other"
+  },
+  {
+   "label": "Pastoralis",
+   "kind": "other"
+  },
+  {
+   "label": "Shepherd’s Book",
+   "kind": "other"
+  },
+  {
+   "label": "Welsh",
+   "kind": "other"
+  },
+  {
+   "label": "Alemanni",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Louis II",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Louis III",
+   "kind": "printed only inside a longer name"
+  }
+ ]
+}

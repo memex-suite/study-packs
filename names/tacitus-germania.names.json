@@ -1,0 +1,2233 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "tacitus-germania",
+ "editionId": "latin-perseus-germania",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-15",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-15",
+ "setting": {
+  "startYear": 98,
+  "endYear": 98
+ },
+ "counts": {
+  "people": 33,
+  "places": 43,
+  "events": 0,
+  "groups": 77,
+  "identified": 3,
+  "located": 2
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c24",
+   "c46"
+  ],
+  "reference": {
+   "names": 8,
+   "recurring": 2
+  },
+  "coverage": 1,
+  "correctness": 1,
+  "checkedEntries": 18
+ },
+ "people": [
+  {
+   "key": "hercules",
+   "label": "Hercules",
+   "matchNames": [
+    "Herculem",
+    "Hercules"
+   ],
+   "units": [
+    "c3/1",
+    "c9/1",
+    "c34/2",
+    "c34/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iulius",
+   "label": "Iulius",
+   "matchNames": [
+    "Iulius"
+   ],
+   "units": [
+    "c28/1",
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "auriniam",
+   "label": "Auriniam",
+   "matchNames": [
+    "Auriniam"
+   ],
+   "units": [
+    "c8/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "c-caesaris",
+   "label": "C. Caesaris",
+   "matchNames": [
+    "C. Caesaris"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "c-marius",
+   "label": "C. Marius",
+   "matchNames": [
+    "C. Marius"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caecilio-metello",
+   "label": "Caecilio Metello",
+   "matchNames": [
+    "Caecilio Metello"
+   ],
+   "units": [
+    "c37/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caesari",
+   "label": "Caesari",
+   "matchNames": [
+    "Caesari"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carbone",
+   "label": "Carbone",
+   "matchNames": [
+    "Carbone"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cassio",
+   "label": "Cassio",
+   "matchNames": [
+    "Cassio"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "castorem",
+   "label": "Castorem",
+   "matchNames": [
+    "Castorem"
+   ],
+   "units": [
+    "c43/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crassi",
+   "label": "Crassi",
+   "matchNames": [
+    "Crassi"
+   ],
+   "units": [
+    "c37/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "druso-germanico",
+   "label": "Druso Germanico",
+   "matchNames": [
+    "Druso Germanico"
+   ],
+   "units": [
+    "c34/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "drusus",
+   "label": "Drusus",
+   "matchNames": [
+    "Drusus"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q156778"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "germanicus",
+   "label": "Germanicus",
+   "matchNames": [
+    "Germanicus"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q191039"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "hellusios",
+   "label": "Hellusios",
+   "matchNames": [
+    "Hellusios"
+   ],
+   "units": [
+    "c46/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "laertae",
+   "label": "Laertae",
+   "matchNames": [
+    "Laertae"
+   ],
+   "units": [
+    "c3/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "manno",
+   "label": "Manno",
+   "matchNames": [
+    "Manno"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mannum",
+   "label": "Mannum",
+   "matchNames": [
+    "Mannum"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marobodui",
+   "label": "Marobodui",
+   "matchNames": [
+    "Marobodui"
+   ],
+   "units": [
+    "c42/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mercurium",
+   "label": "Mercurium",
+   "matchNames": [
+    "Mercurium"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nero",
+   "label": "Nero",
+   "matchNames": [
+    "Nero"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1413"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "oxionas",
+   "label": "Oxionas",
+   "matchNames": [
+    "Oxionas"
+   ],
+   "units": [
+    "c46/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pacoro",
+   "label": "Pacoro",
+   "matchNames": [
+    "Pacoro"
+   ],
+   "units": [
+    "c37/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "papirio-carbone",
+   "label": "Papirio Carbone",
+   "matchNames": [
+    "Papirio Carbone"
+   ],
+   "units": [
+    "c37/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pollucemque",
+   "label": "Pollucemque",
+   "matchNames": [
+    "Pollucemque"
+   ],
+   "units": [
+    "c43/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scauro-aurelio",
+   "label": "Scauro Aurelio",
+   "matchNames": [
+    "Scauro Aurelio"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "servilio-caepione-maximoque-mallio",
+   "label": "Servilio Caepione Maximoque Mallio",
+   "matchNames": [
+    "Servilio Caepione Maximoque Mallio"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "traiani",
+   "label": "Traiani",
+   "matchNames": [
+    "Traiani"
+   ],
+   "units": [
+    "c37/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tudri",
+   "label": "Tudri",
+   "matchNames": [
+    "Tudri"
+   ],
+   "units": [
+    "c42/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tuistonem",
+   "label": "Tuistonem",
+   "matchNames": [
+    "Tuistonem"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ulixen",
+   "label": "Ulixen",
+   "matchNames": [
+    "Ulixen",
+    "Ulixi"
+   ],
+   "units": [
+    "c3/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "varum",
+   "label": "Varum",
+   "matchNames": [
+    "Varum"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ventidium",
+   "label": "Ventidium",
+   "matchNames": [
+    "Ventidium"
+   ],
+   "units": [
+    "c37/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "germaniae",
+   "label": "Germaniae",
+   "matchNames": [
+    "Germaniae",
+    "Germania"
+   ],
+   "units": [
+    "c1/1",
+    "c2/5",
+    "c3/3",
+    "c4/1",
+    "c5/3",
+    "c27/3",
+    "c29/4",
+    "c30/1",
+    "c37/1",
+    "c37/2",
+    "c38/1",
+    "c41/1",
+    "c42/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oceanus",
+   "label": "Oceanus",
+   "matchNames": [
+    "Oceanum",
+    "Oceanus"
+   ],
+   "units": [
+    "c1/1",
+    "c2/1",
+    "c3/3",
+    "c17/2",
+    "c34/1",
+    "c34/2",
+    "c34/3",
+    "c44/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rhenum",
+   "label": "Rhenum",
+   "matchNames": [
+    "Rhenum"
+   ],
+   "units": [
+    "c2/5",
+    "c29/3",
+    "c29/4",
+    "c32/1",
+    "c41/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "germaniam",
+   "label": "Germaniam",
+   "matchNames": [
+    "Germaniam"
+   ],
+   "units": [
+    "c2/2",
+    "c28/1",
+    "c28/3",
+    "c35/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oceano",
+   "label": "Oceano",
+   "matchNames": [
+    "Oceano"
+   ],
+   "units": [
+    "c1/2",
+    "c2/3",
+    "c44/1",
+    "c44/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rheni",
+   "label": "Rheni",
+   "matchNames": [
+    "Rheni"
+   ],
+   "units": [
+    "c3/3",
+    "c28/4",
+    "c28/5",
+    "c29/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallias",
+   "label": "Gallias",
+   "matchNames": [
+    "Gallias"
+   ],
+   "units": [
+    "c5/1",
+    "c27/3",
+    "c37/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "danubium",
+   "label": "Danubium",
+   "matchNames": [
+    "Danubiumque",
+    "Danubium"
+   ],
+   "units": [
+    "c29/4",
+    "c41/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "italia",
+   "label": "Italia",
+   "matchNames": [
+    "Italia"
+   ],
+   "units": [
+    "c2/2",
+    "c37/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "naharvalos",
+   "label": "Naharvalos",
+   "matchNames": [
+    "Naharvalos"
+   ],
+   "units": [
+    "c43/3",
+    "c43/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pannoniam",
+   "label": "Pannoniam",
+   "matchNames": [
+    "Pannoniam"
+   ],
+   "units": [
+    "c5/1",
+    "c28/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abnobae",
+   "label": "Abnobae",
+   "matchNames": [
+    "Abnobae"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "matchNames": [
+    "Africa"
+   ],
+   "units": [
+    "c2/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "matchNames": [
+    "Asia"
+   ],
+   "units": [
+    "c2/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boihaemi",
+   "label": "Boihaemi",
+   "matchNames": [
+    "Boihaemi"
+   ],
+   "units": [
+    "c28/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "danubius",
+   "label": "Danubius",
+   "matchNames": [
+    "Danubius"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallia",
+   "label": "Gallia",
+   "matchNames": [
+    "Gallia"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q38060"
+   },
+   "point": {
+    "lon": 2.9,
+    "lat": 46.5,
+    "featureId": "wikidata:Q38060",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "helisios",
+   "label": "Helisios",
+   "matchNames": [
+    "Helisios"
+   ],
+   "units": [
+    "c43/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "herculis-columnas",
+   "label": "Herculis columnas",
+   "matchNames": [
+    "Herculis columnas"
+   ],
+   "units": [
+    "c34/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hercyniam",
+   "label": "Hercyniam",
+   "matchNames": [
+    "Hercyniam"
+   ],
+   "units": [
+    "c28/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hercynio",
+   "label": "Hercynio",
+   "matchNames": [
+    "Hercynio"
+   ],
+   "units": [
+    "c30/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hermunduris-albis",
+   "label": "Hermunduris Albis",
+   "matchNames": [
+    "Hermunduris Albis"
+   ],
+   "units": [
+    "c41/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hispaniae",
+   "label": "Hispaniae",
+   "matchNames": [
+    "Hispaniae"
+   ],
+   "units": [
+    "c37/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isidi",
+   "label": "Isidi",
+   "matchNames": [
+    "Isidi"
+   ],
+   "units": [
+    "c9/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "manimos",
+   "label": "Manimos",
+   "matchNames": [
+    "Manimos"
+   ],
+   "units": [
+    "c43/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moenum",
+   "label": "Moenum",
+   "matchNames": [
+    "Moenum"
+   ],
+   "units": [
+    "c28/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nerthum",
+   "label": "Nerthum",
+   "matchNames": [
+    "Nerthum"
+   ],
+   "units": [
+    "c40/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "noricum",
+   "label": "Noricum",
+   "matchNames": [
+    "Noricum"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "occidentis",
+   "label": "Occidentis",
+   "matchNames": [
+    "Occidentis"
+   ],
+   "units": [
+    "c45/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oceani",
+   "label": "Oceani",
+   "matchNames": [
+    "Oceani"
+   ],
+   "units": [
+    "c40/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oceano-cimbri",
+   "label": "Oceano Cimbri",
+   "matchNames": [
+    "Oceano Cimbri"
+   ],
+   "units": [
+    "c37/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ponticum-mare",
+   "label": "Ponticum mare",
+   "matchNames": [
+    "Ponticum mare"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "raetiae",
+   "label": "Raetiae",
+   "matchNames": [
+    "Raetiae"
+   ],
+   "units": [
+    "c41/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "raeticarum-alpium",
+   "label": "Raeticarum Alpium",
+   "matchNames": [
+    "Raeticarum Alpium"
+   ],
+   "units": [
+    "c1/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reudigni",
+   "label": "Reudigni",
+   "matchNames": [
+    "Reudigni"
+   ],
+   "units": [
+    "c40/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rhenus",
+   "label": "Rhenus",
+   "matchNames": [
+    "Rhenus"
+   ],
+   "units": [
+    "c1/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q584"
+   },
+   "point": {
+    "lon": 4.0930555555556,
+    "lat": 51.980833333333,
+    "featureId": "wikidata:Q584",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "suebiae",
+   "label": "Suebiae",
+   "matchNames": [
+    "Suebiae"
+   ],
+   "units": [
+    "c46/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "suebiam",
+   "label": "Suebiam",
+   "matchNames": [
+    "Suebiam"
+   ],
+   "units": [
+    "c43/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "suebici-maris",
+   "label": "Suebici maris",
+   "matchNames": [
+    "Suebici maris"
+   ],
+   "units": [
+    "c45/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "suionas",
+   "label": "Suionas",
+   "matchNames": [
+    "Suionas"
+   ],
+   "units": [
+    "c45/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "suionum",
+   "label": "Suionum",
+   "matchNames": [
+    "Suionum"
+   ],
+   "units": [
+    "c44/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "veledam",
+   "label": "Veledam",
+   "matchNames": [
+    "Veledam"
+   ],
+   "units": [
+    "c8/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vespasiano",
+   "label": "Vespasiano",
+   "matchNames": [
+    "Vespasiano"
+   ],
+   "units": [
+    "c8/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [],
+ "groups": [
+  {
+   "key": "suebi",
+   "label": "Suebi",
+   "matchNames": [
+    "Sueborum",
+    "Suebis",
+    "Suebos",
+    "Suebi"
+   ],
+   "units": [
+    "c2/4",
+    "c9/2",
+    "c38/1",
+    "c38/2",
+    "c38/3",
+    "c39/1",
+    "c39/4",
+    "c41/1",
+    "c43/1",
+    "c45/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "germanorum",
+   "label": "Germanorum",
+   "matchNames": [
+    "Germanorum"
+   ],
+   "units": [
+    "c16/1",
+    "c27/3",
+    "c28/3",
+    "c28/4",
+    "c31/1",
+    "c37/3",
+    "c41/1",
+    "c44/1",
+    "c45/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "germanos",
+   "label": "Germanos",
+   "matchNames": [
+    "Germanos"
+   ],
+   "units": [
+    "c2/1",
+    "c30/2",
+    "c35/2",
+    "c43/1",
+    "c44/4",
+    "c46/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chattos",
+   "label": "Chattos",
+   "matchNames": [
+    "Chattos"
+   ],
+   "units": [
+    "c30/1",
+    "c30/3",
+    "c31/1",
+    "c32/2",
+    "c35/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sarmatae",
+   "label": "Sarmatae",
+   "matchNames": [
+    "Sarmatarum",
+    "Sarmatae",
+    "Sarmatis"
+   ],
+   "units": [
+    "c1/1",
+    "c17/1",
+    "c43/2",
+    "c46/1",
+    "c46/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "germani",
+   "label": "Germani",
+   "matchNames": [
+    "Germanis",
+    "Germani"
+   ],
+   "units": [
+    "c2/5",
+    "c37/5",
+    "c38/2",
+    "c46/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chatti",
+   "label": "Chatti",
+   "matchNames": [
+    "Chattis",
+    "Chatti"
+   ],
+   "units": [
+    "c30/1",
+    "c32/1",
+    "c36/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chattorum",
+   "label": "Chattorum",
+   "matchNames": [
+    "Chattorum"
+   ],
+   "units": [
+    "c29/1",
+    "c31/4",
+    "c38/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fennorum",
+   "label": "Fennorum",
+   "matchNames": [
+    "Fennosque",
+    "Fennorum",
+    "Fennis"
+   ],
+   "units": [
+    "c46/1",
+    "c46/2",
+    "c46/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallorum",
+   "label": "Gallorum",
+   "matchNames": [
+    "Gallorum"
+   ],
+   "units": [
+    "c28/1",
+    "c28/4",
+    "c29/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "angrivarios",
+   "label": "Angrivarios",
+   "matchNames": [
+    "Angrivarios"
+   ],
+   "units": [
+    "c33/1",
+    "c34/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chamavos",
+   "label": "Chamavos",
+   "matchNames": [
+    "Chamavos"
+   ],
+   "units": [
+    "c33/1",
+    "c34/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chaucorum",
+   "label": "Chaucorum",
+   "matchNames": [
+    "Chaucorum"
+   ],
+   "units": [
+    "c35/1",
+    "c36/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cherusci",
+   "label": "Cherusci",
+   "matchNames": [
+    "Cherusci"
+   ],
+   "units": [
+    "c36/1",
+    "c36/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cotini",
+   "label": "Cotini",
+   "matchNames": [
+    "Cotini"
+   ],
+   "units": [
+    "c43/1",
+    "c43/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frisiis",
+   "label": "Frisiis",
+   "matchNames": [
+    "Frisiis"
+   ],
+   "units": [
+    "c34/1",
+    "c35/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallica",
+   "label": "Gallica",
+   "matchNames": [
+    "Gallica"
+   ],
+   "units": [
+    "c28/2",
+    "c43/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallos",
+   "label": "Gallos",
+   "matchNames": [
+    "Gallos"
+   ],
+   "units": [
+    "c2/5",
+    "c28/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "osi",
+   "label": "Osi",
+   "matchNames": [
+    "Osi"
+   ],
+   "units": [
+    "c28/3",
+    "c43/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parthi",
+   "label": "Parthi",
+   "matchNames": [
+    "Parthi"
+   ],
+   "units": [
+    "c17/1",
+    "c37/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peucini",
+   "label": "Peucini",
+   "matchNames": [
+    "Peucinorum",
+    "Peucinos",
+    "Peucini"
+   ],
+   "units": [
+    "c46/1",
+    "c46/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quadi",
+   "label": "Quadi",
+   "matchNames": [
+    "Quadi"
+   ],
+   "units": [
+    "c42/1",
+    "c43/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "romani",
+   "label": "Romani",
+   "matchNames": [
+    "Romani"
+   ],
+   "units": [
+    "c29/1",
+    "c29/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tencteri",
+   "label": "Tencteri",
+   "matchNames": [
+    "Tencteris",
+    "Tencteri"
+   ],
+   "units": [
+    "c32/1",
+    "c32/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aestiorum-gentes",
+   "label": "Aestiorum gentes",
+   "matchNames": [
+    "Aestiorum gentes"
+   ],
+   "units": [
+    "c45/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "agrippinenses",
+   "label": "Agrippinenses",
+   "matchNames": [
+    "Agrippinenses"
+   ],
+   "units": [
+    "c28/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anglii",
+   "label": "Anglii",
+   "matchNames": [
+    "Anglii"
+   ],
+   "units": [
+    "c40/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aravisci",
+   "label": "Aravisci",
+   "matchNames": [
+    "Aravisci"
+   ],
+   "units": [
+    "c28/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arsacis",
+   "label": "Arsacis",
+   "matchNames": [
+    "Arsacis"
+   ],
+   "units": [
+    "c37/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aviones",
+   "label": "Aviones",
+   "matchNames": [
+    "Aviones"
+   ],
+   "units": [
+    "c40/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bastarnas",
+   "label": "Bastarnas",
+   "matchNames": [
+    "Bastarnas"
+   ],
+   "units": [
+    "c46/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "batavi",
+   "label": "Batavi",
+   "matchNames": [
+    "Batavi"
+   ],
+   "units": [
+    "c29/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boii",
+   "label": "Boii",
+   "matchNames": [
+    "Boii"
+   ],
+   "units": [
+    "c28/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bructeri",
+   "label": "Bructeri",
+   "matchNames": [
+    "Bructeri"
+   ],
+   "units": [
+    "c33/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chauci",
+   "label": "Chauci",
+   "matchNames": [
+    "Chauci"
+   ],
+   "units": [
+    "c35/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cheruscorum",
+   "label": "Cheruscorum",
+   "matchNames": [
+    "Cheruscorum"
+   ],
+   "units": [
+    "c36/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cimbrorum",
+   "label": "Cimbrorum",
+   "matchNames": [
+    "Cimbrorum"
+   ],
+   "units": [
+    "c37/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "decumates",
+   "label": "Decumates",
+   "matchNames": [
+    "Decumates"
+   ],
+   "units": [
+    "c29/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eudoses",
+   "label": "Eudoses",
+   "matchNames": [
+    "Eudoses"
+   ],
+   "units": [
+    "c40/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fosi",
+   "label": "Fosi",
+   "matchNames": [
+    "Fosi"
+   ],
+   "units": [
+    "c36/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gambrivios",
+   "label": "Gambrivios",
+   "matchNames": [
+    "Gambrivios"
+   ],
+   "units": [
+    "c2/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "harii",
+   "label": "Harii",
+   "matchNames": [
+    "Harii"
+   ],
+   "units": [
+    "c43/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "harios",
+   "label": "Harios",
+   "matchNames": [
+    "Harios"
+   ],
+   "units": [
+    "c43/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helveconas",
+   "label": "Helveconas",
+   "matchNames": [
+    "Helveconas"
+   ],
+   "units": [
+    "c43/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helvetii",
+   "label": "Helvetii",
+   "matchNames": [
+    "Helvetii"
+   ],
+   "units": [
+    "c28/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "herminones",
+   "label": "Herminones",
+   "matchNames": [
+    "Herminones"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hermundurorum",
+   "label": "Hermundurorum",
+   "matchNames": [
+    "Hermundurorum"
+   ],
+   "units": [
+    "c41/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ingaevones",
+   "label": "Ingaevones",
+   "matchNames": [
+    "Ingaevones"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "istaevones",
+   "label": "Istaevones",
+   "matchNames": [
+    "Istaevones"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "langobardos",
+   "label": "Langobardos",
+   "matchNames": [
+    "Langobardos"
+   ],
+   "units": [
+    "c40/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lemovii",
+   "label": "Lemovii",
+   "matchNames": [
+    "Lemovii"
+   ],
+   "units": [
+    "c44/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lugiorum",
+   "label": "Lugiorum",
+   "matchNames": [
+    "Lugiorum"
+   ],
+   "units": [
+    "c43/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lugios-gotones",
+   "label": "Lugios Gotones",
+   "matchNames": [
+    "Lugios Gotones"
+   ],
+   "units": [
+    "c44/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marsos",
+   "label": "Marsos",
+   "matchNames": [
+    "Marsos"
+   ],
+   "units": [
+    "c2/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mattiacorum",
+   "label": "Mattiacorum",
+   "matchNames": [
+    "Mattiacorum"
+   ],
+   "units": [
+    "c29/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nemetes",
+   "label": "Nemetes",
+   "matchNames": [
+    "Nemetes"
+   ],
+   "units": [
+    "c28/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nervii",
+   "label": "Nervii",
+   "matchNames": [
+    "Nervii"
+   ],
+   "units": [
+    "c28/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nuitones",
+   "label": "Nuitones",
+   "matchNames": [
+    "Nuitones"
+   ],
+   "units": [
+    "c40/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poeni",
+   "label": "Poeni",
+   "matchNames": [
+    "Poeni"
+   ],
+   "units": [
+    "c37/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "romano",
+   "label": "Romano",
+   "matchNames": [
+    "Romano"
+   ],
+   "units": [
+    "c37/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rugii",
+   "label": "Rugii",
+   "matchNames": [
+    "Rugii"
+   ],
+   "units": [
+    "c44/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "samnis",
+   "label": "Samnis",
+   "matchNames": [
+    "Samnis"
+   ],
+   "units": [
+    "c37/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "semnones",
+   "label": "Semnones",
+   "matchNames": [
+    "Semnones"
+   ],
+   "units": [
+    "c39/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "semnonum",
+   "label": "Semnonum",
+   "matchNames": [
+    "Semnonum"
+   ],
+   "units": [
+    "c39/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sitonum-gentes",
+   "label": "Sitonum gentes",
+   "matchNames": [
+    "Sitonum gentes"
+   ],
+   "units": [
+    "c45/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "suarines",
+   "label": "Suarines",
+   "matchNames": [
+    "Suarines"
+   ],
+   "units": [
+    "c40/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "suionibus",
+   "label": "Suionibus",
+   "matchNames": [
+    "Suionibus"
+   ],
+   "units": [
+    "c45/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tencteros",
+   "label": "Tencteros",
+   "matchNames": [
+    "Tencteros"
+   ],
+   "units": [
+    "c33/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "treveri",
+   "label": "Treveri",
+   "matchNames": [
+    "Treveri"
+   ],
+   "units": [
+    "c28/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "triboci",
+   "label": "Triboci",
+   "matchNames": [
+    "Triboci"
+   ],
+   "units": [
+    "c28/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tungri",
+   "label": "Tungri",
+   "matchNames": [
+    "Tungri"
+   ],
+   "units": [
+    "c2/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ubii",
+   "label": "Ubii",
+   "matchNames": [
+    "Ubii"
+   ],
+   "units": [
+    "c28/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "usipi",
+   "label": "Usipi",
+   "matchNames": [
+    "Usipi"
+   ],
+   "units": [
+    "c32/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vandilios",
+   "label": "Vandilios",
+   "matchNames": [
+    "Vandilios"
+   ],
+   "units": [
+    "c2/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vangiones",
+   "label": "Vangiones",
+   "matchNames": [
+    "Vangiones"
+   ],
+   "units": [
+    "c28/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "varini",
+   "label": "Varini",
+   "matchNames": [
+    "Varini"
+   ],
+   "units": [
+    "c40/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "venethi",
+   "label": "Venethi",
+   "matchNames": [
+    "Venethi"
+   ],
+   "units": [
+    "c46/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Alcis",
+   "kind": "other"
+  },
+  {
+   "label": "Britannicae",
+   "kind": "other"
+  },
+  {
+   "label": "Germanicae",
+   "kind": "other"
+  },
+  {
+   "label": "Graecis",
+   "kind": "other"
+  },
+  {
+   "label": "Martem",
+   "kind": "other"
+  },
+  {
+   "label": "Oriens",
+   "kind": "other"
+  },
+  {
+   "label": "Orientis",
+   "kind": "other"
+  },
+  {
+   "label": "Romana",
+   "kind": "other"
+  },
+  {
+   "label": "Romanae",
+   "kind": "other"
+  },
+  {
+   "label": "Romanis",
+   "kind": "other"
+  },
+  {
+   "label": "Terram matrem",
+   "kind": "other"
+  }
+ ]
+}

@@ -1,0 +1,1849 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "bandamanna-saga",
+ "editionId": "morris-magnusson-sagadb-bandamanna-saga",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-15",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-15",
+ "setting": {
+  "startYear": 1050,
+  "endYear": 1060
+ },
+ "counts": {
+  "people": 46,
+  "places": 40,
+  "events": 8,
+  "groups": 6,
+  "identified": 1,
+  "located": 1
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c7",
+   "c13"
+  ],
+  "reference": {
+   "names": 38,
+   "recurring": 16
+  },
+  "coverage": 1,
+  "correctness": 0.975,
+  "checkedEntries": 40
+ },
+ "people": [
+  {
+   "key": "odd",
+   "label": "Odd",
+   "matchNames": [
+    "Odd"
+   ],
+   "units": [
+    "c1/2",
+    "c1/3",
+    "c1/5",
+    "c1/8",
+    "c2/1",
+    "c2/2",
+    "c2/3",
+    "c2/4",
+    "c2/5",
+    "c2/6",
+    "c2/7",
+    "c2/8",
+    "c3/1",
+    "c3/2",
+    "c3/3",
+    "c3/4",
+    "c3/5",
+    "c3/6",
+    "c3/7",
+    "c3/8",
+    "c3/9",
+    "c3/10",
+    "c3/11",
+    "c3/12",
+    "c4/6",
+    "c4/7",
+    "c4/8",
+    "c4/9",
+    "c4/10",
+    "c4/11",
+    "c4/12",
+    "c5/1",
+    "c5/2",
+    "c5/3",
+    "c5/4",
+    "c5/5",
+    "c5/6",
+    "c5/8",
+    "c5/14",
+    "c5/15",
+    "c5/16",
+    "c5/17",
+    "c5/18",
+    "c5/19",
+    "c5/20",
+    "c5/22",
+    "c6/1",
+    "c6/3",
+    "c6/8",
+    "c6/10",
+    "c6/11",
+    "c6/12",
+    "c6/13",
+    "c6/14",
+    "c6/15",
+    "c6/17",
+    "c6/19",
+    "c6/21",
+    "c6/23",
+    "c6/25",
+    "c6/26",
+    "c6/27",
+    "c7/1",
+    "c7/7",
+    "c7/18",
+    "c7/19",
+    "c8/8",
+    "c8/9",
+    "c8/10",
+    "c8/11",
+    "c8/12",
+    "c8/14",
+    "c8/16",
+    "c8/18",
+    "c8/20",
+    "c9/2",
+    "c9/3",
+    "c9/5",
+    "c9/8",
+    "c9/11",
+    "c9/21",
+    "c9/23",
+    "c9/29",
+    "c9/31",
+    "c9/38",
+    "c10/2",
+    "c10/13",
+    "c10/16",
+    "c10/22",
+    "c10/25",
+    "c11/2",
+    "c11/13",
+    "c11/14",
+    "c12/1",
+    "c12/2",
+    "c12/3",
+    "c12/4",
+    "c12/5",
+    "c12/9",
+    "c12/10",
+    "c12/12",
+    "c13/3",
+    "c13/8",
+    "c13/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ufeig",
+   "label": "Ufeig",
+   "matchNames": [
+    "Ufeig"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c1/3",
+    "c1/4",
+    "c6/12",
+    "c6/13",
+    "c6/14",
+    "c6/16",
+    "c6/18",
+    "c6/20",
+    "c6/22",
+    "c6/24",
+    "c6/26",
+    "c6/27",
+    "c7/1",
+    "c7/3",
+    "c7/4",
+    "c7/6",
+    "c7/9",
+    "c7/11",
+    "c7/14",
+    "c7/15",
+    "c7/18",
+    "c8/10",
+    "c8/11",
+    "c8/13",
+    "c8/15",
+    "c8/17",
+    "c8/19",
+    "c9/1",
+    "c9/4",
+    "c9/7",
+    "c9/13",
+    "c9/16",
+    "c9/18",
+    "c9/20",
+    "c9/22",
+    "c9/27",
+    "c9/29",
+    "c9/32",
+    "c9/34",
+    "c9/36",
+    "c9/38",
+    "c9/40",
+    "c9/42",
+    "c9/44",
+    "c9/46",
+    "c10/1",
+    "c10/2",
+    "c10/4",
+    "c10/5",
+    "c10/6",
+    "c10/8",
+    "c10/10",
+    "c10/11",
+    "c10/13",
+    "c10/15",
+    "c10/17",
+    "c10/19",
+    "c10/21",
+    "c10/22",
+    "c10/23",
+    "c10/25",
+    "c10/27",
+    "c10/29",
+    "c10/31",
+    "c10/33",
+    "c10/35",
+    "c10/37",
+    "c10/39",
+    "c11/1",
+    "c11/2",
+    "c11/4",
+    "c11/6",
+    "c11/10",
+    "c11/11",
+    "c11/12",
+    "c11/17",
+    "c11/19",
+    "c11/20",
+    "c11/22",
+    "c11/51",
+    "c12/1",
+    "c12/3",
+    "c12/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egil",
+   "label": "Egil",
+   "matchNames": [
+    "Egil"
+   ],
+   "units": [
+    "c9/4",
+    "c9/5",
+    "c9/12",
+    "c9/13",
+    "c9/15",
+    "c9/17",
+    "c9/19",
+    "c9/21",
+    "c9/23",
+    "c9/26",
+    "c9/28",
+    "c9/31",
+    "c9/32",
+    "c9/33",
+    "c9/35",
+    "c9/37",
+    "c9/39",
+    "c9/41",
+    "c9/43",
+    "c9/45",
+    "c10/1",
+    "c10/32",
+    "c10/37",
+    "c10/39",
+    "c10/40",
+    "c11/1",
+    "c11/11",
+    "c11/27",
+    "c11/29",
+    "c11/31",
+    "c11/35",
+    "c11/37",
+    "c11/38",
+    "c11/39",
+    "c11/40",
+    "c11/41",
+    "c11/43",
+    "c11/44",
+    "c11/45",
+    "c11/46",
+    "c11/49",
+    "c11/50",
+    "c11/53",
+    "c11/54",
+    "c12/6",
+    "c12/9",
+    "c12/12",
+    "c12/13",
+    "c13/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "uspak",
+   "label": "Uspak",
+   "matchNames": [
+    "Uspak"
+   ],
+   "units": [
+    "c2/3",
+    "c2/5",
+    "c2/6",
+    "c2/7",
+    "c3/1",
+    "c3/2",
+    "c3/4",
+    "c3/6",
+    "c3/7",
+    "c3/8",
+    "c3/9",
+    "c3/11",
+    "c3/12",
+    "c4/1",
+    "c4/4",
+    "c4/5",
+    "c4/7",
+    "c4/8",
+    "c4/9",
+    "c4/10",
+    "c4/11",
+    "c4/12",
+    "c5/4",
+    "c5/5",
+    "c5/6",
+    "c5/7",
+    "c5/8",
+    "c5/10",
+    "c5/12",
+    "c5/13",
+    "c5/15",
+    "c5/16",
+    "c5/18",
+    "c5/19",
+    "c5/23",
+    "c6/13",
+    "c7/3",
+    "c7/9",
+    "c7/18",
+    "c7/19",
+    "c13/4",
+    "c13/5",
+    "c13/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gellir",
+   "label": "Gellir",
+   "matchNames": [
+    "Gellir"
+   ],
+   "units": [
+    "c9/43",
+    "c10/2",
+    "c10/3",
+    "c10/6",
+    "c10/7",
+    "c10/9",
+    "c10/12",
+    "c10/14",
+    "c10/16",
+    "c10/18",
+    "c10/20",
+    "c10/21",
+    "c10/22",
+    "c10/24",
+    "c10/26",
+    "c10/28",
+    "c10/30",
+    "c10/32",
+    "c10/34",
+    "c10/36",
+    "c10/38",
+    "c10/40",
+    "c11/1",
+    "c11/11",
+    "c11/20",
+    "c11/27",
+    "c11/28",
+    "c11/30",
+    "c11/32",
+    "c11/35",
+    "c11/54",
+    "c12/6",
+    "c12/8",
+    "c12/9",
+    "c12/11",
+    "c12/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vali",
+   "label": "Vali",
+   "matchNames": [
+    "Vali"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c2/2",
+    "c3/3",
+    "c3/6",
+    "c5/2",
+    "c5/3",
+    "c5/4",
+    "c5/5",
+    "c5/6",
+    "c5/8",
+    "c5/9",
+    "c5/11",
+    "c5/13",
+    "c5/14",
+    "c5/16",
+    "c5/17",
+    "c5/19",
+    "c5/21",
+    "c6/3",
+    "c6/14",
+    "c7/9",
+    "c7/14",
+    "c7/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorarin",
+   "label": "Thorarin",
+   "matchNames": [
+    "Thorarin"
+   ],
+   "units": [
+    "c4/4",
+    "c6/2",
+    "c6/3",
+    "c6/5",
+    "c6/7",
+    "c6/9",
+    "c8/1",
+    "c8/2",
+    "c8/4",
+    "c8/6",
+    "c8/8",
+    "c8/10",
+    "c8/11",
+    "c9/1",
+    "c9/6",
+    "c9/31",
+    "c11/1",
+    "c11/8",
+    "c11/14",
+    "c11/46",
+    "c11/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "styrmir",
+   "label": "Styrmir",
+   "matchNames": [
+    "Styrmir"
+   ],
+   "units": [
+    "c6/4",
+    "c6/6",
+    "c6/8",
+    "c6/10",
+    "c8/1",
+    "c8/3",
+    "c8/5",
+    "c8/7",
+    "c8/8",
+    "c8/10",
+    "c8/11",
+    "c9/1",
+    "c9/6",
+    "c9/31",
+    "c11/1",
+    "c11/13",
+    "c11/14",
+    "c11/44",
+    "c11/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hermund",
+   "label": "Hermund",
+   "matchNames": [
+    "Hermund"
+   ],
+   "units": [
+    "c9/1",
+    "c9/31",
+    "c9/43",
+    "c11/2",
+    "c11/3",
+    "c11/5",
+    "c11/7",
+    "c11/9",
+    "c11/15",
+    "c11/34",
+    "c11/36",
+    "c11/37",
+    "c11/38",
+    "c11/40",
+    "c11/42",
+    "c13/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swala",
+   "label": "Swala",
+   "matchNames": [
+    "Swala"
+   ],
+   "units": [
+    "c4/1",
+    "c4/4",
+    "c4/5",
+    "c5/19",
+    "c13/4",
+    "c13/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jarnskeggi",
+   "label": "Jarnskeggi",
+   "matchNames": [
+    "Jarnskeggi"
+   ],
+   "units": [
+    "c9/1",
+    "c10/23",
+    "c11/16",
+    "c11/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mar",
+   "label": "Mar",
+   "matchNames": [
+    "Mar"
+   ],
+   "units": [
+    "c13/4",
+    "c13/5",
+    "c13/6",
+    "c13/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bialfi",
+   "label": "Bialfi",
+   "matchNames": [
+    "Bialfi"
+   ],
+   "units": [
+    "c13/4",
+    "c13/7",
+    "c13/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skeggbroddi",
+   "label": "Skeggbroddi",
+   "matchNames": [
+    "Skeggbroddi"
+   ],
+   "units": [
+    "c9/1",
+    "c10/23",
+    "c11/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egil-skulison",
+   "label": "Egil Skulison",
+   "matchNames": [
+    "Egil Skulison"
+   ],
+   "units": [
+    "c8/8",
+    "c9/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gellir-thordson",
+   "label": "Gellir Thordson",
+   "matchNames": [
+    "Gellir Thordson"
+   ],
+   "units": [
+    "c8/8",
+    "c10/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hildi",
+   "label": "Hildi",
+   "matchNames": [
+    "Hildi"
+   ],
+   "units": [
+    "c13/4",
+    "c13/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "snorri-the-priest",
+   "label": "Snorri the Priest",
+   "matchNames": [
+    "Snorri the Priest"
+   ],
+   "units": [
+    "c10/6",
+    "c10/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgeir",
+   "label": "Thorgeir",
+   "matchNames": [
+    "Thorgeir"
+   ],
+   "units": [
+    "c11/48",
+    "c11/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgeir-haldorason",
+   "label": "Thorgeir Haldorason",
+   "matchNames": [
+    "Thorgeir Haldorason"
+   ],
+   "units": [
+    "c9/1",
+    "c11/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asmund",
+   "label": "Asmund",
+   "matchNames": [
+    "Asmund"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q16158999"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "bergthor",
+   "label": "Bergthor",
+   "matchNames": [
+    "Bergthor"
+   ],
+   "units": [
+    "c13/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "broddi",
+   "label": "Broddi",
+   "matchNames": [
+    "Broddi"
+   ],
+   "units": [
+    "c11/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egfl",
+   "label": "Egfl",
+   "matchNames": [
+    "Egfl"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "einar-jarnskeggi-s-son",
+   "label": "Einar Jarnskeggi's son",
+   "matchNames": [
+    "Einar Jarnskeggi's son"
+   ],
+   "units": [
+    "c10/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "glum",
+   "label": "Glum",
+   "matchNames": [
+    "Glum"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grettir-the-strong",
+   "label": "Grettir the Strong",
+   "matchNames": [
+    "Grettir the Strong"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnlaug",
+   "label": "Gunnlaug",
+   "matchNames": [
+    "Gunnlaug"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hall-styrmir-s-son",
+   "label": "Hall Styrmir's son",
+   "matchNames": [
+    "Hall Styrmir's son"
+   ],
+   "units": [
+    "c10/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "harald-sigurdson",
+   "label": "Harald Sigurdson",
+   "matchNames": [
+    "Harald Sigurdson"
+   ],
+   "units": [
+    "c11/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hermund-illugison",
+   "label": "Hermund Illugison",
+   "matchNames": [
+    "Hermund Illugison"
+   ],
+   "units": [
+    "c8/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jarngerd",
+   "label": "Jarngerd",
+   "matchNames": [
+    "Jarngerd"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jarnskeggi-einar-son",
+   "label": "Jarnskeggi Einar-son",
+   "matchNames": [
+    "Jarnskeggi Einar-son"
+   ],
+   "units": [
+    "c8/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ragnheid",
+   "label": "Ragnheid",
+   "matchNames": [
+    "Ragnheid"
+   ],
+   "units": [
+    "c10/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skegbroddi",
+   "label": "Skegbroddi",
+   "matchNames": [
+    "Skegbroddi"
+   ],
+   "units": [
+    "c11/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skeggbroddi-biarnson",
+   "label": "Skeggbroddi Biarnson",
+   "matchNames": [
+    "Skeggbroddi Biarnson"
+   ],
+   "units": [
+    "c8/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skidi",
+   "label": "Skidi",
+   "matchNames": [
+    "Skidi"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "snorri-kalfson",
+   "label": "Snorri Kalfson",
+   "matchNames": [
+    "Snorri Kalfson"
+   ],
+   "units": [
+    "c13/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "steinthor-of-ere",
+   "label": "Steinthor of Ere",
+   "matchNames": [
+    "Steinthor of Ere"
+   ],
+   "units": [
+    "c10/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "styr-mir",
+   "label": "Styr-mir",
+   "matchNames": [
+    "Styr-mir"
+   ],
+   "units": [
+    "c6/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "styrmir-of-asgeir-s-water",
+   "label": "Styrmir of Asgeir's-water",
+   "matchNames": [
+    "Styrmir of Asgeir's-water"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thor-geir-haldorason",
+   "label": "Thor-geir Haldorason",
+   "matchNames": [
+    "Thor-geir Haldorason"
+   ],
+   "units": [
+    "c8/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorarin-the-sage",
+   "label": "Thorarin the Sage",
+   "matchNames": [
+    "Thorarin the Sage"
+   ],
+   "units": [
+    "c4/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thordis",
+   "label": "Thordis",
+   "matchNames": [
+    "Thordis"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgerdi",
+   "label": "Thorgerdi",
+   "matchNames": [
+    "Thorgerdi"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ufeig-jarngerdson",
+   "label": "Ufeig Jarngerdson",
+   "matchNames": [
+    "Ufeig Jarngerdson"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "mel",
+   "label": "Mel",
+   "matchNames": [
+    "Mel"
+   ],
+   "units": [
+    "c2/1",
+    "c2/3",
+    "c2/6",
+    "c4/5",
+    "c4/6",
+    "c5/21",
+    "c8/10",
+    "c8/11",
+    "c9/27",
+    "c9/29",
+    "c10/21",
+    "c10/22",
+    "c12/4",
+    "c13/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "burg",
+   "label": "Burg",
+   "matchNames": [
+    "Burg"
+   ],
+   "units": [
+    "c9/14",
+    "c9/29",
+    "c10/23",
+    "c11/40",
+    "c12/12",
+    "c12/13",
+    "c13/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swalastead",
+   "label": "Swalastead",
+   "matchNames": [
+    "Swalastead"
+   ],
+   "units": [
+    "c4/1",
+    "c4/5",
+    "c4/12",
+    "c5/5",
+    "c5/16",
+    "c13/4",
+    "c13/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "midfirth",
+   "label": "Midfirth",
+   "matchNames": [
+    "Midfirth"
+   ],
+   "units": [
+    "c1/1",
+    "c1/7",
+    "c2/1",
+    "c2/3",
+    "c12/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iceland",
+   "label": "Iceland",
+   "matchNames": [
+    "Iceland"
+   ],
+   "units": [
+    "c2/2",
+    "c9/22",
+    "c9/29",
+    "c10/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3740828"
+   },
+   "point": {
+    "lon": -18,
+    "lat": 65,
+    "featureId": "wikidata:Q3740828",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ramfirth",
+   "label": "Ramfirth",
+   "matchNames": [
+    "Ramfirth"
+   ],
+   "units": [
+    "c1/8",
+    "c2/1",
+    "c4/6",
+    "c9/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hill-of-laws",
+   "label": "Hill of Laws",
+   "matchNames": [
+    "Hill of Laws"
+   ],
+   "units": [
+    "c7/19",
+    "c11/1",
+    "c11/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "burgfirth",
+   "label": "Burgfirth",
+   "matchNames": [
+    "Burgfirth"
+   ],
+   "units": [
+    "c9/29",
+    "c10/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyiafirth",
+   "label": "Eyiafirth",
+   "matchNames": [
+    "Eyiafirth"
+   ],
+   "units": [
+    "c1/8",
+    "c10/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-strands",
+   "label": "the Strands",
+   "matchNames": [
+    "the Strands",
+    "Strands"
+   ],
+   "units": [
+    "c1/7",
+    "c2/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgeirs-firth",
+   "label": "Thorgeirs-firth",
+   "matchNames": [
+    "Thorgeirs-firth"
+   ],
+   "units": [
+    "c12/4",
+    "c12/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bathdale",
+   "label": "Bathdale",
+   "matchNames": [
+    "Bathdale"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bitra",
+   "label": "Bitra",
+   "matchNames": [
+    "Bitra"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bluewood-heath",
+   "label": "Bluewood-heath",
+   "matchNames": [
+    "Bluewood-heath"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boardere",
+   "label": "Boardere",
+   "matchNames": [
+    "Boardere"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bodvarsknolls",
+   "label": "Bodvarsknolls",
+   "matchNames": [
+    "Bodvarsknolls"
+   ],
+   "units": [
+    "c13/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "broadfirth",
+   "label": "Broadfirth",
+   "matchNames": [
+    "Broadfirth"
+   ],
+   "units": [
+    "c10/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "burgknolls",
+   "label": "Burgknolls",
+   "matchNames": [
+    "Burgknolls"
+   ],
+   "units": [
+    "c13/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "court-of-the-northlanders",
+   "label": "Court of the Northlanders",
+   "matchNames": [
+    "Court of the Northlanders"
+   ],
+   "units": [
+    "c7/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dales",
+   "label": "Dales",
+   "matchNames": [
+    "Dales"
+   ],
+   "units": [
+    "c5/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doom-ring",
+   "label": "Doom-ring",
+   "matchNames": [
+    "Doom-ring"
+   ],
+   "units": [
+    "c7/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eastern-firths",
+   "label": "Eastern-firths",
+   "matchNames": [
+    "Eastern-firths"
+   ],
+   "units": [
+    "c10/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hwammsleet",
+   "label": "Hwammsleet",
+   "matchNames": [
+    "Hwammsleet"
+   ],
+   "units": [
+    "c13/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kollafirth",
+   "label": "Kollafirth",
+   "matchNames": [
+    "Kollafirth"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "longdale",
+   "label": "Longdale",
+   "matchNames": [
+    "Longdale"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norway",
+   "label": "Norway",
+   "matchNames": [
+    "Norway"
+   ],
+   "units": [
+    "c12/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orkneys",
+   "label": "Orkneys",
+   "matchNames": [
+    "Orkneys"
+   ],
+   "units": [
+    "c12/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "outlands",
+   "label": "Outlands",
+   "matchNames": [
+    "Outlands"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reeks",
+   "label": "Reeks",
+   "matchNames": [
+    "Reeks"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reydarmuli",
+   "label": "Reydarmuli",
+   "matchNames": [
+    "Reydarmuli"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sidamuli",
+   "label": "Sidamuli",
+   "matchNames": [
+    "Sidamuli"
+   ],
+   "units": [
+    "c13/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skards",
+   "label": "Skards",
+   "matchNames": [
+    "Skards"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skridinsenni",
+   "label": "Skridinsenni",
+   "matchNames": [
+    "Skridinsenni"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-meads",
+   "label": "the Meads",
+   "matchNames": [
+    "the Meads"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thing-mead",
+   "label": "Thing-mead",
+   "matchNames": [
+    "Thing-mead"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgaut-stead",
+   "label": "Thorgaut-stead",
+   "matchNames": [
+    "Thorgaut-stead"
+   ],
+   "units": [
+    "c13/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valfell",
+   "label": "Valfell",
+   "matchNames": [
+    "Valfell"
+   ],
+   "units": [
+    "c13/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "waterdale",
+   "label": "Waterdale",
+   "matchNames": [
+    "Waterdale"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "waterness",
+   "label": "Waterness",
+   "matchNames": [
+    "Waterness"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "willowdale",
+   "label": "Willowdale",
+   "matchNames": [
+    "Willowdale"
+   ],
+   "units": [
+    "c4/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "the-thing",
+   "label": "the Thing",
+   "matchNames": [
+    "the Thing",
+    "Thing"
+   ],
+   "units": [
+    "c3/12",
+    "c6/1",
+    "c6/10",
+    "c8/8",
+    "c8/9",
+    "c8/16",
+    "c8/19",
+    "c8/20",
+    "c9/1",
+    "c9/3",
+    "c11/42",
+    "c11/51",
+    "c11/55",
+    "c11/56"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-leet",
+   "label": "the Leet",
+   "matchNames": [
+    "the Leet",
+    "Leet"
+   ],
+   "units": [
+    "c3/12",
+    "c4/7"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "althing",
+   "label": "Althing",
+   "matchNames": [
+    "Althing"
+   ],
+   "units": [
+    "c8/11"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "days-of-summoning",
+   "label": "Days of Summoning",
+   "matchNames": [
+    "Days of Summoning"
+   ],
+   "units": [
+    "c5/16"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rangar-leet",
+   "label": "Rangar-leet",
+   "matchNames": [
+    "Rangar-leet"
+   ],
+   "units": [
+    "c11/49"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-leets",
+   "label": "the Leets",
+   "matchNames": [
+    "the Leets"
+   ],
+   "units": [
+    "c4/7"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-things",
+   "label": "the Things",
+   "matchNames": [
+    "the Things"
+   ],
+   "units": [
+    "c4/7"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vodla-thing",
+   "label": "Vodla-thing",
+   "matchNames": [
+    "Vodla-thing"
+   ],
+   "units": [
+    "c11/16"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "banded-men",
+   "label": "Banded Men",
+   "matchNames": [
+    "Banded Men"
+   ],
+   "units": [
+    "c9/1",
+    "c9/29",
+    "c9/32",
+    "c9/42",
+    "c10/21",
+    "c10/37",
+    "c11/6",
+    "c11/11",
+    "c11/33",
+    "c11/35",
+    "c11/55",
+    "c12/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eastmen",
+   "label": "Eastmen",
+   "matchNames": [
+    "Eastmen"
+   ],
+   "units": [
+    "c12/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ere-men",
+   "label": "Ere-men",
+   "matchNames": [
+    "Ere-men"
+   ],
+   "units": [
+    "c10/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "long-dale-folk",
+   "label": "Long-dale-folk",
+   "matchNames": [
+    "Long-dale-folk"
+   ],
+   "units": [
+    "c4/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "midfirthers",
+   "label": "Midfirthers",
+   "matchNames": [
+    "Midfirthers"
+   ],
+   "units": [
+    "c13/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-landers",
+   "label": "North-landers",
+   "matchNames": [
+    "North-landers"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": []
+}

@@ -1,0 +1,5727 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#rome",
+      "type": "Feature",
+      "properties": {
+        "title": "Rome"
+      },
+      "names": [
+        {
+          "toponym": "Rome",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.482777777778,
+          41.893055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q220"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#kent",
+      "type": "Feature",
+      "properties": {
+        "title": "Kent"
+      },
+      "names": [
+        {
+          "toponym": "Kent",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.08333333,
+          51.26666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q328818"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#east-anglia",
+      "type": "Feature",
+      "properties": {
+        "title": "East Anglia"
+      },
+      "names": [
+        {
+          "toponym": "East Anglia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1,
+          52.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q837998"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#northumbria",
+      "type": "Feature",
+      "properties": {
+        "title": "Northumbria"
+      },
+      "names": [
+        {
+          "toponym": "Northumbria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5,
+          55
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q107299"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#thames",
+      "type": "Feature",
+      "properties": {
+        "title": "Thames"
+      },
+      "names": [
+        {
+          "toponym": "Thames",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.61,
+          51.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q19686"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#britain",
+      "type": "Feature",
+      "properties": {
+        "title": "Britain"
+      },
+      "names": [
+        {
+          "toponym": "Britain",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4166666666667,
+          53.833333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23666"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#london",
+      "type": "Feature",
+      "properties": {
+        "title": "London"
+      },
+      "names": [
+        {
+          "toponym": "London",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1275,
+          51.507222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q84"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#athelney",
+      "type": "Feature",
+      "properties": {
+        "title": "Athelney"
+      },
+      "names": [
+        {
+          "toponym": "Athelney",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.931,
+          51.0555
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3496233"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#gaul",
+      "type": "Feature",
+      "properties": {
+        "title": "Gaul"
+      },
+      "names": [
+        {
+          "toponym": "Gaul",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9,
+          46.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q38060"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#sherborne",
+      "type": "Feature",
+      "properties": {
+        "title": "Sherborne"
+      },
+      "names": [
+        {
+          "toponym": "Sherborne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5183,
+          50.9491
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q586895"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wales",
+      "type": "Feature",
+      "properties": {
+        "title": "Wales"
+      },
+      "names": [
+        {
+          "toponym": "Wales",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6333333333333,
+          52.35
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q25"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#berkshire",
+      "type": "Feature",
+      "properties": {
+        "title": "Berkshire"
+      },
+      "names": [
+        {
+          "toponym": "Berkshire",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.20881068417,
+          51.5138315912
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q67284726"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#canterbury",
+      "type": "Feature",
+      "properties": {
+        "title": "Canterbury"
+      },
+      "names": [
+        {
+          "toponym": "Canterbury",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0775,
+          51.278333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q29303"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#chippenham",
+      "type": "Feature",
+      "properties": {
+        "title": "Chippenham"
+      },
+      "names": [
+        {
+          "toponym": "Chippenham",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1158,
+          51.4585
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q775299"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#cornwall",
+      "type": "Feature",
+      "properties": {
+        "title": "Cornwall"
+      },
+      "names": [
+        {
+          "toponym": "Cornwall",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.9,
+          50.3
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23148"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#england",
+      "type": "Feature",
+      "properties": {
+        "title": "England"
+      },
+      "names": [
+        {
+          "toponym": "England",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3166666666667,
+          52.066666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q179876"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#frankland",
+      "type": "Feature",
+      "properties": {
+        "title": "Frankland"
+      },
+      "names": [
+        {
+          "toponym": "Frankland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.02,
+          47.24
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q146246"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#paris",
+      "type": "Feature",
+      "properties": {
+        "title": "Paris"
+      },
+      "names": [
+        {
+          "toponym": "Paris",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.352222222222222,
+          48.85666666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q90"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#surrey",
+      "type": "Feature",
+      "properties": {
+        "title": "Surrey"
+      },
+      "names": [
+        {
+          "toponym": "Surrey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.45,
+          51.25
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23276"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wiltshire",
+      "type": "Feature",
+      "properties": {
+        "title": "Wiltshire"
+      },
+      "names": [
+        {
+          "toponym": "Wiltshire",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.92980645382,
+          51.3146111812
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q67575300"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#york",
+      "type": "Feature",
+      "properties": {
+        "title": "York"
+      },
+      "names": [
+        {
+          "toponym": "York",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0833333333333,
+          53.95
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q42462"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#cambridge",
+      "type": "Feature",
+      "properties": {
+        "title": "Cambridge"
+      },
+      "names": [
+        {
+          "toponym": "Cambridge",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1225,
+          52.208055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q350"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#chézy",
+      "type": "Feature",
+      "properties": {
+        "title": "Chézy"
+      },
+      "names": [
+        {
+          "toponym": "Chézy",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#cirencester",
+      "type": "Feature",
+      "properties": {
+        "title": "Cirencester"
+      },
+      "names": [
+        {
+          "toponym": "Cirencester",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.968,
+          51.719
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q852772"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#devon",
+      "type": "Feature",
+      "properties": {
+        "title": "Devon"
+      },
+      "names": [
+        {
+          "toponym": "Devon",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8,
+          50.7
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23156"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#dyfed",
+      "type": "Feature",
+      "properties": {
+        "title": "Dyfed"
+      },
+      "names": [
+        {
+          "toponym": "Dyfed",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7,
+          51.9
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q956451"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#east-frankland",
+      "type": "Feature",
+      "properties": {
+        "title": "East Frankland"
+      },
+      "names": [
+        {
+          "toponym": "East Frankland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#essex",
+      "type": "Feature",
+      "properties": {
+        "title": "Essex"
+      },
+      "names": [
+        {
+          "toponym": "Essex",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#exeter",
+      "type": "Feature",
+      "properties": {
+        "title": "Exeter"
+      },
+      "names": [
+        {
+          "toponym": "Exeter",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.526944444444444,
+          50.72555555555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q134672"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#fulham",
+      "type": "Feature",
+      "properties": {
+        "title": "Fulham"
+      },
+      "names": [
+        {
+          "toponym": "Fulham",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2138,
+          51.4767
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3367868"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#hampshire",
+      "type": "Feature",
+      "properties": {
+        "title": "Hampshire"
+      },
+      "names": [
+        {
+          "toponym": "Hampshire",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3075,
+          51.0575
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23204"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#humber",
+      "type": "Feature",
+      "properties": {
+        "title": "Humber"
+      },
+      "names": [
+        {
+          "toponym": "Humber",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6902777777777778,
+          53.70055555555555
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q550995"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#ireland",
+      "type": "Feature",
+      "properties": {
+        "title": "Ireland"
+      },
+      "names": [
+        {
+          "toponym": "Ireland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.921,
+          53.351
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q22890"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#lindsey",
+      "type": "Feature",
+      "properties": {
+        "title": "Lindsey"
+      },
+      "names": [
+        {
+          "toponym": "Lindsey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.25,
+          53.43333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q441499"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#reading",
+      "type": "Feature",
+      "properties": {
+        "title": "Reading"
+      },
+      "names": [
+        {
+          "toponym": "Reading",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.97305555555556,
+          51.454166666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q161491"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#repton",
+      "type": "Feature",
+      "properties": {
+        "title": "Repton"
+      },
+      "names": [
+        {
+          "toponym": "Repton",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.549,
+          52.838
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1018787"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#seine",
+      "type": "Feature",
+      "properties": {
+        "title": "Seine"
+      },
+      "names": [
+        {
+          "toponym": "Seine",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1175,
+          49.434722222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1471"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#sheppey",
+      "type": "Feature",
+      "properties": {
+        "title": "Sheppey"
+      },
+      "names": [
+        {
+          "toponym": "Sheppey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.83083333333333,
+          51.390833333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1500299"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#somerset",
+      "type": "Feature",
+      "properties": {
+        "title": "Somerset"
+      },
+      "names": [
+        {
+          "toponym": "Somerset",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3,
+          51.3
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23157"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#somersetshire",
+      "type": "Feature",
+      "properties": {
+        "title": "Somersetshire"
+      },
+      "names": [
+        {
+          "toponym": "Somersetshire",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.87813661946,
+          51.1499346516
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q67461071"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#sussex",
+      "type": "Feature",
+      "properties": {
+        "title": "Sussex"
+      },
+      "names": [
+        {
+          "toponym": "Sussex",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5,
+          50.91666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q676184"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#tyrrhene-sea",
+      "type": "Feature",
+      "properties": {
+        "title": "Tyrrhene Sea"
+      },
+      "names": [
+        {
+          "toponym": "Tyrrhene Sea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#winchester",
+      "type": "Feature",
+      "properties": {
+        "title": "Winchester"
+      },
+      "names": [
+        {
+          "toponym": "Winchester",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3086111111111,
+          51.063333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q172157"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#æglea",
+      "type": "Feature",
+      "properties": {
+        "title": "Æglea"
+      },
+      "names": [
+        {
+          "toponym": "Æglea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#aller",
+      "type": "Feature",
+      "properties": {
+        "title": "Aller"
+      },
+      "names": [
+        {
+          "toponym": "Aller",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.857222222222222,
+          51.059444444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2525972"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#armorica",
+      "type": "Feature",
+      "properties": {
+        "title": "Armorica"
+      },
+      "names": [
+        {
+          "toponym": "Armorica",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#avon",
+      "type": "Feature",
+      "properties": {
+        "title": "Avon"
+      },
+      "names": [
+        {
+          "toponym": "Avon",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#banwell",
+      "type": "Feature",
+      "properties": {
+        "title": "Banwell"
+      },
+      "names": [
+        {
+          "toponym": "Banwell",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.864,
+          51.327
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2229524"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#basing",
+      "type": "Feature",
+      "properties": {
+        "title": "Basing"
+      },
+      "names": [
+        {
+          "toponym": "Basing",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#brecknock",
+      "type": "Feature",
+      "properties": {
+        "title": "Brecknock"
+      },
+      "names": [
+        {
+          "toponym": "Brecknock",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.391,
+          51.947
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q4946332"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#brittany",
+      "type": "Feature",
+      "properties": {
+        "title": "Brittany"
+      },
+      "names": [
+        {
+          "toponym": "Brittany",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.98333333,
+          48.21666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q11832360"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#cærwent",
+      "type": "Feature",
+      "properties": {
+        "title": "Cærwent"
+      },
+      "names": [
+        {
+          "toponym": "Cærwent",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#cairceri",
+      "type": "Feature",
+      "properties": {
+        "title": "Cairceri"
+      },
+      "names": [
+        {
+          "toponym": "Cairceri",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#cairwisc",
+      "type": "Feature",
+      "properties": {
+        "title": "Cairwisc"
+      },
+      "names": [
+        {
+          "toponym": "Cairwisc",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#coit-maur",
+      "type": "Feature",
+      "properties": {
+        "title": "Coit Maur"
+      },
+      "names": [
+        {
+          "toponym": "Coit Maur",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#colony-of-the-saxons",
+      "type": "Feature",
+      "properties": {
+        "title": "Colony of the Saxons"
+      },
+      "names": [
+        {
+          "toponym": "Colony of the Saxons",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#condé",
+      "type": "Feature",
+      "properties": {
+        "title": "Condé"
+      },
+      "names": [
+        {
+          "toponym": "Condé",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#congresbury",
+      "type": "Feature",
+      "properties": {
+        "title": "Congresbury"
+      },
+      "names": [
+        {
+          "toponym": "Congresbury",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8109,
+          51.3677
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1975999"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#danube",
+      "type": "Feature",
+      "properties": {
+        "title": "Danube"
+      },
+      "names": [
+        {
+          "toponym": "Danube",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#dene",
+      "type": "Feature",
+      "properties": {
+        "title": "Dene"
+      },
+      "names": [
+        {
+          "toponym": "Dene",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#dorubernia",
+      "type": "Feature",
+      "properties": {
+        "title": "Dorubernia"
+      },
+      "names": [
+        {
+          "toponym": "Dorubernia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#durngueir",
+      "type": "Feature",
+      "properties": {
+        "title": "Durngueir"
+      },
+      "names": [
+        {
+          "toponym": "Durngueir",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#eald-seaxum",
+      "type": "Feature",
+      "properties": {
+        "title": "Eald-Seaxum"
+      },
+      "names": [
+        {
+          "toponym": "Eald-Seaxum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#edington",
+      "type": "Feature",
+      "properties": {
+        "title": "Edington"
+      },
+      "names": [
+        {
+          "toponym": "Edington",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.106,
+          51.277
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1018659"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#egbert-s-stone",
+      "type": "Feature",
+      "properties": {
+        "title": "Egbert’s Stone"
+      },
+      "names": [
+        {
+          "toponym": "Egbert’s Stone",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#englefield",
+      "type": "Feature",
+      "properties": {
+        "title": "Englefield"
+      },
+      "names": [
+        {
+          "toponym": "Englefield",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1,
+          51.443
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3854052"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#exanceastre",
+      "type": "Feature",
+      "properties": {
+        "title": "Exanceastre"
+      },
+      "names": [
+        {
+          "toponym": "Exanceastre",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#exe",
+      "type": "Feature",
+      "properties": {
+        "title": "Exe"
+      },
+      "names": [
+        {
+          "toponym": "Exe",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7866666666667,
+          51.159166666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1238790"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#froom",
+      "type": "Feature",
+      "properties": {
+        "title": "Froom"
+      },
+      "names": [
+        {
+          "toponym": "Froom",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#germany",
+      "type": "Feature",
+      "properties": {
+        "title": "Germany"
+      },
+      "names": [
+        {
+          "toponym": "Germany",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#ghent",
+      "type": "Feature",
+      "properties": {
+        "title": "Ghent"
+      },
+      "names": [
+        {
+          "toponym": "Ghent",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.725277777777778,
+          51.05361111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1296"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#glywyssing",
+      "type": "Feature",
+      "properties": {
+        "title": "Glywyssing"
+      },
+      "names": [
+        {
+          "toponym": "Glywyssing",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#isle-of-wight",
+      "type": "Feature",
+      "properties": {
+        "title": "Isle of Wight"
+      },
+      "names": [
+        {
+          "toponym": "Isle of Wight",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3,
+          50.7
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q9679"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#jerusalem",
+      "type": "Feature",
+      "properties": {
+        "title": "Jerusalem"
+      },
+      "names": [
+        {
+          "toponym": "Jerusalem",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.234156,
+          31.776679
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1218"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#kennet",
+      "type": "Feature",
+      "properties": {
+        "title": "Kennet"
+      },
+      "names": [
+        {
+          "toponym": "Kennet",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.84507,
+          51.50276
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2987365"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#leonaford",
+      "type": "Feature",
+      "properties": {
+        "title": "Leonaford"
+      },
+      "names": [
+        {
+          "toponym": "Leonaford",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#lombardy",
+      "type": "Feature",
+      "properties": {
+        "title": "Lombardy"
+      },
+      "names": [
+        {
+          "toponym": "Lombardy",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.95,
+          45.65
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q25617977"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#marne",
+      "type": "Feature",
+      "properties": {
+        "title": "Marne"
+      },
+      "names": [
+        {
+          "toponym": "Marne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35,
+          47.818333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q41983"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#medway",
+      "type": "Feature",
+      "properties": {
+        "title": "Medway"
+      },
+      "names": [
+        {
+          "toponym": "Medway",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.738333,
+          51.4492
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1434222"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#meuse",
+      "type": "Feature",
+      "properties": {
+        "title": "Meuse"
+      },
+      "names": [
+        {
+          "toponym": "Meuse",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#middlesex",
+      "type": "Feature",
+      "properties": {
+        "title": "Middlesex"
+      },
+      "names": [
+        {
+          "toponym": "Middlesex",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.26999999999999996,
+          51.54
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q19186"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#nottingham",
+      "type": "Feature",
+      "properties": {
+        "title": "Nottingham"
+      },
+      "names": [
+        {
+          "toponym": "Nottingham",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.15,
+          52.95333333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q41262"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#odo",
+      "type": "Feature",
+      "properties": {
+        "title": "Odo"
+      },
+      "names": [
+        {
+          "toponym": "Odo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#old-saxony",
+      "type": "Feature",
+      "properties": {
+        "title": "Old Saxony"
+      },
+      "names": [
+        {
+          "toponym": "Old Saxony",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#pavia",
+      "type": "Feature",
+      "properties": {
+        "title": "Pavia"
+      },
+      "names": [
+        {
+          "toponym": "Pavia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#rhine",
+      "type": "Feature",
+      "properties": {
+        "title": "Rhine"
+      },
+      "names": [
+        {
+          "toponym": "Rhine",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#rochester",
+      "type": "Feature",
+      "properties": {
+        "title": "Rochester"
+      },
+      "names": [
+        {
+          "toponym": "Rochester",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.50546,
+          51.38764
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q507517"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#ruim",
+      "type": "Feature",
+      "properties": {
+        "title": "Ruim"
+      },
+      "names": [
+        {
+          "toponym": "Ruim",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#sandwich",
+      "type": "Feature",
+      "properties": {
+        "title": "Sandwich"
+      },
+      "names": [
+        {
+          "toponym": "Sandwich",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3388888888889,
+          51.274722222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q26163"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#scheldt",
+      "type": "Feature",
+      "properties": {
+        "title": "Scheldt"
+      },
+      "names": [
+        {
+          "toponym": "Scheldt",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2664,
+          49.9864
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q37620"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#selwood-forest",
+      "type": "Feature",
+      "properties": {
+        "title": "Selwood Forest"
+      },
+      "names": [
+        {
+          "toponym": "Selwood Forest",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#severn",
+      "type": "Feature",
+      "properties": {
+        "title": "Severn"
+      },
+      "names": [
+        {
+          "toponym": "Severn",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5436111111111,
+          51.685277777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q19682"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#shaftesbury",
+      "type": "Feature",
+      "properties": {
+        "title": "Shaftesbury"
+      },
+      "names": [
+        {
+          "toponym": "Shaftesbury",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.198,
+          51.0066
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q631444"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#south-wales",
+      "type": "Feature",
+      "properties": {
+        "title": "South Wales"
+      },
+      "names": [
+        {
+          "toponym": "South Wales",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4,
+          51.7
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1286223"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#st-davids",
+      "type": "Feature",
+      "properties": {
+        "title": "St. Davids"
+      },
+      "names": [
+        {
+          "toponym": "St. Davids",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.2686111111111,
+          51.882222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q648732"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#st-mary-s-church",
+      "type": "Feature",
+      "properties": {
+        "title": "St. Mary’s church"
+      },
+      "names": [
+        {
+          "toponym": "St. Mary’s church",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#stour",
+      "type": "Feature",
+      "properties": {
+        "title": "Stour"
+      },
+      "names": [
+        {
+          "toponym": "Stour",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.011326,
+          51.970513
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q26488824"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#tarrant",
+      "type": "Feature",
+      "properties": {
+        "title": "Tarrant"
+      },
+      "names": [
+        {
+          "toponym": "Tarrant",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#tenet",
+      "type": "Feature",
+      "properties": {
+        "title": "Tenet"
+      },
+      "names": [
+        {
+          "toponym": "Tenet",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#thanet",
+      "type": "Feature",
+      "properties": {
+        "title": "Thanet"
+      },
+      "names": [
+        {
+          "toponym": "Thanet",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3833333333333,
+          51.35
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q590422"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#thetford",
+      "type": "Feature",
+      "properties": {
+        "title": "Thetford"
+      },
+      "names": [
+        {
+          "toponym": "Thetford",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.74,
+          52.41
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q237250"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#thornsæta",
+      "type": "Feature",
+      "properties": {
+        "title": "Thornsæta"
+      },
+      "names": [
+        {
+          "toponym": "Thornsæta",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#tigguocobauc",
+      "type": "Feature",
+      "properties": {
+        "title": "Tigguocobauc"
+      },
+      "names": [
+        {
+          "toponym": "Tigguocobauc",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#tyne",
+      "type": "Feature",
+      "properties": {
+        "title": "Tyne"
+      },
+      "names": [
+        {
+          "toponym": "Tyne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4188888888889,
+          55.010277777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q216373"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wareham",
+      "type": "Feature",
+      "properties": {
+        "title": "Wareham"
+      },
+      "names": [
+        {
+          "toponym": "Wareham",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.108,
+          50.685
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q387419"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wedmore",
+      "type": "Feature",
+      "properties": {
+        "title": "Wedmore"
+      },
+      "names": [
+        {
+          "toponym": "Wedmore",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#western-wales",
+      "type": "Feature",
+      "properties": {
+        "title": "Western Wales"
+      },
+      "names": [
+        {
+          "toponym": "Western Wales",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wicganbeorg",
+      "type": "Feature",
+      "properties": {
+        "title": "Wicganbeorg"
+      },
+      "names": [
+        {
+          "toponym": "Wicganbeorg",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wido",
+      "type": "Feature",
+      "properties": {
+        "title": "Wido"
+      },
+      "names": [
+        {
+          "toponym": "Wido",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wihtgaraburg",
+      "type": "Feature",
+      "properties": {
+        "title": "Wihtgaraburg"
+      },
+      "names": [
+        {
+          "toponym": "Wihtgaraburg",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wiley",
+      "type": "Feature",
+      "properties": {
+        "title": "Wiley"
+      },
+      "names": [
+        {
+          "toponym": "Wiley",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wimborne-minster",
+      "type": "Feature",
+      "properties": {
+        "title": "Wimborne Minster"
+      },
+      "names": [
+        {
+          "toponym": "Wimborne Minster",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.978,
+          50.804
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q535233"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#wisc",
+      "type": "Feature",
+      "properties": {
+        "title": "Wisc"
+      },
+      "names": [
+        {
+          "toponym": "Wisc",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#worcester",
+      "type": "Feature",
+      "properties": {
+        "title": "Worcester"
+      },
+      "names": [
+        {
+          "toponym": "Worcester",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2205555555555554,
+          52.19111111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1646181"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/asser-life-of-alfred.names.tei.xml#yonne",
+      "type": "Feature",
+      "properties": {
+        "title": "Yonne"
+      },
+      "names": [
+        {
+          "toponym": "Yonne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Asser’s Life of King Alfred, Asser's Life of King Alfred, by Albert S. Cook—A Project Gutenberg eBook, Project Gutenberg, eBook #63384 as HTML, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/63384"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0849"
+                },
+                "end": {
+                  "in": "0893"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0108333333333,
+          46.956111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q213967"
+        }
+      ]
+    }
+  ]
+}

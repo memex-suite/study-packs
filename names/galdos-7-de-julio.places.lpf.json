@@ -1,0 +1,6834 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#madrid",
+      "type": "Feature",
+      "properties": {
+        "title": "Madrid"
+      },
+      "names": [
+        {
+          "toponym": "Madrid",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.703333333333333,
+          40.41694444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2807"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#palacio",
+      "type": "Feature",
+      "properties": {
+        "title": "Palacio"
+      },
+      "names": [
+        {
+          "toponym": "Palacio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71333333,
+          40.415
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2136510"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#plaza-mayor",
+      "type": "Feature",
+      "properties": {
+        "title": "Plaza Mayor"
+      },
+      "names": [
+        {
+          "toponym": "Plaza Mayor",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7073805555556,
+          40.415455555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1123493"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#españa",
+      "type": "Feature",
+      "properties": {
+        "title": "España"
+      },
+      "names": [
+        {
+          "toponym": "España",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5,
+          40.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q29"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#asturias",
+      "type": "Feature",
+      "properties": {
+        "title": "Asturias"
+      },
+      "names": [
+        {
+          "toponym": "Asturias",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.86112,
+          43.36662
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q24004403"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-mayor",
+      "type": "Feature",
+      "properties": {
+        "title": "calle Mayor"
+      },
+      "names": [
+        {
+          "toponym": "calle Mayor",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#pardo",
+      "type": "Feature",
+      "properties": {
+        "title": "Pardo"
+      },
+      "names": [
+        {
+          "toponym": "Pardo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.77253,
+          40.51454
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q116652098"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#aranjuez",
+      "type": "Feature",
+      "properties": {
+        "title": "Aranjuez"
+      },
+      "names": [
+        {
+          "toponym": "Aranjuez",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6027777777778,
+          40.033333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q486792"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#boteros",
+      "type": "Feature",
+      "properties": {
+        "title": "Boteros"
+      },
+      "names": [
+        {
+          "toponym": "Boteros",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-las-veneras",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de las Veneras"
+      },
+      "names": [
+        {
+          "toponym": "calle de las Veneras",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Veneras",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7075305555556,
+          40.419469444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q28052653"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#plaza-de-oriente",
+      "type": "Feature",
+      "properties": {
+        "title": "plaza de Oriente"
+      },
+      "names": [
+        {
+          "toponym": "plaza de Oriente",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Oriente",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71222,
+          40.41806
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2193218"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#américa",
+      "type": "Feature",
+      "properties": {
+        "title": "América"
+      },
+      "names": [
+        {
+          "toponym": "América",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96,
+          19
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q828"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#francia",
+      "type": "Feature",
+      "properties": {
+        "title": "Francia"
+      },
+      "names": [
+        {
+          "toponym": "Francia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2,
+          47
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q142"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#puerta-del-sol",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta del Sol"
+      },
+      "names": [
+        {
+          "toponym": "Puerta del Sol",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70361,
+          40.41694
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q427163"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#amargura",
+      "type": "Feature",
+      "properties": {
+        "title": "Amargura"
+      },
+      "names": [
+        {
+          "toponym": "Amargura",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#casa-panadería",
+      "type": "Feature",
+      "properties": {
+        "title": "Casa-Panadería"
+      },
+      "names": [
+        {
+          "toponym": "Casa-Panadería",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cuesta-de-la-vega",
+      "type": "Feature",
+      "properties": {
+        "title": "Cuesta de la Vega"
+      },
+      "names": [
+        {
+          "toponym": "Cuesta de la Vega",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#santa-cruz",
+      "type": "Feature",
+      "properties": {
+        "title": "Santa Cruz"
+      },
+      "names": [
+        {
+          "toponym": "Santa Cruz",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#santiago",
+      "type": "Feature",
+      "properties": {
+        "title": "Santiago"
+      },
+      "names": [
+        {
+          "toponym": "Santiago",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.5333333333333,
+          42.883333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q14314"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#bayona",
+      "type": "Feature",
+      "properties": {
+        "title": "Bayona"
+      },
+      "names": [
+        {
+          "toponym": "Bayona",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4763888888889,
+          43.4925
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q134674"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-coloreros",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Coloreros"
+      },
+      "names": [
+        {
+          "toponym": "calle de Coloreros",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Coloreros",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-milaneses",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Milaneses"
+      },
+      "names": [
+        {
+          "toponym": "calle de Milaneses",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Milaneses",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7095277777778,
+          40.416008333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q30788116"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#callejón-del-infierno",
+      "type": "Feature",
+      "properties": {
+        "title": "callejón del Infierno"
+      },
+      "names": [
+        {
+          "toponym": "callejón del Infierno",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#caños",
+      "type": "Feature",
+      "properties": {
+        "title": "Caños"
+      },
+      "names": [
+        {
+          "toponym": "Caños",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#carrera-de-san-jerónimo",
+      "type": "Feature",
+      "properties": {
+        "title": "Carrera de San Jerónimo"
+      },
+      "names": [
+        {
+          "toponym": "Carrera de San Jerónimo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.698686,
+          40.416557
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5836422"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cartagena",
+      "type": "Feature",
+      "properties": {
+        "title": "Cartagena"
+      },
+      "names": [
+        {
+          "toponym": "Cartagena",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9841666666666666,
+          37.60194444444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q162615"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#luna",
+      "type": "Feature",
+      "properties": {
+        "title": "Luna"
+      },
+      "names": [
+        {
+          "toponym": "Luna",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#plazuela-de-navalón",
+      "type": "Feature",
+      "properties": {
+        "title": "plazuela de Navalón"
+      },
+      "names": [
+        {
+          "toponym": "plazuela de Navalón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#plazuela-de-santo-domingo",
+      "type": "Feature",
+      "properties": {
+        "title": "plazuela de Santo Domingo"
+      },
+      "names": [
+        {
+          "toponym": "plazuela de Santo Domingo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6735577386770855,
+          42.85306150382462
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q115402590"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#prado-viejo",
+      "type": "Feature",
+      "properties": {
+        "title": "Prado Viejo"
+      },
+      "names": [
+        {
+          "toponym": "Prado Viejo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#roma",
+      "type": "Feature",
+      "properties": {
+        "title": "Roma"
+      },
+      "names": [
+        {
+          "toponym": "Roma",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.482777777778,
+          41.893055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q220"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#talavera",
+      "type": "Feature",
+      "properties": {
+        "title": "Talavera"
+      },
+      "names": [
+        {
+          "toponym": "Talavera",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#tudescos",
+      "type": "Feature",
+      "properties": {
+        "title": "Tudescos"
+      },
+      "names": [
+        {
+          "toponym": "Tudescos",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7058305555556,
+          40.420930555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q18286539"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#arco-de-boteros",
+      "type": "Feature",
+      "properties": {
+        "title": "arco de Boteros"
+      },
+      "names": [
+        {
+          "toponym": "arco de Boteros",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cádiz",
+      "type": "Feature",
+      "properties": {
+        "title": "Cádiz"
+      },
+      "names": [
+        {
+          "toponym": "Cádiz",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2975,
+          36.535
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15682"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-carretas",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Carretas"
+      },
+      "names": [
+        {
+          "toponym": "calle de Carretas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7032194444444,
+          40.415622222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5740952"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-la-montera",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de la Montera"
+      },
+      "names": [
+        {
+          "toponym": "calle de la Montera",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7022416666667,
+          40.4186
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5740928"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-toledo",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Toledo"
+      },
+      "names": [
+        {
+          "toponym": "calle de Toledo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7089805555556,
+          40.410627777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5740883"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-del-arenal",
+      "type": "Feature",
+      "properties": {
+        "title": "calle del Arenal"
+      },
+      "names": [
+        {
+          "toponym": "calle del Arenal",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Arenal",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#castro-del-río",
+      "type": "Feature",
+      "properties": {
+        "title": "Castro del Río"
+      },
+      "names": [
+        {
+          "toponym": "Castro del Río",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.4826954,
+          37.6911602
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1447412"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#consejos",
+      "type": "Feature",
+      "properties": {
+        "title": "Consejos"
+      },
+      "names": [
+        {
+          "toponym": "Consejos",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cruzada",
+      "type": "Feature",
+      "properties": {
+        "title": "Cruzada"
+      },
+      "names": [
+        {
+          "toponym": "Cruzada",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cuesta-de-santo-domingo",
+      "type": "Feature",
+      "properties": {
+        "title": "Cuesta de Santo Domingo"
+      },
+      "names": [
+        {
+          "toponym": "Cuesta de Santo Domingo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#hileras",
+      "type": "Feature",
+      "properties": {
+        "title": "Hileras"
+      },
+      "names": [
+        {
+          "toponym": "Hileras",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#la-bañeza",
+      "type": "Feature",
+      "properties": {
+        "title": "La Bañeza"
+      },
+      "names": [
+        {
+          "toponym": "La Bañeza",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9016666666667,
+          42.2975
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1442670"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#parque-de-san-gil",
+      "type": "Feature",
+      "properties": {
+        "title": "Parque de San Gil"
+      },
+      "names": [
+        {
+          "toponym": "Parque de San Gil",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#platerías",
+      "type": "Feature",
+      "properties": {
+        "title": "Platerías"
+      },
+      "names": [
+        {
+          "toponym": "Platerías",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#plaza-de-la-armería",
+      "type": "Feature",
+      "properties": {
+        "title": "plaza de la Armería"
+      },
+      "names": [
+        {
+          "toponym": "plaza de la Armería",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Armería",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#postigo-de-san-martín",
+      "type": "Feature",
+      "properties": {
+        "title": "Postigo de San Martín"
+      },
+      "names": [
+        {
+          "toponym": "Postigo de San Martín",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70583333,
+          40.41972222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6083473"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#rosellón",
+      "type": "Feature",
+      "properties": {
+        "title": "Rosellón"
+      },
+      "names": [
+        {
+          "toponym": "Rosellón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8166666666667,
+          42.666666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15476"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#san-blas",
+      "type": "Feature",
+      "properties": {
+        "title": "San Blas"
+      },
+      "names": [
+        {
+          "toponym": "San Blas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#san-ginés",
+      "type": "Feature",
+      "properties": {
+        "title": "San Ginés"
+      },
+      "names": [
+        {
+          "toponym": "San Ginés",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70691,
+          40.41713
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5117097"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#santander",
+      "type": "Feature",
+      "properties": {
+        "title": "Santander"
+      },
+      "names": [
+        {
+          "toponym": "Santander",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8,
+          43.466666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q12233"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#santo-domingo",
+      "type": "Feature",
+      "properties": {
+        "title": "Santo Domingo"
+      },
+      "names": [
+        {
+          "toponym": "Santo Domingo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#ultramar",
+      "type": "Feature",
+      "properties": {
+        "title": "Ultramar"
+      },
+      "names": [
+        {
+          "toponym": "Ultramar",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#valencia",
+      "type": "Feature",
+      "properties": {
+        "title": "Valencia"
+      },
+      "names": [
+        {
+          "toponym": "Valencia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3763888888888889,
+          39.47
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q8818"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#alcorcón",
+      "type": "Feature",
+      "properties": {
+        "title": "Alcorcón"
+      },
+      "names": [
+        {
+          "toponym": "Alcorcón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8284487,
+          40.3493217
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10372"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#ángeles",
+      "type": "Feature",
+      "properties": {
+        "title": "Ángeles"
+      },
+      "names": [
+        {
+          "toponym": "Ángeles",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#arco-de-la-armería",
+      "type": "Feature",
+      "properties": {
+        "title": "Arco de la Armería"
+      },
+      "names": [
+        {
+          "toponym": "Arco de la Armería",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#arganda",
+      "type": "Feature",
+      "properties": {
+        "title": "Arganda"
+      },
+      "names": [
+        {
+          "toponym": "Arganda",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4408333333333334,
+          40.29944444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q497692"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#atocha",
+      "type": "Feature",
+      "properties": {
+        "title": "Atocha"
+      },
+      "names": [
+        {
+          "toponym": "Atocha",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68305556,
+          40.40027778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3814594"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#barcelona",
+      "type": "Feature",
+      "properties": {
+        "title": "Barcelona"
+      },
+      "names": [
+        {
+          "toponym": "Barcelona",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1769444444444,
+          41.3825
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1492"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#botánico",
+      "type": "Feature",
+      "properties": {
+        "title": "Botánico"
+      },
+      "names": [
+        {
+          "toponym": "Botánico",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#botero",
+      "type": "Feature",
+      "properties": {
+        "title": "Botero"
+      },
+      "names": [
+        {
+          "toponym": "Botero",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#bringas",
+      "type": "Feature",
+      "properties": {
+        "title": "Bringas"
+      },
+      "names": [
+        {
+          "toponym": "Bringas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#burgos",
+      "type": "Feature",
+      "properties": {
+        "title": "Burgos"
+      },
+      "names": [
+        {
+          "toponym": "Burgos",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6666666666667,
+          42.383333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q55271"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cabezas-de-san-juan",
+      "type": "Feature",
+      "properties": {
+        "title": "Cabezas de San Juan"
+      },
+      "names": [
+        {
+          "toponym": "Cabezas de San Juan",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9367057,
+          36.9800177
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q63052"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cabruñana",
+      "type": "Feature",
+      "properties": {
+        "title": "Cabruñana"
+      },
+      "names": [
+        {
+          "toponym": "Cabruñana",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.12210268,
+          43.39845215
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5015856"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calatayud",
+      "type": "Feature",
+      "properties": {
+        "title": "Calatayud"
+      },
+      "names": [
+        {
+          "toponym": "Calatayud",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.633333,
+          41.35
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q496424"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-atocha",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Atocha"
+      },
+      "names": [
+        {
+          "toponym": "calle de Atocha",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7005888888889,
+          40.413119444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5492657"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-la-justa",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de la Justa"
+      },
+      "names": [
+        {
+          "toponym": "calle de la Justa",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-las-conchas",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de las Conchas"
+      },
+      "names": [
+        {
+          "toponym": "calle de las Conchas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-las-fuentes",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de las Fuentes"
+      },
+      "names": [
+        {
+          "toponym": "calle de las Fuentes",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-preciados",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Preciados"
+      },
+      "names": [
+        {
+          "toponym": "calle de Preciados",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7049416666667,
+          40.418444444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5552155"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#calle-de-segovia",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Segovia"
+      },
+      "names": [
+        {
+          "toponym": "calle de Segovia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#campo-del-moro",
+      "type": "Feature",
+      "properties": {
+        "title": "Campo del Moro"
+      },
+      "names": [
+        {
+          "toponym": "Campo del Moro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cangas",
+      "type": "Feature",
+      "properties": {
+        "title": "Cangas"
+      },
+      "names": [
+        {
+          "toponym": "Cangas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cartagena-de-indias",
+      "type": "Feature",
+      "properties": {
+        "title": "Cartagena de Indias"
+      },
+      "names": [
+        {
+          "toponym": "Cartagena de Indias",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cartago",
+      "type": "Feature",
+      "properties": {
+        "title": "Cartago"
+      },
+      "names": [
+        {
+          "toponym": "Cartago",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#casa-sarriá-2",
+      "type": "Feature",
+      "properties": {
+        "title": "Casa Sarriá"
+      },
+      "names": [
+        {
+          "toponym": "Casa Sarriá",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#castilla",
+      "type": "Feature",
+      "properties": {
+        "title": "Castilla"
+      },
+      "names": [
+        {
+          "toponym": "Castilla",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.81666667,
+          42.35
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q173063"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cataluña",
+      "type": "Feature",
+      "properties": {
+        "title": "Cataluña"
+      },
+      "names": [
+        {
+          "toponym": "Cataluña",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.5666666666666667,
+          41.85
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5705"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cebada",
+      "type": "Feature",
+      "properties": {
+        "title": "Cebada"
+      },
+      "names": [
+        {
+          "toponym": "Cebada",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cervera",
+      "type": "Feature",
+      "properties": {
+        "title": "Cervera"
+      },
+      "names": [
+        {
+          "toponym": "Cervera",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.271001,
+          41.6657
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q847011"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#china",
+      "type": "Feature",
+      "properties": {
+        "title": "China"
+      },
+      "names": [
+        {
+          "toponym": "China",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#corona",
+      "type": "Feature",
+      "properties": {
+        "title": "Corona"
+      },
+      "names": [
+        {
+          "toponym": "Corona",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#costanilla-de-los-ángeles",
+      "type": "Feature",
+      "properties": {
+        "title": "Costanilla de los Ángeles"
+      },
+      "names": [
+        {
+          "toponym": "Costanilla de los Ángeles",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#cuesta-de-san-vicente",
+      "type": "Feature",
+      "properties": {
+        "title": "Cuesta de San Vicente"
+      },
+      "names": [
+        {
+          "toponym": "Cuesta de San Vicente",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#desengaño",
+      "type": "Feature",
+      "properties": {
+        "title": "Desengaño"
+      },
+      "names": [
+        {
+          "toponym": "Desengaño",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#doña-maría",
+      "type": "Feature",
+      "properties": {
+        "title": "Doña María"
+      },
+      "names": [
+        {
+          "toponym": "Doña María",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#el-escorial",
+      "type": "Feature",
+      "properties": {
+        "title": "El Escorial"
+      },
+      "names": [
+        {
+          "toponym": "El Escorial",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.125124,
+          40.581608
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q985269"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#el-pardo",
+      "type": "Feature",
+      "properties": {
+        "title": "El Pardo"
+      },
+      "names": [
+        {
+          "toponym": "El Pardo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7666666666667,
+          40.516666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3314337"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#encarnación",
+      "type": "Feature",
+      "properties": {
+        "title": "Encarnación"
+      },
+      "names": [
+        {
+          "toponym": "Encarnación",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#factor",
+      "type": "Feature",
+      "properties": {
+        "title": "Factor"
+      },
+      "names": [
+        {
+          "toponym": "Factor",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#fuentes",
+      "type": "Feature",
+      "properties": {
+        "title": "Fuentes"
+      },
+      "names": [
+        {
+          "toponym": "Fuentes",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#gilimón",
+      "type": "Feature",
+      "properties": {
+        "title": "Gilimón"
+      },
+      "names": [
+        {
+          "toponym": "Gilimón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#húmera",
+      "type": "Feature",
+      "properties": {
+        "title": "Húmera"
+      },
+      "names": [
+        {
+          "toponym": "Húmera",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#irlanda",
+      "type": "Feature",
+      "properties": {
+        "title": "Irlanda"
+      },
+      "names": [
+        {
+          "toponym": "Irlanda",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.921,
+          53.351
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q22890"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#isla",
+      "type": "Feature",
+      "properties": {
+        "title": "Isla"
+      },
+      "names": [
+        {
+          "toponym": "Isla",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#italia",
+      "type": "Feature",
+      "properties": {
+        "title": "Italia"
+      },
+      "names": [
+        {
+          "toponym": "Italia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#jacometrezo",
+      "type": "Feature",
+      "properties": {
+        "title": "Jacometrezo"
+      },
+      "names": [
+        {
+          "toponym": "Jacometrezo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.707125,
+          40.420213888889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5651414"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#jardín-botánico",
+      "type": "Feature",
+      "properties": {
+        "title": "Jardín Botánico"
+      },
+      "names": [
+        {
+          "toponym": "Jardín Botánico",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#la-coruña",
+      "type": "Feature",
+      "properties": {
+        "title": "La Coruña"
+      },
+      "names": [
+        {
+          "toponym": "La Coruña",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.39611111111111,
+          43.37111111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q8757"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#la-fontana-de-oro",
+      "type": "Feature",
+      "properties": {
+        "title": "La Fontana de Oro"
+      },
+      "names": [
+        {
+          "toponym": "La Fontana de Oro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#la-mancha",
+      "type": "Feature",
+      "properties": {
+        "title": "la Mancha"
+      },
+      "names": [
+        {
+          "toponym": "la Mancha",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#las-américas",
+      "type": "Feature",
+      "properties": {
+        "title": "Las Américas"
+      },
+      "names": [
+        {
+          "toponym": "Las Américas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#leganés",
+      "type": "Feature",
+      "properties": {
+        "title": "Leganés"
+      },
+      "names": [
+        {
+          "toponym": "Leganés",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7654027777778,
+          40.32825
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q77433"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#logroño",
+      "type": "Feature",
+      "properties": {
+        "title": "Logroño"
+      },
+      "names": [
+        {
+          "toponym": "Logroño",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4455555555556,
+          42.47
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q14325"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#luarca",
+      "type": "Feature",
+      "properties": {
+        "title": "Luarca"
+      },
+      "names": [
+        {
+          "toponym": "Luarca",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5327,
+          43.5448
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q56849753"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#méjico",
+      "type": "Feature",
+      "properties": {
+        "title": "Méjico"
+      },
+      "names": [
+        {
+          "toponym": "Méjico",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.130556,
+          19.410556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q285658"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#mesón-de-paños",
+      "type": "Feature",
+      "properties": {
+        "title": "Mesón de Paños"
+      },
+      "names": [
+        {
+          "toponym": "Mesón de Paños",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#mieres",
+      "type": "Feature",
+      "properties": {
+        "title": "Mieres"
+      },
+      "names": [
+        {
+          "toponym": "Mieres",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7766666666667,
+          43.25
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q818376"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#montijo",
+      "type": "Feature",
+      "properties": {
+        "title": "Montijo"
+      },
+      "names": [
+        {
+          "toponym": "Montijo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#murcia",
+      "type": "Feature",
+      "properties": {
+        "title": "Murcia"
+      },
+      "names": [
+        {
+          "toponym": "Murcia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1302777777777777,
+          37.983333333333334
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q12225"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#ocaña",
+      "type": "Feature",
+      "properties": {
+        "title": "Ocaña"
+      },
+      "names": [
+        {
+          "toponym": "Ocaña",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4966666666667,
+          39.956944444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q957767"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#pamplona",
+      "type": "Feature",
+      "properties": {
+        "title": "Pamplona"
+      },
+      "names": [
+        {
+          "toponym": "Pamplona",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.65,
+          42.816666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10282"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#panadería",
+      "type": "Feature",
+      "properties": {
+        "title": "Panadería"
+      },
+      "names": [
+        {
+          "toponym": "Panadería",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#parque-de-artillería",
+      "type": "Feature",
+      "properties": {
+        "title": "Parque de Artillería"
+      },
+      "names": [
+        {
+          "toponym": "Parque de Artillería",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#pisueña",
+      "type": "Feature",
+      "properties": {
+        "title": "Pisueña"
+      },
+      "names": [
+        {
+          "toponym": "Pisueña",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.94679,
+          43.3134
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6980876"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#plazuela-de-herradores",
+      "type": "Feature",
+      "properties": {
+        "title": "plazuela de Herradores"
+      },
+      "names": [
+        {
+          "toponym": "plazuela de Herradores",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7085638888889,
+          40.416602777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q28534650"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#plazuela-de-la-cebada",
+      "type": "Feature",
+      "properties": {
+        "title": "Plazuela de la Cebada"
+      },
+      "names": [
+        {
+          "toponym": "Plazuela de la Cebada",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#plazuela-de-san-miguel",
+      "type": "Feature",
+      "properties": {
+        "title": "plazuela de San Miguel"
+      },
+      "names": [
+        {
+          "toponym": "plazuela de San Miguel",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#portal-de-oriente",
+      "type": "Feature",
+      "properties": {
+        "title": "portal de Oriente"
+      },
+      "names": [
+        {
+          "toponym": "portal de Oriente",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#puerta-cerrada",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta Cerrada"
+      },
+      "names": [
+        {
+          "toponym": "Puerta Cerrada",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#puerta-de-hierro",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta de Hierro"
+      },
+      "names": [
+        {
+          "toponym": "Puerta de Hierro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.744602,
+          40.453327
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q962107"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#puerta-de-recoletos",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta de Recoletos"
+      },
+      "names": [
+        {
+          "toponym": "Puerta de Recoletos",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#puerta-del-conde-duque",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta del Conde-Duque"
+      },
+      "names": [
+        {
+          "toponym": "Puerta del Conde-Duque",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#quesada",
+      "type": "Feature",
+      "properties": {
+        "title": "Quesada"
+      },
+      "names": [
+        {
+          "toponym": "Quesada",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#real-sitio",
+      "type": "Feature",
+      "properties": {
+        "title": "Real Sitio"
+      },
+      "names": [
+        {
+          "toponym": "Real Sitio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#retiro",
+      "type": "Feature",
+      "properties": {
+        "title": "Retiro"
+      },
+      "names": [
+        {
+          "toponym": "Retiro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6838888888888888,
+          40.415
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1131807"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#salamanca",
+      "type": "Feature",
+      "properties": {
+        "title": "Salamanca"
+      },
+      "names": [
+        {
+          "toponym": "Salamanca",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664166666666667,
+          40.965
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15695"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#salón-del-prado",
+      "type": "Feature",
+      "properties": {
+        "title": "Salón del Prado"
+      },
+      "names": [
+        {
+          "toponym": "Salón del Prado",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#san-bernardo",
+      "type": "Feature",
+      "properties": {
+        "title": "San Bernardo"
+      },
+      "names": [
+        {
+          "toponym": "San Bernardo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#san-gil",
+      "type": "Feature",
+      "properties": {
+        "title": "San Gil"
+      },
+      "names": [
+        {
+          "toponym": "San Gil",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#san-nicolás",
+      "type": "Feature",
+      "properties": {
+        "title": "San Nicolás"
+      },
+      "names": [
+        {
+          "toponym": "San Nicolás",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#santoña",
+      "type": "Feature",
+      "properties": {
+        "title": "Santoña"
+      },
+      "names": [
+        {
+          "toponym": "Santoña",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4575,
+          43.441388888889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1442470"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#seo-de-urgel",
+      "type": "Feature",
+      "properties": {
+        "title": "Seo de Urgel"
+      },
+      "names": [
+        {
+          "toponym": "Seo de Urgel",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.46144,
+          42.35877
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23992628"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#tamajón",
+      "type": "Feature",
+      "properties": {
+        "title": "Tamajón"
+      },
+      "names": [
+        {
+          "toponym": "Tamajón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#tarancón",
+      "type": "Feature",
+      "properties": {
+        "title": "Tarancón"
+      },
+      "names": [
+        {
+          "toponym": "Tarancón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0102243,
+          40.0086075
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q367734"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#valladolid",
+      "type": "Feature",
+      "properties": {
+        "title": "Valladolid"
+      },
+      "names": [
+        {
+          "toponym": "Valladolid",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7285611111111,
+          41.651980555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q8356"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#vicálvaro",
+      "type": "Feature",
+      "properties": {
+        "title": "Vicálvaro"
+      },
+      "names": [
+        {
+          "toponym": "Vicálvaro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#viento",
+      "type": "Feature",
+      "properties": {
+        "title": "Viento"
+      },
+      "names": [
+        {
+          "toponym": "Viento",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-7-de-julio.names.tei.xml#vistillas-de-san-francisco",
+      "type": "Feature",
+      "properties": {
+        "title": "Vistillas de San Francisco"
+      },
+      "names": [
+        {
+          "toponym": "Vistillas de San Francisco",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "7 de julio, Project Gutenberg, eBook #71413 as read on 2026-10-31",
+              "@id": "https://www.gutenberg.org/ebooks/71413"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1822"
+                },
+                "end": {
+                  "in": "1822"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    }
+  ]
+}
