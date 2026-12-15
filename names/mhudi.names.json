@@ -1,0 +1,6964 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "mhudi",
+ "editionId": "first-edition-wikisource",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma4:26b-a4b-it-qat",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-15",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-15",
+ "setting": {
+  "startYear": 1830,
+  "endYear": 1839
+ },
+ "counts": {
+  "people": 162,
+  "places": 121,
+  "events": 2,
+  "groups": 93,
+  "identified": 3,
+  "located": 24
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma4:31b-it-qat through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma4:31b-it-qat judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c13",
+   "c24"
+  ],
+  "reference": {
+   "names": 58,
+   "recurring": 26
+  },
+  "coverage": 0.9615,
+  "correctness": 0.9789,
+  "checkedEntries": 95
+ },
+ "people": [
+  {
+   "key": "ra-thaga",
+   "label": "Ra-Thaga",
+   "matchNames": [
+    "Ra-Thaga",
+    "Ra‘Thaga",
+    "Ra~Thaga",
+    "Ra‘haga",
+    "Thaga"
+   ],
+   "units": [
+    "c1/17",
+    "c1/26",
+    "c1/27",
+    "c1/28",
+    "c1/30",
+    "c1/32",
+    "c1/37",
+    "c1/40",
+    "c2/5",
+    "c2/7",
+    "c2/8",
+    "c2/9",
+    "c2/11",
+    "c2/13",
+    "c2/14",
+    "c2/16",
+    "c2/17",
+    "c2/18",
+    "c3/1",
+    "c3/2",
+    "c3/4",
+    "c6/3",
+    "c6/5",
+    "c6/6",
+    "c6/8",
+    "c6/11",
+    "c6/14",
+    "c6/15",
+    "c6/18",
+    "c6/19",
+    "c6/20",
+    "c6/21",
+    "c6/22",
+    "c6/23",
+    "c6/24",
+    "c6/26",
+    "c6/27",
+    "c7/1",
+    "c7/2",
+    "c7/7",
+    "c7/11",
+    "c7/13",
+    "c7/15",
+    "c7/17",
+    "c7/19",
+    "c7/21",
+    "c7/23",
+    "c7/25",
+    "c7/29",
+    "c7/31",
+    "c8/1",
+    "c8/2",
+    "c8/4",
+    "c8/5",
+    "c8/6",
+    "c8/7",
+    "c8/8",
+    "c8/10",
+    "c8/12",
+    "c8/19",
+    "c9/1",
+    "c9/2",
+    "c9/3",
+    "c9/4",
+    "c9/16",
+    "c9/18",
+    "c9/22",
+    "c9/23",
+    "c10/1",
+    "c10/2",
+    "c10/3",
+    "c11/1",
+    "c11/3",
+    "c11/5",
+    "c11/15",
+    "c11/17",
+    "c11/19",
+    "c11/24",
+    "c14/4",
+    "c14/5",
+    "c14/6",
+    "c14/8",
+    "c14/38",
+    "c15/1",
+    "c15/2",
+    "c15/3",
+    "c15/4",
+    "c15/7",
+    "c15/8",
+    "c15/9",
+    "c15/12",
+    "c15/14",
+    "c15/16",
+    "c15/17",
+    "c15/18",
+    "c15/19",
+    "c15/24",
+    "c17/11",
+    "c17/17",
+    "c17/21",
+    "c20/1",
+    "c20/3",
+    "c20/12",
+    "c21/1",
+    "c21/7",
+    "c21/9",
+    "c21/11",
+    "c21/13",
+    "c21/15",
+    "c21/17",
+    "c21/19",
+    "c21/20",
+    "c21/23",
+    "c21/25",
+    "c21/28",
+    "c21/30",
+    "c21/33",
+    "c21/36",
+    "c21/40",
+    "c21/41",
+    "c21/42",
+    "c21/49",
+    "c21/50",
+    "c21/56",
+    "c21/60",
+    "c21/65",
+    "c21/67",
+    "c21/69",
+    "c21/71",
+    "c21/75",
+    "c21/77",
+    "c24/5",
+    "c24/9",
+    "c24/13",
+    "c24/15",
+    "c24/16",
+    "c24/17",
+    "c24/18",
+    "c24/19",
+    "c24/20",
+    "c24/22",
+    "c24/23",
+    "c24/24",
+    "c24/25",
+    "c24/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king",
+   "label": "King",
+   "matchNames": [
+    "King"
+   ],
+   "notNames": [
+    "Griqua King"
+   ],
+   "units": [
+    "c3/10",
+    "c5/1",
+    "c5/3",
+    "c5/5",
+    "c5/13",
+    "c5/14",
+    "c5/17",
+    "c5/23",
+    "c5/28",
+    "c5/29",
+    "c5/30",
+    "c5/37",
+    "c5/39",
+    "c5/43",
+    "c5/45",
+    "c5/47",
+    "c10/35",
+    "c12/4",
+    "c12/6",
+    "c12/8",
+    "c12/9",
+    "c12/14",
+    "c12/17",
+    "c12/18",
+    "c12/21",
+    "c12/22",
+    "c12/23",
+    "c12/25",
+    "c12/28",
+    "c13/6",
+    "c13/7",
+    "c13/8",
+    "c13/9",
+    "c13/10",
+    "c13/11",
+    "c13/12",
+    "c13/13",
+    "c13/14",
+    "c13/15",
+    "c13/16",
+    "c13/17",
+    "c13/22",
+    "c13/27",
+    "c13/29",
+    "c16/1",
+    "c16/4",
+    "c16/5",
+    "c16/10",
+    "c16/13",
+    "c16/14",
+    "c16/15",
+    "c16/17",
+    "c16/26",
+    "c16/28",
+    "c16/30",
+    "c16/36",
+    "c16/38",
+    "c17/8",
+    "c18/4",
+    "c18/6",
+    "c18/9",
+    "c18/11",
+    "c18/15",
+    "c18/17",
+    "c18/21",
+    "c18/23",
+    "c19/10",
+    "c19/23",
+    "c19/30",
+    "c19/35",
+    "c19/41",
+    "c19/43",
+    "c19/44",
+    "c20/16",
+    "c21/23",
+    "c22/2",
+    "c22/5",
+    "c22/6",
+    "c22/9",
+    "c22/11",
+    "c22/14",
+    "c22/16",
+    "c22/20",
+    "c23/2",
+    "c23/3",
+    "c23/4",
+    "c23/6",
+    "c23/8",
+    "c23/9",
+    "c23/14",
+    "c23/15",
+    "c23/20",
+    "c23/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "mhudi",
+   "label": "Mhudi",
+   "matchNames": [
+    "Mhudi"
+   ],
+   "units": [
+    "c2/15",
+    "c2/17",
+    "c2/18",
+    "c3/1",
+    "c3/3",
+    "c3/6",
+    "c4/1",
+    "c6/5",
+    "c6/6",
+    "c6/7",
+    "c6/9",
+    "c6/10",
+    "c6/15",
+    "c6/21",
+    "c6/22",
+    "c6/26",
+    "c7/1",
+    "c7/3",
+    "c7/4",
+    "c7/5",
+    "c7/9",
+    "c7/14",
+    "c7/15",
+    "c7/30",
+    "c7/32",
+    "c8/3",
+    "c8/6",
+    "c8/8",
+    "c8/11",
+    "c8/19",
+    "c8/20",
+    "c9/1",
+    "c9/4",
+    "c9/6",
+    "c9/8",
+    "c10/2",
+    "c10/3",
+    "c10/5",
+    "c10/9",
+    "c10/11",
+    "c10/14",
+    "c10/16",
+    "c10/19",
+    "c10/23",
+    "c11/1",
+    "c11/2",
+    "c11/4",
+    "c11/5",
+    "c11/7",
+    "c11/13",
+    "c11/16",
+    "c11/18",
+    "c11/19",
+    "c15/4",
+    "c15/8",
+    "c15/9",
+    "c15/10",
+    "c15/11",
+    "c15/12",
+    "c15/13",
+    "c15/16",
+    "c15/19",
+    "c17/17",
+    "c17/18",
+    "c20/1",
+    "c20/3",
+    "c20/8",
+    "c20/10",
+    "c20/11",
+    "c20/14",
+    "c20/15",
+    "c20/19",
+    "c20/20",
+    "c20/22",
+    "c20/24",
+    "c20/25",
+    "c21/13",
+    "c21/21",
+    "c21/42",
+    "c21/49",
+    "c21/53",
+    "c21/64",
+    "c21/77",
+    "c21/84",
+    "c24/6",
+    "c24/9",
+    "c24/13",
+    "c24/18",
+    "c24/20",
+    "c24/25",
+    "c24/32",
+    "c24/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mzilikazi",
+   "label": "Mzilikazi",
+   "matchNames": [
+    "Mzilikazi",
+    "Mzi Kazi"
+   ],
+   "units": [
+    "preface/3",
+    "c1/12",
+    "c1/13",
+    "c1/15",
+    "c1/16",
+    "c1/19",
+    "c1/23",
+    "c5/1",
+    "c5/4",
+    "c5/5",
+    "c5/11",
+    "c5/18",
+    "c5/21",
+    "c5/22",
+    "c5/30",
+    "c5/36",
+    "c5/38",
+    "c5/47",
+    "c7/1",
+    "c7/2",
+    "c7/4",
+    "c7/18",
+    "c8/7",
+    "c10/50",
+    "c12/9",
+    "c12/12",
+    "c12/27",
+    "c12/28",
+    "c13/2",
+    "c13/7",
+    "c13/15",
+    "c13/19",
+    "c13/20",
+    "c13/22",
+    "c13/29",
+    "c14/41",
+    "c14/54",
+    "c14/56",
+    "c15/24",
+    "c16/13",
+    "c16/26",
+    "c16/37",
+    "c17/23",
+    "c18/7",
+    "c18/8",
+    "c18/10",
+    "c19/4",
+    "c19/8",
+    "c19/26",
+    "c19/28",
+    "c19/40",
+    "c19/43",
+    "c19/44",
+    "c20/1",
+    "c21/6",
+    "c21/13",
+    "c21/27",
+    "c21/67",
+    "c21/80",
+    "c21/81",
+    "c22/3",
+    "c22/5",
+    "c22/8",
+    "c22/12",
+    "c22/23",
+    "c23/2",
+    "c23/5",
+    "c23/6",
+    "c23/10",
+    "c23/22",
+    "c24/14",
+    "c24/16",
+    "c24/17",
+    "c24/19"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1249008"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "phil-jay",
+   "label": "Phil Jay",
+   "matchNames": [
+    "Phil Jay",
+    "Phil"
+   ],
+   "units": [
+    "c14/50",
+    "c15/1",
+    "c15/2",
+    "c15/7",
+    "c15/9",
+    "c15/10",
+    "c15/12",
+    "c15/19",
+    "c15/20",
+    "c15/22",
+    "c15/23",
+    "c15/24",
+    "c15/25",
+    "c17/1",
+    "c17/3",
+    "c17/17",
+    "c17/20",
+    "c21/1",
+    "c21/2",
+    "c21/4",
+    "c21/6",
+    "c21/8",
+    "c21/10",
+    "c21/12",
+    "c21/13",
+    "c21/14",
+    "c21/16",
+    "c21/18",
+    "c21/21",
+    "c21/22",
+    "c21/24",
+    "c21/25",
+    "c21/26",
+    "c21/28",
+    "c21/29",
+    "c21/31",
+    "c21/33",
+    "c21/35",
+    "c21/37",
+    "c21/40",
+    "c21/71",
+    "c21/73",
+    "c21/77",
+    "c24/1",
+    "c24/3",
+    "c24/4",
+    "c24/5",
+    "c24/6",
+    "c24/7",
+    "c24/8",
+    "c24/9",
+    "c24/10",
+    "c24/12",
+    "c24/13",
+    "c24/14",
+    "c24/16",
+    "c24/18",
+    "c24/23",
+    "c24/25",
+    "c24/26",
+    "c24/27",
+    "c24/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gubuza",
+   "label": "Gubuza",
+   "matchNames": [
+    "Gubuza"
+   ],
+   "units": [
+    "c5/21",
+    "c5/23",
+    "c5/25",
+    "c5/27",
+    "c5/29",
+    "c5/37",
+    "c5/40",
+    "c5/41",
+    "c5/42",
+    "c5/43",
+    "c5/44",
+    "c5/47",
+    "c13/24",
+    "c13/26",
+    "c13/27",
+    "c13/29",
+    "c13/30",
+    "c14/42",
+    "c14/49",
+    "c14/56",
+    "c14/57",
+    "c14/58",
+    "c14/60",
+    "c18/2",
+    "c18/14",
+    "c18/19",
+    "c19/9",
+    "c19/10",
+    "c19/13",
+    "c19/14",
+    "c19/15",
+    "c19/19",
+    "c19/21",
+    "c19/22",
+    "c19/30",
+    "c19/42",
+    "c19/43",
+    "c19/46",
+    "c22/2",
+    "c22/4",
+    "c22/5",
+    "c22/9",
+    "c22/10",
+    "c22/11",
+    "c22/14",
+    "c22/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umnandi",
+   "label": "Umnandi",
+   "matchNames": [
+    "Umnandi"
+   ],
+   "units": [
+    "c12/1",
+    "c12/6",
+    "c12/7",
+    "c12/14",
+    "c12/17",
+    "c12/18",
+    "c12/25",
+    "c12/29",
+    "c12/32",
+    "c12/34",
+    "c12/35",
+    "c12/36",
+    "c13/15",
+    "c13/20",
+    "c13/26",
+    "c16/1",
+    "c16/3",
+    "c16/5",
+    "c16/7",
+    "c16/24",
+    "c16/30",
+    "c16/35",
+    "c16/36",
+    "c16/37",
+    "c16/38",
+    "c16/43",
+    "c18/9",
+    "c21/70",
+    "c21/77",
+    "c21/79",
+    "c21/81",
+    "c21/83",
+    "c21/85",
+    "c22/20",
+    "c23/2",
+    "c23/6",
+    "c23/8",
+    "c23/9",
+    "c23/10",
+    "c23/13",
+    "c23/14",
+    "c23/15",
+    "c23/23",
+    "c23/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mbudi",
+   "label": "Mbudi",
+   "matchNames": [
+    "Mbudi"
+   ],
+   "units": [
+    "c6/3",
+    "c6/14",
+    "c6/19",
+    "c6/27",
+    "c7/26",
+    "c8/2",
+    "c8/4",
+    "c8/10",
+    "c9/9",
+    "c9/16",
+    "c9/23",
+    "c10/5",
+    "c10/21",
+    "c10/27",
+    "c15/14",
+    "c20/6",
+    "c20/8",
+    "c20/13",
+    "c21/40",
+    "c21/59",
+    "c21/61",
+    "c21/70",
+    "c21/82",
+    "c21/86",
+    "c24/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nomenti",
+   "label": "Nomenti",
+   "matchNames": [
+    "Nomenti"
+   ],
+   "units": [
+    "c12/7",
+    "c12/9",
+    "c12/16",
+    "c12/17",
+    "c12/18",
+    "c12/21",
+    "c16/1",
+    "c16/2",
+    "c16/4",
+    "c16/6",
+    "c16/8",
+    "c16/10",
+    "c16/11",
+    "c16/14",
+    "c16/16",
+    "c16/17",
+    "c16/18",
+    "c16/25",
+    "c16/30",
+    "c16/35",
+    "c16/36",
+    "c16/37",
+    "c16/38",
+    "c22/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "annetje-van-zyl",
+   "label": "Annetje Van Zyl",
+   "matchNames": [
+    "Annetje Van Zyl",
+    "Annetje"
+   ],
+   "units": [
+    "c21/22",
+    "c21/25",
+    "c21/33",
+    "c21/59",
+    "c21/61",
+    "c21/72",
+    "c21/73",
+    "c24/1",
+    "c24/2",
+    "c24/3",
+    "c24/4",
+    "c24/6",
+    "c24/8",
+    "c24/9",
+    "c24/12",
+    "c24/13",
+    "c24/16",
+    "c24/18",
+    "c24/19",
+    "c24/24",
+    "c24/26",
+    "c24/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umpitimpiti",
+   "label": "Umpitimpiti",
+   "matchNames": [
+    "Umpitimpiti"
+   ],
+   "units": [
+    "c12/17",
+    "c16/1",
+    "c16/5",
+    "c16/6",
+    "c16/7",
+    "c16/9",
+    "c16/10",
+    "c16/11",
+    "c16/12",
+    "c16/13",
+    "c16/14",
+    "c16/17",
+    "c16/18",
+    "c16/29",
+    "c16/30",
+    "c16/35",
+    "c16/37",
+    "c16/39",
+    "c16/41",
+    "c16/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ton-qon",
+   "label": "Ton-Qon",
+   "matchNames": [
+    "Ton-Qon"
+   ],
+   "units": [
+    "c8/2",
+    "c8/4",
+    "c8/6",
+    "c8/9",
+    "c8/10",
+    "c8/11",
+    "c8/16",
+    "c9/1",
+    "c9/2",
+    "c9/7",
+    "c9/9",
+    "c9/10",
+    "c9/13",
+    "c9/15",
+    "c9/17",
+    "c9/18",
+    "c9/21",
+    "c9/22",
+    "c9/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "baile",
+   "label": "Baile",
+   "matchNames": [
+    "Baile"
+   ],
+   "units": [
+    "c3/10",
+    "c10/5",
+    "c10/6",
+    "c10/8",
+    "c10/10",
+    "c10/12",
+    "c10/15",
+    "c10/18",
+    "c10/20",
+    "c10/22",
+    "c10/24",
+    "c10/28",
+    "c10/30",
+    "c20/4",
+    "c20/6",
+    "c20/7",
+    "c20/8",
+    "c20/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chief-moroka",
+   "label": "Chief Moroka",
+   "matchNames": [
+    "Chief Moroka"
+   ],
+   "units": [
+    "c10/33",
+    "c10/41",
+    "c10/49",
+    "c14/12",
+    "c14/18",
+    "c14/20",
+    "c14/27",
+    "c14/29",
+    "c14/32",
+    "c14/38",
+    "c14/44",
+    "c14/52",
+    "c15/26",
+    "c15/31",
+    "c15/35",
+    "c17/20",
+    "c19/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tauana",
+   "label": "Tauana",
+   "matchNames": [
+    "Tauana"
+   ],
+   "units": [
+    "c1/15",
+    "c1/17",
+    "c1/20",
+    "c5/15",
+    "c5/18",
+    "c5/24",
+    "c5/29",
+    "c10/1",
+    "c10/43",
+    "c10/49",
+    "c13/1",
+    "c14/2",
+    "c19/2",
+    "c19/4",
+    "c19/5",
+    "c19/6",
+    "c22/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sarel",
+   "label": "Sarel",
+   "matchNames": [
+    "Sarel"
+   ],
+   "units": [
+    "c10/38",
+    "c10/51",
+    "c14/18",
+    "c14/22",
+    "c14/34",
+    "c14/39",
+    "c14/56",
+    "c14/59",
+    "c14/60",
+    "c14/63",
+    "c15/31",
+    "c17/20",
+    "c24/3",
+    "c24/8",
+    "c24/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lepane",
+   "label": "Lepane",
+   "matchNames": [
+    "Lepane"
+   ],
+   "units": [
+    "c17/2",
+    "c17/3",
+    "c17/4",
+    "c17/7",
+    "c17/8",
+    "c17/9",
+    "c17/10",
+    "c17/12",
+    "c17/13",
+    "c17/15",
+    "c17/16",
+    "c17/22",
+    "c18/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rantsau",
+   "label": "Rantsau",
+   "matchNames": [
+    "Rantsau"
+   ],
+   "units": [
+    "c14/29",
+    "c14/30",
+    "c14/31",
+    "c14/33",
+    "c14/34",
+    "c14/35",
+    "c14/38",
+    "c15/20",
+    "c15/24",
+    "c15/25",
+    "c17/11",
+    "c17/17",
+    "c17/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mailikazi",
+   "label": "Mailikazi",
+   "matchNames": [
+    "Mailikazi"
+   ],
+   "units": [
+    "c1/13",
+    "c5/42",
+    "c7/8",
+    "c10/43",
+    "c13/26",
+    "c15/21",
+    "c18/10",
+    "c21/65",
+    "c22/1",
+    "c22/17",
+    "c23/6",
+    "c23/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "langa",
+   "label": "Langa",
+   "matchNames": [
+    "Langa, the Fighter",
+    "Langa"
+   ],
+   "units": [
+    "c5/2",
+    "c5/7",
+    "c5/11",
+    "c5/13",
+    "c5/15",
+    "c5/16",
+    "c5/17",
+    "c5/18",
+    "c5/19",
+    "c5/43"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q137803679"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "sarel-siljay",
+   "label": "Sarel Siljay",
+   "matchNames": [
+    "Sarel Sil-Jay",
+    "Sarel Siljay"
+   ],
+   "units": [
+    "c10/32",
+    "c10/42",
+    "c14/17",
+    "c14/33",
+    "c14/34",
+    "c14/42",
+    "c14/55",
+    "c15/27",
+    "c17/20",
+    "c19/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "siljay",
+   "label": "Siljay",
+   "matchNames": [
+    "Siljay"
+   ],
+   "units": [
+    "c10/34",
+    "c10/45",
+    "c10/49",
+    "c10/50",
+    "c10/51",
+    "c14/35",
+    "c15/31",
+    "c15/32",
+    "c18/2",
+    "c18/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-mzilikazi",
+   "label": "King Mzilikazi",
+   "matchNames": [
+    "King Mzilikazi"
+   ],
+   "units": [
+    "c1/21",
+    "c5/15",
+    "c12/1",
+    "c13/5",
+    "c13/10",
+    "c16/31",
+    "c17/4",
+    "c19/42",
+    "c23/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "van-zyl",
+   "label": "Van Zyl",
+   "matchNames": [
+    "Van Zyl"
+   ],
+   "notNames": [
+    "Van Zyl family"
+   ],
+   "units": [
+    "c17/1",
+    "c18/18",
+    "c18/19",
+    "c21/21",
+    "c21/23",
+    "c21/32",
+    "c21/37",
+    "c21/38",
+    "c24/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bhoya",
+   "label": "Bhoya",
+   "matchNames": [
+    "Bhoya"
+   ],
+   "units": [
+    "preface/3",
+    "c1/19",
+    "c1/21",
+    "c1/36",
+    "c3/9",
+    "c5/17",
+    "c5/23",
+    "c12/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moshueshue",
+   "label": "Moshueshue",
+   "matchNames": [
+    "Moshueshue"
+   ],
+   "units": [
+    "c10/42",
+    "c10/43",
+    "c14/52",
+    "c18/6",
+    "c18/7",
+    "c18/23",
+    "c19/38",
+    "c19/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sechele",
+   "label": "Sechele",
+   "matchNames": [
+    "Sechele"
+   ],
+   "units": [
+    "c13/12",
+    "c15/21",
+    "c23/4",
+    "c23/5",
+    "c23/6",
+    "c23/7",
+    "c23/18",
+    "c23/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dambuza",
+   "label": "Dambuza",
+   "matchNames": [
+    "Dambuza"
+   ],
+   "units": [
+    "c5/27",
+    "c5/28",
+    "c5/37",
+    "c5/40",
+    "c22/16",
+    "c22/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mazilikazi",
+   "label": "Mazilikazi",
+   "matchNames": [
+    "Mazilikazi"
+   ],
+   "units": [
+    "c5/2",
+    "c7/1",
+    "c7/12",
+    "c13/1",
+    "c16/35",
+    "c21/85"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nomsindo",
+   "label": "Nomsindo",
+   "matchNames": [
+    "Nomsindo"
+   ],
+   "units": [
+    "c12/19",
+    "c12/23",
+    "c12/24",
+    "c12/29",
+    "c12/30",
+    "c16/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nonnie",
+   "label": "Nonnie",
+   "matchNames": [
+    "Nonnie"
+   ],
+   "units": [
+    "c21/24",
+    "c21/34",
+    "c24/18",
+    "c24/20",
+    "c24/22",
+    "c24/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "notto",
+   "label": "Notto",
+   "matchNames": [
+    "Notto"
+   ],
+   "units": [
+    "c1/17",
+    "c1/18",
+    "c1/24",
+    "c1/27",
+    "c1/28",
+    "c2/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "potgieter",
+   "label": "Potgieter",
+   "matchNames": [
+    "Potgieter"
+   ],
+   "units": [
+    "c19/1",
+    "c19/3",
+    "c19/8",
+    "c20/24",
+    "c21/6",
+    "c21/74"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "queen-umnandi",
+   "label": "Queen Umnandi",
+   "matchNames": [
+    "Queen Umnandi"
+   ],
+   "units": [
+    "c13/15",
+    "c16/19",
+    "c16/30",
+    "c23/6",
+    "c23/11",
+    "c23/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kong-goane",
+   "label": "Kong-goane",
+   "matchNames": [
+    "Kong-goane"
+   ],
+   "units": [
+    "c11/21",
+    "c11/23",
+    "c11/24",
+    "c11/25",
+    "c11/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moroka",
+   "label": "Moroka",
+   "matchNames": [
+    "Moroka"
+   ],
+   "units": [
+    "c10/1",
+    "c14/2",
+    "c14/13",
+    "c15/32",
+    "c19/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "muzilikazi",
+   "label": "Muzilikazi",
+   "matchNames": [
+    "Muzilikazi"
+   ],
+   "units": [
+    "c13/17",
+    "c16/36",
+    "c18/11",
+    "c22/21",
+    "c22/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tabata",
+   "label": "Tabata",
+   "matchNames": [
+    "Tabata"
+   ],
+   "units": [
+    "c5/37",
+    "c5/38",
+    "c5/39",
+    "c5/40",
+    "c22/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thipa",
+   "label": "Thipa",
+   "matchNames": [
+    "Thipa"
+   ],
+   "units": [
+    "c23/4",
+    "c23/6",
+    "c23/7",
+    "c23/18",
+    "c23/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "basuto-king",
+   "label": "Basuto King",
+   "matchNames": [
+    "Basuto King"
+   ],
+   "units": [
+    "c14/52",
+    "c18/4",
+    "c18/5",
+    "c18/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "chaka",
+   "label": "Chaka",
+   "matchNames": [
+    "Chaka"
+   ],
+   "units": [
+    "c1/13",
+    "c5/44",
+    "c12/19",
+    "c22/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-moshueshue",
+   "label": "King Moshueshue",
+   "matchNames": [
+    "King Moshueshue"
+   ],
+   "units": [
+    "c14/26",
+    "c18/3",
+    "c18/4",
+    "c18/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "makabe",
+   "label": "Makabe",
+   "matchNames": [
+    "Makabe"
+   ],
+   "units": [
+    "c5/18",
+    "c13/2",
+    "c13/3",
+    "c13/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "massouw",
+   "label": "Massouw",
+   "matchNames": [
+    "Massouw"
+   ],
+   "units": [
+    "c9/1",
+    "c9/20",
+    "c9/22",
+    "c10/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "meilikazi",
+   "label": "Meilikazi",
+   "matchNames": [
+    "Meilikazi"
+   ],
+   "units": [
+    "c7/7",
+    "c13/9",
+    "c14/29",
+    "c18/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "morahti",
+   "label": "Morahti",
+   "matchNames": [
+    "Morahti"
+   ],
+   "units": [
+    "c14/44",
+    "c14/45",
+    "c14/46",
+    "c14/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "noko",
+   "label": "Noko",
+   "matchNames": [
+    "Mrs. Noko",
+    "Noko"
+   ],
+   "units": [
+    "c15/28",
+    "c15/30",
+    "c15/33",
+    "c15/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "phil-june",
+   "label": "Phil June",
+   "matchNames": [
+    "Phil June"
+   ],
+   "units": [
+    "c15/20",
+    "c15/22",
+    "c17/1",
+    "c17/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poe",
+   "label": "Poe",
+   "matchNames": [
+    "Mrs. Poe",
+    "Poe",
+    "Mrs"
+   ],
+   "units": [
+    "c15/28",
+    "c15/30",
+    "c15/33",
+    "c15/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "schalk",
+   "label": "Schalk",
+   "matchNames": [
+    "Schalk"
+   ],
+   "units": [
+    "c14/18",
+    "c14/24",
+    "c14/42",
+    "c14/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tlou",
+   "label": "Tlou",
+   "matchNames": [
+    "Tlou"
+   ],
+   "units": [
+    "c15/22",
+    "c15/25",
+    "c17/10",
+    "c17/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dihadlhu",
+   "label": "Dihadlhu",
+   "matchNames": [
+    "Dihadlhu"
+   ],
+   "units": [
+    "c16/26",
+    "c16/28",
+    "c16/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-mailikazi",
+   "label": "King Mailikazi",
+   "matchNames": [
+    "King Mailikazi"
+   ],
+   "units": [
+    "c13/18",
+    "c23/2",
+    "c23/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "king-muilikazi",
+   "label": "King Muilikazi",
+   "matchNames": [
+    "King Muilikazi"
+   ],
+   "units": [
+    "c17/7",
+    "c22/10",
+    "c22/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "mapipi",
+   "label": "Mapipi",
+   "matchNames": [
+    "Mapipi"
+   ],
+   "units": [
+    "c14/5",
+    "c14/6",
+    "c14/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "muilikazi",
+   "label": "Muilikazi",
+   "matchNames": [
+    "Muilikazi"
+   ],
+   "units": [
+    "c10/49",
+    "c18/6",
+    "c21/67"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pheko",
+   "label": "Pheko",
+   "matchNames": [
+    "Pheko"
+   ],
+   "units": [
+    "c14/5",
+    "c14/6",
+    "c14/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prince-langa",
+   "label": "Prince Langa",
+   "matchNames": [
+    "Prince Langa"
+   ],
+   "units": [
+    "c5/8",
+    "c5/20",
+    "c22/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "qanda",
+   "label": "Qanda",
+   "matchNames": [
+    "Qanda"
+   ],
+   "units": [
+    "c22/6",
+    "c22/7",
+    "c22/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sitonga",
+   "label": "Sitonga",
+   "matchNames": [
+    "Sitonga"
+   ],
+   "units": [
+    "c5/14",
+    "c5/15",
+    "c5/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "taolo",
+   "label": "Taolo",
+   "matchNames": [
+    "Taolo"
+   ],
+   "units": [
+    "c21/32",
+    "c21/37",
+    "c21/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tsetsanyana",
+   "label": "Tsetsanyana",
+   "matchNames": [
+    "Tsetsanyana"
+   ],
+   "units": [
+    "c11/22",
+    "c11/24",
+    "c11/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umbebe",
+   "label": "Umbebe",
+   "matchNames": [
+    "Umbebe"
+   ],
+   "units": [
+    "c17/14",
+    "c17/16",
+    "c18/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dancer",
+   "label": "Dancer",
+   "matchNames": [
+    "Dancer"
+   ],
+   "units": [
+    "c21/57",
+    "c21/58"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dihadihu",
+   "label": "Dihadihu",
+   "matchNames": [
+    "Dihadihu"
+   ],
+   "units": [
+    "c16/30",
+    "c16/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dingana",
+   "label": "Dingana",
+   "matchNames": [
+    "Dingana"
+   ],
+   "units": [
+    "c19/35",
+    "c19/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jan",
+   "label": "Jan",
+   "matchNames": [
+    "Jan"
+   ],
+   "units": [
+    "c21/58",
+    "c21/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-mazilikazi",
+   "label": "King Mazilikazi",
+   "matchNames": [
+    "King Mazilikazi"
+   ],
+   "units": [
+    "c5/5",
+    "c5/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maji",
+   "label": "Maji",
+   "matchNames": [
+    "Maji"
+   ],
+   "units": [
+    "c19/34",
+    "c19/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matambo",
+   "label": "Matambo",
+   "matchNames": [
+    "Matambo"
+   ],
+   "units": [
+    "c5/37",
+    "c22/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matshobana",
+   "label": "Matshobana",
+   "matchNames": [
+    "Matshobana"
+   ],
+   "units": [
+    "c12/14",
+    "c13/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matsitselele",
+   "label": "Matsitselele",
+   "matchNames": [
+    "Matsitselele"
+   ],
+   "units": [
+    "c11/25",
+    "c20/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maupenyana",
+   "label": "Maupenyana",
+   "matchNames": [
+    "Maupenyana"
+   ],
+   "units": [
+    "c11/30",
+    "c11/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moremi",
+   "label": "Moremi",
+   "matchNames": [
+    "Moremi"
+   ],
+   "units": [
+    "c21/37",
+    "c21/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "motshegare",
+   "label": "Motshegare",
+   "matchNames": [
+    "Motshegare"
+   ],
+   "units": [
+    "c14/3",
+    "c19/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "muti",
+   "label": "Muti",
+   "matchNames": [
+    "Muti"
+   ],
+   "units": [
+    "c13/5",
+    "c13/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "neo",
+   "label": "Neo",
+   "matchNames": [
+    "Neo"
+   ],
+   "units": [
+    "c14/46",
+    "c14/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ntongolwane",
+   "label": "Ntongolwane",
+   "matchNames": [
+    "Ntongolwane"
+   ],
+   "units": [
+    "c5/37",
+    "c19/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ra-thage",
+   "label": "Ra-Thage",
+   "matchNames": [
+    "Ra-Thage"
+   ],
+   "units": [
+    "c2/1",
+    "c2/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sarel-van-zyl",
+   "label": "Sarel Van Zyl",
+   "matchNames": [
+    "Sarel Van Zyl"
+   ],
+   "units": [
+    "c21/8",
+    "c24/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sechelle",
+   "label": "Sechelle",
+   "matchNames": [
+    "Sechelle"
+   ],
+   "units": [
+    "c5/18",
+    "c22/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "solomon",
+   "label": "Solomon",
+   "matchNames": [
+    "Solomon"
+   ],
+   "units": [
+    "c10/35",
+    "c12/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tau",
+   "label": "Tau",
+   "matchNames": [
+    "Tau"
+   ],
+   "units": [
+    "c3/4",
+    "c14/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tiholo",
+   "label": "Tiholo",
+   "matchNames": [
+    "Tiholo"
+   ],
+   "units": [
+    "c11/34",
+    "c11/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tshephe",
+   "label": "Tshephe",
+   "matchNames": [
+    "Tshephe"
+   ],
+   "units": [
+    "c18/4",
+    "c18/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zungu",
+   "label": "Zungu",
+   "matchNames": [
+    "Zungu"
+   ],
+   "units": [
+    "c18/16",
+    "c22/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "archbell",
+   "label": "Archbell",
+   "matchNames": [
+    "Archbell"
+   ],
+   "units": [
+    "c10/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bangela",
+   "label": "Bangela",
+   "matchNames": [
+    "Bangela"
+   ],
+   "units": [
+    "c1/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "c-m-doke",
+   "label": "C. M. Doke",
+   "matchNames": [
+    "C. M. Doke"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "c-t-loram",
+   "label": "C. T. Loram",
+   "matchNames": [
+    "C. T. Loram"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chosa",
+   "label": "Chosa",
+   "matchNames": [
+    "Chosa"
+   ],
+   "units": [
+    "c15/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "david",
+   "label": "David",
+   "matchNames": [
+    "David"
+   ],
+   "units": [
+    "c10/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "di-swayo",
+   "label": "Di swayo",
+   "matchNames": [
+    "Di swayo"
+   ],
+   "units": [
+    "c5/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dingiswayo",
+   "label": "Dingiswayo",
+   "matchNames": [
+    "Dingiswayo"
+   ],
+   "units": [
+    "c22/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dlhadlhu",
+   "label": "Dlhadlhu",
+   "matchNames": [
+    "Dlhadlhu"
+   ],
+   "units": [
+    "c16/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dout",
+   "label": "Dout",
+   "matchNames": [
+    "Dout"
+   ],
+   "units": [
+    "c19/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "george",
+   "label": "George",
+   "matchNames": [
+    "George"
+   ],
+   "units": [
+    "c10/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "great-tau",
+   "label": "Great Tau",
+   "matchNames": [
+    "Great Tau"
+   ],
+   "units": [
+    "c6/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gubuza-mkomozi",
+   "label": "Gubuza-Mkomozi",
+   "matchNames": [
+    "Gubuza-Mkomozi"
+   ],
+   "units": [
+    "c13/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hendrik-potgieter",
+   "label": "Hendrik Potgieter",
+   "matchNames": [
+    "Hendrik Potgieter"
+   ],
+   "units": [
+    "c19/6"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q510522"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "j-w-mushet",
+   "label": "J. W. Mushet",
+   "matchNames": [
+    "J. W. Mushet"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jainy",
+   "label": "Jainy",
+   "matchNames": [
+    "Jainy"
+   ],
+   "units": [
+    "c5/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jeft",
+   "label": "Jeft",
+   "matchNames": [
+    "Jeft"
+   ],
+   "units": [
+    "c6/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jet",
+   "label": "Jet",
+   "matchNames": [
+    "Jet"
+   ],
+   "units": [
+    "c14/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jupiter-pluvius",
+   "label": "Jupiter Pluvius",
+   "matchNames": [
+    "Jupiter Pluvius"
+   ],
+   "units": [
+    "c20/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-chosa",
+   "label": "King Chosa",
+   "matchNames": [
+    "King Chosa"
+   ],
+   "units": [
+    "c15/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kxamase",
+   "label": "Kxamase",
+   "matchNames": [
+    "Kxamase"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "m-r-van-reenen",
+   "label": "M. R. Van Reenen",
+   "matchNames": [
+    "M. R. Van Reenen"
+   ],
+   "units": [
+    "preface/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mabille",
+   "label": "Mabille",
+   "matchNames": [
+    "Mabille"
+   ],
+   "units": [
+    "c21/75"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mailikazs",
+   "label": "Mailikazs",
+   "matchNames": [
+    "Mailikazs"
+   ],
+   "units": [
+    "c5/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maiyo",
+   "label": "Maiyo",
+   "matchNames": [
+    "Maiyo"
+   ],
+   "units": [
+    "c10/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marock",
+   "label": "Marock",
+   "matchNames": [
+    "Marock"
+   ],
+   "units": [
+    "c14/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matshilo",
+   "label": "Matshilo",
+   "matchNames": [
+    "Matshilo"
+   ],
+   "units": [
+    "c20/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mczilikazi",
+   "label": "Mczilikazi",
+   "matchNames": [
+    "Mczilikazi"
+   ],
+   "units": [
+    "c22/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "micklaas",
+   "label": "Micklaas",
+   "matchNames": [
+    "Micklaas"
+   ],
+   "units": [
+    "c14/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mieklaas",
+   "label": "Mieklaas",
+   "matchNames": [
+    "Mieklaas"
+   ],
+   "units": [
+    "c14/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mlolweni-sister",
+   "label": "Mlolweni Sister",
+   "matchNames": [
+    "Mlolweni Sister"
+   ],
+   "units": [
+    "c21/85"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moffat",
+   "label": "Moffat",
+   "matchNames": [
+    "Moffat"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moner-atsi-bele",
+   "label": "Moner’ Atsi-bele",
+   "matchNames": [
+    "Moner’ Atsi-bele"
+   ],
+   "units": [
+    "c11/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "montsioa",
+   "label": "Montsioa",
+   "matchNames": [
+    "Montsioa"
+   ],
+   "units": [
+    "c10/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moroa-matshobani",
+   "label": "Moroa Matshobani",
+   "matchNames": [
+    "Moroa Matshobani"
+   ],
+   "units": [
+    "c5/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moroka-a-sehunelo",
+   "label": "Moroka-a-Sehunelo",
+   "matchNames": [
+    "Moroka-a-Sehunelo"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moseme",
+   "label": "Moseme",
+   "matchNames": [
+    "Moseme"
+   ],
+   "units": [
+    "c15/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moshesh",
+   "label": "Moshesh",
+   "matchNames": [
+    "Moshesh"
+   ],
+   "units": [
+    "c22/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "motonosi",
+   "label": "Motonosi",
+   "matchNames": [
+    "Motonosi"
+   ],
+   "units": [
+    "c1/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mpanda",
+   "label": "Mpanda",
+   "matchNames": [
+    "Mpanda"
+   ],
+   "units": [
+    "c19/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrzilikazi",
+   "label": "Mrzilikazi",
+   "matchNames": [
+    "Mrzilikazi"
+   ],
+   "units": [
+    "c23/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mzie-likazi",
+   "label": "Mzie likazi",
+   "matchNames": [
+    "Mzie likazi"
+   ],
+   "units": [
+    "c17/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mzilikazi-the-terrible",
+   "label": "Mzilikazi the Terrible",
+   "matchNames": [
+    "Mzilikazi the Terrible"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nakedi",
+   "label": "Nakedi",
+   "matchNames": [
+    "Nakedi"
+   ],
+   "units": [
+    "c14/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ngub-entska",
+   "label": "Ngub’entska",
+   "matchNames": [
+    "Ngub’entska (New Cloak",
+    "Ngub’entska"
+   ],
+   "units": [
+    "c13/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "old-van-zyl",
+   "label": "Old Van Zyl",
+   "matchNames": [
+    "Old Van Zyl"
+   ],
+   "units": [
+    "c24/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pambili-lone",
+   "label": "Pambili Lone",
+   "matchNames": [
+    "Pambili Lone"
+   ],
+   "units": [
+    "c22/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paulus",
+   "label": "Paulus",
+   "matchNames": [
+    "Paulus"
+   ],
+   "units": [
+    "c24/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poolah",
+   "label": "Poolah",
+   "matchNames": [
+    "Poolah"
+   ],
+   "units": [
+    "c14/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "r-h-w-shepherd",
+   "label": "R. H. W. Shepherd",
+   "matchNames": [
+    "R. H. W. Shepherd"
+   ],
+   "units": [
+    "preface/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ra-thaga-a-notto-a-motila-a-dira-a-sehuba",
+   "label": "Ra-Thaga-a-Notto-a-Motila-a-Dira-a-Sehuba",
+   "matchNames": [
+    "Ra-Thaga-a-Notto-a-Motila-a-Dira-a-Sehuba"
+   ],
+   "units": [
+    "c15/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rathaga",
+   "label": "RaThaga",
+   "matchNames": [
+    "RaThaga"
+   ],
+   "units": [
+    "c1/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rauwe",
+   "label": "Rauwe",
+   "matchNames": [
+    "Rauwe"
+   ],
+   "units": [
+    "c1/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "re-thaga",
+   "label": "Re-Thaga",
+   "matchNames": [
+    "Re-Thaga"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "s-tonga",
+   "label": "S’tonga",
+   "matchNames": [
+    "S’tonga"
+   ],
+   "units": [
+    "c22/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sakubona",
+   "label": "Sakubona",
+   "matchNames": [
+    "Sakubona"
+   ],
+   "units": [
+    "c16/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sard-siljay",
+   "label": "Sard Siljay",
+   "matchNames": [
+    "Sard Siljay"
+   ],
+   "units": [
+    "c15/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "schalk-von-merrel",
+   "label": "Schalk von Merrel",
+   "matchNames": [
+    "Schalk von Merrel"
+   ],
+   "units": [
+    "c14/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sehunelo",
+   "label": "Sehunelo",
+   "matchNames": [
+    "Sehunelo"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sekgoma",
+   "label": "Sekgoma",
+   "matchNames": [
+    "Sekgoma"
+   ],
+   "units": [
+    "c22/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sol-t-plaatje",
+   "label": "Sol. T. Plaatje",
+   "matchNames": [
+    "Sol. T. Plaatje"
+   ],
+   "units": [
+    "preface/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "somebebe",
+   "label": "Somebebe",
+   "matchNames": [
+    "Somebebe"
+   ],
+   "units": [
+    "c19/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-lion",
+   "label": "The Lion",
+   "matchNames": [
+    "The Lion"
+   ],
+   "units": [
+    "c13/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thibedi",
+   "label": "Thibedi",
+   "matchNames": [
+    "Thibedi"
+   ],
+   "units": [
+    "c14/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ton-qon-2",
+   "label": "Ton Qon",
+   "matchNames": [
+    "Ton Qon"
+   ],
+   "units": [
+    "c8/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tong",
+   "label": "Tong",
+   "matchNames": [
+    "Tong"
+   ],
+   "units": [
+    "c23/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tsamaea-sentlet",
+   "label": "Tsamaea Sentlet",
+   "matchNames": [
+    "Tsamaea Sentlet"
+   ],
+   "units": [
+    "c21/86"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tshabadira",
+   "label": "Tshabadira",
+   "matchNames": [
+    "Tshabadira"
+   ],
+   "units": [
+    "c14/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tula",
+   "label": "Tula",
+   "matchNames": [
+    "Tula"
+   ],
+   "units": [
+    "c5/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umbiko",
+   "label": "Umbiko",
+   "matchNames": [
+    "Umbiko"
+   ],
+   "units": [
+    "c19/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ummnandi",
+   "label": "Ummnandi",
+   "matchNames": [
+    "Ummnandi"
+   ],
+   "units": [
+    "c13/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umnaadi",
+   "label": "Umnaadi",
+   "matchNames": [
+    "Umnaadi"
+   ],
+   "units": [
+    "c12/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umzilwegazi",
+   "label": "Umzilwegazi",
+   "matchNames": [
+    "Umzilwegazi"
+   ],
+   "units": [
+    "c18/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umzungu",
+   "label": "Umzungu",
+   "matchNames": [
+    "Umzungu"
+   ],
+   "units": [
+    "c13/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "xhwekaowo",
+   "label": "Xhwekaowo",
+   "matchNames": [
+    "Xhwekaowo"
+   ],
+   "units": [
+    "c9/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yinindaba",
+   "label": "Yinindaba",
+   "matchNames": [
+    "Yinindaba"
+   ],
+   "units": [
+    "c12/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "kunana",
+   "label": "Kunana",
+   "matchNames": [
+    "Kunana"
+   ],
+   "units": [
+    "c1/6",
+    "c1/7",
+    "c1/15",
+    "c1/18",
+    "c1/19",
+    "c1/24",
+    "c1/25",
+    "c1/30",
+    "c1/36",
+    "c1/37",
+    "c2/8",
+    "c2/14",
+    "c2/18",
+    "c3/5",
+    "c3/6",
+    "c3/11",
+    "c4/3",
+    "c4/12",
+    "c5/2",
+    "c5/13",
+    "c6/3",
+    "c6/19",
+    "c6/27",
+    "c7/1",
+    "c8/2",
+    "c8/18",
+    "c10/2",
+    "c10/49",
+    "c12/22",
+    "c13/6",
+    "c14/37",
+    "c15/2",
+    "c17/17",
+    "c20/3",
+    "c21/13",
+    "c21/68"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inzwinyani",
+   "label": "Inzwinyani",
+   "matchNames": [
+    "Inzwinyani"
+   ],
+   "units": [
+    "c1/15",
+    "c5/1",
+    "c5/24",
+    "c12/10",
+    "c13/1",
+    "c13/6",
+    "c14/29",
+    "c16/5",
+    "c18/4",
+    "c18/18",
+    "c19/12",
+    "c19/30",
+    "c19/44",
+    "c19/45",
+    "c21/74",
+    "c22/3",
+    "c22/17",
+    "c22/20",
+    "c23/6",
+    "c23/22",
+    "c24/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thaba-ncho",
+   "label": "Thaba Ncho",
+   "matchNames": [
+    "Thaba Ncho"
+   ],
+   "units": [
+    "c10/1",
+    "c10/2",
+    "c10/31",
+    "c10/51",
+    "c14/1",
+    "c15/25",
+    "c15/28",
+    "c15/29",
+    "c15/37",
+    "c17/17",
+    "c18/1",
+    "c19/7",
+    "c20/1",
+    "c20/18",
+    "c21/78",
+    "c21/79",
+    "c24/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thaba-neho",
+   "label": "Thaba Neho",
+   "matchNames": [
+    "Thaba Neho"
+   ],
+   "units": [
+    "c10/1",
+    "c10/4",
+    "c11/35",
+    "c15/1",
+    "c15/25",
+    "c15/29",
+    "c17/1",
+    "c17/20",
+    "c17/21",
+    "c17/23",
+    "c19/1",
+    "c19/5",
+    "c20/10",
+    "c20/17",
+    "c24/9",
+    "c24/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moroka-s-hoek",
+   "label": "Moroka’s Hoek",
+   "matchNames": [
+    "Moroka’s Hock",
+    "Moroka’s Hoek"
+   ],
+   "units": [
+    "c15/1",
+    "c15/13",
+    "c15/25",
+    "c15/27",
+    "c17/21",
+    "c21/15",
+    "c21/23",
+    "c21/33",
+    "c24/6",
+    "c24/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "basutoland",
+   "label": "Basutoland",
+   "matchNames": [
+    "Basutoland"
+   ],
+   "units": [
+    "c5/23",
+    "c11/2",
+    "c12/6",
+    "c14/58",
+    "c15/18",
+    "c18/3",
+    "c18/4",
+    "c18/13",
+    "c22/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2340665"
+   },
+   "point": {
+    "lon": 27.8,
+    "lat": -29.51666667,
+    "featureId": "wikidata:Q2340665",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bechuanaland",
+   "label": "Bechuanaland",
+   "matchNames": [
+    "Bechuanaland"
+   ],
+   "units": [
+    "c1/14",
+    "c7/11",
+    "c12/6",
+    "c20/15",
+    "c20/16",
+    "c22/15",
+    "c23/1",
+    "c24/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "re-nosi",
+   "label": "Re-Nosi",
+   "matchNames": [
+    "Re-Nosi"
+   ],
+   "units": [
+    "c6/1",
+    "c6/11",
+    "c7/31",
+    "c8/1",
+    "c8/4",
+    "c8/8",
+    "c8/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vaal-river",
+   "label": "Vaal River",
+   "matchNames": [
+    "Vaal River"
+   ],
+   "units": [
+    "c1/14",
+    "c14/35",
+    "c14/41",
+    "c15/20",
+    "c15/26",
+    "c18/19",
+    "c24/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zululand",
+   "label": "Zululand",
+   "matchNames": [
+    "Zululand"
+   ],
+   "units": [
+    "c5/23",
+    "c12/7",
+    "c16/38",
+    "c18/13",
+    "c19/40",
+    "c22/15",
+    "c23/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q729768"
+   },
+   "point": {
+    "lon": 31.4217,
+    "lat": -28.2975,
+    "featureId": "wikidata:Q729768",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mamuse",
+   "label": "Mamuse",
+   "matchNames": [
+    "Mamuse"
+   ],
+   "units": [
+    "c8/4",
+    "c9/19",
+    "c10/1",
+    "c10/2",
+    "c10/3",
+    "c20/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hoek",
+   "label": "Hoek",
+   "matchNames": [
+    "Hoek"
+   ],
+   "units": [
+    "c15/7",
+    "c15/17",
+    "c15/19",
+    "c17/17",
+    "c17/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tlou-s-village",
+   "label": "Tlou’s village",
+   "matchNames": [
+    "Tlou’s village"
+   ],
+   "units": [
+    "c15/23",
+    "c17/3",
+    "c17/8",
+    "c17/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-colony",
+   "label": "Cape Colony",
+   "matchNames": [
+    "Cape Colony",
+    "Colony"
+   ],
+   "units": [
+    "c1/6",
+    "c10/32",
+    "c10/42"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q370736"
+   },
+   "point": {
+    "lon": 18,
+    "lat": -33,
+    "featureId": "wikidata:Q370736",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "inawinyani",
+   "label": "Inawinyani",
+   "matchNames": [
+    "Inawinyani"
+   ],
+   "units": [
+    "c13/5",
+    "c16/1",
+    "c18/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "khing",
+   "label": "Khing",
+   "matchNames": [
+    "Khing"
+   ],
+   "units": [
+    "c24/5",
+    "c24/8",
+    "c24/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lekwa",
+   "label": "Lekwa",
+   "matchNames": [
+    "Lekwa"
+   ],
+   "units": [
+    "c14/54",
+    "c21/57",
+    "c21/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marico",
+   "label": "Marico",
+   "matchNames": [
+    "Marico"
+   ],
+   "units": [
+    "c19/9",
+    "c19/23",
+    "c19/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mogale",
+   "label": "Mogale",
+   "matchNames": [
+    "Mogale"
+   ],
+   "units": [
+    "c15/21",
+    "c17/11",
+    "c21/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swaziland",
+   "label": "Swaziland",
+   "matchNames": [
+    "Swaziland"
+   ],
+   "units": [
+    "c5/23",
+    "c12/6",
+    "c22/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1050"
+   },
+   "point": {
+    "lon": 31.433333,
+    "lat": -26.483333,
+    "featureId": "wikidata:Q1050",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "battlehill",
+   "label": "Battlehill",
+   "matchNames": [
+    "Battlehill"
+   ],
+   "units": [
+    "c14/56",
+    "c14/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bopediland",
+   "label": "Bopediland",
+   "matchNames": [
+    "Bopediland"
+   ],
+   "units": [
+    "c12/6",
+    "c14/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "camp",
+   "label": "Camp",
+   "matchNames": [
+    "Camp"
+   ],
+   "units": [
+    "c21/25",
+    "c21/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape",
+   "label": "Cape",
+   "matchNames": [
+    "Cape"
+   ],
+   "units": [
+    "c1/8",
+    "c10/34"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5465"
+   },
+   "point": {
+    "lon": 18.42388888888889,
+    "lat": -33.92527777777778,
+    "featureId": "wikidata:Q5465",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kalahari",
+   "label": "Kalahari",
+   "matchNames": [
+    "Kalahari"
+   ],
+   "units": [
+    "c8/3",
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "khotla",
+   "label": "Khotla",
+   "matchNames": [
+    "Khotla"
+   ],
+   "units": [
+    "c14/29",
+    "c14/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mhuhucho",
+   "label": "Mhuhucho",
+   "matchNames": [
+    "Mhuhucho"
+   ],
+   "units": [
+    "c1/17",
+    "c1/37"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mogale-s-country",
+   "label": "Mogale’s country",
+   "matchNames": [
+    "Mogale’s country"
+   ],
+   "units": [
+    "c17/2",
+    "c17/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mogaliesberg",
+   "label": "Mogaliesberg",
+   "matchNames": [
+    "Mogaliesberg"
+   ],
+   "units": [
+    "c15/20",
+    "c17/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "monomotapa",
+   "label": "Monomotapa",
+   "matchNames": [
+    "Monomotapa"
+   ],
+   "units": [
+    "c1/9",
+    "c22/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "namagadi-river",
+   "label": "Namagadi River",
+   "matchNames": [
+    "Namagadi River"
+   ],
+   "units": [
+    "c14/35",
+    "c14/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shashi",
+   "label": "Shashi",
+   "matchNames": [
+    "Shashi"
+   ],
+   "units": [
+    "c23/2",
+    "c23/24"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q31541603"
+   },
+   "point": {
+    "lon": 31.406666666667,
+    "lat": -17.146944444444,
+    "featureId": "wikidata:Q31541603",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "south-africa",
+   "label": "South Africa",
+   "matchNames": [
+    "South Africa"
+   ],
+   "units": [
+    "preface/6",
+    "c20/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umzinyati",
+   "label": "Umzinyati",
+   "matchNames": [
+    "Umzinyati"
+   ],
+   "units": [
+    "c12/1",
+    "c23/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "angel-street",
+   "label": "Angel Street",
+   "matchNames": [
+    "Angel Street"
+   ],
+   "units": [
+    "preface/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barolong-settlement",
+   "label": "Barolong settlement",
+   "matchNames": [
+    "Barolong settlement"
+   ],
+   "units": [
+    "c14/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barolong-town",
+   "label": "Barolong town",
+   "matchNames": [
+    "Barolong town"
+   ],
+   "units": [
+    "c15/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barolong-town-of-thaba-ncho",
+   "label": "Barolong Town of Thaba Ncho",
+   "matchNames": [
+    "Barolong Town of Thaba Ncho"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beaconsfield",
+   "label": "Beaconsfield",
+   "matchNames": [
+    "Beaconsfield"
+   ],
+   "units": [
+    "preface/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bechuana-forests",
+   "label": "Bechuana forests",
+   "matchNames": [
+    "Bechuana forests"
+   ],
+   "units": [
+    "c11/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bethany",
+   "label": "Bethany",
+   "matchNames": [
+    "Bethany"
+   ],
+   "units": [
+    "c21/75"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "black-mountain",
+   "label": "Black Mountain",
+   "matchNames": [
+    "Black Mountain"
+   ],
+   "units": [
+    "c14/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boer-settlement",
+   "label": "Boer Settlement",
+   "matchNames": [
+    "Boer Settlement"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-peninsula",
+   "label": "Cape Peninsula",
+   "matchNames": [
+    "Cape Peninsula"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q748494"
+   },
+   "point": {
+    "lon": 18.4,
+    "lat": -34.2,
+    "featureId": "wikidata:Q748494",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-town",
+   "label": "Cape Town",
+   "matchNames": [
+    "Cape Town"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5465"
+   },
+   "point": {
+    "lon": 18.42388888888889,
+    "lat": -33.92527777777778,
+    "featureId": "wikidata:Q5465",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "central-transvaal",
+   "label": "Central Transvaal",
+   "matchNames": [
+    "Central Transvaal"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "colesberg",
+   "label": "Colesberg",
+   "matchNames": [
+    "Colesberg"
+   ],
+   "units": [
+    "c21/38"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "colman",
+   "label": "Colman",
+   "matchNames": [
+    "Colman"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "coloured-public-school",
+   "label": "Coloured Public School",
+   "matchNames": [
+    "Coloured Public School"
+   ],
+   "units": [
+    "preface/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "england",
+   "label": "England",
+   "matchNames": [
+    "England"
+   ],
+   "units": [
+    "c10/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q179876"
+   },
+   "point": {
+    "lon": -1.3166666666667,
+    "lat": 52.066666666667,
+    "featureId": "wikidata:Q179876",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "graaff-reinet",
+   "label": "Graaff Reinet",
+   "matchNames": [
+    "Graaff Reinet"
+   ],
+   "units": [
+    "c14/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1004667"
+   },
+   "point": {
+    "lon": 24.540555555556,
+    "lat": -32.252222222222,
+    "featureId": "wikidata:Q1004667",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "grahamstown",
+   "label": "Grahamstown",
+   "matchNames": [
+    "Grahamstown"
+   ],
+   "units": [
+    "c21/75"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q951161"
+   },
+   "point": {
+    "lon": 26.533333333333,
+    "lat": -33.3,
+    "featureId": "wikidata:Q951161",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "great-river",
+   "label": "Great River",
+   "matchNames": [
+    "Great River"
+   ],
+   "units": [
+    "c21/53"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gu-bulawayo",
+   "label": "Gu-Bulawayo",
+   "matchNames": [
+    "Gu-Bulawayo"
+   ],
+   "units": [
+    "c23/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hammersmith",
+   "label": "Hammersmith",
+   "matchNames": [
+    "Hammersmith"
+   ],
+   "units": [
+    "c8/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hereroland",
+   "label": "Hereroland",
+   "matchNames": [
+    "Hereroland"
+   ],
+   "units": [
+    "c8/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indian-ocean",
+   "label": "Indian Ocean",
+   "matchNames": [
+    "Indian Ocean"
+   ],
+   "units": [
+    "c22/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1239"
+   },
+   "point": {
+    "lon": 80,
+    "lat": -20,
+    "featureId": "wikidata:Q1239",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "inzwinyani-ruins",
+   "label": "Inzwinyani ruins",
+   "matchNames": [
+    "Inzwinyani ruins"
+   ],
+   "units": [
+    "c21/75"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jericho",
+   "label": "Jericho",
+   "matchNames": [
+    "Jericho"
+   ],
+   "units": [
+    "c19/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kalahari-desert",
+   "label": "Kalahari Desert",
+   "matchNames": [
+    "Kalahari Desert"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q47700"
+   },
+   "point": {
+    "lon": 22,
+    "lat": -23,
+    "featureId": "wikidata:Q47700",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kgwakge",
+   "label": "Kgwakge",
+   "matchNames": [
+    "Kgwakge"
+   ],
+   "units": [
+    "c13/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "khakea",
+   "label": "Khakea",
+   "matchNames": [
+    "Khakea"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "khing-spruit",
+   "label": "Khing Spruit",
+   "matchNames": [
+    "Khing Spruit"
+   ],
+   "units": [
+    "c24/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kikwane",
+   "label": "Kikwane",
+   "matchNames": [
+    "Kikwane"
+   ],
+   "units": [
+    "c14/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kikwe",
+   "label": "Kikwe",
+   "matchNames": [
+    "Kikwe"
+   ],
+   "units": [
+    "c14/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kimberley",
+   "label": "Kimberley",
+   "matchNames": [
+    "Kimberley"
+   ],
+   "units": [
+    "preface/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kolong-valley",
+   "label": "Kolong valley",
+   "matchNames": [
+    "Kolong valley"
+   ],
+   "units": [
+    "c11/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lovedale",
+   "label": "Lovedale",
+   "matchNames": [
+    "Lovedale"
+   ],
+   "units": [
+    "preface/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6692063"
+   },
+   "point": {
+    "lon": 26.839,
+    "lat": -32.775,
+    "featureId": "wikidata:Q6692063",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mafika-kgochoana",
+   "label": "Mafika-kgochoana",
+   "matchNames": [
+    "Mafika-kgochoana"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mafika-kgoeoana",
+   "label": "Mafika-Kgoeoana",
+   "matchNames": [
+    "Mafika-Kgoeoana"
+   ],
+   "units": [
+    "c14/41"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "malmani-river",
+   "label": "Malmani River",
+   "matchNames": [
+    "Malmani River"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mamusa",
+   "label": "Mamusa",
+   "matchNames": [
+    "Mamusa"
+   ],
+   "units": [
+    "c8/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marico-river",
+   "label": "Marico River",
+   "matchNames": [
+    "Marico River"
+   ],
+   "units": [
+    "c21/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matebele-territory",
+   "label": "Matebele territory",
+   "matchNames": [
+    "Matebele territory"
+   ],
+   "units": [
+    "c15/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matloang",
+   "label": "Matloang",
+   "matchNames": [
+    "Matloang"
+   ],
+   "units": [
+    "c19/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matloasane",
+   "label": "Matloasane",
+   "matchNames": [
+    "Matloasane"
+   ],
+   "units": [
+    "c21/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matloasane-rivers",
+   "label": "Matloasane Rivers",
+   "matchNames": [
+    "Matloasane Rivers"
+   ],
+   "units": [
+    "c19/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mayebab-o",
+   "label": "Mayebab’o",
+   "matchNames": [
+    "Mayebab’o"
+   ],
+   "units": [
+    "c22/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mississippi",
+   "label": "Mississippi",
+   "matchNames": [
+    "Mississippi"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mocloutse",
+   "label": "Mocloutse",
+   "matchNames": [
+    "Mocloutse"
+   ],
+   "units": [
+    "c22/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "molopo",
+   "label": "Molopo",
+   "matchNames": [
+    "Molopo"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "molopo-river",
+   "label": "Molopo River",
+   "matchNames": [
+    "Molopo River"
+   ],
+   "units": [
+    "c19/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q546793"
+   },
+   "point": {
+    "lon": 26.024247,
+    "lat": -25.885481,
+    "featureId": "wikidata:Q546793",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "morija",
+   "label": "Morija",
+   "matchNames": [
+    "Morija"
+   ],
+   "units": [
+    "c21/75"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1947814"
+   },
+   "point": {
+    "lon": 27.50583333,
+    "lat": -29.63111111,
+    "featureId": "wikidata:Q1947814",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "moroto",
+   "label": "Moroto",
+   "matchNames": [
+    "Moroto"
+   ],
+   "units": [
+    "c20/10"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q31469328"
+   },
+   "point": {
+    "lon": 26.981388888889,
+    "lat": -29.077777777778,
+    "featureId": "wikidata:Q31469328",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mosi-oa-thunya",
+   "label": "Mosi-oa‘Thunya",
+   "matchNames": [
+    "Mosi-oa‘Thunya"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "motlhan-oapitse",
+   "label": "Motlhan‘oapitse",
+   "matchNames": [
+    "Motlhan‘oapitse"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "motlhana-pitse",
+   "label": "Motlhana’pitse",
+   "matchNames": [
+    "Motlhana’pitse"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "motlhokaditse",
+   "label": "Motlhokaditse",
+   "matchNames": [
+    "Motlhokaditse"
+   ],
+   "units": [
+    "c7/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "motlhokaditse-valley",
+   "label": "Motlhokaditse valley",
+   "matchNames": [
+    "Motlhokaditse valley"
+   ],
+   "units": [
+    "c7/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mzinyati",
+   "label": "Mzinyati",
+   "matchNames": [
+    "Mzinyati"
+   ],
+   "units": [
+    "c22/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nehwapong",
+   "label": "Nehwapong",
+   "matchNames": [
+    "Nehwapong"
+   ],
+   "units": [
+    "c22/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ngwaketse",
+   "label": "Ngwaketse",
+   "matchNames": [
+    "Ngwaketse"
+   ],
+   "units": [
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orange-river",
+   "label": "Orange River",
+   "matchNames": [
+    "Orange River"
+   ],
+   "units": [
+    "c10/33"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q181475"
+   },
+   "point": {
+    "lon": 29.017944444444,
+    "lat": -28.896611111111,
+    "featureId": "wikidata:Q181475",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pondo",
+   "label": "Pondo",
+   "matchNames": [
+    "Pondo"
+   ],
+   "units": [
+    "c5/44"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q35257680"
+   },
+   "point": {
+    "lon": 34.966666666667,
+    "lat": -18.2,
+    "featureId": "wikidata:Q35257680",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pondoland",
+   "label": "Pondoland",
+   "matchNames": [
+    "Pondoland"
+   ],
+   "units": [
+    "c22/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q14555010"
+   },
+   "point": {
+    "lon": 29.58333333,
+    "lat": -31.26666667,
+    "featureId": "wikidata:Q14555010",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "port-natal",
+   "label": "Port Natal",
+   "matchNames": [
+    "Port Natal"
+   ],
+   "units": [
+    "c1/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sebogodi-s-land",
+   "label": "Sebogodi’s land",
+   "matchNames": [
+    "Sebogodi’s land"
+   ],
+   "units": [
+    "c17/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sefereleleng",
+   "label": "Sefereleleng",
+   "matchNames": [
+    "Sefereleleng"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sekoma",
+   "label": "Sekoma",
+   "matchNames": [
+    "Sekoma"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q170759"
+   },
+   "point": {
+    "lon": 23.928406,
+    "lat": -24.515323,
+    "featureId": "wikidata:Q170759",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sekukuku",
+   "label": "Sekukuku",
+   "matchNames": [
+    "Sekukuku"
+   ],
+   "units": [
+    "c5/44"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "selokolela",
+   "label": "Selokolela",
+   "matchNames": [
+    "Selokolela"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q170803"
+   },
+   "point": {
+    "lon": 25.111012,
+    "lat": -24.949097,
+    "featureId": "wikidata:Q170803",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sepane-river",
+   "label": "Sepane River",
+   "matchNames": [
+    "Sepane River"
+   ],
+   "units": [
+    "c14/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "setlagole-river",
+   "label": "Setlagole River",
+   "matchNames": [
+    "Setlagole River"
+   ],
+   "units": [
+    "c7/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "soduza",
+   "label": "Soduza",
+   "matchNames": [
+    "Soduza"
+   ],
+   "units": [
+    "c5/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "states",
+   "label": "States",
+   "matchNames": [
+    "States"
+   ],
+   "units": [
+    "preface/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tembu",
+   "label": "Tembu",
+   "matchNames": [
+    "Tembu"
+   ],
+   "units": [
+    "c5/44"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thaba-ncho-hill",
+   "label": "Thaba Ncho hill",
+   "matchNames": [
+    "Thaba Ncho hill"
+   ],
+   "units": [
+    "c14/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thaba-ncho-town",
+   "label": "Thaba Ncho town",
+   "matchNames": [
+    "Thaba Ncho town"
+   ],
+   "units": [
+    "c14/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thaba-tilodi-plains",
+   "label": "Thaba-Tilodi plains",
+   "matchNames": [
+    "Thaba-Tilodi plains"
+   ],
+   "units": [
+    "c15/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-hock",
+   "label": "the Hock",
+   "matchNames": [
+    "the Hock"
+   ],
+   "units": [
+    "c15/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tlou-s-water-pool",
+   "label": "Tlou’s water pool",
+   "matchNames": [
+    "Tlou’s water pool"
+   ],
+   "units": [
+    "c18/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tongaland",
+   "label": "Tongaland",
+   "matchNames": [
+    "Tongaland"
+   ],
+   "units": [
+    "c5/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "transvaal",
+   "label": "Transvaal",
+   "matchNames": [
+    "Transvaal"
+   ],
+   "units": [
+    "c1/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "udi",
+   "label": "Udi",
+   "matchNames": [
+    "Udi"
+   ],
+   "units": [
+    "c22/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "united-states",
+   "label": "United States",
+   "matchNames": [
+    "United States"
+   ],
+   "units": [
+    "preface/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vaal",
+   "label": "Vaal",
+   "matchNames": [
+    "Vaal"
+   ],
+   "units": [
+    "c9/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q209530"
+   },
+   "point": {
+    "lon": 23.636111111111,
+    "lat": -29.070833333333,
+    "featureId": "wikidata:Q209530",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vaalbush",
+   "label": "Vaalbush",
+   "matchNames": [
+    "Vaalbush"
+   ],
+   "units": [
+    "c4/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "virginia",
+   "label": "Virginia",
+   "matchNames": [
+    "Virginia"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "western-transvaal",
+   "label": "Western Transvaal",
+   "matchNames": [
+    "Western Transvaal"
+   ],
+   "units": [
+    "c1/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zambesi",
+   "label": "Zambesi",
+   "matchNames": [
+    "Zambesi"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q43106"
+   },
+   "point": {
+    "lon": 24.3083,
+    "lat": -11.3702,
+    "featureId": "wikidata:Q43106",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "zimbabye",
+   "label": "Zimbabye",
+   "matchNames": [
+    "Zimbabye"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "feast-of-welcome",
+   "label": "Feast of Welcome",
+   "matchNames": [
+    "Feast of Welcome"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "puza",
+   "label": "Puza",
+   "matchNames": [
+    "Puza"
+   ],
+   "units": [
+    "c5/11"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "matebele",
+   "label": "Matebele",
+   "matchNames": [
+    "Mate- bele",
+    "Matebele"
+   ],
+   "notNames": [
+    "Queen of the Matebele"
+   ],
+   "units": [
+    "preface/2",
+    "c1/12",
+    "c1/15",
+    "c1/16",
+    "c1/19",
+    "c1/21",
+    "c1/28",
+    "c1/32",
+    "c1/36",
+    "c1/37",
+    "c1/39",
+    "c2/7",
+    "c2/12",
+    "c2/15",
+    "c3/4",
+    "c3/5",
+    "c3/9",
+    "c3/10",
+    "c3/11",
+    "c4/2",
+    "c4/3",
+    "c4/10",
+    "c4/12",
+    "c4/18",
+    "c5/5",
+    "c5/7",
+    "c5/9",
+    "c5/13",
+    "c5/16",
+    "c5/17",
+    "c5/18",
+    "c5/21",
+    "c5/28",
+    "c5/29",
+    "c5/32",
+    "c5/44",
+    "c5/48",
+    "c6/2",
+    "c6/7",
+    "c7/3",
+    "c8/1",
+    "c8/2",
+    "c8/7",
+    "c8/16",
+    "c9/4",
+    "c9/5",
+    "c10/15",
+    "c10/44",
+    "c10/45",
+    "c10/46",
+    "c10/48",
+    "c10/49",
+    "c11/24",
+    "c11/26",
+    "c12/22",
+    "c13/1",
+    "c13/3",
+    "c13/4",
+    "c13/6",
+    "c13/12",
+    "c13/14",
+    "c13/17",
+    "c14/2",
+    "c14/15",
+    "c14/20",
+    "c14/22",
+    "c14/31",
+    "c14/36",
+    "c14/37",
+    "c14/38",
+    "c14/41",
+    "c14/42",
+    "c14/48",
+    "c14/55",
+    "c14/59",
+    "c14/62",
+    "c15/1",
+    "c15/4",
+    "c15/6",
+    "c15/15",
+    "c15/20",
+    "c15/21",
+    "c15/22",
+    "c15/25",
+    "c16/1",
+    "c17/3",
+    "c17/6",
+    "c17/8",
+    "c17/10",
+    "c17/11",
+    "c17/12",
+    "c17/14",
+    "c17/15",
+    "c17/16",
+    "c17/17",
+    "c18/1",
+    "c18/3",
+    "c18/4",
+    "c18/5",
+    "c18/6",
+    "c18/7",
+    "c18/11",
+    "c18/16",
+    "c18/19",
+    "c18/21",
+    "c18/23",
+    "c18/24",
+    "c19/1",
+    "c19/2",
+    "c19/5",
+    "c19/6",
+    "c19/7",
+    "c19/8",
+    "c19/9",
+    "c19/10",
+    "c19/11",
+    "c19/12",
+    "c19/14",
+    "c19/16",
+    "c19/18",
+    "c19/20",
+    "c19/21",
+    "c19/23",
+    "c19/28",
+    "c19/35",
+    "c19/40",
+    "c19/41",
+    "c19/43",
+    "c19/44",
+    "c19/45",
+    "c19/46",
+    "c20/3",
+    "c21/4",
+    "c21/37",
+    "c21/38",
+    "c21/42",
+    "c21/43",
+    "c21/61",
+    "c21/68",
+    "c21/70",
+    "c21/74",
+    "c21/80",
+    "c21/84",
+    "c22/5",
+    "c22/6",
+    "c22/15",
+    "c22/23",
+    "c23/1",
+    "c23/2",
+    "c23/15",
+    "c23/24",
+    "c24/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barolong",
+   "label": "Barolong",
+   "matchNames": [
+    "Barolong"
+   ],
+   "units": [
+    "preface/3",
+    "c1/6",
+    "c1/7",
+    "c1/15",
+    "c1/19",
+    "c1/29",
+    "c1/36",
+    "c1/39",
+    "c3/4",
+    "c5/1",
+    "c5/8",
+    "c5/17",
+    "c5/21",
+    "c5/23",
+    "c5/28",
+    "c5/31",
+    "c5/32",
+    "c5/41",
+    "c5/47",
+    "c6/10",
+    "c7/11",
+    "c8/3",
+    "c8/7",
+    "c10/1",
+    "c10/35",
+    "c10/48",
+    "c10/50",
+    "c10/51",
+    "c11/6",
+    "c11/9",
+    "c11/35",
+    "c12/22",
+    "c12/23",
+    "c13/1",
+    "c13/4",
+    "c13/6",
+    "c14/4",
+    "c14/13",
+    "c14/19",
+    "c14/41",
+    "c14/47",
+    "c14/54",
+    "c14/60",
+    "c14/63",
+    "c15/1",
+    "c15/2",
+    "c15/16",
+    "c15/17",
+    "c15/18",
+    "c15/19",
+    "c15/27",
+    "c15/28",
+    "c15/29",
+    "c15/31",
+    "c15/36",
+    "c16/28",
+    "c17/2",
+    "c17/16",
+    "c17/20",
+    "c18/19",
+    "c19/1",
+    "c19/6",
+    "c19/38",
+    "c19/39",
+    "c21/21",
+    "c21/77",
+    "c22/5",
+    "c22/24",
+    "c22/30",
+    "c23/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boers",
+   "label": "Boers",
+   "matchNames": [
+    "Boers"
+   ],
+   "units": [
+    "c1/8",
+    "c10/36",
+    "c10/39",
+    "c10/51",
+    "c11/7",
+    "c11/12",
+    "c11/31",
+    "c11/33",
+    "c11/35",
+    "c11/36",
+    "c14/22",
+    "c14/29",
+    "c14/31",
+    "c14/36",
+    "c14/37",
+    "c14/38",
+    "c14/41",
+    "c14/42",
+    "c14/50",
+    "c14/56",
+    "c14/60",
+    "c14/63",
+    "c15/1",
+    "c15/7",
+    "c15/8",
+    "c15/9",
+    "c15/13",
+    "c15/14",
+    "c15/16",
+    "c15/17",
+    "c15/18",
+    "c15/19",
+    "c15/22",
+    "c15/27",
+    "c15/31",
+    "c17/1",
+    "c17/9",
+    "c17/11",
+    "c17/19",
+    "c17/20",
+    "c17/21",
+    "c19/1",
+    "c19/4",
+    "c19/6",
+    "c19/7",
+    "c19/25",
+    "c19/26",
+    "c19/28",
+    "c20/25",
+    "c21/21",
+    "c21/23",
+    "c21/28",
+    "c21/53",
+    "c21/54",
+    "c21/57",
+    "c21/58",
+    "c21/59",
+    "c21/70",
+    "c21/74",
+    "c21/75",
+    "c21/77",
+    "c22/5",
+    "c22/25",
+    "c22/27",
+    "c24/3",
+    "c24/6",
+    "c24/7",
+    "c24/10",
+    "c24/12",
+    "c24/25"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boer",
+   "label": "Boer",
+   "matchNames": [
+    "Boer"
+   ],
+   "units": [
+    "c10/32",
+    "c10/36",
+    "c10/41",
+    "c10/47",
+    "c11/6",
+    "c11/7",
+    "c11/18",
+    "c14/16",
+    "c14/19",
+    "c14/20",
+    "c14/21",
+    "c14/27",
+    "c14/32",
+    "c14/36",
+    "c14/48",
+    "c14/50",
+    "c14/55",
+    "c14/56",
+    "c14/60",
+    "c15/1",
+    "c15/2",
+    "c15/7",
+    "c15/9",
+    "c15/10",
+    "c15/11",
+    "c15/13",
+    "c15/17",
+    "c15/18",
+    "c15/20",
+    "c15/24",
+    "c15/25",
+    "c15/26",
+    "c15/34",
+    "c17/1",
+    "c17/16",
+    "c17/17",
+    "c17/21",
+    "c20/24",
+    "c21/15",
+    "c21/57",
+    "c21/59",
+    "c21/69",
+    "c24/6",
+    "c24/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bechuana",
+   "label": "Bechuana",
+   "matchNames": [
+    "Bechuana"
+   ],
+   "units": [
+    "c1/15",
+    "c1/16",
+    "c3/10",
+    "c4/10",
+    "c5/18",
+    "c5/40",
+    "c5/45",
+    "c6/26",
+    "c8/2",
+    "c8/6",
+    "c13/9",
+    "c13/12",
+    "c18/1",
+    "c19/23",
+    "c19/24",
+    "c19/38",
+    "c22/24",
+    "c22/26",
+    "c22/27",
+    "c22/28",
+    "c22/29"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "allies",
+   "label": "Allies",
+   "matchNames": [
+    "Allies"
+   ],
+   "units": [
+    "c19/6",
+    "c19/14",
+    "c19/16",
+    "c19/18",
+    "c19/23",
+    "c19/28",
+    "c19/47",
+    "c20/1",
+    "c20/24",
+    "c21/38",
+    "c24/3",
+    "c24/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zulu",
+   "label": "Zulu",
+   "matchNames": [
+    "Zulu"
+   ],
+   "units": [
+    "c1/13",
+    "c3/10",
+    "c12/7",
+    "c13/7",
+    "c16/13",
+    "c16/38",
+    "c16/39",
+    "c16/43",
+    "c18/14",
+    "c22/2",
+    "c22/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bakwena",
+   "label": "Bakwena",
+   "matchNames": [
+    "Bakwena"
+   ],
+   "units": [
+    "c5/1",
+    "c13/9",
+    "c13/12",
+    "c13/13",
+    "c15/21",
+    "c15/22",
+    "c15/24",
+    "c19/6",
+    "c22/24",
+    "c23/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "qoranna",
+   "label": "Qoranna",
+   "matchNames": [
+    "Qoranna"
+   ],
+   "units": [
+    "c8/2",
+    "c8/3",
+    "c8/4",
+    "c8/5",
+    "c8/7",
+    "c8/10",
+    "c9/22",
+    "c10/3",
+    "c14/29",
+    "c22/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "qorannas",
+   "label": "Qorannas",
+   "matchNames": [
+    "Qorannas"
+   ],
+   "units": [
+    "c8/4",
+    "c8/6",
+    "c8/11",
+    "c8/20",
+    "c9/1",
+    "c9/10",
+    "c9/16",
+    "c9/17",
+    "c9/19",
+    "c10/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "natives",
+   "label": "Natives",
+   "matchNames": [
+    "Natives"
+   ],
+   "units": [
+    "c1/14",
+    "c9/1",
+    "c15/2",
+    "c15/22",
+    "c17/1",
+    "c17/22",
+    "c19/1",
+    "c19/29",
+    "c20/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "rolong",
+   "label": "Rolong",
+   "matchNames": [
+    "Rolong Chief",
+    "Rolong"
+   ],
+   "units": [
+    "c5/15",
+    "c8/2",
+    "c15/9",
+    "c15/21",
+    "c16/30",
+    "c16/35",
+    "c21/13",
+    "c21/68",
+    "c24/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "basuto",
+   "label": "Basuto",
+   "matchNames": [
+    "Basuto"
+   ],
+   "units": [
+    "c1/14",
+    "c10/1",
+    "c14/2",
+    "c14/29",
+    "c15/26",
+    "c18/4",
+    "c21/75",
+    "c22/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bahurutshe",
+   "label": "Bahurutshe",
+   "matchNames": [
+    "Bahurutshe"
+   ],
+   "units": [
+    "c1/15",
+    "c5/18",
+    "c17/2",
+    "c19/6",
+    "c21/38",
+    "c22/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barolongs",
+   "label": "Barolongs",
+   "matchNames": [
+    "Barolongs"
+   ],
+   "units": [
+    "c5/17",
+    "c10/37",
+    "c10/39",
+    "c13/6",
+    "c14/41",
+    "c19/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hottentot",
+   "label": "Hottentot",
+   "matchNames": [
+    "Hottentot"
+   ],
+   "units": [
+    "c9/22",
+    "c15/10",
+    "c15/17",
+    "c20/24",
+    "c21/57",
+    "c21/58"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "seleka",
+   "label": "Seleka",
+   "matchNames": [
+    "Selekas",
+    "Seleka"
+   ],
+   "units": [
+    "c7/11",
+    "c10/1",
+    "c14/2",
+    "c14/5",
+    "c14/8",
+    "c19/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bangwaketse",
+   "label": "Bangwaketse",
+   "matchNames": [
+    "Bangwaketse"
+   ],
+   "units": [
+    "c13/1",
+    "c13/4",
+    "c13/5",
+    "c15/35",
+    "c22/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hottentots",
+   "label": "Hottentots",
+   "matchNames": [
+    "Hottentots"
+   ],
+   "units": [
+    "c1/8",
+    "c15/2",
+    "c15/17",
+    "c15/18",
+    "c15/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "morolong",
+   "label": "Morolong",
+   "matchNames": [
+    "Morolong"
+   ],
+   "units": [
+    "c3/4",
+    "c8/8",
+    "c11/36",
+    "c12/22",
+    "c15/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bldi",
+   "label": "Bldi",
+   "matchNames": [
+    "Bldis",
+    "Bldi"
+   ],
+   "units": [
+    "c8/2",
+    "c8/6",
+    "c9/11",
+    "c9/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matabele",
+   "label": "Matabele",
+   "matchNames": [
+    "Matabele"
+   ],
+   "units": [
+    "c5/1",
+    "c5/3",
+    "c11/6",
+    "c11/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ra-tshidi",
+   "label": "Ra-Tshidi",
+   "matchNames": [
+    "Ra-Tshidi"
+   ],
+   "units": [
+    "c10/1",
+    "c14/2",
+    "c14/8",
+    "c19/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "basutos",
+   "label": "Basutos",
+   "matchNames": [
+    "Basutos"
+   ],
+   "units": [
+    "c10/41",
+    "c18/3",
+    "c18/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bechuana-tribes",
+   "label": "Bechuana tribes",
+   "matchNames": [
+    "Bechuana tribes"
+   ],
+   "units": [
+    "c1/1",
+    "c5/1",
+    "c19/29"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "griquas",
+   "label": "Griquas",
+   "matchNames": [
+    "Griquas"
+   ],
+   "units": [
+    "c19/6",
+    "c22/5",
+    "c22/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "khonkhobes",
+   "label": "Khonkhobes",
+   "matchNames": [
+    "Khonkhobes"
+   ],
+   "units": [
+    "c3/9",
+    "c7/3",
+    "c10/17"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kwena",
+   "label": "Kwena",
+   "matchNames": [
+    "Kwena"
+   ],
+   "units": [
+    "c14/60",
+    "c23/4",
+    "c23/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amandebele",
+   "label": "Amandebele",
+   "matchNames": [
+    "Amandebele"
+   ],
+   "units": [
+    "c22/24",
+    "c22/30"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bafokeng",
+   "label": "Bafokeng",
+   "matchNames": [
+    "Bafokeng"
+   ],
+   "units": [
+    "c5/18",
+    "c22/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bapedi",
+   "label": "Bapedi",
+   "matchNames": [
+    "Bapedi"
+   ],
+   "units": [
+    "c1/14",
+    "c17/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barojong",
+   "label": "BaroJong",
+   "matchNames": [
+    "BaroJong"
+   ],
+   "units": [
+    "c2/14",
+    "c10/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chuana",
+   "label": "Chuana",
+   "matchNames": [
+    "Chuana"
+   ],
+   "units": [
+    "c3/10",
+    "c10/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hammersmiths",
+   "label": "Hammersmiths",
+   "matchNames": [
+    "Hammersmiths"
+   ],
+   "units": [
+    "c7/11",
+    "c14/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kgoro",
+   "label": "Kgoro",
+   "matchNames": [
+    "Kgoro"
+   ],
+   "units": [
+    "c7/21",
+    "c7/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matshobani",
+   "label": "Matshobani",
+   "matchNames": [
+    "Matshobani"
+   ],
+   "units": [
+    "c5/19",
+    "c22/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-van-zyls",
+   "label": "The Van Zyls",
+   "matchNames": [
+    "The Van Zyls"
+   ],
+   "units": [
+    "c24/8",
+    "c24/10"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zulus",
+   "label": "Zulus",
+   "matchNames": [
+    "Zulus"
+   ],
+   "units": [
+    "c1/27",
+    "c19/35"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ama-ndebele",
+   "label": "Ama-Ndebele",
+   "matchNames": [
+    "Ama-Ndebele"
+   ],
+   "units": [
+    "c22/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amandhebele",
+   "label": "Amandhebele",
+   "matchNames": [
+    "Amandhebele"
+   ],
+   "units": [
+    "c5/47"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amasizi",
+   "label": "Amasizi",
+   "matchNames": [
+    "Amasizi"
+   ],
+   "units": [
+    "c5/47"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bakgaka",
+   "label": "Bakgaka",
+   "matchNames": [
+    "Bakgaka"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bakhatla",
+   "label": "Bakhatla",
+   "matchNames": [
+    "Bakhatla"
+   ],
+   "units": [
+    "c19/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bakwena-tribe",
+   "label": "Bakwena tribe",
+   "matchNames": [
+    "Bakwena tribe"
+   ],
+   "units": [
+    "c15/21"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barolong-cattlemen",
+   "label": "Barolong cattlemen",
+   "matchNames": [
+    "Barolong cattlemen"
+   ],
+   "units": [
+    "c1/7"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bechuana-natives",
+   "label": "Bechuana Natives",
+   "matchNames": [
+    "Bechuana Natives"
+   ],
+   "units": [
+    "c1/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beefeaters",
+   "label": "Beefeaters",
+   "matchNames": [
+    "Beefeaters"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bloms",
+   "label": "Bloms",
+   "matchNames": [
+    "Bloms"
+   ],
+   "units": [
+    "c9/21"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capetown-chamber-of-commerce",
+   "label": "Capetown Chamber of Commerce",
+   "matchNames": [
+    "Capetown Chamber of Commerce"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crocs",
+   "label": "Crocs",
+   "matchNames": [
+    "Crocs"
+   ],
+   "units": [
+    "c13/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "galatians",
+   "label": "Galatians",
+   "matchNames": [
+    "Galatians"
+   ],
+   "units": [
+    "c24/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "griqua",
+   "label": "Griqua",
+   "matchNames": [
+    "Griqua"
+   ],
+   "notNames": [
+    "Griqua King"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hlubis",
+   "label": "Hlubis",
+   "matchNames": [
+    "Hlubis"
+   ],
+   "units": [
+    "c14/29"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hochstetters",
+   "label": "Hochstetters",
+   "matchNames": [
+    "Hochstetters"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "home",
+   "label": "Home",
+   "matchNames": [
+    "Home"
+   ],
+   "units": [
+    "c5/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indhebele",
+   "label": "Indhebele",
+   "matchNames": [
+    "Indhebele"
+   ],
+   "units": [
+    "c5/29"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "israel",
+   "label": "Israel",
+   "matchNames": [
+    "Israel"
+   ],
+   "units": [
+    "c10/37"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jerusalem",
+   "label": "Jerusalem",
+   "matchNames": [
+    "Jerusalem"
+   ],
+   "units": [
+    "c12/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jew",
+   "label": "Jew",
+   "matchNames": [
+    "Jew"
+   ],
+   "units": [
+    "c24/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kafirs",
+   "label": "Kafirs",
+   "matchNames": [
+    "Kafirs"
+   ],
+   "units": [
+    "c14/36"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kedar",
+   "label": "Kedar",
+   "matchNames": [
+    "Kedar"
+   ],
+   "units": [
+    "c12/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kgoro-tribe",
+   "label": "Kgoro tribe",
+   "matchNames": [
+    "Kgoro tribe"
+   ],
+   "units": [
+    "c2/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kiwas",
+   "label": "Kiwas",
+   "matchNames": [
+    "Kiwas"
+   ],
+   "units": [
+    "c22/27"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lion-trackers",
+   "label": "Lion-trackers",
+   "matchNames": [
+    "Lion-trackers"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "machilles",
+   "label": "Machilles",
+   "matchNames": [
+    "Machilles"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "majahas",
+   "label": "Majahas",
+   "matchNames": [
+    "Majahas"
+   ],
+   "units": [
+    "c4/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "makgetla",
+   "label": "Makgetla",
+   "matchNames": [
+    "Makgetla"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mandebele",
+   "label": "Mandebele",
+   "matchNames": [
+    "Mandebele"
+   ],
+   "units": [
+    "c22/30"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mantatise",
+   "label": "Mantatise",
+   "matchNames": [
+    "Mantatise"
+   ],
+   "units": [
+    "c22/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "masarwa",
+   "label": "Masarwa",
+   "matchNames": [
+    "Masarwa"
+   ],
+   "units": [
+    "c8/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matebeie",
+   "label": "Matebeie",
+   "matchNames": [
+    "Matebeie"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matebele-kingdom",
+   "label": "Matebele Kingdom",
+   "matchNames": [
+    "Matebele Kingdom"
+   ],
+   "units": [
+    "c23/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matebele-nation",
+   "label": "Matebele Nation",
+   "matchNames": [
+    "Matebele Nation"
+   ],
+   "units": [
+    "c23/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mbongis",
+   "label": "Mbongis",
+   "matchNames": [
+    "Mbongis"
+   ],
+   "units": [
+    "c13/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mburutshe",
+   "label": "Mburutshe",
+   "matchNames": [
+    "Mburutshe"
+   ],
+   "units": [
+    "c14/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mcilikazi",
+   "label": "Mcilikazi",
+   "matchNames": [
+    "Mcilikazi"
+   ],
+   "units": [
+    "c10/48"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "modibooa",
+   "label": "Modibooa",
+   "matchNames": [
+    "Modibooa"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mogele",
+   "label": "Mogele",
+   "matchNames": [
+    "Mogele"
+   ],
+   "units": [
+    "c21/66"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mokgopa-a-mazeppa",
+   "label": "Mokgopa-a-Mazeppa",
+   "matchNames": [
+    "Mokgopa-a-Mazeppa"
+   ],
+   "units": [
+    "c14/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moros-phogole",
+   "label": "Moros-Phogole",
+   "matchNames": [
+    "Moros-Phogole"
+   ],
+   "units": [
+    "c14/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mosuto",
+   "label": "Mosuto",
+   "matchNames": [
+    "Mosuto"
+   ],
+   "units": [
+    "c18/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ngwaketsi",
+   "label": "Ngwaketsi",
+   "matchNames": [
+    "Ngwaketsi"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "qora",
+   "label": "Qora",
+   "matchNames": [
+    "Qora"
+   ],
+   "units": [
+    "c8/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ra-pulanas",
+   "label": "Ra-Pulanas",
+   "matchNames": [
+    "Ra-Pulanas"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ra-tiou",
+   "label": "Ra-Tiou",
+   "matchNames": [
+    "Ra-Tiou"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "schubas",
+   "label": "Schubas",
+   "matchNames": [
+    "Schubas"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sehuba-clan",
+   "label": "Sehuba clan",
+   "matchNames": [
+    "Sehuba clan"
+   ],
+   "units": [
+    "c2/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sibongo",
+   "label": "Sibongo",
+   "matchNames": [
+    "Sibongo"
+   ],
+   "units": [
+    "c5/47"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swazies",
+   "label": "Swazies",
+   "matchNames": [
+    "Swazies"
+   ],
+   "units": [
+    "c1/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tigheboshes",
+   "label": "Tigheboshes",
+   "matchNames": [
+    "Tigheboshes"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tonga",
+   "label": "Tonga",
+   "matchNames": [
+    "Tonga"
+   ],
+   "units": [
+    "c22/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "umsilwegazi",
+   "label": "Umsilwegazi",
+   "matchNames": [
+    "Umsilwegazi"
+   ],
+   "units": [
+    "c18/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "university-of-the-witwatersrand",
+   "label": "University of the Witwatersrand",
+   "matchNames": [
+    "University of the Witwatersrand"
+   ],
+   "units": [
+    "preface/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Dutch",
+   "kind": "other"
+  },
+  {
+   "label": "Natives",
+   "kind": "no name"
+  },
+  {
+   "label": "East",
+   "kind": "other"
+  },
+  {
+   "label": "Kafir",
+   "kind": "other"
+  },
+  {
+   "label": "Taal",
+   "kind": "other"
+  },
+  {
+   "label": "Bantu Schools",
+   "kind": "other"
+  },
+  {
+   "label": "Bayete",
+   "kind": "other"
+  },
+  {
+   "label": "Central African",
+   "kind": "other"
+  },
+  {
+   "label": "Driekol",
+   "kind": "other"
+  },
+  {
+   "label": "English",
+   "kind": "other"
+  },
+  {
+   "label": "Greek",
+   "kind": "other"
+  },
+  {
+   "label": "Griqua King",
+   "kind": "other"
+  },
+  {
+   "label": "Herero",
+   "kind": "other"
+  },
+  {
+   "label": "Joranna",
+   "kind": "other"
+  },
+  {
+   "label": "Jwala",
+   "kind": "other"
+  },
+  {
+   "label": "kaal-Kaffers",
+   "kind": "no name"
+  },
+  {
+   "label": "Kopadilalelo",
+   "kind": "other"
+  },
+  {
+   "label": "Mo-galamakapa",
+   "kind": "other"
+  },
+  {
+   "label": "Mogonono",
+   "kind": "other"
+  },
+  {
+   "label": "Mokgalo",
+   "kind": "other"
+  },
+  {
+   "label": "North",
+   "kind": "other"
+  },
+  {
+   "label": "Queen of the Matebele",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Sechuana",
+   "kind": "other"
+  },
+  {
+   "label": "South",
+   "kind": "other"
+  },
+  {
+   "label": "Tlow’s tribe",
+   "kind": "no name"
+  },
+  {
+   "label": "Tong-tailed star",
+   "kind": "other"
+  },
+  {
+   "label": "Umfazi",
+   "kind": "other"
+  },
+  {
+   "label": "West",
+   "kind": "other"
+  },
+  {
+   "label": "Wiscacres",
+   "kind": "other"
+  },
+  {
+   "label": "Van Zyl family",
+   "kind": "not a name of The Van Zyls"
+  },
+  {
+   "label": "Mzilikazi the Great",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Van Zyls",
+   "kind": "printed only inside a longer name"
+  }
+ ]
+}

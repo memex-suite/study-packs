@@ -1,0 +1,7933 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "galdos-cadiz",
+ "editionId": "spanish-gutenberg-cadiz",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma4:26b-a4b-it-qat",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-15",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-15",
+ "setting": {
+  "startYear": 1810,
+  "endYear": 1811
+ },
+ "counts": {
+  "people": 223,
+  "places": 145,
+  "events": 9,
+  "groups": 22,
+  "identified": 19,
+  "located": 69
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma4:31b-it-qat through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma4:31b-it-qat judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c18",
+   "c35"
+  ],
+  "reference": {
+   "names": 64,
+   "recurring": 48
+  },
+  "coverage": 0.9375,
+  "correctness": 0.9696,
+  "checkedEntries": 66
+ },
+ "people": [
+  {
+   "key": "gray",
+   "label": "Gray",
+   "matchNames": [
+    "lord Gray",
+    "Gray"
+   ],
+   "units": [
+    "c2/32",
+    "c2/34",
+    "c2/37",
+    "c3/9",
+    "c3/13",
+    "c3/19",
+    "c3/22",
+    "c3/24",
+    "c3/30",
+    "c3/38",
+    "c3/41",
+    "c3/46",
+    "c4/6",
+    "c4/8",
+    "c4/13",
+    "c4/17",
+    "c4/18",
+    "c4/30",
+    "c4/34",
+    "c4/43",
+    "c5/1",
+    "c7/8",
+    "c7/13",
+    "c7/14",
+    "c7/15",
+    "c7/29",
+    "c8/20",
+    "c10/1",
+    "c10/48",
+    "c10/50",
+    "c10/53",
+    "c10/65",
+    "c10/66",
+    "c10/67",
+    "c11/10",
+    "c11/16",
+    "c11/18",
+    "c11/26",
+    "c11/30",
+    "c11/32",
+    "c11/33",
+    "c11/36",
+    "c11/37",
+    "c11/50",
+    "c11/51",
+    "c11/53",
+    "c11/68",
+    "c11/73",
+    "c11/75",
+    "c11/97",
+    "c12/1",
+    "c12/5",
+    "c12/7",
+    "c12/65",
+    "c13/7",
+    "c13/16",
+    "c13/66",
+    "c13/73",
+    "c14/4",
+    "c14/14",
+    "c14/26",
+    "c14/35",
+    "c14/54",
+    "c14/70",
+    "c14/71",
+    "c15/5",
+    "c15/22",
+    "c15/33",
+    "c15/35",
+    "c15/43",
+    "c15/52",
+    "c15/54",
+    "c15/59",
+    "c15/78",
+    "c16/34",
+    "c16/50",
+    "c16/59",
+    "c16/63",
+    "c16/67",
+    "c17/4",
+    "c17/18",
+    "c17/20",
+    "c18/3",
+    "c18/65",
+    "c19/3",
+    "c19/68",
+    "c19/71",
+    "c19/72",
+    "c20/11",
+    "c21/1",
+    "c21/4",
+    "c21/6",
+    "c21/17",
+    "c22/33",
+    "c22/36",
+    "c22/42",
+    "c23/1",
+    "c23/3",
+    "c23/12",
+    "c23/35",
+    "c24/83",
+    "c25/2",
+    "c25/24",
+    "c25/30",
+    "c25/34",
+    "c25/35",
+    "c25/36",
+    "c25/39",
+    "c25/41",
+    "c26/1",
+    "c26/5",
+    "c26/7",
+    "c26/14",
+    "c26/19",
+    "c26/29",
+    "c26/42",
+    "c28/10",
+    "c28/14",
+    "c28/18",
+    "c28/19",
+    "c28/25",
+    "c28/30",
+    "c28/33",
+    "c28/38",
+    "c28/39",
+    "c28/41",
+    "c29/18",
+    "c29/20",
+    "c29/28",
+    "c30/10",
+    "c30/15",
+    "c30/16",
+    "c30/18",
+    "c30/20",
+    "c30/24",
+    "c30/25",
+    "c30/28",
+    "c30/29",
+    "c30/30",
+    "c30/34",
+    "c30/36",
+    "c30/39",
+    "c30/40",
+    "c30/48",
+    "c30/52",
+    "c30/57",
+    "c31/2",
+    "c31/4",
+    "c31/6",
+    "c31/11",
+    "c31/24",
+    "c31/27",
+    "c31/38",
+    "c31/44",
+    "c31/46",
+    "c31/47",
+    "c31/55",
+    "c31/67",
+    "c31/68",
+    "c31/71",
+    "c31/73",
+    "c32/21",
+    "c32/38",
+    "c32/40",
+    "c32/42",
+    "c32/55",
+    "c32/62",
+    "c32/73",
+    "c32/74",
+    "c32/78",
+    "c32/84",
+    "c32/85",
+    "c32/86",
+    "c33/1",
+    "c33/32",
+    "c34/2",
+    "c34/3",
+    "c34/7",
+    "c34/10",
+    "c34/15",
+    "c34/17",
+    "c34/20",
+    "c34/21",
+    "c34/27",
+    "c34/32",
+    "c34/37",
+    "c34/40",
+    "c34/50",
+    "c34/52",
+    "c35/7",
+    "c35/13",
+    "c35/21",
+    "c35/26",
+    "c35/29",
+    "c35/57",
+    "c35/59",
+    "c35/62"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inés",
+   "label": "Inés",
+   "matchNames": [
+    "Inés"
+   ],
+   "units": [
+    "c2/7",
+    "c2/8",
+    "c2/13",
+    "c2/15",
+    "c2/17",
+    "c2/21",
+    "c2/32",
+    "c3/9",
+    "c3/12",
+    "c4/11",
+    "c5/5",
+    "c8/20",
+    "c10/47",
+    "c10/68",
+    "c11/1",
+    "c11/9",
+    "c11/10",
+    "c11/12",
+    "c11/15",
+    "c11/17",
+    "c11/26",
+    "c11/30",
+    "c11/32",
+    "c11/33",
+    "c11/34",
+    "c11/36",
+    "c11/37",
+    "c11/38",
+    "c11/44",
+    "c11/64",
+    "c11/74",
+    "c11/86",
+    "c11/90",
+    "c11/92",
+    "c11/94",
+    "c11/95",
+    "c12/26",
+    "c12/29",
+    "c12/30",
+    "c12/31",
+    "c12/35",
+    "c12/50",
+    "c12/54",
+    "c12/65",
+    "c12/67",
+    "c13/10",
+    "c13/18",
+    "c13/21",
+    "c13/24",
+    "c13/28",
+    "c13/31",
+    "c13/34",
+    "c13/35",
+    "c13/38",
+    "c16/55",
+    "c16/56",
+    "c16/66",
+    "c17/19",
+    "c18/3",
+    "c18/49",
+    "c18/65",
+    "c19/41",
+    "c21/3",
+    "c25/5",
+    "c25/6",
+    "c25/8",
+    "c25/35",
+    "c26/7",
+    "c26/8",
+    "c26/10",
+    "c26/14",
+    "c26/19",
+    "c26/24",
+    "c26/29",
+    "c26/33",
+    "c26/37",
+    "c26/42",
+    "c27/1",
+    "c27/4",
+    "c27/6",
+    "c27/10",
+    "c27/22",
+    "c27/25",
+    "c27/26",
+    "c27/30",
+    "c28/12",
+    "c28/13",
+    "c28/15",
+    "c28/51",
+    "c28/53",
+    "c29/10",
+    "c29/16",
+    "c29/18",
+    "c29/20",
+    "c29/24",
+    "c29/27",
+    "c29/28",
+    "c29/32",
+    "c29/34",
+    "c30/1",
+    "c30/8",
+    "c30/9",
+    "c30/11",
+    "c30/12",
+    "c30/15",
+    "c30/17",
+    "c30/20",
+    "c30/23",
+    "c30/25",
+    "c30/27",
+    "c30/32",
+    "c30/49",
+    "c30/52",
+    "c31/3",
+    "c31/9",
+    "c31/12",
+    "c31/15",
+    "c31/33",
+    "c31/69",
+    "c32/78",
+    "c35/40",
+    "c35/46",
+    "c35/50",
+    "c35/52",
+    "c35/54",
+    "c35/56",
+    "c35/63"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maría",
+   "label": "María",
+   "matchNames": [
+    "doña María",
+    "María"
+   ],
+   "units": [
+    "c2/1",
+    "c3/9",
+    "c3/13",
+    "c3/40",
+    "c4/11",
+    "c5/5",
+    "c8/20",
+    "c10/1",
+    "c10/6",
+    "c10/7",
+    "c10/9",
+    "c10/13",
+    "c10/17",
+    "c10/22",
+    "c10/24",
+    "c10/37",
+    "c10/47",
+    "c10/52",
+    "c10/54",
+    "c10/59",
+    "c10/65",
+    "c10/66",
+    "c11/8",
+    "c11/10",
+    "c11/15",
+    "c11/17",
+    "c11/20",
+    "c11/32",
+    "c11/34",
+    "c11/36",
+    "c11/43",
+    "c11/44",
+    "c11/47",
+    "c11/59",
+    "c11/64",
+    "c11/74",
+    "c11/82",
+    "c11/90",
+    "c11/94",
+    "c11/95",
+    "c12/4",
+    "c12/15",
+    "c12/31",
+    "c12/68",
+    "c13/9",
+    "c13/11",
+    "c13/15",
+    "c13/21",
+    "c13/23",
+    "c13/25",
+    "c13/28",
+    "c13/29",
+    "c13/37",
+    "c13/50",
+    "c13/59",
+    "c13/63",
+    "c16/57",
+    "c16/64",
+    "c17/34",
+    "c18/62",
+    "c19/11",
+    "c19/57",
+    "c20/17",
+    "c20/21",
+    "c20/32",
+    "c20/35",
+    "c20/39",
+    "c20/47",
+    "c21/4",
+    "c22/20",
+    "c22/21",
+    "c22/23",
+    "c22/27",
+    "c24/21",
+    "c24/71",
+    "c25/20",
+    "c25/35",
+    "c26/9",
+    "c26/23",
+    "c26/28",
+    "c27/6",
+    "c27/20",
+    "c27/22",
+    "c27/27",
+    "c28/4",
+    "c28/11",
+    "c28/13",
+    "c28/16",
+    "c28/18",
+    "c28/19",
+    "c28/23",
+    "c28/27",
+    "c28/29",
+    "c28/38",
+    "c28/53",
+    "c28/54",
+    "c28/58",
+    "c28/60",
+    "c28/62",
+    "c29/1",
+    "c29/9",
+    "c29/25",
+    "c30/26",
+    "c30/40",
+    "c31/3",
+    "c31/10",
+    "c31/14",
+    "c32/1",
+    "c32/3",
+    "c32/6",
+    "c32/9",
+    "c32/15",
+    "c32/26",
+    "c32/44",
+    "c32/59",
+    "c32/60",
+    "c32/65",
+    "c32/68",
+    "c32/71",
+    "c33/29",
+    "c35/6",
+    "c35/30",
+    "c35/50",
+    "c35/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "flora",
+   "label": "Flora",
+   "matchNames": [
+    "doña Flora",
+    "Flora"
+   ],
+   "units": [
+    "c1/2",
+    "c1/5",
+    "c1/6",
+    "c1/7",
+    "c1/8",
+    "c1/9",
+    "c1/10",
+    "c1/11",
+    "c1/13",
+    "c2/15",
+    "c2/27",
+    "c3/13",
+    "c3/16",
+    "c3/19",
+    "c3/21",
+    "c3/27",
+    "c3/37",
+    "c3/40",
+    "c3/49",
+    "c4/42",
+    "c5/1",
+    "c5/2",
+    "c5/4",
+    "c5/10",
+    "c5/24",
+    "c5/28",
+    "c5/41",
+    "c5/48",
+    "c5/63",
+    "c6/9",
+    "c6/10",
+    "c6/12",
+    "c6/15",
+    "c6/18",
+    "c6/20",
+    "c6/23",
+    "c6/36",
+    "c6/41",
+    "c6/44",
+    "c7/13",
+    "c7/29",
+    "c8/17",
+    "c8/23",
+    "c8/26",
+    "c8/30",
+    "c8/66",
+    "c9/3",
+    "c9/21",
+    "c9/29",
+    "c12/4",
+    "c16/34",
+    "c16/35",
+    "c16/39",
+    "c16/41",
+    "c16/43",
+    "c16/47",
+    "c16/51",
+    "c16/60",
+    "c16/63",
+    "c16/67",
+    "c21/1",
+    "c27/23",
+    "c28/1",
+    "c28/3",
+    "c28/5",
+    "c28/25",
+    "c28/50",
+    "c30/1",
+    "c31/1",
+    "c31/2",
+    "c31/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amaranta",
+   "label": "Amaranta",
+   "matchNames": [
+    "Amaranta"
+   ],
+   "units": [
+    "c1/12",
+    "c1/13",
+    "c1/14",
+    "c1/15",
+    "c1/16",
+    "c2/39",
+    "c3/18",
+    "c3/21",
+    "c3/23",
+    "c3/25",
+    "c3/29",
+    "c3/49",
+    "c5/1",
+    "c5/4",
+    "c5/7",
+    "c5/11",
+    "c5/19",
+    "c5/32",
+    "c5/46",
+    "c5/64",
+    "c5/66",
+    "c5/76",
+    "c5/87",
+    "c6/1",
+    "c6/4",
+    "c6/7",
+    "c6/9",
+    "c6/12",
+    "c6/15",
+    "c6/21",
+    "c6/22",
+    "c6/27",
+    "c6/41",
+    "c7/6",
+    "c7/13",
+    "c7/29",
+    "c8/17",
+    "c8/22",
+    "c8/25",
+    "c8/27",
+    "c8/29",
+    "c8/40",
+    "c9/25",
+    "c10/1",
+    "c16/55",
+    "c16/67",
+    "c21/1",
+    "c21/3",
+    "c24/84",
+    "c26/14",
+    "c27/23",
+    "c27/25",
+    "c27/26",
+    "c28/2",
+    "c28/12",
+    "c28/15",
+    "c28/19",
+    "c28/22",
+    "c28/25",
+    "c28/31",
+    "c28/46",
+    "c30/3",
+    "c30/7",
+    "c30/39",
+    "c30/44",
+    "c30/51",
+    "c31/1",
+    "c31/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asunción",
+   "label": "Asunción",
+   "matchNames": [
+    "Asunción"
+   ],
+   "units": [
+    "c10/22",
+    "c10/23",
+    "c10/45",
+    "c10/46",
+    "c10/49",
+    "c10/66",
+    "c10/67",
+    "c11/10",
+    "c11/15",
+    "c11/22",
+    "c11/32",
+    "c12/26",
+    "c12/29",
+    "c12/35",
+    "c12/44",
+    "c12/63",
+    "c13/10",
+    "c13/18",
+    "c13/31",
+    "c18/19",
+    "c18/65",
+    "c25/22",
+    "c25/33",
+    "c25/35",
+    "c25/36",
+    "c25/37",
+    "c25/41",
+    "c25/43",
+    "c26/9",
+    "c26/15",
+    "c26/18",
+    "c26/19",
+    "c26/28",
+    "c26/33",
+    "c26/34",
+    "c29/4",
+    "c29/11",
+    "c29/18",
+    "c29/26",
+    "c29/29",
+    "c29/34",
+    "c30/2",
+    "c30/3",
+    "c30/8",
+    "c30/10",
+    "c30/11",
+    "c30/16",
+    "c30/21",
+    "c30/26",
+    "c30/27",
+    "c30/28",
+    "c30/36",
+    "c30/40",
+    "c30/43",
+    "c30/47",
+    "c30/49",
+    "c30/52",
+    "c30/56",
+    "c32/9",
+    "c32/11",
+    "c32/28",
+    "c32/32",
+    "c32/38",
+    "c32/46",
+    "c33/14",
+    "c35/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-paco",
+   "label": "D. Paco",
+   "matchNames": [
+    "don Paco",
+    "D. Paco",
+    "Paquito",
+    "Paco"
+   ],
+   "units": [
+    "c10/5",
+    "c10/6",
+    "c10/49",
+    "c10/50",
+    "c10/58",
+    "c10/62",
+    "c11/32",
+    "c12/17",
+    "c12/21",
+    "c12/26",
+    "c12/38",
+    "c12/47",
+    "c12/49",
+    "c12/53",
+    "c12/57",
+    "c12/60",
+    "c12/63",
+    "c12/65",
+    "c13/10",
+    "c13/14",
+    "c13/19",
+    "c13/32",
+    "c13/37",
+    "c13/38",
+    "c16/57",
+    "c16/58",
+    "c16/64",
+    "c16/67",
+    "c17/1",
+    "c17/3",
+    "c17/4",
+    "c17/6",
+    "c17/17",
+    "c17/19",
+    "c18/4",
+    "c18/41",
+    "c19/5",
+    "c19/8",
+    "c19/9",
+    "c19/11",
+    "c19/16",
+    "c19/20",
+    "c19/22",
+    "c19/32",
+    "c19/35",
+    "c19/37",
+    "c19/38",
+    "c19/55",
+    "c20/3",
+    "c20/4",
+    "c20/6",
+    "c20/48",
+    "c24/14",
+    "c24/74",
+    "c28/24",
+    "c29/34",
+    "c30/2",
+    "c31/3",
+    "c31/18",
+    "c31/78",
+    "c32/5",
+    "c32/19",
+    "c32/36",
+    "c32/42",
+    "c35/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-pedro",
+   "label": "D. Pedro",
+   "matchNames": [
+    "D. Pedro"
+   ],
+   "units": [
+    "c1/11",
+    "c1/12",
+    "c5/18",
+    "c5/19",
+    "c5/27",
+    "c5/28",
+    "c5/30",
+    "c5/33",
+    "c5/34",
+    "c5/38",
+    "c5/39",
+    "c5/41",
+    "c5/43",
+    "c5/45",
+    "c5/49",
+    "c5/51",
+    "c5/61",
+    "c5/85",
+    "c5/87",
+    "c6/1",
+    "c6/2",
+    "c6/6",
+    "c6/7",
+    "c6/10",
+    "c6/11",
+    "c6/12",
+    "c6/14",
+    "c6/15",
+    "c6/16",
+    "c6/19",
+    "c6/21",
+    "c6/22",
+    "c6/29",
+    "c7/18",
+    "c7/19",
+    "c7/22",
+    "c7/25",
+    "c16/48",
+    "c16/49",
+    "c16/52",
+    "c20/22",
+    "c20/27",
+    "c20/34",
+    "c28/5",
+    "c28/6",
+    "c28/27",
+    "c28/29",
+    "c28/32",
+    "c28/41",
+    "c28/42",
+    "c28/47",
+    "c28/50",
+    "c32/42",
+    "c32/63",
+    "c32/64",
+    "c32/67",
+    "c32/69",
+    "c32/73",
+    "c34/2",
+    "c34/8",
+    "c34/21",
+    "c34/29",
+    "c34/34",
+    "c35/7",
+    "c35/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-gray",
+   "label": "Lord Gray",
+   "matchNames": [
+    "Lord Gray"
+   ],
+   "units": [
+    "c2/35",
+    "c2/37",
+    "c4/1",
+    "c4/12",
+    "c4/13",
+    "c4/21",
+    "c4/38",
+    "c4/42",
+    "c7/17",
+    "c10/54",
+    "c10/65",
+    "c11/94",
+    "c13/25",
+    "c13/27",
+    "c14/10",
+    "c14/39",
+    "c14/76",
+    "c15/7",
+    "c15/9",
+    "c15/29",
+    "c15/69",
+    "c16/1",
+    "c16/33",
+    "c16/60",
+    "c17/7",
+    "c18/60",
+    "c18/61",
+    "c19/6",
+    "c21/8",
+    "c22/7",
+    "c22/28",
+    "c23/15",
+    "c23/22",
+    "c24/12",
+    "c25/4",
+    "c25/7",
+    "c25/35",
+    "c25/42",
+    "c26/8",
+    "c26/18",
+    "c26/32",
+    "c29/2",
+    "c29/18",
+    "c30/10",
+    "c30/16",
+    "c30/17",
+    "c30/20",
+    "c30/24",
+    "c32/28",
+    "c32/38",
+    "c32/40",
+    "c33/6",
+    "c33/35",
+    "c34/23",
+    "c34/35",
+    "c35/18",
+    "c35/35",
+    "c35/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "presentación",
+   "label": "Presentación",
+   "matchNames": [
+    "Presentación"
+   ],
+   "units": [
+    "c10/22",
+    "c10/23",
+    "c10/46",
+    "c11/22",
+    "c11/32",
+    "c12/26",
+    "c12/29",
+    "c12/33",
+    "c12/40",
+    "c12/45",
+    "c12/47",
+    "c12/56",
+    "c12/60",
+    "c12/63",
+    "c13/10",
+    "c13/18",
+    "c16/58",
+    "c17/1",
+    "c17/15",
+    "c17/18",
+    "c17/22",
+    "c17/24",
+    "c17/51",
+    "c18/1",
+    "c18/11",
+    "c18/13",
+    "c18/17",
+    "c19/10",
+    "c19/28",
+    "c19/34",
+    "c19/47",
+    "c19/60",
+    "c19/78",
+    "c20/1",
+    "c20/24",
+    "c20/29",
+    "c20/32",
+    "c20/36",
+    "c20/39",
+    "c20/44",
+    "c24/72",
+    "c24/82",
+    "c29/4",
+    "c29/5",
+    "c29/43",
+    "c29/52",
+    "c30/14",
+    "c31/3",
+    "c35/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-diego",
+   "label": "D. Diego",
+   "matchNames": [
+    "D. Diego"
+   ],
+   "units": [
+    "c2/1",
+    "c7/1",
+    "c7/13",
+    "c7/15",
+    "c7/17",
+    "c7/30",
+    "c8/20",
+    "c10/1",
+    "c10/4",
+    "c10/7",
+    "c10/12",
+    "c10/16",
+    "c11/35",
+    "c11/47",
+    "c11/54",
+    "c11/64",
+    "c11/83",
+    "c12/4",
+    "c12/16",
+    "c12/17",
+    "c12/18",
+    "c12/22",
+    "c12/65",
+    "c13/1",
+    "c13/40",
+    "c13/62",
+    "c13/64",
+    "c13/66",
+    "c13/70",
+    "c13/77",
+    "c13/78",
+    "c24/1",
+    "c24/27",
+    "c24/68",
+    "c24/69",
+    "c24/104",
+    "c24/105",
+    "c24/106",
+    "c24/121",
+    "c25/1",
+    "c26/15",
+    "c27/4",
+    "c29/1",
+    "c29/3",
+    "c31/18",
+    "c32/13",
+    "c32/75"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gabriel",
+   "label": "Gabriel",
+   "matchNames": [
+    "Gabriel"
+   ],
+   "units": [
+    "c1/12",
+    "c1/14",
+    "c2/1",
+    "c2/5",
+    "c2/11",
+    "c2/37",
+    "c2/38",
+    "c3/9",
+    "c3/29",
+    "c6/1",
+    "c6/4",
+    "c6/36",
+    "c7/8",
+    "c8/15",
+    "c8/16",
+    "c8/31",
+    "c10/8",
+    "c10/16",
+    "c10/41",
+    "c11/5",
+    "c11/47",
+    "c11/49",
+    "c11/53",
+    "c11/59",
+    "c11/75",
+    "c12/16",
+    "c13/54",
+    "c13/72",
+    "c15/72",
+    "c21/4",
+    "c21/6",
+    "c24/97",
+    "c25/13",
+    "c25/18",
+    "c25/33",
+    "c27/9",
+    "c27/24",
+    "c27/26",
+    "c31/13",
+    "c31/21",
+    "c32/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "araceli",
+   "label": "Araceli",
+   "matchNames": [
+    "Sr. de Araceli",
+    "Araceli"
+   ],
+   "units": [
+    "c4/43",
+    "c8/16",
+    "c9/27",
+    "c11/36",
+    "c15/82",
+    "c15/86",
+    "c16/33",
+    "c17/15",
+    "c17/19",
+    "c17/21",
+    "c18/2",
+    "c18/17",
+    "c18/39",
+    "c19/79",
+    "c20/31",
+    "c20/34",
+    "c20/36",
+    "c23/9",
+    "c24/22",
+    "c26/31",
+    "c28/30",
+    "c28/37",
+    "c29/41",
+    "c30/45",
+    "c30/52",
+    "c31/30",
+    "c31/39",
+    "c33/2",
+    "c33/25",
+    "c33/31",
+    "c33/34",
+    "c33/38",
+    "c34/12",
+    "c34/39",
+    "c34/53",
+    "c35/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ostolaza",
+   "label": "Ostolaza",
+   "matchNames": [
+    "Sr. de Ostolaza",
+    "Sr. Ostolaza",
+    "Ostolaza"
+   ],
+   "units": [
+    "c10/5",
+    "c10/26",
+    "c10/29",
+    "c10/31",
+    "c10/38",
+    "c10/56",
+    "c10/62",
+    "c10/66",
+    "c11/18",
+    "c11/32",
+    "c11/94",
+    "c16/23",
+    "c18/11",
+    "c18/12",
+    "c18/13",
+    "c18/17",
+    "c18/29",
+    "c18/31",
+    "c18/41",
+    "c19/22",
+    "c19/39",
+    "c19/45",
+    "c19/47",
+    "c19/48",
+    "c19/50",
+    "c20/5",
+    "c20/8",
+    "c20/17",
+    "c24/18",
+    "c24/59",
+    "c24/72",
+    "c31/20",
+    "c31/25",
+    "c31/30",
+    "c31/39",
+    "c32/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "congosto",
+   "label": "Congosto",
+   "matchNames": [
+    "D. Pedro del Congosto",
+    "Pedro del Congosto",
+    "Congosto"
+   ],
+   "units": [
+    "c1/10",
+    "c1/14",
+    "c7/23",
+    "c16/45",
+    "c20/8",
+    "c20/21",
+    "c20/33",
+    "c21/1",
+    "c21/7",
+    "c28/3",
+    "c28/7",
+    "c28/25",
+    "c28/40",
+    "c28/44",
+    "c30/45",
+    "c31/67",
+    "c32/53",
+    "c32/59",
+    "c32/62",
+    "c33/52",
+    "c34/23",
+    "c34/25",
+    "c34/30",
+    "c34/32",
+    "c35/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-gabriel",
+   "label": "D. Gabriel",
+   "matchNames": [
+    "D. Gabriel"
+   ],
+   "units": [
+    "c1/7",
+    "c8/16",
+    "c10/17",
+    "c10/45",
+    "c10/47",
+    "c10/54",
+    "c11/18",
+    "c11/20",
+    "c11/30",
+    "c11/63",
+    "c11/75",
+    "c11/83",
+    "c11/85",
+    "c11/87",
+    "c12/13",
+    "c12/25",
+    "c15/38",
+    "c16/48",
+    "c18/27",
+    "c29/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doña-maría",
+   "label": "Doña María",
+   "matchNames": [
+    "Doña María"
+   ],
+   "units": [
+    "c8/20",
+    "c11/3",
+    "c11/6",
+    "c11/32",
+    "c11/37",
+    "c11/61",
+    "c11/83",
+    "c11/84",
+    "c12/68",
+    "c13/67",
+    "c20/42",
+    "c28/20",
+    "c31/5",
+    "c32/17",
+    "c35/15",
+    "c35/17",
+    "c35/19",
+    "c35/49",
+    "c35/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lombrijón",
+   "label": "Lombrijón",
+   "matchNames": [
+    "Lombrijón"
+   ],
+   "units": [
+    "c14/37",
+    "c14/38",
+    "c14/40",
+    "c14/41",
+    "c14/43",
+    "c14/49",
+    "c14/52",
+    "c14/55",
+    "c14/63",
+    "c14/65",
+    "c15/14",
+    "c15/26",
+    "c24/108",
+    "c24/109",
+    "c24/113",
+    "c24/115",
+    "c24/121"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-de-leiva",
+   "label": "la de Leiva",
+   "matchNames": [
+    "la de Leiva"
+   ],
+   "units": [
+    "c10/4",
+    "c27/6",
+    "c27/20",
+    "c29/3",
+    "c31/20",
+    "c31/31",
+    "c31/41",
+    "c31/55",
+    "c31/76",
+    "c32/6",
+    "c32/21",
+    "c32/25",
+    "c32/64",
+    "c32/71",
+    "c35/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintana",
+   "label": "Quintana",
+   "matchNames": [
+    "Quintana"
+   ],
+   "units": [
+    "c5/20",
+    "c5/21",
+    "c5/22",
+    "c5/23",
+    "c5/33",
+    "c5/35",
+    "c5/41",
+    "c5/43",
+    "c5/50",
+    "c5/52",
+    "c5/62",
+    "c5/67",
+    "c5/68",
+    "c5/75",
+    "c16/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vejarruco",
+   "label": "Vejarruco",
+   "matchNames": [
+    "Vejarruco"
+   ],
+   "units": [
+    "c14/40",
+    "c14/42",
+    "c14/43",
+    "c14/49",
+    "c14/53",
+    "c14/56",
+    "c14/60",
+    "c14/62",
+    "c15/14",
+    "c15/26",
+    "c24/106",
+    "c24/110",
+    "c24/113",
+    "c24/114",
+    "c24/121"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "villavicencio",
+   "label": "Villavicencio",
+   "matchNames": [
+    "Villavicencio"
+   ],
+   "units": [
+    "c19/46",
+    "c31/43",
+    "c31/47",
+    "c31/51",
+    "c31/54",
+    "c31/65",
+    "c31/77",
+    "c32/31",
+    "c32/34",
+    "c32/47",
+    "c32/78",
+    "c32/82",
+    "c34/47",
+    "c35/4",
+    "c35/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "diego",
+   "label": "Diego",
+   "matchNames": [
+    "Diego"
+   ],
+   "units": [
+    "c2/4",
+    "c7/10",
+    "c10/41",
+    "c10/47",
+    "c10/60",
+    "c11/4",
+    "c11/5",
+    "c11/8",
+    "c11/32",
+    "c11/34",
+    "c13/71",
+    "c24/96",
+    "c24/111",
+    "c32/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "teneyro",
+   "label": "Teneyro",
+   "matchNames": [
+    "Teneyro"
+   ],
+   "units": [
+    "c10/30",
+    "c10/34",
+    "c10/62",
+    "c11/32",
+    "c16/58",
+    "c18/31",
+    "c19/23",
+    "c19/24",
+    "c19/25",
+    "c19/32",
+    "c19/39",
+    "c19/45",
+    "c24/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-de-rumblar",
+   "label": "la de Rumblar",
+   "matchNames": [
+    "la de Rumblar"
+   ],
+   "units": [
+    "c2/7",
+    "c8/20",
+    "c10/4",
+    "c10/6",
+    "c10/42",
+    "c18/68",
+    "c28/12",
+    "c28/59",
+    "c29/4",
+    "c32/32",
+    "c32/51",
+    "c35/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "currito-báez",
+   "label": "Currito Báez",
+   "matchNames": [
+    "Currito Báez",
+    "Currito"
+   ],
+   "units": [
+    "c15/46",
+    "c15/58",
+    "c15/70",
+    "c23/17",
+    "c23/18",
+    "c23/37",
+    "c23/46",
+    "c23/47",
+    "c24/91",
+    "c24/104",
+    "c33/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inesita",
+   "label": "Inesita",
+   "matchNames": [
+    "doña Inesita",
+    "Inesita"
+   ],
+   "units": [
+    "c13/37",
+    "c13/45",
+    "c17/7",
+    "c19/6",
+    "c19/76",
+    "c26/36",
+    "c28/10",
+    "c28/29",
+    "c31/44",
+    "c32/76",
+    "c32/86"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "calomarde",
+   "label": "Calomarde",
+   "matchNames": [
+    "Calomarde"
+   ],
+   "units": [
+    "c20/44",
+    "c20/50",
+    "c31/20",
+    "c31/35",
+    "c31/38",
+    "c31/53",
+    "c31/75",
+    "c32/30",
+    "c32/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pedro-advíncula",
+   "label": "Pedro Advíncula",
+   "matchNames": [
+    "Pedro Advíncula",
+    "Advíncula"
+   ],
+   "units": [
+    "c10/8",
+    "c10/9",
+    "c18/63",
+    "c18/64",
+    "c20/47",
+    "c22/46",
+    "c22/56",
+    "c30/18",
+    "c30/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valiente",
+   "label": "Valiente",
+   "matchNames": [
+    "Valiente"
+   ],
+   "units": [
+    "c10/35",
+    "c10/42",
+    "c11/94",
+    "c31/20",
+    "c31/24",
+    "c31/57",
+    "c31/67",
+    "c32/7",
+    "c32/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "presentacioncita",
+   "label": "Presentacioncita",
+   "matchNames": [
+    "Presentacioncita"
+   ],
+   "units": [
+    "c12/39",
+    "c13/14",
+    "c17/29",
+    "c18/3",
+    "c18/26",
+    "c18/58",
+    "c18/68",
+    "c20/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "beña",
+   "label": "Beña",
+   "matchNames": [
+    "Beña"
+   ],
+   "units": [
+    "c5/20",
+    "c5/25",
+    "c5/39",
+    "c5/41",
+    "c5/42",
+    "c5/69",
+    "c5/70"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-quijote",
+   "label": "D. Quijote",
+   "matchNames": [
+    "D. Quijote",
+    "Quijote"
+   ],
+   "units": [
+    "c1/11",
+    "c5/26",
+    "c7/27",
+    "c24/31",
+    "c28/41",
+    "c28/43",
+    "c33/52"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lardizábal",
+   "label": "Lardizábal",
+   "matchNames": [
+    "Lardizábal"
+   ],
+   "units": [
+    "c9/34",
+    "c9/35",
+    "c24/51",
+    "c24/52",
+    "c24/53",
+    "c24/55",
+    "c24/107"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maría-de-las-nieves",
+   "label": "María de las Nieves",
+   "matchNames": [
+    "María de las Nieves",
+    "Nieves"
+   ],
+   "units": [
+    "c1/4",
+    "c14/72",
+    "c14/73",
+    "c15/4",
+    "c15/42",
+    "c15/50",
+    "c15/56"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-poenco",
+   "label": "Sr. Poenco",
+   "matchNames": [
+    "Sr. Poenco"
+   ],
+   "units": [
+    "c4/7",
+    "c4/29",
+    "c5/3",
+    "c8/5",
+    "c23/48",
+    "c34/24",
+    "c34/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "argüelles",
+   "label": "Argüelles",
+   "matchNames": [
+    "Argüelles"
+   ],
+   "units": [
+    "c5/41",
+    "c9/17",
+    "c9/19",
+    "c16/23",
+    "c16/36",
+    "c16/43"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q634348"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "arriaza",
+   "label": "Arriaza",
+   "matchNames": [
+    "Arriaza"
+   ],
+   "units": [
+    "c5/25",
+    "c5/69",
+    "c5/75",
+    "c5/77",
+    "c5/81",
+    "c16/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "diego-muñoz-torrero",
+   "label": "Diego Muñoz Torrero",
+   "matchNames": [
+    "D. Diego Muñoz Torrero",
+    "Diego Muñoz Torrero",
+    "Muñoz Torrero"
+   ],
+   "units": [
+    "c5/41",
+    "c8/64",
+    "c8/69",
+    "c9/11",
+    "c9/13",
+    "c9/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q8470974"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "don-pedro",
+   "label": "don Pedro",
+   "matchNames": [
+    "don Pedro"
+   ],
+   "units": [
+    "c6/25",
+    "c6/41",
+    "c6/43",
+    "c7/27",
+    "c28/40",
+    "c34/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wellesley",
+   "label": "Wellesley",
+   "matchNames": [
+    "Wellesley"
+   ],
+   "units": [
+    "c3/28",
+    "c10/65",
+    "c31/49",
+    "c31/56",
+    "c31/68",
+    "c35/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asuncioncita",
+   "label": "Asuncioncita",
+   "matchNames": [
+    "Asuncioncita"
+   ],
+   "units": [
+    "c12/39",
+    "c13/14",
+    "c17/7",
+    "c31/2",
+    "c31/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bartolo",
+   "label": "Bartolo",
+   "matchNames": [
+    "Bartolillo",
+    "Bartolo"
+   ],
+   "units": [
+    "c24/40",
+    "c24/42",
+    "c24/47",
+    "c24/48",
+    "c24/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallardo",
+   "label": "Gallardo",
+   "matchNames": [
+    "Gallardo"
+   ],
+   "units": [
+    "c24/17",
+    "c24/30",
+    "c24/32",
+    "c24/35",
+    "c24/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alacrana",
+   "label": "Alacrana",
+   "matchNames": [
+    "Alacrana"
+   ],
+   "units": [
+    "c22/22",
+    "c23/8",
+    "c23/10",
+    "c23/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bonaparte",
+   "label": "Bonaparte",
+   "matchNames": [
+    "Bonaparte"
+   ],
+   "units": [
+    "c5/58",
+    "c7/8",
+    "c22/12",
+    "c28/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "condesa-de-rumblar",
+   "label": "condesa de Rumblar",
+   "matchNames": [
+    "condesa de Rumblar"
+   ],
+   "units": [
+    "c6/28",
+    "c28/8",
+    "c31/20",
+    "c35/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maría-encarnación",
+   "label": "María Encarnación",
+   "matchNames": [
+    "María Encarnación"
+   ],
+   "units": [
+    "c23/48",
+    "c24/21",
+    "c24/103",
+    "c24/104"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-agustín",
+   "label": "San Agustín",
+   "matchNames": [
+    "San Agustín",
+    "Agustín"
+   ],
+   "units": [
+    "c10/58",
+    "c10/60",
+    "c10/61",
+    "c16/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "señor-de-araceli",
+   "label": "señor de Araceli",
+   "matchNames": [
+    "señor de Araceli"
+   ],
+   "units": [
+    "c4/33",
+    "c17/9",
+    "c19/6",
+    "c19/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "conde-de-rumblar",
+   "label": "conde de Rumblar",
+   "matchNames": [
+    "conde de Rumblar"
+   ],
+   "units": [
+    "c2/1",
+    "c7/1",
+    "c24/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-mariano-renovales",
+   "label": "D. Mariano Renovales",
+   "matchNames": [
+    "D. Mariano Renovales",
+    "Renovales"
+   ],
+   "units": [
+    "c7/33",
+    "c7/34",
+    "c7/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "de-leiva",
+   "label": "de Leiva",
+   "matchNames": [
+    "de Leiva"
+   ],
+   "units": [
+    "c28/53",
+    "c32/54",
+    "c35/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doña-asuncioncita",
+   "label": "doña Asuncioncita",
+   "matchNames": [
+    "doña Asuncioncita"
+   ],
+   "units": [
+    "c19/6",
+    "c31/81",
+    "c32/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fernando-vii",
+   "label": "Fernando VII",
+   "matchNames": [
+    "D. Fernando VII",
+    "Fernando VII"
+   ],
+   "units": [
+    "c7/18",
+    "c8/6",
+    "c9/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q186256"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "garcía-herreros",
+   "label": "García Herreros",
+   "matchNames": [
+    "García Herreros"
+   ],
+   "units": [
+    "c5/41",
+    "c17/50",
+    "c17/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inés-y-asunción",
+   "label": "Inés y Asunción",
+   "matchNames": [
+    "Inés y Asunción"
+   ],
+   "units": [
+    "c17/4",
+    "c18/41",
+    "c20/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "la-churriana",
+   "label": "la Churriana",
+   "matchNames": [
+    "la Churriana"
+   ],
+   "units": [
+    "c1/4",
+    "c23/48",
+    "c24/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marquesa-de-leiva",
+   "label": "marquesa de Leiva",
+   "matchNames": [
+    "marquesa de Leiva"
+   ],
+   "units": [
+    "c31/20",
+    "c32/51",
+    "c35/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paquita-larrea",
+   "label": "Paquita Larrea",
+   "matchNames": [
+    "Paquita Larrea",
+    "Larrea"
+   ],
+   "units": [
+    "c16/39",
+    "c16/43",
+    "c16/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepillo",
+   "label": "Pepillo",
+   "matchNames": [
+    "Pepillo"
+   ],
+   "units": [
+    "c5/77",
+    "c5/83",
+    "c5/86"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "señor-de-araceli-2",
+   "label": "Señor de Araceli",
+   "matchNames": [
+    "Señor de Araceli"
+   ],
+   "units": [
+    "c17/7",
+    "c17/35",
+    "c20/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "xérica",
+   "label": "Xérica",
+   "matchNames": [
+    "Xérica"
+   ],
+   "units": [
+    "c5/25",
+    "c5/69",
+    "c5/70"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "antonio",
+   "label": "Antonio",
+   "matchNames": [
+    "Antonio"
+   ],
+   "units": [
+    "c21/2",
+    "c24/62"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "böhl-de-faber",
+   "label": "Böhl de Faber",
+   "matchNames": [
+    "Böhl de Faber"
+   ],
+   "units": [
+    "c16/39",
+    "c16/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "castaños",
+   "label": "Castaños",
+   "matchNames": [
+    "Castaños"
+   ],
+   "units": [
+    "c9/33",
+    "c16/31"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q420319"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "cid",
+   "label": "Cid",
+   "matchNames": [
+    "Cid"
+   ],
+   "units": [
+    "c3/23",
+    "c34/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-francisco",
+   "label": "D. Francisco",
+   "matchNames": [
+    "D. Francisco"
+   ],
+   "units": [
+    "c32/9",
+    "c32/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-juan-maría-villavicencio",
+   "label": "D. Juan María Villavicencio",
+   "matchNames": [
+    "D. Juan María Villavicencio",
+    "Juan María Villavicencio"
+   ],
+   "units": [
+    "c19/45",
+    "c31/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-manuel",
+   "label": "D. Manuel",
+   "matchNames": [
+    "D. Manuel"
+   ],
+   "units": [
+    "c5/46",
+    "c5/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-quijote-de-la-mancha",
+   "label": "D. Quijote de la Mancha",
+   "matchNames": [
+    "D. Quijote de la Mancha"
+   ],
+   "units": [
+    "c28/41",
+    "c33/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dafne",
+   "label": "Dafne",
+   "matchNames": [
+    "Dafne"
+   ],
+   "units": [
+    "c11/47",
+    "c11/75"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "figueroa",
+   "label": "Figueroa",
+   "matchNames": [
+    "Figueroa"
+   ],
+   "units": [
+    "c34/36",
+    "c35/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "francisco-pizarro",
+   "label": "Francisco Pizarro",
+   "matchNames": [
+    "Francisco Pizarro"
+   ],
+   "units": [
+    "c5/31",
+    "c34/34"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q44741"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "inesilla",
+   "label": "Inesilla",
+   "matchNames": [
+    "Inesilla"
+   ],
+   "units": [
+    "c11/62",
+    "c11/82"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joaquín-lorenzo-villanueva",
+   "label": "Joaquín Lorenzo Villanueva",
+   "matchNames": [
+    "Joaquín Lorenzo Villanueva",
+    "Villanueva"
+   ],
+   "units": [
+    "c18/7",
+    "c18/10"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3571438"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "josé-pablo-valiente",
+   "label": "José Pablo Valiente",
+   "matchNames": [
+    "D. José Pablo Valiente",
+    "José Pablo Valiente"
+   ],
+   "units": [
+    "c19/46",
+    "c24/59"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q11929182"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "la-condesa-de-rumblar",
+   "label": "la condesa de Rumblar",
+   "matchNames": [
+    "la condesa de Rumblar"
+   ],
+   "units": [
+    "c5/6",
+    "c35/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mariquilla-de-las-nieves",
+   "label": "Mariquilla de las Nieves",
+   "matchNames": [
+    "Mariquilla de las Nieves"
+   ],
+   "units": [
+    "c15/44",
+    "c15/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mejía",
+   "label": "Mejía",
+   "matchNames": [
+    "Mejía"
+   ],
+   "units": [
+    "c5/41",
+    "c8/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pelaítas",
+   "label": "Pelaítas",
+   "matchNames": [
+    "Pelaítas"
+   ],
+   "units": [
+    "c4/27",
+    "c4/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepilla",
+   "label": "Pepilla",
+   "matchNames": [
+    "Pepilla"
+   ],
+   "units": [
+    "c24/21",
+    "c24/99"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepilla-la-poenca",
+   "label": "Pepilla la Poenca",
+   "matchNames": [
+    "Pepilla la Poenca"
+   ],
+   "units": [
+    "c23/48",
+    "c24/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "señora-marquesa-de-leiva",
+   "label": "señora marquesa de Leiva",
+   "matchNames": [
+    "señora marquesa de Leiva"
+   ],
+   "units": [
+    "c18/49",
+    "c29/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-advíncula",
+   "label": "Sr. Advíncula",
+   "matchNames": [
+    "Sr. Advíncula"
+   ],
+   "units": [
+    "c22/36",
+    "c22/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-d-tadeo-calomarde",
+   "label": "Sr. D. Tadeo Calomarde",
+   "matchNames": [
+    "Sr. D. Tadeo Calomarde"
+   ],
+   "units": [
+    "c20/36",
+    "c20/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-de-congosto",
+   "label": "Sr. de Congosto",
+   "matchNames": [
+    "Sr. de Congosto"
+   ],
+   "units": [
+    "c5/52",
+    "c28/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "velintón",
+   "label": "Velintón",
+   "matchNames": [
+    "Velintón"
+   ],
+   "units": [
+    "c4/9",
+    "c5/72"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "villantroys",
+   "label": "Villantroys",
+   "matchNames": [
+    "Villantroys"
+   ],
+   "units": [
+    "c10/43",
+    "c16/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "agustinito-argüelles",
+   "label": "Agustinito Argüelles",
+   "matchNames": [
+    "Agustinito Argüelles"
+   ],
+   "units": [
+    "c8/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alonso",
+   "label": "Alonso",
+   "matchNames": [
+    "Alonso"
+   ],
+   "units": [
+    "c1/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anacreonte",
+   "label": "Anacreonte",
+   "matchNames": [
+    "Anacreonte"
+   ],
+   "units": [
+    "c15/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "andrés-marijuán",
+   "label": "Andrés Marijuán",
+   "matchNames": [
+    "Andrés Marijuán"
+   ],
+   "units": [
+    "c8/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aníbal",
+   "label": "Aníbal",
+   "matchNames": [
+    "Aníbal"
+   ],
+   "units": [
+    "c7/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "antonio-capmany",
+   "label": "Antonio Capmany",
+   "matchNames": [
+    "Antonio Capmany"
+   ],
+   "units": [
+    "c8/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "apolo-de-fidias",
+   "label": "Apolo de Fidias",
+   "matchNames": [
+    "Apolo de Fidias"
+   ],
+   "units": [
+    "c22/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "argüelles-el-jacobino",
+   "label": "Argüelles el jacobino",
+   "matchNames": [
+    "Argüelles el jacobino"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arriaza-el-relamido",
+   "label": "Arriaza el relamido",
+   "matchNames": [
+    "Arriaza el relamido"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asuncioncita-de-todos-los-demonios",
+   "label": "Asuncioncita de todos los demonios",
+   "matchNames": [
+    "Asuncioncita de todos los demonios"
+   ],
+   "units": [
+    "c12/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barón-de-simiringande",
+   "label": "barón de Simiringande",
+   "matchNames": [
+    "barón de Simiringande"
+   ],
+   "units": [
+    "c12/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "blake",
+   "label": "Blake",
+   "matchNames": [
+    "Blake"
+   ],
+   "units": [
+    "c31/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "borbón",
+   "label": "Borbón",
+   "matchNames": [
+    "Borbón"
+   ],
+   "units": [
+    "c8/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "borrull",
+   "label": "Borrull",
+   "matchNames": [
+    "Borrull"
+   ],
+   "units": [
+    "c8/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "botella",
+   "label": "Botella",
+   "matchNames": [
+    "Botella"
+   ],
+   "units": [
+    "c5/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capmany",
+   "label": "Capmany",
+   "matchNames": [
+    "Capmany"
+   ],
+   "units": [
+    "c16/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capmany-el-loco",
+   "label": "Capmany el loco",
+   "matchNames": [
+    "Capmany el loco"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carambilla",
+   "label": "Carambilla",
+   "matchNames": [
+    "Carambilla"
+   ],
+   "units": [
+    "c9/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carlos-españa",
+   "label": "Carlos España",
+   "matchNames": [
+    "Carlos España"
+   ],
+   "units": [
+    "c31/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carlos-iv",
+   "label": "Carlos IV",
+   "matchNames": [
+    "Carlos IV"
+   ],
+   "units": [
+    "c2/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "celestina",
+   "label": "Celestina",
+   "matchNames": [
+    "Celestina"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "césar",
+   "label": "César",
+   "matchNames": [
+    "César"
+   ],
+   "units": [
+    "c7/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cromwell",
+   "label": "Cromwell",
+   "matchNames": [
+    "Cromwell"
+   ],
+   "units": [
+    "c22/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-enrique-ii",
+   "label": "D. Enrique II",
+   "matchNames": [
+    "D. Enrique II"
+   ],
+   "units": [
+    "c15/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-femando-vii",
+   "label": "D. Femando VII",
+   "matchNames": [
+    "D. Femando VII"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-fernando",
+   "label": "D. Fernando",
+   "matchNames": [
+    "D. Fernando"
+   ],
+   "units": [
+    "c8/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-francisco-xavier-de-jindama",
+   "label": "D. Francisco Xavier de Jindama",
+   "matchNames": [
+    "D. Francisco Xavier de Jindama"
+   ],
+   "units": [
+    "c19/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-gabriel-de-tres-al-cuarto",
+   "label": "D. Gabriel de Tres-al-Cuarto",
+   "matchNames": [
+    "D. Gabriel de Tres-al-Cuarto"
+   ],
+   "units": [
+    "c2/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-luis",
+   "label": "D. Luis",
+   "matchNames": [
+    "D. Luis"
+   ],
+   "units": [
+    "c35/40"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-manolo",
+   "label": "D. Manolo",
+   "matchNames": [
+    "D. Manolo"
+   ],
+   "units": [
+    "c5/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-manuel-godoy",
+   "label": "D. Manuel Godoy",
+   "matchNames": [
+    "D. Manuel Godoy"
+   ],
+   "units": [
+    "c5/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-pablo-de-xérica",
+   "label": "D. Pablo de Xérica",
+   "matchNames": [
+    "D. Pablo de Xérica"
+   ],
+   "units": [
+    "c5/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-paquitini",
+   "label": "D. Paquitini",
+   "matchNames": [
+    "D. Paquitini"
+   ],
+   "units": [
+    "c12/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-paquito",
+   "label": "D. Paquito",
+   "matchNames": [
+    "D. Paquito"
+   ],
+   "units": [
+    "c12/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "diego-de-rumblar",
+   "label": "Diego de Rumblar",
+   "matchNames": [
+    "D. Diego de Rumblar",
+    "Diego de Rumblar"
+   ],
+   "units": [
+    "c24/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dionisio-alcalá-galiano",
+   "label": "Dionisio Alcalá Galiano",
+   "matchNames": [
+    "Dionisio Alcalá Galiano"
+   ],
+   "units": [
+    "c21/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-pedro-del-congosto",
+   "label": "don Pedro del Congosto",
+   "matchNames": [
+    "don Pedro del Congosto"
+   ],
+   "units": [
+    "c32/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doña-circunspecta",
+   "label": "doña Circunspecta",
+   "matchNames": [
+    "doña Circunspecta"
+   ],
+   "units": [
+    "c12/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doña-eufrasia",
+   "label": "doña Eufrasia",
+   "matchNames": [
+    "doña Eufrasia"
+   ],
+   "units": [
+    "c22/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doña-eufrasia-de-hinestrosa-y-membrilleja",
+   "label": "doña Eufrasia de Hinestrosa y Membrilleja",
+   "matchNames": [
+    "doña Eufrasia de Hinestrosa y Membrilleja"
+   ],
+   "units": [
+    "c22/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doña-mónica",
+   "label": "doña Mónica",
+   "matchNames": [
+    "doña Mónica"
+   ],
+   "units": [
+    "c26/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doña-urraca-de-castilla",
+   "label": "doña Urraca de Castilla",
+   "matchNames": [
+    "doña Urraca de Castilla"
+   ],
+   "units": [
+    "c15/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eliseo-böhl",
+   "label": "Eliseo Böhl",
+   "matchNames": [
+    "Eliseo Böhl"
+   ],
+   "units": [
+    "c16/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "empecinado",
+   "label": "Empecinado",
+   "matchNames": [
+    "Empecinado"
+   ],
+   "units": [
+    "c3/53"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q794779"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "escaño",
+   "label": "Escaño",
+   "matchNames": [
+    "Escaño"
+   ],
+   "units": [
+    "c9/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "estebanillo",
+   "label": "Estebanillo",
+   "matchNames": [
+    "Estebanillo"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fernando-de-rojas",
+   "label": "Fernando de Rojas",
+   "matchNames": [
+    "Fernando de Rojas"
+   ],
+   "units": [
+    "c22/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fernando-el-vii",
+   "label": "Fernando el VII",
+   "matchNames": [
+    "D. Fernando el VII",
+    "Fernando el VII"
+   ],
+   "units": [
+    "c10/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "filis",
+   "label": "Filis",
+   "matchNames": [
+    "Filis"
+   ],
+   "units": [
+    "c1/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "flora-de-cisniega",
+   "label": "Flora de Cisniega",
+   "matchNames": [
+    "doña Flora de Cisniega",
+    "Flora de Cisniega"
+   ],
+   "units": [
+    "c16/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "florencio",
+   "label": "Florencio",
+   "matchNames": [
+    "Florencio"
+   ],
+   "units": [
+    "c10/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "francisca-larrea",
+   "label": "Francisca Larrea",
+   "matchNames": [
+    "Francisca Larrea"
+   ],
+   "units": [
+    "c16/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "francisco-martínez-de-la-rosa",
+   "label": "Francisco Martínez de la Rosa",
+   "matchNames": [
+    "D. Francisco Martínez de la Rosa",
+    "Francisco Martínez de la Rosa",
+    "Martínez de la Rosa",
+    "Martínez"
+   ],
+   "units": [
+    "c5/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q27357"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "gabriel-de-araceli",
+   "label": "Gabriel de Araceli",
+   "matchNames": [
+    "D. Gabriel de Araceli",
+    "Gabriel de Araceli"
+   ],
+   "units": [
+    "c20/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gabriel-tres-al-cuarto",
+   "label": "Gabriel Tres-al-Cuarto",
+   "matchNames": [
+    "D. Gabriel Tres-al-Cuarto",
+    "Gabriel Tres-al-Cuarto"
+   ],
+   "units": [
+    "c2/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallardo-el-demonio-filosófico",
+   "label": "Gallardo el demonio filosófico",
+   "matchNames": [
+    "Gallardo el demonio filosófico"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallego",
+   "label": "Gallego",
+   "matchNames": [
+    "Gallego"
+   ],
+   "units": [
+    "c5/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gallego-el-clerizonte-ateo",
+   "label": "Gallego el clerizonte ateo",
+   "matchNames": [
+    "Gallego el clerizonte ateo"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "garduña",
+   "label": "Garduña",
+   "matchNames": [
+    "Garduña"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "glocester",
+   "label": "Glocester",
+   "matchNames": [
+    "Glocester"
+   ],
+   "units": [
+    "c22/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "godofredo-de-bouillón",
+   "label": "Godofredo de Bouillón",
+   "matchNames": [
+    "Godofredo de Bouillón"
+   ],
+   "units": [
+    "c7/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guzmán-de-alfarache",
+   "label": "Guzmán de Alfarache",
+   "matchNames": [
+    "Guzmán de Alfarache"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hígados",
+   "label": "Hígados",
+   "matchNames": [
+    "Hígados"
+   ],
+   "units": [
+    "c4/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inguanzo",
+   "label": "Inguanzo",
+   "matchNames": [
+    "Inguanzo"
+   ],
+   "units": [
+    "c5/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jiménez-guazo",
+   "label": "Jiménez Guazo",
+   "matchNames": [
+    "Jiménez Guazo"
+   ],
+   "units": [
+    "c5/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jorge-iii",
+   "label": "Jorge III",
+   "matchNames": [
+    "Jorge III"
+   ],
+   "units": [
+    "c31/56"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q127318"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "juan-del-castillo",
+   "label": "Juan del Castillo",
+   "matchNames": [
+    "Juan del Castillo"
+   ],
+   "units": [
+    "c16/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "juan-nicasio-gallego",
+   "label": "Juan Nicasio Gallego",
+   "matchNames": [
+    "Juan Nicasio Gallego"
+   ],
+   "units": [
+    "c8/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "judas",
+   "label": "Judas",
+   "matchNames": [
+    "Judas"
+   ],
+   "units": [
+    "c2/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "julio-césar",
+   "label": "Julio César",
+   "matchNames": [
+    "Julio César"
+   ],
+   "units": [
+    "c3/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "júpiter",
+   "label": "Júpiter",
+   "matchNames": [
+    "Júpiter"
+   ],
+   "units": [
+    "c11/75"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "justina",
+   "label": "Justina",
+   "matchNames": [
+    "Justina"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-morlá",
+   "label": "la Morlá",
+   "matchNames": [
+    "la Morlá"
+   ],
+   "units": [
+    "c5/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-poenca",
+   "label": "la Poenca",
+   "matchNames": [
+    "la Poenca"
+   ],
+   "units": [
+    "c24/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-tiñosa",
+   "label": "la Tiñosa",
+   "matchNames": [
+    "la Tiñosa"
+   ],
+   "units": [
+    "c22/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lázaro",
+   "label": "Lázaro",
+   "matchNames": [
+    "Lázaro"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-byron",
+   "label": "lord Byron",
+   "matchNames": [
+    "lord Byron"
+   ],
+   "units": [
+    "c2/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-downie",
+   "label": "lord Downie",
+   "matchNames": [
+    "lord Downie"
+   ],
+   "units": [
+    "c5/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "luis-de-granada",
+   "label": "Luis de Granada",
+   "matchNames": [
+    "Luis de Granada"
+   ],
+   "units": [
+    "c30/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mano-de-mortero",
+   "label": "Mano de Mortero",
+   "matchNames": [
+    "Mano de Mortero"
+   ],
+   "units": [
+    "c2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "manuel-josé-quintana",
+   "label": "Manuel José Quintana",
+   "matchNames": [
+    "D. Manuel José Quintana",
+    "Manuel José Quintana"
+   ],
+   "units": [
+    "c5/85"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q380792"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "manuel-luxán",
+   "label": "Manuel Luxán",
+   "matchNames": [
+    "D. Manuel Luxán",
+    "Manuel Luxán"
+   ],
+   "units": [
+    "c9/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mariquilla",
+   "label": "Mariquilla",
+   "matchNames": [
+    "Mariquilla"
+   ],
+   "units": [
+    "c15/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martínez-de-la-rosa-el-pedante",
+   "label": "Martínez de la Rosa el pedante",
+   "matchNames": [
+    "Martínez de la Rosa el pedante"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "massena",
+   "label": "Massena",
+   "matchNames": [
+    "Massena"
+   ],
+   "units": [
+    "c16/29"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q242609"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "matarrosa",
+   "label": "Matarrosa",
+   "matchNames": [
+    "Matarrosa"
+   ],
+   "units": [
+    "c8/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miguel-ángel",
+   "label": "Miguel Ángel",
+   "matchNames": [
+    "Miguel Ángel"
+   ],
+   "units": [
+    "c32/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miloro",
+   "label": "Miloro",
+   "matchNames": [
+    "Miloro"
+   ],
+   "units": [
+    "c23/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mina",
+   "label": "Mina",
+   "matchNames": [
+    "Mina"
+   ],
+   "units": [
+    "c3/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "napoleón",
+   "label": "Napoleón",
+   "matchNames": [
+    "Napoleón"
+   ],
+   "units": [
+    "c3/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ostolazas",
+   "label": "Ostolazas",
+   "matchNames": [
+    "Ostolazas"
+   ],
+   "units": [
+    "c16/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pablo-valiente",
+   "label": "Pablo Valiente",
+   "matchNames": [
+    "Pablo Valiente"
+   ],
+   "units": [
+    "c10/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pedro",
+   "label": "Pedro",
+   "matchNames": [
+    "Pedro"
+   ],
+   "units": [
+    "c34/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pedro-de-advíncula",
+   "label": "Pedro de Advíncula",
+   "matchNames": [
+    "Pedro de Advíncula"
+   ],
+   "units": [
+    "c24/74"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepa-higadillos",
+   "label": "Pepa Higadillos",
+   "matchNames": [
+    "Pepa Higadillos"
+   ],
+   "units": [
+    "c14/74"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepa-hígados",
+   "label": "Pepa Hígados",
+   "matchNames": [
+    "Pepa Hígados"
+   ],
+   "units": [
+    "c1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepe",
+   "label": "Pepe",
+   "matchNames": [
+    "Pepe"
+   ],
+   "units": [
+    "c5/82"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepe-botellas",
+   "label": "Pepe Botellas",
+   "matchNames": [
+    "Pepe Botellas"
+   ],
+   "units": [
+    "c7/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pepe-caifás",
+   "label": "Pepe Caifás",
+   "matchNames": [
+    "Pepe Caifás"
+   ],
+   "units": [
+    "c24/97"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pero-jiménez",
+   "label": "Pero Jiménez",
+   "matchNames": [
+    "Pero Jiménez"
+   ],
+   "units": [
+    "c15/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "píndaro",
+   "label": "Píndaro",
+   "matchNames": [
+    "Píndaro"
+   ],
+   "units": [
+    "c5/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pitt",
+   "label": "Pitt",
+   "matchNames": [
+    "Pitt"
+   ],
+   "units": [
+    "c22/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "plutarco",
+   "label": "Plutarco",
+   "matchNames": [
+    "Plutarco"
+   ],
+   "units": [
+    "c5/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "porlier",
+   "label": "Porlier",
+   "matchNames": [
+    "Porlier"
+   ],
+   "units": [
+    "c3/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prast",
+   "label": "Prast",
+   "matchNames": [
+    "Prast"
+   ],
+   "units": [
+    "c17/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "querol",
+   "label": "Querol",
+   "matchNames": [
+    "Querol"
+   ],
+   "units": [
+    "c9/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintana-el-fatuo",
+   "label": "Quintana el fatuo",
+   "matchNames": [
+    "Quintana el fatuo"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ramón-lázaro-de-dou",
+   "label": "Ramón Lázaro de Dou",
+   "matchNames": [
+    "Ramón Lázaro de Dou"
+   ],
+   "units": [
+    "c9/25"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3815885"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "rey-josé",
+   "label": "Rey José",
+   "matchNames": [
+    "Rey José"
+   ],
+   "units": [
+    "c1/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rivadeneyra",
+   "label": "Rivadeneyra",
+   "matchNames": [
+    "Rivadeneyra"
+   ],
+   "units": [
+    "c30/22"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q59784001"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "rodrigo",
+   "label": "Rodrigo",
+   "matchNames": [
+    "Rodrigo"
+   ],
+   "units": [
+    "c3/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rodrigo-cota",
+   "label": "Rodrigo Cota",
+   "matchNames": [
+    "Rodrigo Cota"
+   ],
+   "units": [
+    "c22/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ruiz-padrón",
+   "label": "Ruiz Padrón",
+   "matchNames": [
+    "Ruiz Padrón"
+   ],
+   "units": [
+    "c5/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saavedra",
+   "label": "Saavedra",
+   "matchNames": [
+    "Saavedra"
+   ],
+   "units": [
+    "c9/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-fernando",
+   "label": "San Fernando",
+   "matchNames": [
+    "San Fernando"
+   ],
+   "units": [
+    "c10/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-ignacio-de-loyola",
+   "label": "San Ignacio de Loyola",
+   "matchNames": [
+    "San Ignacio de Loyola"
+   ],
+   "units": [
+    "c10/19"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q44281"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "san-luis",
+   "label": "San Luis",
+   "matchNames": [
+    "San Luis"
+   ],
+   "units": [
+    "c10/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-sebastián",
+   "label": "San Sebastián",
+   "matchNames": [
+    "San Sebastián"
+   ],
+   "units": [
+    "c10/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sánchez-barbero",
+   "label": "Sánchez Barbero",
+   "matchNames": [
+    "Sánchez Barbero"
+   ],
+   "units": [
+    "c5/69"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "señor-de-congosto",
+   "label": "señor de Congosto",
+   "matchNames": [
+    "señor de Congosto"
+   ],
+   "units": [
+    "c6/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "señora-de-cisniega",
+   "label": "señora de Cisniega",
+   "matchNames": [
+    "señora de Cisniega"
+   ],
+   "units": [
+    "c26/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shakespeare",
+   "label": "Shakespeare",
+   "matchNames": [
+    "Shakespeare"
+   ],
+   "units": [
+    "c22/11"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q692"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "soult",
+   "label": "Soult",
+   "matchNames": [
+    "Soult"
+   ],
+   "units": [
+    "c16/27"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q296023"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "sr-de-argüelles",
+   "label": "Sr. de Argüelles",
+   "matchNames": [
+    "Sr. de Argüelles"
+   ],
+   "units": [
+    "c19/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-de-quintana",
+   "label": "Sr. de Quintana",
+   "matchNames": [
+    "Sr. de Quintana"
+   ],
+   "units": [
+    "c5/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-de-xérica",
+   "label": "Sr. de Xérica",
+   "matchNames": [
+    "Sr. de Xérica"
+   ],
+   "units": [
+    "c5/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-monipodio",
+   "label": "Sr. Monipodio",
+   "matchNames": [
+    "Sr. Monipodio"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tabuenca",
+   "label": "Tabuenca",
+   "matchNames": [
+    "Tabuenca"
+   ],
+   "units": [
+    "c3/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "talleyrand",
+   "label": "Talleyrand",
+   "matchNames": [
+    "Talleyrand"
+   ],
+   "units": [
+    "c22/12"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q160499"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "tenreyro",
+   "label": "Tenreyro",
+   "matchNames": [
+    "Tenreyro"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tía-alacrana",
+   "label": "tía Alacrana",
+   "matchNames": [
+    "tía Alacrana"
+   ],
+   "units": [
+    "c22/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toreno",
+   "label": "Toreno",
+   "matchNames": [
+    "Toreno"
+   ],
+   "units": [
+    "c5/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "walpole",
+   "label": "Walpole",
+   "matchNames": [
+    "Walpole"
+   ],
+   "units": [
+    "c22/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wellington",
+   "label": "Wellington",
+   "matchNames": [
+    "Wellington"
+   ],
+   "units": [
+    "c16/31"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q131691"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  }
+ ],
+ "places": [
+  {
+   "key": "cádiz",
+   "label": "Cádiz",
+   "matchNames": [
+    "Cádiz"
+   ],
+   "units": [
+    "c1/1",
+    "c2/1",
+    "c2/7",
+    "c2/34",
+    "c3/22",
+    "c3/24",
+    "c3/27",
+    "c3/31",
+    "c3/41",
+    "c3/54",
+    "c4/7",
+    "c4/12",
+    "c4/16",
+    "c4/22",
+    "c4/32",
+    "c4/41",
+    "c4/42",
+    "c5/69",
+    "c5/86",
+    "c6/4",
+    "c6/32",
+    "c7/2",
+    "c7/18",
+    "c7/27",
+    "c7/33",
+    "c7/35",
+    "c7/36",
+    "c8/1",
+    "c10/1",
+    "c10/6",
+    "c10/10",
+    "c10/17",
+    "c10/43",
+    "c10/53",
+    "c12/1",
+    "c12/2",
+    "c13/64",
+    "c16/3",
+    "c16/5",
+    "c16/10",
+    "c16/58",
+    "c21/1",
+    "c21/2",
+    "c21/6",
+    "c21/7",
+    "c21/9",
+    "c21/14",
+    "c22/20",
+    "c22/49",
+    "c23/23",
+    "c23/34",
+    "c25/33",
+    "c25/43",
+    "c26/33",
+    "c26/42",
+    "c28/45",
+    "c30/48",
+    "c31/33",
+    "c32/33",
+    "c32/40",
+    "c32/78",
+    "c33/2",
+    "c33/4",
+    "c33/52",
+    "c34/7",
+    "c34/10",
+    "c34/41",
+    "c35/51",
+    "c35/52",
+    "c35/56"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q15682"
+   },
+   "point": {
+    "lon": -6.2975,
+    "lat": 36.535,
+    "featureId": "wikidata:Q15682",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "españa",
+   "label": "España",
+   "matchNames": [
+    "España"
+   ],
+   "units": [
+    "c2/39",
+    "c3/41",
+    "c3/51",
+    "c5/22",
+    "c7/33",
+    "c8/8",
+    "c8/10",
+    "c8/70",
+    "c9/21",
+    "c9/23",
+    "c9/37",
+    "c10/69",
+    "c13/28",
+    "c15/12",
+    "c15/20",
+    "c15/21",
+    "c16/5",
+    "c16/27",
+    "c16/46",
+    "c16/59",
+    "c20/36",
+    "c22/14",
+    "c22/32",
+    "c22/33",
+    "c24/18",
+    "c24/32",
+    "c24/39",
+    "c24/57",
+    "c28/41",
+    "c30/48",
+    "c31/23",
+    "c31/25",
+    "c31/76",
+    "c32/61",
+    "c33/42",
+    "c33/52",
+    "c34/30",
+    "c34/34"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q29"
+   },
+   "point": {
+    "lon": -3.5,
+    "lat": 40.2,
+    "featureId": "wikidata:Q29",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "poenco",
+   "label": "Poenco",
+   "matchNames": [
+    "Poenco"
+   ],
+   "units": [
+    "c1/1",
+    "c1/3",
+    "c1/4",
+    "c1/5",
+    "c4/29",
+    "c4/30",
+    "c4/41",
+    "c14/31",
+    "c14/34",
+    "c14/35",
+    "c14/36",
+    "c14/37",
+    "c14/42",
+    "c14/61",
+    "c14/64",
+    "c14/70",
+    "c15/4",
+    "c15/5",
+    "c15/42",
+    "c16/1",
+    "c24/20",
+    "c24/21",
+    "c24/75",
+    "c24/97",
+    "c24/99",
+    "c24/102",
+    "c24/117",
+    "c24/119",
+    "c24/121",
+    "c29/2",
+    "c33/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isla",
+   "label": "Isla",
+   "matchNames": [
+    "Isla"
+   ],
+   "units": [
+    "c1/1",
+    "c3/54",
+    "c4/6",
+    "c4/8",
+    "c5/9",
+    "c7/2",
+    "c7/10",
+    "c7/27",
+    "c7/29",
+    "c7/37",
+    "c8/1",
+    "c8/3",
+    "c8/7",
+    "c10/24",
+    "c10/55",
+    "c12/1",
+    "c14/37"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inglaterra",
+   "label": "Inglaterra",
+   "matchNames": [
+    "Inglaterra"
+   ],
+   "units": [
+    "c2/34",
+    "c3/9",
+    "c3/38",
+    "c13/14",
+    "c15/20",
+    "c15/67",
+    "c16/59",
+    "c22/15",
+    "c22/32",
+    "c22/40",
+    "c24/12",
+    "c28/18",
+    "c30/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21"
+   },
+   "point": {
+    "lon": -1,
+    "lat": 53,
+    "featureId": "wikidata:Q21",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "calle-ancha",
+   "label": "calle Ancha",
+   "matchNames": [
+    "calle Ancha",
+    "Ancha"
+   ],
+   "units": [
+    "c11/99",
+    "c12/31",
+    "c12/35",
+    "c16/3",
+    "c16/4",
+    "c16/5",
+    "c16/6",
+    "c16/9",
+    "c16/11",
+    "c16/13",
+    "c17/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q123550485"
+   },
+   "point": {
+    "lon": -6.297695345687301,
+    "lat": 36.533589852437494,
+    "featureId": "wikidata:Q123550485",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "madrid",
+   "label": "Madrid",
+   "matchNames": [
+    "Madrid"
+   ],
+   "units": [
+    "c2/7",
+    "c5/21",
+    "c7/2",
+    "c7/12",
+    "c8/6",
+    "c11/7",
+    "c19/24",
+    "c22/12",
+    "c24/31",
+    "c28/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2807"
+   },
+   "point": {
+    "lon": -3.703333333333333,
+    "lat": 40.41694444444445,
+    "featureId": "wikidata:Q2807",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rumblar",
+   "label": "Rumblar",
+   "matchNames": [
+    "Rumblar"
+   ],
+   "units": [
+    "c2/7",
+    "c6/32",
+    "c10/2",
+    "c12/1",
+    "c24/116",
+    "c28/36",
+    "c29/5",
+    "c29/33",
+    "c31/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "condado",
+   "label": "Condado",
+   "matchNames": [
+    "Condado"
+   ],
+   "units": [
+    "c4/7",
+    "c20/34",
+    "c21/6",
+    "c21/7",
+    "c21/8",
+    "c28/5",
+    "c28/33",
+    "c28/50"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-caleta",
+   "label": "la Caleta",
+   "matchNames": [
+    "la Caleta",
+    "Caleta"
+   ],
+   "units": [
+    "c8/3",
+    "c32/60",
+    "c32/65",
+    "c32/72",
+    "c33/47",
+    "c34/1",
+    "c35/22",
+    "c35/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "malta",
+   "label": "Malta",
+   "matchNames": [
+    "Malta"
+   ],
+   "units": [
+    "c15/67",
+    "c22/49",
+    "c23/14",
+    "c32/38",
+    "c32/42",
+    "c33/9",
+    "c33/19",
+    "c35/53"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q193896"
+   },
+   "point": {
+    "lon": 14.45,
+    "lat": 35.9,
+    "featureId": "wikidata:Q193896",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "andalucía",
+   "label": "Andalucía",
+   "matchNames": [
+    "Andalucía"
+   ],
+   "units": [
+    "c1/1",
+    "c1/11",
+    "c4/3",
+    "c16/46",
+    "c21/14",
+    "c22/12",
+    "c23/48"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5783"
+   },
+   "point": {
+    "lon": -5.9875,
+    "lat": 37.405,
+    "featureId": "wikidata:Q5783",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "londres",
+   "label": "Londres",
+   "matchNames": [
+    "Londres"
+   ],
+   "units": [
+    "c3/38",
+    "c3/41",
+    "c3/52",
+    "c5/6",
+    "c5/23",
+    "c22/5",
+    "c22/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q84"
+   },
+   "point": {
+    "lon": -0.1275,
+    "lat": 51.507222222222,
+    "featureId": "wikidata:Q84",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "américa",
+   "label": "América",
+   "matchNames": [
+    "América"
+   ],
+   "units": [
+    "c2/35",
+    "c2/36",
+    "c22/32",
+    "c30/16",
+    "c34/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q828"
+   },
+   "point": {
+    "lon": -96,
+    "lat": 19,
+    "featureId": "wikidata:Q828",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "jerez",
+   "label": "Jerez",
+   "matchNames": [
+    "Jerez"
+   ],
+   "units": [
+    "c4/2",
+    "c15/1",
+    "c15/44",
+    "c15/87",
+    "c24/102"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q16398"
+   },
+   "point": {
+    "lon": -6.12625,
+    "lat": 36.68394444444444,
+    "featureId": "wikidata:Q16398",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "la-cortadura",
+   "label": "la Cortadura",
+   "matchNames": [
+    "la Cortadura",
+    "Cortadura"
+   ],
+   "units": [
+    "c1/1",
+    "c4/7",
+    "c4/12",
+    "c8/5",
+    "c16/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q123558372"
+   },
+   "point": {
+    "lon": -6.271290625531774,
+    "lat": 36.49736391736227,
+    "featureId": "wikidata:Q123558372",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "puerta-de-tierra",
+   "label": "Puerta de Tierra",
+   "matchNames": [
+    "Puerta de Tierra"
+   ],
+   "units": [
+    "c1/1",
+    "c1/3",
+    "c14/33",
+    "c16/12",
+    "c24/79"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6091834"
+   },
+   "point": {
+    "lon": -6.28873406701,
+    "lat": 36.5261298371,
+    "featureId": "wikidata:Q6091834",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "zaragoza",
+   "label": "Zaragoza",
+   "matchNames": [
+    "Zaragoza"
+   ],
+   "units": [
+    "c3/23",
+    "c7/33",
+    "c11/59",
+    "c11/86",
+    "c16/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q10305"
+   },
+   "point": {
+    "lon": -0.88333333333333,
+    "lat": 41.65,
+    "featureId": "wikidata:Q10305",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "algeciras",
+   "label": "Algeciras",
+   "matchNames": [
+    "Algeciras"
+   ],
+   "units": [
+    "c4/7",
+    "c10/30",
+    "c19/23",
+    "c19/26"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q484552"
+   },
+   "point": {
+    "lon": -5.4538888888889,
+    "lat": 36.1275,
+    "featureId": "wikidata:Q484552",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "calle-de-la-amargura",
+   "label": "calle de la Amargura",
+   "matchNames": [
+    "calle de la Amargura",
+    "Amargura"
+   ],
+   "units": [
+    "c10/4",
+    "c21/3",
+    "c25/1",
+    "c27/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "calle-de-la-verónica",
+   "label": "calle de la Verónica",
+   "matchNames": [
+    "calle de la Verónica",
+    "Verónica"
+   ],
+   "units": [
+    "c1/2",
+    "c16/67",
+    "c26/43",
+    "c31/77"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-felipe",
+   "label": "San Felipe",
+   "matchNames": [
+    "San Felipe"
+   ],
+   "units": [
+    "c16/57",
+    "c16/66",
+    "c19/45",
+    "c31/60"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-juan-de-dios",
+   "label": "San Juan de Dios",
+   "matchNames": [
+    "San Juan de Dios"
+   ],
+   "units": [
+    "c1/1",
+    "c2/34",
+    "c8/1",
+    "c21/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aduana",
+   "label": "Aduana",
+   "matchNames": [
+    "Aduana"
+   ],
+   "units": [
+    "c7/18",
+    "c7/22",
+    "c16/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carmen",
+   "label": "Carmen",
+   "matchNames": [
+    "Carmen"
+   ],
+   "notNames": [
+    "Virgen Santísima del Carmen",
+    "padres del Carmen"
+   ],
+   "units": [
+    "c18/63",
+    "c21/11",
+    "c33/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carmen-calzado",
+   "label": "Carmen Calzado",
+   "matchNames": [
+    "Carmen Calzado"
+   ],
+   "units": [
+    "c10/8",
+    "c10/53",
+    "c21/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "castilla",
+   "label": "Castilla",
+   "matchNames": [
+    "Castilla"
+   ],
+   "units": [
+    "c8/8",
+    "c21/14",
+    "c26/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q173063"
+   },
+   "point": {
+    "lon": -3.81666667,
+    "lat": 42.35,
+    "featureId": "wikidata:Q173063",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "egipto",
+   "label": "Egipto",
+   "matchNames": [
+    "Egipto"
+   ],
+   "units": [
+    "c2/35",
+    "c22/9",
+    "c30/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "europa",
+   "label": "Europa",
+   "matchNames": [
+    "Europa"
+   ],
+   "units": [
+    "c11/75",
+    "c22/32",
+    "c24/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "francia",
+   "label": "Francia",
+   "matchNames": [
+    "Francia"
+   ],
+   "units": [
+    "c1/9",
+    "c5/68",
+    "c5/80"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q142"
+   },
+   "point": {
+    "lon": 2,
+    "lat": 47,
+    "featureId": "wikidata:Q142",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gran-bretaña",
+   "label": "Gran Bretaña",
+   "matchNames": [
+    "Gran Bretaña",
+    "Bretaña"
+   ],
+   "units": [
+    "c3/6",
+    "c4/8",
+    "c13/46"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q161885"
+   },
+   "point": {
+    "lon": -0.13333333,
+    "lat": 51.5,
+    "featureId": "wikidata:Q161885",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "matagorda",
+   "label": "Matagorda",
+   "matchNames": [
+    "Matagorda"
+   ],
+   "units": [
+    "c4/7",
+    "c16/3",
+    "c20/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23984097"
+   },
+   "point": {
+    "lon": -13.623200000225,
+    "lat": 28.930099999792,
+    "featureId": "wikidata:Q23984097",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "montilla",
+   "label": "Montilla",
+   "matchNames": [
+    "Montilla"
+   ],
+   "units": [
+    "c4/2",
+    "c4/17",
+    "c15/56"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13156"
+   },
+   "point": {
+    "lon": -4.6386198,
+    "lat": 37.5865914,
+    "featureId": "wikidata:Q13156",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pardo",
+   "label": "Pardo",
+   "matchNames": [
+    "Pardo"
+   ],
+   "units": [
+    "c7/1",
+    "c7/6",
+    "c10/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q116652098"
+   },
+   "point": {
+    "lon": -3.77253,
+    "lat": 40.51454,
+    "featureId": "wikidata:Q116652098",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "plaza-de-san-antonio",
+   "label": "plaza de San Antonio",
+   "matchNames": [
+    "plaza de San Antonio",
+    "Golfo de las damas"
+   ],
+   "units": [
+    "c12/35",
+    "c16/10",
+    "c16/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "áfrica",
+   "label": "África",
+   "matchNames": [
+    "África"
+   ],
+   "units": [
+    "c3/22",
+    "c30/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alameda",
+   "label": "Alameda",
+   "matchNames": [
+    "Alameda"
+   ],
+   "units": [
+    "c21/12",
+    "c21/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1611830"
+   },
+   "point": {
+    "lon": -4.6606136,
+    "lat": 37.2084981,
+    "featureId": "wikidata:Q1611830",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "alburquerque",
+   "label": "Alburquerque",
+   "matchNames": [
+    "Alburquerque"
+   ],
+   "units": [
+    "c1/10",
+    "c21/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23988711"
+   },
+   "point": {
+    "lon": -7.00234,
+    "lat": 39.22076,
+    "featureId": "wikidata:Q23988711",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "andalucías",
+   "label": "Andalucías",
+   "matchNames": [
+    "Andalucías"
+   ],
+   "units": [
+    "c14/39",
+    "c16/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aranjuez",
+   "label": "Aranjuez",
+   "matchNames": [
+    "Aranjuez"
+   ],
+   "units": [
+    "c3/2",
+    "c8/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q486792"
+   },
+   "point": {
+    "lon": -3.6027777777778,
+    "lat": 40.033333333333,
+    "featureId": "wikidata:Q486792",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "matchNames": [
+    "Asia"
+   ],
+   "units": [
+    "c2/35",
+    "c3/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barquillas-de-lope",
+   "label": "Barquillas de Lope",
+   "matchNames": [
+    "Barquillas de Lope"
+   ],
+   "units": [
+    "c4/1",
+    "c22/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "calle-de-la-santísima-trinidad",
+   "label": "calle de la Santísima Trinidad",
+   "matchNames": [
+    "calle de la Santísima Trinidad"
+   ],
+   "units": [
+    "c24/16",
+    "c24/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q28593693"
+   },
+   "point": {
+    "lon": -3.7007,
+    "lat": 40.435766666667,
+    "featureId": "wikidata:Q28593693",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cartagena",
+   "label": "Cartagena",
+   "matchNames": [
+    "Cartagena"
+   ],
+   "units": [
+    "c2/1",
+    "c26/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q162615"
+   },
+   "point": {
+    "lon": -0.9841666666666666,
+    "lat": 37.60194444444444,
+    "featureId": "wikidata:Q162615",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "extremadura",
+   "label": "Extremadura",
+   "matchNames": [
+    "Extremadura"
+   ],
+   "units": [
+    "c1/10",
+    "c31/57"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5777"
+   },
+   "point": {
+    "lon": -6.15,
+    "lat": 39.2,
+    "featureId": "wikidata:Q5777",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gibraltar",
+   "label": "Gibraltar",
+   "matchNames": [
+    "Gibraltar"
+   ],
+   "units": [
+    "c3/33",
+    "c3/41"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q690347"
+   },
+   "point": {
+    "lon": -5.3430555555556,
+    "lat": 36.125833333333,
+    "featureId": "wikidata:Q690347",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "herrumblar",
+   "label": "Herrumblar",
+   "matchNames": [
+    "Herrumblar"
+   ],
+   "units": [
+    "c10/16",
+    "c19/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indias",
+   "label": "Indias",
+   "matchNames": [
+    "Indias"
+   ],
+   "units": [
+    "c5/82",
+    "c16/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jerusalén",
+   "label": "Jerusalén",
+   "matchNames": [
+    "Jerusalén"
+   ],
+   "units": [
+    "c2/35",
+    "c7/19"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1218"
+   },
+   "point": {
+    "lon": 35.234156,
+    "lat": 31.776679,
+    "featureId": "wikidata:Q1218",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "la-viña",
+   "label": "la Viña",
+   "matchNames": [
+    "la Viña"
+   ],
+   "units": [
+    "c8/3",
+    "c23/50"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "levante",
+   "label": "Levante",
+   "matchNames": [
+    "Levante"
+   ],
+   "units": [
+    "c2/32",
+    "c4/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nápoles",
+   "label": "Nápoles",
+   "matchNames": [
+    "Nápoles"
+   ],
+   "units": [
+    "c15/82",
+    "c22/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2634"
+   },
+   "point": {
+    "lon": 14.248611111111112,
+    "lat": 40.83583333333333,
+    "featureId": "wikidata:Q2634",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "norte",
+   "label": "Norte",
+   "matchNames": [
+    "Norte"
+   ],
+   "units": [
+    "c3/19",
+    "c7/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parís",
+   "label": "París",
+   "matchNames": [
+    "París"
+   ],
+   "units": [
+    "c5/6",
+    "c22/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q90"
+   },
+   "point": {
+    "lon": 2.352222222222222,
+    "lat": 48.85666666666667,
+    "featureId": "wikidata:Q90",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "portugal",
+   "label": "Portugal",
+   "matchNames": [
+    "Portugal"
+   ],
+   "units": [
+    "c2/7",
+    "c16/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q45670"
+   },
+   "point": {
+    "lon": -9.18333333,
+    "lat": 38.7,
+    "featureId": "wikidata:Q45670",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "puerto-de-santa-maría",
+   "label": "Puerto de Santa María",
+   "matchNames": [
+    "Puerto de Santa María"
+   ],
+   "units": [
+    "c2/15",
+    "c7/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q203040"
+   },
+   "point": {
+    "lon": -6.2381494,
+    "lat": 36.601468,
+    "featureId": "wikidata:Q203040",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sancti-petri",
+   "label": "Sancti-Petri",
+   "matchNames": [
+    "Sancti-Petri"
+   ],
+   "units": [
+    "c4/10",
+    "c5/38"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sevilla",
+   "label": "Sevilla",
+   "matchNames": [
+    "Sevilla"
+   ],
+   "units": [
+    "c1/4",
+    "c11/75"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q8717"
+   },
+   "point": {
+    "lon": -5.995,
+    "lat": 37.38861111111111,
+    "featureId": "wikidata:Q8717",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "suazo",
+   "label": "Suazo",
+   "matchNames": [
+    "Suazo"
+   ],
+   "units": [
+    "c4/7",
+    "c5/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toledo",
+   "label": "Toledo",
+   "matchNames": [
+    "Toledo"
+   ],
+   "units": [
+    "c11/7",
+    "c24/31"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5836"
+   },
+   "point": {
+    "lon": -4.0333333333333,
+    "lat": 39.866666666667,
+    "featureId": "wikidata:Q5836",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "valencia",
+   "label": "Valencia",
+   "matchNames": [
+    "Valencia"
+   ],
+   "units": [
+    "c16/19",
+    "c18/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q8818"
+   },
+   "point": {
+    "lon": -0.3763888888888889,
+    "lat": 39.47,
+    "featureId": "wikidata:Q8818",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "venecia",
+   "label": "Venecia",
+   "matchNames": [
+    "Venecia"
+   ],
+   "units": [
+    "c2/36",
+    "c30/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q641"
+   },
+   "point": {
+    "lon": 12.331944444444,
+    "lat": 45.439722222222,
+    "featureId": "wikidata:Q641",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "alacha",
+   "label": "Alacha",
+   "matchNames": [
+    "Alacha"
+   ],
+   "units": [
+    "c31/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alameda-del-carmen",
+   "label": "alameda del Carmen",
+   "matchNames": [
+    "alameda del Carmen"
+   ],
+   "units": [
+    "c12/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "almadrabas-de-tarifa",
+   "label": "Almadrabas de Tarifa",
+   "matchNames": [
+    "Almadrabas de Tarifa"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amberes",
+   "label": "Amberes",
+   "matchNames": [
+    "Amberes"
+   ],
+   "units": [
+    "c5/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q12892"
+   },
+   "point": {
+    "lon": 4.3997222222222225,
+    "lat": 51.221111111111114,
+    "featureId": "wikidata:Q12892",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "antípodas",
+   "label": "Antípodas",
+   "matchNames": [
+    "Antípodas"
+   ],
+   "units": [
+    "c13/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aragón",
+   "label": "Aragón",
+   "matchNames": [
+    "Aragón"
+   ],
+   "units": [
+    "c21/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4040"
+   },
+   "point": {
+    "lon": -1,
+    "lat": 41,
+    "featureId": "wikidata:Q4040",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "asturias",
+   "label": "Asturias",
+   "matchNames": [
+    "Asturias"
+   ],
+   "units": [
+    "c7/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q24004403"
+   },
+   "point": {
+    "lon": -5.86112,
+    "lat": 43.36662,
+    "featureId": "wikidata:Q24004403",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "atenas",
+   "label": "Atenas",
+   "matchNames": [
+    "Atenas"
+   ],
+   "units": [
+    "c3/53"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "augsburgo",
+   "label": "Augsburgo",
+   "matchNames": [
+    "Augsburgo"
+   ],
+   "units": [
+    "c5/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "azoguejo-de-segovia",
+   "label": "Azoguejo de Segovia",
+   "matchNames": [
+    "Azoguejo de Segovia"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "badajoz",
+   "label": "Badajoz",
+   "matchNames": [
+    "Badajoz"
+   ],
+   "units": [
+    "c16/28"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q15679"
+   },
+   "point": {
+    "lon": -6.970609,
+    "lat": 38.87789,
+    "featureId": "wikidata:Q15679",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "barcelona",
+   "label": "Barcelona",
+   "matchNames": [
+    "Barcelona"
+   ],
+   "units": [
+    "c7/27"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1492"
+   },
+   "point": {
+    "lon": 2.1769444444444,
+    "lat": 41.3825,
+    "featureId": "wikidata:Q1492",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "barquillas",
+   "label": "Barquillas",
+   "matchNames": [
+    "Barquillas"
+   ],
+   "units": [
+    "c34/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bayona",
+   "label": "Bayona",
+   "matchNames": [
+    "Bayona"
+   ],
+   "units": [
+    "c5/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "belén",
+   "label": "Belén",
+   "matchNames": [
+    "Belén"
+   ],
+   "units": [
+    "c2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5776"
+   },
+   "point": {
+    "lon": 35.206111111111,
+    "lat": 31.704444444444,
+    "featureId": "wikidata:Q5776",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "calle-de-la-novena",
+   "label": "calle de la Novena",
+   "matchNames": [
+    "calle de la Novena"
+   ],
+   "units": [
+    "c30/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "calle-de-san-josé",
+   "label": "calle de San José",
+   "matchNames": [
+    "calle de San José"
+   ],
+   "units": [
+    "c19/48"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "calle-del-torno-de-santa-maría",
+   "label": "calle del Torno de Santa María",
+   "matchNames": [
+    "calle del Torno de Santa María"
+   ],
+   "units": [
+    "c24/104"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "calvario",
+   "label": "Calvario",
+   "matchNames": [
+    "Calvario"
+   ],
+   "units": [
+    "c2/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "campomayor",
+   "label": "Campomayor",
+   "matchNames": [
+    "Campomayor"
+   ],
+   "units": [
+    "c16/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "candelaria",
+   "label": "Candelaria",
+   "matchNames": [
+    "Candelaria"
+   ],
+   "units": [
+    "c16/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capuchinos",
+   "label": "Capuchinos",
+   "matchNames": [
+    "Capuchinos"
+   ],
+   "units": [
+    "c34/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "casa-de-los-requejos",
+   "label": "casa de los Requejos",
+   "matchNames": [
+    "casa de los Requejos"
+   ],
+   "units": [
+    "c27/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cerro-de-la-cabeza-del-puerco",
+   "label": "Cerro de la cabeza del Puerco",
+   "matchNames": [
+    "Cerro de la cabeza del Puerco"
+   ],
+   "units": [
+    "c21/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chiclana",
+   "label": "Chiclana",
+   "matchNames": [
+    "Chiclana"
+   ],
+   "units": [
+    "c21/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q277302"
+   },
+   "point": {
+    "lon": -6.15,
+    "lat": 36.416666666667,
+    "featureId": "wikidata:Q277302",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "coll-de-balaguer",
+   "label": "Coll de Balaguer",
+   "matchNames": [
+    "Coll de Balaguer"
+   ],
+   "units": [
+    "c31/60"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "condado-de-niebla",
+   "label": "Condado de Niebla",
+   "matchNames": [
+    "Condado de Niebla"
+   ],
+   "units": [
+    "c20/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "convento-del-carmen",
+   "label": "convento del Carmen",
+   "matchNames": [
+    "convento del Carmen"
+   ],
+   "units": [
+    "c30/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "córdoba",
+   "label": "Córdoba",
+   "matchNames": [
+    "Córdoba"
+   ],
+   "units": [
+    "c10/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5818"
+   },
+   "point": {
+    "lon": -4.78,
+    "lat": 37.89,
+    "featureId": "wikidata:Q5818",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "coso-de-zaragoza",
+   "label": "Coso de Zaragoza",
+   "matchNames": [
+    "Coso de Zaragoza"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ebro",
+   "label": "Ebro",
+   "matchNames": [
+    "Ebro"
+   ],
+   "units": [
+    "c31/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q10965"
+   },
+   "point": {
+    "lon": 0.869293,
+    "lat": 40.728527,
+    "featureId": "wikidata:Q10965",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "escorial",
+   "label": "Escorial",
+   "matchNames": [
+    "Escorial"
+   ],
+   "units": [
+    "c30/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q28471"
+   },
+   "point": {
+    "lon": -4.147778,
+    "lat": 40.589167,
+    "featureId": "wikidata:Q28471",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "golfo-de-las-damas",
+   "label": "Golfo de las Damas",
+   "matchNames": [
+    "Golfo de las Damas"
+   ],
+   "units": [
+    "c16/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iglesia-del-carmen",
+   "label": "iglesia del Carmen",
+   "matchNames": [
+    "iglesia del Carmen"
+   ],
+   "units": [
+    "c22/20"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q97616604"
+   },
+   "point": {
+    "lon": -6.29961257986444,
+    "lat": 36.5372553489125,
+    "featureId": "wikidata:Q97616604",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "matchNames": [
+    "India"
+   ],
+   "units": [
+    "c3/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q668"
+   },
+   "point": {
+    "lon": 83,
+    "lat": 22.8,
+    "featureId": "wikidata:Q668",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "jardinillo",
+   "label": "Jardinillo",
+   "matchNames": [
+    "Jardinillo"
+   ],
+   "units": [
+    "c19/48"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-alberquilla",
+   "label": "la Alberquilla",
+   "matchNames": [
+    "la Alberquilla"
+   ],
+   "units": [
+    "c24/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-casa-de-los-requejos",
+   "label": "la casa de los Requejos",
+   "matchNames": [
+    "la casa de los Requejos"
+   ],
+   "units": [
+    "c26/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-puntilla",
+   "label": "la Puntilla",
+   "matchNames": [
+    "la Puntilla"
+   ],
+   "units": [
+    "c4/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-verónica",
+   "label": "la Verónica",
+   "matchNames": [
+    "la Verónica"
+   ],
+   "units": [
+    "c16/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lacio",
+   "label": "Lacio",
+   "matchNames": [
+    "Lacio"
+   ],
+   "units": [
+    "c3/53"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "manresa",
+   "label": "Manresa",
+   "matchNames": [
+    "Manresa"
+   ],
+   "units": [
+    "c31/63"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q106869503"
+   },
+   "point": {
+    "lon": 1.82399,
+    "lat": 41.72815,
+    "featureId": "wikidata:Q106869503",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mantería-de-valladolid",
+   "label": "Mantería de Valladolid",
+   "matchNames": [
+    "Mantería de Valladolid"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mar-de-la-china",
+   "label": "mar de la China",
+   "matchNames": [
+    "mar de la China"
+   ],
+   "units": [
+    "c2/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "méjico",
+   "label": "Méjico",
+   "matchNames": [
+    "Méjico"
+   ],
+   "units": [
+    "c22/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q170603"
+   },
+   "point": {
+    "lon": -99.13333333,
+    "lat": 19.43333333,
+    "featureId": "wikidata:Q170603",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "morlá",
+   "label": "Morlá",
+   "matchNames": [
+    "Morlá"
+   ],
+   "units": [
+    "c8/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mulhacén",
+   "label": "Mulhacén",
+   "matchNames": [
+    "Mulhacén"
+   ],
+   "units": [
+    "c2/39"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q209528"
+   },
+   "point": {
+    "lon": -3.3113888888889,
+    "lat": 37.053333333333,
+    "featureId": "wikidata:Q209528",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "niebla",
+   "label": "Niebla",
+   "matchNames": [
+    "Niebla"
+   ],
+   "units": [
+    "c21/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q24013479"
+   },
+   "point": {
+    "lon": -6.67894,
+    "lat": 37.36213,
+    "featureId": "wikidata:Q24013479",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "nilo",
+   "label": "Nilo",
+   "matchNames": [
+    "Nilo"
+   ],
+   "units": [
+    "c2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3392"
+   },
+   "point": {
+    "lon": 32.5055,
+    "lat": 15.640138888888888,
+    "featureId": "wikidata:Q3392",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "novena",
+   "label": "Novena",
+   "matchNames": [
+    "Novena"
+   ],
+   "units": [
+    "c16/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "patagonia",
+   "label": "Patagonia",
+   "matchNames": [
+    "Patagonia"
+   ],
+   "units": [
+    "c13/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pedro-conde",
+   "label": "Pedro Conde",
+   "matchNames": [
+    "Pedro Conde"
+   ],
+   "units": [
+    "c7/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peña-horadada",
+   "label": "Peña-Horadada",
+   "matchNames": [
+    "Peña-Horadada"
+   ],
+   "units": [
+    "c19/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "perchel-de-málaga",
+   "label": "Perchel de Málaga",
+   "matchNames": [
+    "Perchel de Málaga"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "perú",
+   "label": "Perú",
+   "matchNames": [
+    "Perú"
+   ],
+   "units": [
+    "c5/31"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q211435"
+   },
+   "point": {
+    "lon": -77.0375,
+    "lat": -12.06,
+    "featureId": "wikidata:Q211435",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "plaza-de-san-felipe",
+   "label": "plaza de San Felipe",
+   "matchNames": [
+    "plaza de San Felipe"
+   ],
+   "units": [
+    "c16/67"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poniente",
+   "label": "Poniente",
+   "matchNames": [
+    "Poniente"
+   ],
+   "units": [
+    "c4/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q28120595"
+   },
+   "point": {
+    "lon": -1.5931999997139,
+    "lat": 37.399999999812,
+    "featureId": "wikidata:Q28120595",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "potro-de-córdoba",
+   "label": "Potro de Córdoba",
+   "matchNames": [
+    "Potro de Córdoba"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "puerta-del-cielo",
+   "label": "Puerta del Cielo",
+   "matchNames": [
+    "Puerta del Cielo"
+   ],
+   "units": [
+    "c24/80"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "puerta-tierra",
+   "label": "Puerta Tierra",
+   "matchNames": [
+    "Puerta Tierra"
+   ],
+   "units": [
+    "c4/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6091834"
+   },
+   "point": {
+    "lon": -6.28873406701,
+    "lat": 36.5261298371,
+    "featureId": "wikidata:Q6091834",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "puntales",
+   "label": "Puntales",
+   "matchNames": [
+    "Puntales"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q100309256"
+   },
+   "point": {
+    "lon": -6.268363215234555,
+    "lat": 36.50715888368673,
+    "featureId": "wikidata:Q100309256",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "roma",
+   "label": "Roma",
+   "matchNames": [
+    "Roma"
+   ],
+   "units": [
+    "c24/39"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220"
+   },
+   "point": {
+    "lon": 12.482777777778,
+    "lat": 41.893055555556,
+    "featureId": "wikidata:Q220",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rota",
+   "label": "Rota",
+   "matchNames": [
+    "Rota"
+   ],
+   "units": [
+    "c4/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q15907"
+   },
+   "point": {
+    "lon": -6.3599595,
+    "lat": 36.6228636,
+    "featureId": "wikidata:Q15907",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rotterdam",
+   "label": "Rotterdam",
+   "matchNames": [
+    "Rotterdam"
+   ],
+   "units": [
+    "c5/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-juan-del-puerto",
+   "label": "San Juan del Puerto",
+   "matchNames": [
+    "San Juan del Puerto"
+   ],
+   "units": [
+    "c21/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1444174"
+   },
+   "point": {
+    "lon": -6.8407764,
+    "lat": 37.3142155,
+    "featureId": "wikidata:Q1444174",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "san-lorenzo-de-puntales",
+   "label": "San Lorenzo de Puntales",
+   "matchNames": [
+    "San Lorenzo de Puntales"
+   ],
+   "units": [
+    "c21/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sanlúcar",
+   "label": "Sanlúcar",
+   "matchNames": [
+    "Sanlúcar"
+   ],
+   "units": [
+    "c4/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q210887"
+   },
+   "point": {
+    "lon": -6.3538888888889,
+    "lat": 36.778888888889,
+    "featureId": "wikidata:Q210887",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "santa-catalina",
+   "label": "Santa Catalina",
+   "matchNames": [
+    "Santa Catalina"
+   ],
+   "units": [
+    "c4/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santorcaz",
+   "label": "Santorcaz",
+   "matchNames": [
+    "Santorcaz"
+   ],
+   "units": [
+    "c7/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "soria",
+   "label": "Soria",
+   "matchNames": [
+    "Soria"
+   ],
+   "units": [
+    "c17/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q12155"
+   },
+   "point": {
+    "lon": -2.4666666666667,
+    "lat": 41.766666666667,
+    "featureId": "wikidata:Q12155",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tajo",
+   "label": "Tajo",
+   "matchNames": [
+    "Tajo"
+   ],
+   "units": [
+    "c3/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q14294"
+   },
+   "point": {
+    "lon": -1.6975,
+    "lat": 40.3197,
+    "featureId": "wikidata:Q14294",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "támesis",
+   "label": "Támesis",
+   "matchNames": [
+    "Támesis"
+   ],
+   "units": [
+    "c3/38"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q19686"
+   },
+   "point": {
+    "lon": 0.61,
+    "lat": 51.5,
+    "featureId": "wikidata:Q19686",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tarragona",
+   "label": "Tarragona",
+   "matchNames": [
+    "Tarragona"
+   ],
+   "units": [
+    "c31/61"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q15088"
+   },
+   "point": {
+    "lon": 1.2527777777777778,
+    "lat": 41.1175,
+    "featureId": "wikidata:Q15088",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "torre-de-tavira",
+   "label": "torre de Tavira",
+   "matchNames": [
+    "torre de Tavira"
+   ],
+   "units": [
+    "c12/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "torregorda",
+   "label": "Torregorda",
+   "matchNames": [
+    "Torregorda"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q97620903"
+   },
+   "point": {
+    "lon": -6.252887849,
+    "lat": 36.46024566,
+    "featureId": "wikidata:Q97620903",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tortosa",
+   "label": "Tortosa",
+   "matchNames": [
+    "Tortosa"
+   ],
+   "units": [
+    "c31/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q31925404"
+   },
+   "point": {
+    "lon": 0.47756,
+    "lat": 40.83485,
+    "featureId": "wikidata:Q31925404",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "triana",
+   "label": "Triana",
+   "matchNames": [
+    "Triana"
+   ],
+   "units": [
+    "c12/33"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q957828"
+   },
+   "point": {
+    "lon": -6.0052,
+    "lat": 37.383580555556,
+    "featureId": "wikidata:Q957828",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "triana-de-sevilla",
+   "label": "Triana de Sevilla",
+   "matchNames": [
+    "Triana de Sevilla"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vejer",
+   "label": "Vejer",
+   "matchNames": [
+    "Vejer"
+   ],
+   "units": [
+    "c1/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q827393"
+   },
+   "point": {
+    "lon": -5.9633333333333,
+    "lat": 36.252222222222,
+    "featureId": "wikidata:Q827393",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vistillas",
+   "label": "Vistillas",
+   "matchNames": [
+    "Vistillas"
+   ],
+   "units": [
+    "c2/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vistillas-de-madrid",
+   "label": "Vistillas de Madrid",
+   "matchNames": [
+    "Vistillas de Madrid"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zacatín-de-granada",
+   "label": "Zacatín de Granada",
+   "matchNames": [
+    "Zacatín de Granada"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zocodover-de-toledo",
+   "label": "Zocodover de Toledo",
+   "matchNames": [
+    "Zocodover de Toledo"
+   ],
+   "units": [
+    "c22/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "albuera",
+   "label": "Albuera",
+   "matchNames": [
+    "Albuera"
+   ],
+   "units": [
+    "c31/51",
+    "c31/56",
+    "c34/1",
+    "c35/32"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bailén",
+   "label": "Bailén",
+   "matchNames": [
+    "Bailén"
+   ],
+   "units": [
+    "c7/10",
+    "c10/6",
+    "c10/23",
+    "c11/4"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carnestolendas",
+   "label": "Carnestolendas",
+   "matchNames": [
+    "Carnestolendas"
+   ],
+   "units": [
+    "c7/20"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "concilio-de-trento",
+   "label": "Concilio de Trento",
+   "matchNames": [
+    "Concilio de Trento"
+   ],
+   "units": [
+    "c24/16"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "conspiración-del-escorial",
+   "label": "conspiración del Escorial",
+   "matchNames": [
+    "conspiración del Escorial"
+   ],
+   "units": [
+    "c5/58"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cruzada-del-obispado-de-cádiz",
+   "label": "Cruzada del Obispado de Cádiz",
+   "matchNames": [
+    "Cruzada del Obispado de Cádiz"
+   ],
+   "units": [
+    "c1/9"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guerra-de-españa",
+   "label": "guerra de España",
+   "matchNames": [
+    "guerra de España"
+   ],
+   "units": [
+    "c3/52"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "incidente-lardizábal",
+   "label": "incidente Lardizábal",
+   "matchNames": [
+    "incidente Lardizábal"
+   ],
+   "units": [
+    "c19/46"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tumultos-de-aranjuez",
+   "label": "tumultos de Aranjuez",
+   "matchNames": [
+    "tumultos de Aranjuez"
+   ],
+   "units": [
+    "c5/58"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "las-cortes",
+   "label": "las Cortes",
+   "matchNames": [
+    "las Cortes",
+    "Cortes"
+   ],
+   "units": [
+    "c5/6",
+    "c5/7",
+    "c5/8",
+    "c5/9",
+    "c5/19",
+    "c5/38",
+    "c5/43",
+    "c5/44",
+    "c5/53",
+    "c5/58",
+    "c5/59",
+    "c5/62",
+    "c7/8",
+    "c8/1",
+    "c8/2",
+    "c8/3",
+    "c8/4",
+    "c8/5",
+    "c8/6",
+    "c8/10",
+    "c8/23",
+    "c8/33",
+    "c8/35",
+    "c9/4",
+    "c9/15",
+    "c9/24",
+    "c9/25",
+    "c9/28",
+    "c9/35",
+    "c9/41",
+    "c10/25",
+    "c10/42",
+    "c11/94",
+    "c14/69",
+    "c15/12",
+    "c15/20",
+    "c16/5",
+    "c16/22",
+    "c16/36",
+    "c16/55",
+    "c16/56",
+    "c16/58",
+    "c16/59",
+    "c16/64",
+    "c16/67",
+    "c17/13",
+    "c17/16",
+    "c18/9",
+    "c18/29",
+    "c18/35",
+    "c18/37",
+    "c18/38",
+    "c18/41",
+    "c19/21",
+    "c20/5",
+    "c20/6",
+    "c20/18",
+    "c20/34",
+    "c20/49",
+    "c24/28",
+    "c24/52",
+    "c24/65",
+    "c24/74",
+    "c24/106",
+    "c24/115",
+    "c26/18",
+    "c30/22",
+    "c35/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "congreso",
+   "label": "Congreso",
+   "matchNames": [
+    "Congreso"
+   ],
+   "units": [
+    "c17/1",
+    "c17/18",
+    "c17/32",
+    "c17/36",
+    "c17/37",
+    "c17/51"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iglesia",
+   "label": "Iglesia",
+   "matchNames": [
+    "Iglesia"
+   ],
+   "units": [
+    "c5/38",
+    "c5/51",
+    "c10/18",
+    "c16/23",
+    "c24/16",
+    "c28/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cruzada",
+   "label": "Cruzada",
+   "matchNames": [
+    "Cruzada"
+   ],
+   "units": [
+    "c1/10",
+    "c1/11",
+    "c6/1",
+    "c6/5",
+    "c7/35"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inquisición",
+   "label": "Inquisición",
+   "matchNames": [
+    "Inquisición"
+   ],
+   "units": [
+    "c19/24",
+    "c24/16",
+    "c24/36",
+    "c24/37"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asamblea",
+   "label": "Asamblea",
+   "matchNames": [
+    "Asamblea"
+   ],
+   "units": [
+    "c5/62",
+    "c17/51",
+    "c18/10"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "congreso-nacional",
+   "label": "Congreso Nacional",
+   "matchNames": [
+    "Congreso Nacional"
+   ],
+   "units": [
+    "c8/21",
+    "c16/58",
+    "c18/10"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cruzada-del-obispado-de-cádiz-2",
+   "label": "Cruzada del obispado de Cádiz",
+   "matchNames": [
+    "Cruzada del obispado de Cádiz"
+   ],
+   "units": [
+    "c5/38",
+    "c5/43",
+    "c7/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "junta",
+   "label": "Junta",
+   "matchNames": [
+    "Junta"
+   ],
+   "units": [
+    "c3/28",
+    "c7/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "archicofradía-de-los-clavos-y-sagradas-espinas-de-hermanas-siervitas-con-voto-de-pobreza",
+   "label": "Archicofradía de los Clavos y Sagradas Espinas de Hermanas Siervitas con voto de pobreza",
+   "matchNames": [
+    "Archicofradía de los Clavos y Sagradas Espinas de Hermanas Siervitas con voto de pobreza"
+   ],
+   "units": [
+    "c16/57"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "borrulles",
+   "label": "Borrulles",
+   "matchNames": [
+    "Borrulles"
+   ],
+   "units": [
+    "c16/43"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capuchinas-de-cádiz",
+   "label": "Capuchinas de Cádiz",
+   "matchNames": [
+    "Capuchinas de Cádiz"
+   ],
+   "units": [
+    "c24/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cisniega",
+   "label": "Cisniega",
+   "matchNames": [
+    "Cisniega"
+   ],
+   "units": [
+    "c9/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cruzada-del-obispado",
+   "label": "Cruzada del obispado",
+   "matchNames": [
+    "Cruzada del obispado"
+   ],
+   "units": [
+    "c5/68"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "españas",
+   "label": "Españas",
+   "matchNames": [
+    "Españas"
+   ],
+   "units": [
+    "c5/82"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gutiérrez-de-cisniega",
+   "label": "Gutiérrez de Cisniega",
+   "matchNames": [
+    "Gutiérrez de Cisniega"
+   ],
+   "units": [
+    "c1/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iglesia-católica",
+   "label": "Iglesia católica",
+   "matchNames": [
+    "Iglesia católica"
+   ],
+   "units": [
+    "c25/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iglesia-de-cristo",
+   "label": "Iglesia de Cristo",
+   "matchNames": [
+    "Iglesia de Cristo"
+   ],
+   "units": [
+    "c24/39"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "morros",
+   "label": "Morros",
+   "matchNames": [
+    "Morros"
+   ],
+   "units": [
+    "c16/43"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "teneyros",
+   "label": "Teneyros",
+   "matchNames": [
+    "Teneyros"
+   ],
+   "units": [
+    "c16/43"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "torenos",
+   "label": "Torenos",
+   "matchNames": [
+    "Torenos"
+   ],
+   "units": [
+    "c16/43"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valientes",
+   "label": "Valientes",
+   "matchNames": [
+    "Valientes"
+   ],
+   "units": [
+    "c16/43"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Regencia",
+   "kind": "other"
+  },
+  {
+   "label": "Apolo",
+   "kind": "other"
+  },
+  {
+   "label": "Deucalión",
+   "kind": "other"
+  },
+  {
+   "label": "El Robespierre Español",
+   "kind": "other"
+  },
+  {
+   "label": "obispo de Orense",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Robespierre",
+   "kind": "other"
+  },
+  {
+   "label": "Ánimas del Purgatorio",
+   "kind": "other"
+  },
+  {
+   "label": "Apis",
+   "kind": "other"
+  },
+  {
+   "label": "Baeza",
+   "kind": "other"
+  },
+  {
+   "label": "Brujas",
+   "kind": "other"
+  },
+  {
+   "label": "Concisín",
+   "kind": "other"
+  },
+  {
+   "label": "Consolidación y Contaduría general",
+   "kind": "other"
+  },
+  {
+   "label": "Duende de los Cafés",
+   "kind": "other"
+  },
+  {
+   "label": "El Concisín",
+   "kind": "other"
+  },
+  {
+   "label": "El Conciso",
+   "kind": "other"
+  },
+  {
+   "label": "El Diario Mercantil",
+   "kind": "other"
+  },
+  {
+   "label": "El Duende de los Cafés",
+   "kind": "other"
+  },
+  {
+   "label": "El Revisor Político",
+   "kind": "other"
+  },
+  {
+   "label": "Gacetas",
+   "kind": "other"
+  },
+  {
+   "label": "Manzana",
+   "kind": "no name"
+  },
+  {
+   "label": "Mediodía",
+   "kind": "no name"
+  },
+  {
+   "label": "Mitrídates",
+   "kind": "other"
+  },
+  {
+   "label": "padres del Carmen",
+   "kind": "no name"
+  },
+  {
+   "label": "pregón de Bula",
+   "kind": "no name"
+  },
+  {
+   "label": "Puerto",
+   "kind": "no name"
+  },
+  {
+   "label": "Quintanas",
+   "kind": "no name"
+  },
+  {
+   "label": "Romancero",
+   "kind": "other"
+  },
+  {
+   "label": "San Jorge",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "San Patricio",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Semanario Patriótico",
+   "kind": "other"
+  },
+  {
+   "label": "soldados de Flandes",
+   "kind": "no name"
+  },
+  {
+   "label": "Tirteo",
+   "kind": "other"
+  },
+  {
+   "label": "Trebujena",
+   "kind": "other"
+  },
+  {
+   "label": "Virgen Santísima del Carmen",
+   "kind": "other"
+  },
+  {
+   "label": "Leiva",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Orense",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "San Antonio",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Churriana",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Francisco",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Tadeo Calomarde",
+   "kind": "printed only inside a longer name"
+  }
+ ]
+}
