@@ -13,6 +13,13 @@ Files are published as release assets. Each release tag names its kind and date.
 
 Memex Study pins every file by size and SHA-256. A file that does not match its pin is refused.
 
+The same files are also in this repository, so you can read them here before you use them. The files are UTF-8. A browser can show letters such as æ, ø and å wrongly when it opens a release download, because GitHub serves release files without their encoding.
+
+| Folder | Contents |
+|---|---|
+| `texts/<work>/` | The text, `measurement.json` (the source scan, its rights, the readings used and the measured error rate), `decisions.jsonl` (every place where the two readings differed, and how it was decided) and `checked/` (the pages checked word by word against the scan) |
+| `names/` | The names packs of the current release |
+
 ## Rights
 
 Every work in the corpus is in the public domain in the United States, and in Norway and the EEA every contributor to the edition died in 1955 or earlier.

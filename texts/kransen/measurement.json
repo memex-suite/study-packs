@@ -1,0 +1,268 @@
+{
+ "work": "kransen",
+ "title": "Kransen",
+ "edition": "Kristin Lavransdatter [1]: Kransen. Kristiania: H. Aschehoug & Co. (W. Nygaard), 1920",
+ "sources": [
+  {
+   "id": "nb",
+   "kind": "nb-iiif",
+   "url": "https://api.nb.no/catalog/v1/iiif/01a7b519975f12c1d19bc7c40e8d2954/manifest",
+   "rights": "Public domain. National Library of Norway: accessAllowedFrom EVERYWHERE, isPublicDomain true, license publicdomain, actions download and text (https://api.nb.no/catalog/v1/items/01a7b519975f12c1d19bc7c40e8d2954, checked 2026-12-14); manifest licence https://www.nb.no/lisens/#public-domain"
+  }
+ ],
+ "readings": {
+  "a": [
+   "publisher OCR layer (ALTO)"
+  ],
+  "b": "vision model qwen3.8:latest on the page image",
+  "third": [
+   "gemma4:31b-it-qat",
+   "muse-glimmer:30b-q4_K_M"
+  ]
+ },
+ "pagesCompared": 368,
+ "wordsCompared": 102627,
+ "disagreements": 1606,
+ "decided": {
+  "a": 842,
+  "b": 748,
+  "other": 16,
+  "open": 0,
+  "byCropReadings": 1377,
+  "byEye": 229
+ },
+ "checkedPages": [
+  {
+   "page": "nb-0012",
+   "errors": 0,
+   "characters": 1578,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0040",
+   "errors": 0,
+   "characters": 1611,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0060",
+   "errors": 0,
+   "characters": 1475,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0093",
+   "errors": 0,
+   "characters": 1560,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0119",
+   "errors": 0,
+   "characters": 581,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0145",
+   "errors": 0,
+   "characters": 1567,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0160",
+   "errors": 0,
+   "characters": 1606,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0200",
+   "errors": 0,
+   "characters": 1480,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0224",
+   "errors": 0,
+   "characters": 1587,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0250",
+   "errors": 0,
+   "characters": 1454,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0277",
+   "errors": 0,
+   "characters": 1366,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0303",
+   "errors": 0,
+   "characters": 1509,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0320",
+   "errors": 0,
+   "characters": 1456,
+   "errorsWithoutSpaces": 0
+  },
+  {
+   "page": "nb-0355",
+   "errors": 0,
+   "characters": 1531,
+   "errorsWithoutSpaces": 0
+  }
+ ],
+ "errors": 0,
+ "errorsWithoutSpaces": 0,
+ "characters": 20361,
+ "characterErrorRate": 0,
+ "statement": "0 errors in 20361 characters on 14 pages checked word by word against the scan",
+ "bar": "1 in 2000",
+ "sampleLargeEnough": true,
+ "passes": true,
+ "measured": "2026-12-14",
+ "text": {
+  "file": "kransen.txt",
+  "bytes": 550357,
+  "sha256": "e9e17d3f26dffb93869a2461eb31f0c565fe108694978422fa7841f5a40c610b",
+  "divisions": {
+   "1": 3,
+   "2": 22
+  },
+  "paragraphs": 2244,
+  "words": 101235
+ },
+ "headings": [
+  {
+   "page": "nb-0003",
+   "level": 1,
+   "title": "I JØRUNDGAARD"
+  },
+  {
+   "page": "nb-0027",
+   "level": 2,
+   "title": "II."
+  },
+  {
+   "page": "nb-0047",
+   "level": 2,
+   "title": "III."
+  },
+  {
+   "page": "nb-0060",
+   "level": 2,
+   "title": "IV."
+  },
+  {
+   "page": "nb-0075",
+   "level": 2,
+   "title": "V."
+  },
+  {
+   "page": "nb-0092",
+   "level": 2,
+   "title": "VI."
+  },
+  {
+   "page": "nb-0100",
+   "level": 2,
+   "title": "VII."
+  },
+  {
+   "page": "nb-0121",
+   "level": 1,
+   "title": "II KRANSEN"
+  },
+  {
+   "page": "nb-0123",
+   "level": 2,
+   "title": "I."
+  },
+  {
+   "page": "nb-0133",
+   "level": 2,
+   "title": "II."
+  },
+  {
+   "page": "nb-0149",
+   "level": 2,
+   "title": "III."
+  },
+  {
+   "page": "nb-0171",
+   "level": 2,
+   "title": "III."
+  },
+  {
+   "page": "nb-0183",
+   "level": 2,
+   "title": "V."
+  },
+  {
+   "page": "nb-0197",
+   "level": 2,
+   "title": "V."
+  },
+  {
+   "page": "nb-0213",
+   "level": 2,
+   "title": "VI."
+  },
+  {
+   "page": "nb-0223",
+   "level": 2,
+   "title": "VII."
+  },
+  {
+   "page": "nb-0241",
+   "level": 1,
+   "title": "III LAVRANS BJØRGULFSØN"
+  },
+  {
+   "page": "nb-0243",
+   "level": 2,
+   "title": "I."
+  },
+  {
+   "page": "nb-0250",
+   "level": 2,
+   "title": "II."
+  },
+  {
+   "page": "nb-0264",
+   "level": 2,
+   "title": "III."
+  },
+  {
+   "page": "nb-0294",
+   "level": 2,
+   "title": "IV."
+  },
+  {
+   "page": "nb-0304",
+   "level": 2,
+   "title": "V."
+  },
+  {
+   "page": "nb-0312",
+   "level": 2,
+   "title": "VI."
+  },
+  {
+   "page": "nb-0322",
+   "level": 2,
+   "title": "VII."
+  },
+  {
+   "page": "nb-0339",
+   "level": 2,
+   "title": "VIII."
+  }
+ ],
+ "pages": 366
+}
