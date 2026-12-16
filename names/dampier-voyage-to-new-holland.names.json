@@ -1,0 +1,5343 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "dampier-voyage-to-new-holland",
+ "editionId": "gutenberg-dampier-voyage-to-new-holland",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-15",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-15",
+ "setting": {
+  "startYear": 1699,
+  "endYear": 1701
+ },
+ "counts": {
+  "people": 34,
+  "places": 241,
+  "events": 0,
+  "groups": 26,
+  "identified": 5,
+  "located": 58
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "v1/voyage-to-terra-australis/c1",
+   "v2/c2",
+   "v2/c6"
+  ],
+  "reference": {
+   "names": 115,
+   "recurring": 50
+  },
+  "coverage": 0.94,
+  "correctness": 0.9827,
+  "checkedEntries": 116
+ },
+ "people": [
+  {
+   "key": "captain-more",
+   "label": "Captain More",
+   "matchNames": [
+    "Captain More",
+    "More"
+   ],
+   "units": [
+    "v2/c1/65",
+    "v2/c2/22",
+    "v2/c2/23",
+    "v2/c2/58",
+    "v2/c2/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alexis-mendosa",
+   "label": "Alexis Mendosa",
+   "matchNames": [
+    "Alexis Mendosa"
+   ],
+   "units": [
+    "v2/c1/66",
+    "v2/c2/22",
+    "v2/c2/58"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "captain-hammond",
+   "label": "Captain Hammond",
+   "matchNames": [
+    "Captain Hammond"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/2",
+    "v1/voyage-to-terra-australis/c3/25",
+    "v1/voyage-to-terra-australis/c3/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "piso",
+   "label": "Piso",
+   "matchNames": [
+    "Piso"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/1",
+    "v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/2",
+    "v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1385325"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "barefoot",
+   "label": "Barefoot",
+   "matchNames": [
+    "Barefoot"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/28",
+    "v1/voyage-to-terra-australis/c1/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "captain-halley",
+   "label": "Captain Halley",
+   "matchNames": [
+    "Captain Halley",
+    "Halley"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/5",
+    "v1/voyage-to-terra-australis/c3/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "merry",
+   "label": "Merry",
+   "matchNames": [
+    "Merry"
+   ],
+   "units": [
+    "v2/c6/2",
+    "v2/c6/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-cock",
+   "label": "Mr. Cock",
+   "matchNames": [
+    "Mr. Cock",
+    "Cock"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/22",
+    "v1/voyage-to-terra-australis/c3/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ray",
+   "label": "Ray",
+   "matchNames": [
+    "Ray"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/1",
+    "v1/account-of-several-plants-collected-in/opening/14"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q316949"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "antonio-henriquez",
+   "label": "Antonio Henriquez",
+   "matchNames": [
+    "Antonio Henriquez"
+   ],
+   "units": [
+    "v2/c2/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aristotle",
+   "label": "Aristotle",
+   "matchNames": [
+    "Aristotle"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barbae-jovis",
+   "label": "Barbae Jovis",
+   "matchNames": [
+    "Barbae Jovis"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "blake",
+   "label": "Blake",
+   "matchNames": [
+    "Blake"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "clerk",
+   "label": "Clerk",
+   "matchNames": [
+    "Clerk"
+   ],
+   "units": [
+    "v2/c6/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-pedro-de-ponto",
+   "label": "Don Pedro de Ponto",
+   "matchNames": [
+    "Don Pedro de Ponto"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-woodward",
+   "label": "Dr. Woodward",
+   "matchNames": [
+    "Dr. Woodward"
+   ],
+   "units": [
+    "v1/preface/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "edward-littleton",
+   "label": "Edward Littleton",
+   "matchNames": [
+    "Edward Littleton",
+    "Edward"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/25"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q7526587"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "hedges",
+   "label": "Hedges",
+   "matchNames": [
+    "Hedges"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jacob-uncright",
+   "label": "Jacob Uncright",
+   "matchNames": [
+    "Jacob Uncright"
+   ],
+   "units": [
+    "v2/c6/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-de-lancastrio",
+   "label": "John de Lancastrio",
+   "matchNames": [
+    "John de Lancastrio"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-william",
+   "label": "King William",
+   "matchNames": [
+    "King William"
+   ],
+   "units": [
+    "v2/c1/72"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcgrave",
+   "label": "Marcgrave",
+   "matchNames": [
+    "Marcgrave"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "monk",
+   "label": "Monk",
+   "matchNames": [
+    "Monk"
+   ],
+   "units": [
+    "v2/c6/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "petiver",
+   "label": "Petiver",
+   "matchNames": [
+    "Petiver"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/14"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1680975"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "pisanae-j-b",
+   "label": "Pisanae J.B",
+   "matchNames": [
+    "Pisanae J.B"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "robinson",
+   "label": "Robinson",
+   "matchNames": [
+    "Robinson"
+   ],
+   "units": [
+    "v2/c6/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rumphius",
+   "label": "Rumphius",
+   "matchNames": [
+    "Rumphius"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-peter",
+   "label": "St. Peter",
+   "matchNames": [
+    "St. Peter"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tasman",
+   "label": "Tasman",
+   "matchNames": [
+    "Mr. Tasman",
+    "Tasman"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/55"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q120885546"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thomas-earl-of-pembroke",
+   "label": "Thomas, Earl of Pembroke",
+   "matchNames": [
+    "Thomas, Earl of Pembroke"
+   ],
+   "units": [
+    "v1/dedication/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "virgin-mary",
+   "label": "Virgin Mary",
+   "matchNames": [
+    "Virgin Mary"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "warren",
+   "label": "Warren",
+   "matchNames": [
+    "Warren"
+   ],
+   "units": [
+    "v2/c5/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "will-dampier",
+   "label": "WILL. DAMPIER",
+   "matchNames": [
+    "WILL. DAMPIER"
+   ],
+   "units": [
+    "v1/dedication/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "willughby",
+   "label": "Willughby",
+   "matchNames": [
+    "Willughby"
+   ],
+   "notNames": [
+    "Willughby's Ichthyol"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "timor",
+   "label": "Timor",
+   "matchNames": [
+    "the island Timor",
+    "THE ISLAND TIMOR",
+    "Timor",
+    "TIMOR"
+   ],
+   "units": [
+    "v1/preface/9",
+    "v1/preface/11",
+    "v1/voyage-to-terra-australis/c1/34",
+    "v1/voyage-to-terra-australis/c3/30",
+    "v1/voyage-to-terra-australis/c3/78",
+    "v1/account-of-several-plants-collected-in/opening/20",
+    "v2/c1/9",
+    "v2/c1/10",
+    "v2/c1/11",
+    "v2/c1/12",
+    "v2/c1/13",
+    "v2/c1/17",
+    "v2/c1/18",
+    "v2/c1/26",
+    "v2/c1/27",
+    "v2/c1/28",
+    "v2/c1/29",
+    "v2/c1/30",
+    "v2/c1/32",
+    "v2/c1/33",
+    "v2/c1/35",
+    "v2/c1/44",
+    "v2/c1/45",
+    "v2/c1/58",
+    "v2/c1/69",
+    "v2/c2/1",
+    "v2/c2/2",
+    "v2/c2/3",
+    "v2/c2/4",
+    "v2/c2/10",
+    "v2/c2/17",
+    "v2/c2/27",
+    "v2/c2/28",
+    "v2/c2/64",
+    "v2/c2/65",
+    "v2/c2/66",
+    "v2/c2/67",
+    "v2/c3/1",
+    "v2/c3/2",
+    "v2/c3/11",
+    "v2/c3/16",
+    "v2/c3/33",
+    "v2/c3/48",
+    "v2/c5/31",
+    "v2/c5/32",
+    "v2/c5/33",
+    "v2/c5/42",
+    "v2/c5/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q83067"
+   },
+   "point": {
+    "lon": 125.08333333333333,
+    "lat": -9.083333333333334,
+    "featureId": "wikidata:Q83067",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "brazil",
+   "label": "Brazil",
+   "matchNames": [
+    "Brazil",
+    "BRAZIL"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/34",
+    "v1/voyage-to-terra-australis/c1/38",
+    "v1/voyage-to-terra-australis/c1/41",
+    "v1/voyage-to-terra-australis/c1/43",
+    "v1/voyage-to-terra-australis/c2/2",
+    "v1/voyage-to-terra-australis/c2/6",
+    "v1/voyage-to-terra-australis/c2/8",
+    "v1/voyage-to-terra-australis/c2/9",
+    "v1/voyage-to-terra-australis/c2/11",
+    "v1/voyage-to-terra-australis/c2/14",
+    "v1/voyage-to-terra-australis/c2/16",
+    "v1/voyage-to-terra-australis/c2/21",
+    "v1/voyage-to-terra-australis/c2/24",
+    "v1/voyage-to-terra-australis/c2/26",
+    "v1/voyage-to-terra-australis/c2/75",
+    "v1/voyage-to-terra-australis/c2/90",
+    "v1/voyage-to-terra-australis/c2/91",
+    "v1/voyage-to-terra-australis/c3/3",
+    "v1/voyage-to-terra-australis/c3/15",
+    "v1/voyage-to-terra-australis/c3/20",
+    "v1/voyage-to-terra-australis/c3/21",
+    "v1/voyage-to-terra-australis/c3/26",
+    "v1/voyage-to-terra-australis/c3/34",
+    "v1/voyage-to-terra-australis/c3/37",
+    "v1/voyage-to-terra-australis/c3/64",
+    "v1/account-of-several-plants-collected-in/opening/1",
+    "v1/account-of-several-plants-collected-in/opening/5",
+    "v2/c1/3",
+    "v2/c1/60",
+    "v2/c2/39"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q155"
+   },
+   "point": {
+    "lon": -53,
+    "lat": -14,
+    "featureId": "wikidata:Q155",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-guinea",
+   "label": "New Guinea",
+   "matchNames": [
+    "New Guinea"
+   ],
+   "units": [
+    "v1/preface/9",
+    "v1/voyage-to-terra-australis/c3/37",
+    "v1/voyage-to-terra-australis/c3/55",
+    "v2/c1/3",
+    "v2/c1/4",
+    "v2/c1/9",
+    "v2/c1/17",
+    "v2/c3/2",
+    "v2/c3/20",
+    "v2/c3/29",
+    "v2/c3/32",
+    "v2/c3/34",
+    "v2/c3/36",
+    "v2/c3/42",
+    "v2/c3/50",
+    "v2/c3/57",
+    "v2/c3/59",
+    "v2/c4/21",
+    "v2/c4/51",
+    "v2/c4/62",
+    "v2/c4/69",
+    "v2/c5/17",
+    "v2/c6/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q40285"
+   },
+   "point": {
+    "lon": 140,
+    "lat": -5,
+    "featureId": "wikidata:Q40285",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "england",
+   "label": "England",
+   "matchNames": [
+    "England"
+   ],
+   "notNames": [
+    "King of England"
+   ],
+   "units": [
+    "v1/preface/11",
+    "v1/voyage-to-terra-australis/c1/6",
+    "v1/voyage-to-terra-australis/c1/16",
+    "v1/voyage-to-terra-australis/c2/9",
+    "v1/voyage-to-terra-australis/c2/26",
+    "v1/voyage-to-terra-australis/c2/36",
+    "v1/voyage-to-terra-australis/c2/39",
+    "v1/voyage-to-terra-australis/c2/69",
+    "v1/voyage-to-terra-australis/c2/72",
+    "v1/voyage-to-terra-australis/c3/26",
+    "v1/voyage-to-terra-australis/c3/37",
+    "v1/voyage-to-terra-australis/c3/40",
+    "v1/voyage-to-terra-australis/c3/44",
+    "v1/voyage-to-terra-australis/c3/76",
+    "v2/c1/3",
+    "v2/c1/69",
+    "v2/c2/32",
+    "v2/c3/32",
+    "v2/c4/45",
+    "v2/c4/51",
+    "v2/c6/5",
+    "v2/c6/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q179876"
+   },
+   "point": {
+    "lon": -1.3166666666667,
+    "lat": 52.066666666667,
+    "featureId": "wikidata:Q179876",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-holland",
+   "label": "New Holland",
+   "matchNames": [
+    "New Holland"
+   ],
+   "units": [
+    "v1/preface/8",
+    "v1/preface/9",
+    "v1/voyage-to-terra-australis/c2/2",
+    "v1/voyage-to-terra-australis/c3/15",
+    "v1/voyage-to-terra-australis/c3/26",
+    "v1/voyage-to-terra-australis/c3/28",
+    "v1/voyage-to-terra-australis/c3/33",
+    "v1/voyage-to-terra-australis/c3/37",
+    "v1/voyage-to-terra-australis/c3/48",
+    "v1/voyage-to-terra-australis/c3/53",
+    "v1/voyage-to-terra-australis/c3/54",
+    "v1/voyage-to-terra-australis/c3/55",
+    "v1/voyage-to-terra-australis/c3/57",
+    "v1/voyage-to-terra-australis/c3/73",
+    "v1/voyage-to-terra-australis/c3/75",
+    "v1/account-of-several-plants-collected-in/opening/7",
+    "v2/c1/2",
+    "v2/c1/3",
+    "v2/c1/4",
+    "v2/c1/9",
+    "v2/c5/42",
+    "v2/c5/47"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3960"
+   },
+   "point": {
+    "lon": 141,
+    "lat": -26,
+    "featureId": "wikidata:Q3960",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "the-cape",
+   "label": "the Cape",
+   "matchNames": [
+    "the Cape",
+    "Cape"
+   ],
+   "units": [
+    "v1/preface/11",
+    "v1/voyage-to-terra-australis/c1/25",
+    "v1/voyage-to-terra-australis/c1/28",
+    "v1/voyage-to-terra-australis/c1/36",
+    "v1/voyage-to-terra-australis/c1/38",
+    "v1/voyage-to-terra-australis/c1/39",
+    "v1/voyage-to-terra-australis/c2/2",
+    "v1/voyage-to-terra-australis/c3/2",
+    "v1/voyage-to-terra-australis/c3/15",
+    "v1/voyage-to-terra-australis/c3/20",
+    "v1/voyage-to-terra-australis/c3/22",
+    "v1/voyage-to-terra-australis/c3/25",
+    "v1/voyage-to-terra-australis/c3/26",
+    "v1/voyage-to-terra-australis/c3/28",
+    "v1/voyage-to-terra-australis/c3/30",
+    "v1/voyage-to-terra-australis/c3/32",
+    "v1/voyage-to-terra-australis/c3/34",
+    "v1/voyage-to-terra-australis/c3/42",
+    "v1/voyage-to-terra-australis/c3/67",
+    "v2/c1/3",
+    "v2/c3/59",
+    "v2/c6/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5465"
+   },
+   "point": {
+    "lon": 18.42388888888889,
+    "lat": -33.92527777777778,
+    "featureId": "wikidata:Q5465",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bahia",
+   "label": "Bahia",
+   "matchNames": [
+    "Bahia"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/11",
+    "v1/voyage-to-terra-australis/c2/15",
+    "v1/voyage-to-terra-australis/c2/21",
+    "v1/voyage-to-terra-australis/c2/30",
+    "v1/voyage-to-terra-australis/c2/34",
+    "v1/voyage-to-terra-australis/c2/55",
+    "v1/voyage-to-terra-australis/c2/57",
+    "v1/voyage-to-terra-australis/c2/75",
+    "v1/voyage-to-terra-australis/c2/76",
+    "v1/voyage-to-terra-australis/c2/87",
+    "v1/voyage-to-terra-australis/c2/89",
+    "v1/voyage-to-terra-australis/c2/90",
+    "v1/voyage-to-terra-australis/c2/91",
+    "v1/voyage-to-terra-australis/c3/2",
+    "v1/voyage-to-terra-australis/c3/3",
+    "v1/account-of-several-plants-collected-in/opening/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1310944"
+   },
+   "point": {
+    "lon": -38.6,
+    "lat": -12.85,
+    "featureId": "wikidata:Q1310944",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-holland-2",
+   "label": "NEW HOLLAND",
+   "matchNames": [
+    "NEW HOLLAND"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/6",
+    "v1/voyage-to-terra-australis/c3/31",
+    "v1/voyage-to-terra-australis/c3/35",
+    "v1/voyage-to-terra-australis/c3/41",
+    "v1/voyage-to-terra-australis/c3/47",
+    "v1/voyage-to-terra-australis/c3/52",
+    "v1/voyage-to-terra-australis/c3/56",
+    "v1/voyage-to-terra-australis/c3/61",
+    "v1/account-of-several-plants-collected-in/opening/10",
+    "v1/account-of-several-plants-collected-in/opening/15",
+    "v1/account-of-several-plants-collected-in/opening/20",
+    "v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/3",
+    "v2/c1/1",
+    "v2/c5/46"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "west-indies",
+   "label": "West Indies",
+   "matchNames": [
+    "West Indies",
+    "West"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/19",
+    "v1/voyage-to-terra-australis/c1/31",
+    "v1/voyage-to-terra-australis/c1/43",
+    "v1/voyage-to-terra-australis/c2/36",
+    "v1/voyage-to-terra-australis/c2/38",
+    "v1/voyage-to-terra-australis/c2/66",
+    "v1/voyage-to-terra-australis/c2/72",
+    "v1/voyage-to-terra-australis/c2/90",
+    "v1/voyage-to-terra-australis/c3/48",
+    "v1/voyage-to-terra-australis/c3/64",
+    "v2/c2/8",
+    "v2/c2/33",
+    "v2/c2/45",
+    "v2/c3/48"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q669037"
+   },
+   "point": {
+    "lon": -79.03333333,
+    "lat": 21.98333333,
+    "featureId": "wikidata:Q669037",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-jago",
+   "label": "St. Jago",
+   "matchNames": [
+    "St. Jago",
+    "ST. JAGO"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/36",
+    "v1/voyage-to-terra-australis/c1/37",
+    "v1/voyage-to-terra-australis/c1/38",
+    "v1/voyage-to-terra-australis/c1/42",
+    "v1/voyage-to-terra-australis/c1/45",
+    "v1/voyage-to-terra-australis/c2/1",
+    "v1/voyage-to-terra-australis/c2/4",
+    "v1/voyage-to-terra-australis/c2/8",
+    "v1/voyage-to-terra-australis/c2/23",
+    "v1/voyage-to-terra-australis/c2/29",
+    "v1/voyage-to-terra-australis/c3/5",
+    "v2/c1/39",
+    "v2/c6/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "babao",
+   "label": "Babao",
+   "matchNames": [
+    "Babao"
+   ],
+   "units": [
+    "v2/c1/43",
+    "v2/c1/64",
+    "v2/c1/69",
+    "v2/c1/70",
+    "v2/c2/10",
+    "v2/c2/13",
+    "v2/c2/67",
+    "v2/c3/2",
+    "v2/c3/5",
+    "v2/c3/28",
+    "v2/c5/33",
+    "v2/c5/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "laphao",
+   "label": "Laphao",
+   "matchNames": [
+    "Laphao",
+    "LAPHAO"
+   ],
+   "units": [
+    "v2/c1/64",
+    "v2/c1/67",
+    "v2/c1/74",
+    "v2/c2/16",
+    "v2/c2/17",
+    "v2/c2/22",
+    "v2/c2/26",
+    "v2/c2/58",
+    "v2/c2/65",
+    "v2/c3/2",
+    "v2/c5/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-mabo",
+   "label": "Cape Mabo",
+   "matchNames": [
+    "Dutch Cape Mabo",
+    "Cape Mabo",
+    "CAPE MABO",
+    "MABO"
+   ],
+   "units": [
+    "v2/c3/41",
+    "v2/c3/42",
+    "v2/c3/57",
+    "v2/c3/59",
+    "v2/c4/13",
+    "v2/c4/25",
+    "v2/c4/28",
+    "v2/c4/74",
+    "v2/c4/75",
+    "v2/c4/76"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "matchNames": [
+    "Europe"
+   ],
+   "units": [
+    "v1/preface/8",
+    "v1/preface/11",
+    "v1/voyage-to-terra-australis/c1/19",
+    "v1/voyage-to-terra-australis/c2/21",
+    "v1/voyage-to-terra-australis/c2/22",
+    "v1/voyage-to-terra-australis/c2/30",
+    "v1/voyage-to-terra-australis/c2/41",
+    "v1/voyage-to-terra-australis/c3/2",
+    "v2/c5/59",
+    "v2/c6/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-guinea-2",
+   "label": "NEW GUINEA",
+   "matchNames": [
+    "NEW GUINEA"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/23",
+    "v2/c3/11",
+    "v2/c3/17",
+    "v2/c3/37",
+    "v2/c3/39",
+    "v2/c3/41",
+    "v2/c3/60",
+    "v2/c4/1",
+    "v2/c4/20",
+    "v2/c5/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "batavia",
+   "label": "Batavia",
+   "matchNames": [
+    "Batavia"
+   ],
+   "units": [
+    "v1/preface/11",
+    "v2/c2/20",
+    "v2/c2/23",
+    "v2/c2/59",
+    "v2/c5/54",
+    "v2/c5/59",
+    "v2/c5/61",
+    "v2/c6/6",
+    "v2/c6/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3630"
+   },
+   "point": {
+    "lon": 106.82694444444445,
+    "lat": -6.175277777777778,
+    "featureId": "wikidata:Q3630",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "king-william-s-island",
+   "label": "King William's Island",
+   "matchNames": [
+    "King William's Island",
+    "KING WILLIAM'S ISLAND"
+   ],
+   "units": [
+    "v2/c3/53",
+    "v2/c3/54",
+    "v2/c3/55",
+    "v2/c3/57",
+    "v2/c3/58",
+    "v2/c4/70",
+    "v2/c4/71",
+    "v2/c4/75",
+    "v2/c5/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "concordia",
+   "label": "Concordia",
+   "matchNames": [
+    "Concordia"
+   ],
+   "units": [
+    "v2/c1/32",
+    "v2/c1/35",
+    "v2/c1/72",
+    "v2/c2/6",
+    "v2/c2/8",
+    "v2/c2/10",
+    "v2/c2/47",
+    "v2/c2/60"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goa",
+   "label": "Goa",
+   "matchNames": [
+    "Goa"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/2",
+    "v2/c2/21",
+    "v2/c2/22",
+    "v2/c2/23",
+    "v2/c2/58",
+    "v2/c2/59",
+    "v2/c2/60",
+    "v2/c2/64"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1171"
+   },
+   "point": {
+    "lon": 74.04333333333334,
+    "lat": 15.401944444444444,
+    "featureId": "wikidata:Q1171",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kupang-bay",
+   "label": "Kupang Bay",
+   "matchNames": [
+    "Kupang Bay",
+    "KUPANG BAY"
+   ],
+   "units": [
+    "v2/c1/41",
+    "v2/c1/43",
+    "v2/c1/45",
+    "v2/c1/64",
+    "v2/c1/68",
+    "v2/c1/69",
+    "v2/c2/5",
+    "v2/c2/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "laguna",
+   "label": "Laguna",
+   "matchNames": [
+    "Laguna",
+    "LAGUNA"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/13",
+    "v1/voyage-to-terra-australis/c1/14",
+    "v1/voyage-to-terra-australis/c1/15",
+    "v1/voyage-to-terra-australis/c1/16",
+    "v1/voyage-to-terra-australis/c1/19",
+    "v1/voyage-to-terra-australis/c1/21",
+    "v1/voyage-to-terra-australis/c1/22",
+    "v1/voyage-to-terra-australis/c1/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1615291"
+   },
+   "point": {
+    "lon": -48.780833333333,
+    "lat": -28.482777777778,
+    "featureId": "wikidata:Q1615291",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mayo",
+   "label": "Mayo",
+   "matchNames": [
+    "Mayo"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/25",
+    "v1/voyage-to-terra-australis/c1/29",
+    "v1/voyage-to-terra-australis/c1/31",
+    "v1/voyage-to-terra-australis/c1/34",
+    "v1/voyage-to-terra-australis/c1/35",
+    "v1/voyage-to-terra-australis/c1/36",
+    "v1/voyage-to-terra-australis/c1/38",
+    "v1/voyage-to-terra-australis/c1/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "novae-hollandiae",
+   "label": "Novae Hollandiae",
+   "matchNames": [
+    "Novae Hollandiae"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/6",
+    "v1/account-of-several-plants-collected-in/opening/8",
+    "v1/account-of-several-plants-collected-in/opening/9",
+    "v1/account-of-several-plants-collected-in/opening/11",
+    "v1/account-of-several-plants-collected-in/opening/12",
+    "v1/account-of-several-plants-collected-in/opening/16",
+    "v1/account-of-several-plants-collected-in/opening/17",
+    "v1/account-of-several-plants-collected-in/opening/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shark-s-bay",
+   "label": "Shark's Bay",
+   "matchNames": [
+    "Shark's Bay"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/42",
+    "v1/voyage-to-terra-australis/c3/49",
+    "v1/voyage-to-terra-australis/c3/51",
+    "v1/voyage-to-terra-australis/c3/54",
+    "v1/voyage-to-terra-australis/c3/55",
+    "v1/voyage-to-terra-australis/c3/62",
+    "v2/c1/4",
+    "v2/c1/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "coast-of-new-guinea",
+   "label": "COAST OF NEW GUINEA",
+   "matchNames": [
+    "COAST OF NEW GUINEA"
+   ],
+   "units": [
+    "v2/c3/19",
+    "v2/c3/21",
+    "v2/c3/56",
+    "v2/c3/77",
+    "v2/c4/35",
+    "v2/c4/67",
+    "v2/c5/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "java",
+   "label": "Java",
+   "matchNames": [
+    "Java"
+   ],
+   "units": [
+    "v1/preface/11",
+    "v1/voyage-to-terra-australis/c3/30",
+    "v2/c5/42",
+    "v2/c5/52",
+    "v2/c5/57",
+    "v2/c5/58",
+    "v2/c5/59"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3757"
+   },
+   "point": {
+    "lon": 109.41833333333334,
+    "lat": -7.3116666666666665,
+    "featureId": "wikidata:Q3757",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "santa-cruz",
+   "label": "Santa Cruz",
+   "matchNames": [
+    "Santa Cruz",
+    "SANTA CRUZ"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/11",
+    "v1/voyage-to-terra-australis/c1/12",
+    "v1/voyage-to-terra-australis/c1/14",
+    "v1/voyage-to-terra-australis/c1/19",
+    "v1/voyage-to-terra-australis/c1/21",
+    "v1/voyage-to-terra-australis/c1/23",
+    "v1/voyage-to-terra-australis/c1/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q14328"
+   },
+   "point": {
+    "lon": -16.25,
+    "lat": 28.466666666667,
+    "featureId": "wikidata:Q14328",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "the-east-indies",
+   "label": "the East Indies",
+   "matchNames": [
+    "the East Indies"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/43",
+    "v1/voyage-to-terra-australis/c2/28",
+    "v1/voyage-to-terra-australis/c2/41",
+    "v1/voyage-to-terra-australis/c3/28",
+    "v1/voyage-to-terra-australis/c3/30",
+    "v1/voyage-to-terra-australis/c3/64",
+    "v1/voyage-to-terra-australis/c3/73"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "america",
+   "label": "America",
+   "matchNames": [
+    "America"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/4",
+    "v1/voyage-to-terra-australis/c3/22",
+    "v2/c1/3",
+    "v2/c2/28",
+    "v2/c2/30",
+    "v2/c2/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anabao",
+   "label": "Anabao",
+   "matchNames": [
+    "Anabao"
+   ],
+   "units": [
+    "v2/c1/28",
+    "v2/c1/32",
+    "v2/c1/33",
+    "v2/c1/35",
+    "v2/c2/4",
+    "v2/c2/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ascension",
+   "label": "Ascension",
+   "matchNames": [
+    "Ascension"
+   ],
+   "units": [
+    "v1/dedication/5",
+    "v1/preface/8",
+    "v1/preface/11",
+    "v1/voyage-to-terra-australis/c3/18",
+    "v2/c6/16",
+    "v2/c6/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q46197"
+   },
+   "point": {
+    "lon": -14.35,
+    "lat": -7.95,
+    "featureId": "wikidata:Q46197",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bouro",
+   "label": "Bouro",
+   "matchNames": [
+    "Bouro",
+    "BOURO"
+   ],
+   "units": [
+    "v2/c5/5",
+    "v2/c5/19",
+    "v2/c5/22",
+    "v2/c5/23",
+    "v2/c5/24",
+    "v2/c5/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-st-george",
+   "label": "Cape St. George",
+   "matchNames": [
+    "Cape St. George",
+    "CAPE ST. GEORGE"
+   ],
+   "units": [
+    "v2/c4/28",
+    "v2/c4/31",
+    "v2/c4/45",
+    "v2/c4/49",
+    "v2/c4/74",
+    "v2/c4/75"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5035067"
+   },
+   "point": {
+    "lon": 152.877,
+    "lat": -4.85,
+    "featureId": "wikidata:Q5035067",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ceram",
+   "label": "Ceram",
+   "matchNames": [
+    "Ceram"
+   ],
+   "units": [
+    "v2/c3/16",
+    "v2/c5/11",
+    "v2/c5/12",
+    "v2/c5/20",
+    "v2/c5/21",
+    "v2/c5/24"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q185532"
+   },
+   "point": {
+    "lon": 129,
+    "lat": -3,
+    "featureId": "wikidata:Q185532",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "providence-island",
+   "label": "Providence Island",
+   "matchNames": [
+    "Providence Island",
+    "PROVIDENCE ISLAND",
+    "Providence"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/36",
+    "v2/c3/63",
+    "v2/c3/64",
+    "v2/c3/65",
+    "v2/c4/71",
+    "v2/c6/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bonao",
+   "label": "Bonao",
+   "matchNames": [
+    "Bonao",
+    "BONAO"
+   ],
+   "units": [
+    "v2/c5/12",
+    "v2/c5/19",
+    "v2/c5/20",
+    "v2/c5/21",
+    "v2/c5/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-salvador",
+   "label": "Cape Salvador",
+   "matchNames": [
+    "Cape Salvador"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/10",
+    "v1/voyage-to-terra-australis/c3/12",
+    "v1/voyage-to-terra-australis/c3/13",
+    "v1/voyage-to-terra-australis/c3/15",
+    "v1/voyage-to-terra-australis/c3/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ende",
+   "label": "Ende",
+   "matchNames": [
+    "Ende"
+   ],
+   "units": [
+    "v2/c1/48",
+    "v2/c1/65",
+    "v2/c1/66",
+    "v2/c2/64",
+    "v2/c2/65"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1340301"
+   },
+   "point": {
+    "lon": 121.65,
+    "lat": -8.8333333333333,
+    "featureId": "wikidata:Q1340301",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "laubana",
+   "label": "Laubana",
+   "matchNames": [
+    "Laubana",
+    "LAUBANA"
+   ],
+   "units": [
+    "v2/c1/48",
+    "v2/c5/19",
+    "v2/c5/28",
+    "v2/c5/29",
+    "v2/c5/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-britain",
+   "label": "New Britain",
+   "matchNames": [
+    "New Britain"
+   ],
+   "units": [
+    "v1/preface/9",
+    "v2/c4/51",
+    "v2/c4/52",
+    "v2/c4/64",
+    "v2/c4/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q59771"
+   },
+   "point": {
+    "lon": 150.6,
+    "lat": -5.75,
+    "featureId": "wikidata:Q59771",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "omba",
+   "label": "Omba",
+   "matchNames": [
+    "Omba"
+   ],
+   "units": [
+    "v2/c3/4",
+    "v2/c3/5",
+    "v2/c3/13",
+    "v2/c5/26",
+    "v2/c5/30"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q25022693"
+   },
+   "point": {
+    "lon": 130.056627777778,
+    "lat": -2.03421388888889,
+    "featureId": "wikidata:Q25022693",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pentare",
+   "label": "Pentare",
+   "matchNames": [
+    "Pentare",
+    "PENTARE"
+   ],
+   "units": [
+    "v2/c5/19",
+    "v2/c5/27",
+    "v2/c5/28",
+    "v2/c5/29",
+    "v2/c5/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "portugal",
+   "label": "Portugal",
+   "matchNames": [
+    "Portugal"
+   ],
+   "notNames": [
+    "King of Portugal"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/36",
+    "v1/voyage-to-terra-australis/c1/41",
+    "v2/c2/23",
+    "v2/c2/58",
+    "v2/c2/60"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q45"
+   },
+   "point": {
+    "lon": -9.183333333333334,
+    "lat": 38.7,
+    "featureId": "wikidata:Q45",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "amboina",
+   "label": "Amboina",
+   "matchNames": [
+    "Amboina"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/14",
+    "v2/c5/12",
+    "v2/c5/24",
+    "v2/c6/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q219608"
+   },
+   "point": {
+    "lon": 128.16583055555554,
+    "lat": -3.6147194444444444,
+    "featureId": "wikidata:Q219608",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bahia-de-todos-los-santos",
+   "label": "Bahia de todos los Santos",
+   "matchNames": [
+    "Bahia de todos los Santos",
+    "Santos"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/8",
+    "v1/voyage-to-terra-australis/c2/9",
+    "v1/voyage-to-terra-australis/c2/16",
+    "v1/voyage-to-terra-australis/c2/91"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q81882"
+   },
+   "point": {
+    "lon": -46.3286399,
+    "lat": -23.9335988,
+    "featureId": "wikidata:Q81882",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "batavia-road",
+   "label": "Batavia Road",
+   "matchNames": [
+    "Batavia Road"
+   ],
+   "units": [
+    "v1/preface/11",
+    "v2/c5/59",
+    "v2/c5/61",
+    "v2/c6/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "canary-islands",
+   "label": "Canary Islands",
+   "matchNames": [
+    "Canary Islands"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/8",
+    "v1/voyage-to-terra-australis/c1/20",
+    "v1/voyage-to-terra-australis/c1/22",
+    "v1/voyage-to-terra-australis/c1/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23988230"
+   },
+   "point": {
+    "lon": -15.5,
+    "lat": 28,
+    "featureId": "wikidata:Q23988230",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cave-s-island",
+   "label": "Cave's Island",
+   "matchNames": [
+    "Cave's Island"
+   ],
+   "units": [
+    "v2/c4/15",
+    "v2/c4/17",
+    "v2/c4/19",
+    "v2/c4/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "matchNames": [
+    "China"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/30",
+    "v2/c2/59",
+    "v2/c6/2",
+    "v2/c6/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guinea",
+   "label": "Guinea",
+   "matchNames": [
+    "Guinea"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/21",
+    "v1/voyage-to-terra-australis/c2/29",
+    "v1/voyage-to-terra-australis/c2/32",
+    "v1/voyage-to-terra-australis/c3/73"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pulo-sabuda",
+   "label": "Pulo Sabuda",
+   "matchNames": [
+    "Pulo Sabuda"
+   ],
+   "units": [
+    "v1/preface/9",
+    "v2/c3/32",
+    "v2/c3/46",
+    "v2/c6/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rosemary-island",
+   "label": "Rosemary Island",
+   "matchNames": [
+    "Rosemary Island"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/58",
+    "v1/voyage-to-terra-australis/c3/71",
+    "v1/voyage-to-terra-australis/c3/73",
+    "v2/c1/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7368382"
+   },
+   "point": {
+    "lon": 116.61666667,
+    "lat": -20.46666667,
+    "featureId": "wikidata:Q7368382",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "roti",
+   "label": "Roti",
+   "matchNames": [
+    "THE ISLAND ROTI",
+    "Roti"
+   ],
+   "units": [
+    "v2/c1/25",
+    "v2/c1/26",
+    "v2/c5/38",
+    "v2/c5/39"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q686196"
+   },
+   "point": {
+    "lon": 123.11833333333334,
+    "lat": -10.743611111111111,
+    "featureId": "wikidata:Q686196",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-jago-town",
+   "label": "St. Jago Town",
+   "matchNames": [
+    "St. Jago Town",
+    "ST. JAGO TOWN"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/37",
+    "v1/voyage-to-terra-australis/c1/38",
+    "v1/voyage-to-terra-australis/c1/39",
+    "v1/voyage-to-terra-australis/c1/41"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-sunda",
+   "label": "Straits of Sunda",
+   "matchNames": [
+    "Straits of Sunda",
+    "STRAITS OF SUNDA"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/28",
+    "v1/voyage-to-terra-australis/c3/30",
+    "v2/c5/51",
+    "v2/c5/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sumatra",
+   "label": "Sumatra",
+   "matchNames": [
+    "Sumatra"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/55",
+    "v1/voyage-to-terra-australis/c3/30",
+    "v2/c5/52",
+    "v2/c5/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3492"
+   },
+   "point": {
+    "lon": 101.270830555556,
+    "lat": -0.298888888888889,
+    "featureId": "wikidata:Q3492",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tenerife",
+   "label": "Tenerife",
+   "matchNames": [
+    "Tenerife"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/11",
+    "v1/voyage-to-terra-australis/c1/20",
+    "v1/voyage-to-terra-australis/c1/22",
+    "v1/voyage-to-terra-australis/c1/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q40846"
+   },
+   "point": {
+    "lon": -16.605555555556,
+    "lat": 28.268611111111,
+    "featureId": "wikidata:Q40846",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "matchNames": [
+    "Africa"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/21",
+    "v1/voyage-to-terra-australis/c2/75",
+    "v1/voyage-to-terra-australis/c3/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anamabao",
+   "label": "Anamabao",
+   "matchNames": [
+    "Anamabao"
+   ],
+   "units": [
+    "v2/c1/28",
+    "v2/c1/35",
+    "v2/c2/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "angola",
+   "label": "Angola",
+   "matchNames": [
+    "Angola"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/21",
+    "v1/voyage-to-terra-australis/c2/23",
+    "v1/voyage-to-terra-australis/c2/32"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2826232"
+   },
+   "point": {
+    "lon": 17.35,
+    "lat": -12.35,
+    "featureId": "wikidata:Q2826232",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "babao-2",
+   "label": "BABAO",
+   "matchNames": [
+    "BABAO"
+   ],
+   "units": [
+    "v2/c1/68",
+    "v2/c1/73",
+    "v2/c2/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barbados",
+   "label": "Barbados",
+   "matchNames": [
+    "Barbados"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/36",
+    "v1/voyage-to-terra-australis/c1/38",
+    "v2/c6/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q30151210"
+   },
+   "point": {
+    "lon": -59.5250305,
+    "lat": 13.1500331,
+    "featureId": "wikidata:Q30151210",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bay-of-campeachy",
+   "label": "Bay of Campeachy",
+   "matchNames": [
+    "Bay of Campeachy"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/45",
+    "v1/voyage-to-terra-australis/c2/68",
+    "v1/voyage-to-terra-australis/c2/72"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-verde-islands",
+   "label": "Cape Verde Islands",
+   "matchNames": [
+    "Cape Verde Islands",
+    "CAPE VERDE ISLANDS",
+    "Cape Verde"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/25",
+    "v1/voyage-to-terra-australis/c1/26",
+    "v1/voyage-to-terra-australis/c1/30"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q31878253"
+   },
+   "point": {
+    "lon": -24,
+    "lat": 16,
+    "featureId": "wikidata:Q31878253",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "east-and-west-indies",
+   "label": "East and West Indies",
+   "matchNames": [
+    "East and West Indies"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/32",
+    "v1/voyage-to-terra-australis/c2/43",
+    "v1/voyage-to-terra-australis/c2/44"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gerrit-dennis-island",
+   "label": "Gerrit Dennis Island",
+   "matchNames": [
+    "Gerrit Dennis Island",
+    "GERRIT DENNIS ISLE",
+    "Gerrit Denis Isle"
+   ],
+   "units": [
+    "v2/c4/6",
+    "v2/c4/7",
+    "v2/c4/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grand-canary",
+   "label": "Grand Canary",
+   "matchNames": [
+    "Grand Canary"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/16",
+    "v1/voyage-to-terra-australis/c1/20",
+    "v1/voyage-to-terra-australis/c1/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jamaica",
+   "label": "Jamaica",
+   "matchNames": [
+    "Jamaica"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/34",
+    "v1/voyage-to-terra-australis/c2/90",
+    "v2/c3/32"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2526023"
+   },
+   "point": {
+    "lon": -76.8,
+    "lat": 17.98333333333,
+    "featureId": "wikidata:Q2526023",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "keelang",
+   "label": "Keelang",
+   "matchNames": [
+    "Keelang"
+   ],
+   "units": [
+    "v2/c5/22",
+    "v2/c5/23",
+    "v2/c5/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "larentuca",
+   "label": "Larentuca",
+   "matchNames": [
+    "Larentuca"
+   ],
+   "units": [
+    "v2/c1/65",
+    "v2/c1/66",
+    "v2/c1/67"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-britain-2",
+   "label": "NEW BRITAIN",
+   "matchNames": [
+    "NEW BRITAIN"
+   ],
+   "units": [
+    "v2/c3/74",
+    "v2/c4/29",
+    "v2/c4/50"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oratavia",
+   "label": "Oratavia",
+   "matchNames": [
+    "Oratavia"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/11",
+    "v1/voyage-to-terra-australis/c1/12",
+    "v1/voyage-to-terra-australis/c1/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pernambuco",
+   "label": "Pernambuco",
+   "matchNames": [
+    "Pernambuco"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/8",
+    "v1/voyage-to-terra-australis/c2/9",
+    "v1/voyage-to-terra-australis/c2/91"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q40942"
+   },
+   "point": {
+    "lon": -37.81,
+    "lat": -8.34,
+    "featureId": "wikidata:Q40942",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "porta-nova",
+   "label": "Porta Nova",
+   "matchNames": [
+    "Porta Nova"
+   ],
+   "units": [
+    "v2/c2/20",
+    "v2/c2/22",
+    "v2/c2/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "praya",
+   "label": "Praya",
+   "matchNames": [
+    "Praya",
+    "PRAYA"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/37",
+    "v1/voyage-to-terra-australis/c1/38",
+    "v1/voyage-to-terra-australis/c1/41"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "schouten-s-island",
+   "label": "Schouten's Island",
+   "matchNames": [
+    "Schouten's Island"
+   ],
+   "units": [
+    "v2/c3/67",
+    "v2/c4/71",
+    "v2/c6/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "solor",
+   "label": "Solor",
+   "matchNames": [
+    "Solor"
+   ],
+   "units": [
+    "v2/c1/65",
+    "v2/c2/64",
+    "v2/c2/65"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1421494"
+   },
+   "point": {
+    "lon": 122.98388888888888,
+    "lat": -8.47638888888889,
+    "featureId": "wikidata:Q1421494",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "terra-australis",
+   "label": "Terra Australis",
+   "matchNames": [
+    "Terra Australis"
+   ],
+   "units": [
+    "v2/c1/2",
+    "v2/c1/3",
+    "v2/c1/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anthony-cave-s-island",
+   "label": "Anthony Cave's Island",
+   "matchNames": [
+    "Anthony Cave's Island",
+    "ANTHONY CAVE'S ISLAND"
+   ],
+   "units": [
+    "v2/c4/12",
+    "v2/c4/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bencola",
+   "label": "Bencola",
+   "matchNames": [
+    "Bencola"
+   ],
+   "units": [
+    "v2/c5/12",
+    "v2/c5/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bengal",
+   "label": "Bengal",
+   "matchNames": [
+    "Bengal"
+   ],
+   "units": [
+    "v2/c6/5",
+    "v2/c6/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q80338"
+   },
+   "point": {
+    "lon": 88.7311,
+    "lat": 23.9888,
+    "featureId": "wikidata:Q80338",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-orford",
+   "label": "Cape Orford",
+   "matchNames": [
+    "Cape Orford"
+   ],
+   "units": [
+    "v2/c4/31",
+    "v2/c4/32"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q34832261"
+   },
+   "point": {
+    "lon": 152.0775,
+    "lat": -5.45,
+    "featureId": "wikidata:Q34832261",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-st-augustine",
+   "label": "Cape St. Augustine",
+   "matchNames": [
+    "Cape St. Augustine"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/8",
+    "v1/voyage-to-terra-australis/c2/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "channel",
+   "label": "Channel",
+   "matchNames": [
+    "Channel"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/5",
+    "v1/voyage-to-terra-australis/c1/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fetter",
+   "label": "Fetter",
+   "matchNames": [
+    "Fetter"
+   ],
+   "units": [
+    "v2/c3/4",
+    "v2/c3/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "flamborough-head",
+   "label": "Flamborough Head",
+   "matchNames": [
+    "Flamborough Head"
+   ],
+   "units": [
+    "v2/c1/50",
+    "v2/c2/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-william-s-cape",
+   "label": "King William's Cape",
+   "matchNames": [
+    "King William's Cape"
+   ],
+   "units": [
+    "v2/c4/51",
+    "v2/c4/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lancerota",
+   "label": "Lancerota",
+   "matchNames": [
+    "Lancerota"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/8",
+    "v1/voyage-to-terra-australis/c1/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lorantuca",
+   "label": "Lorantuca",
+   "matchNames": [
+    "Lorantuca"
+   ],
+   "units": [
+    "v2/c2/64",
+    "v2/c2/65"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "luca-paros",
+   "label": "Luca Paros",
+   "matchNames": [
+    "Luca Paros"
+   ],
+   "units": [
+    "v2/c3/10",
+    "v2/c3/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "macao",
+   "label": "Macao",
+   "matchNames": [
+    "Macao"
+   ],
+   "units": [
+    "v2/c2/21",
+    "v2/c2/59"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3916279"
+   },
+   "point": {
+    "lon": 113.54611111111112,
+    "lat": 22.200555555555557,
+    "featureId": "wikidata:Q3916279",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "misacomba",
+   "label": "Misacomba",
+   "matchNames": [
+    "Misacomba"
+   ],
+   "units": [
+    "v2/c5/26",
+    "v2/c5/27"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-holland-i",
+   "label": "New Holland I",
+   "matchNames": [
+    "New Holland I"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/71",
+    "v2/c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "newfoundland",
+   "label": "Newfoundland",
+   "matchNames": [
+    "Newfoundland"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/28",
+    "v1/voyage-to-terra-australis/c1/36"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q48335"
+   },
+   "point": {
+    "lon": -56.1249997,
+    "lat": 48.5416666,
+    "featureId": "wikidata:Q48335",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "nova-guinea",
+   "label": "Nova Guinea",
+   "matchNames": [
+    "Nova Guinea"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/21",
+    "v1/account-of-several-plants-collected-in/opening/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pigeon-island",
+   "label": "Pigeon Island",
+   "matchNames": [
+    "Pigeon Island",
+    "PIGEON ISLAND"
+   ],
+   "units": [
+    "v2/c3/47",
+    "v2/c3/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7193295"
+   },
+   "point": {
+    "lon": 113.72611111,
+    "lat": -28.455,
+    "featureId": "wikidata:Q7193295",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pike-of-tenerife",
+   "label": "Pike of Tenerife",
+   "matchNames": [
+    "Pike of Tenerife"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/17",
+    "v1/voyage-to-terra-australis/c1/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-sesial",
+   "label": "Port Sesial",
+   "matchNames": [
+    "Port Sesial"
+   ],
+   "units": [
+    "v2/c1/66",
+    "v2/c1/67"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "potoro",
+   "label": "Potoro",
+   "matchNames": [
+    "Potoro",
+    "POTORO"
+   ],
+   "units": [
+    "v2/c5/19",
+    "v2/c5/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "princes-isle",
+   "label": "Princes Isle",
+   "matchNames": [
+    "Princes Isle",
+    "PRINCES ISLE"
+   ],
+   "units": [
+    "v2/c5/51",
+    "v2/c5/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rio-de-janeiro",
+   "label": "Rio de Janeiro",
+   "matchNames": [
+    "Rio de Janeiro"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/8",
+    "v1/voyage-to-terra-australis/c2/91"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1971157"
+   },
+   "point": {
+    "lon": -43.17777777777778,
+    "lat": -22.908055555555556,
+    "featureId": "wikidata:Q1971157",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "salt-tortuga",
+   "label": "Salt Tortuga",
+   "matchNames": [
+    "Salt Tortuga",
+    "SALT TORTUGA"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/30",
+    "v1/voyage-to-terra-australis/c1/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-r-rich-s-island",
+   "label": "Sir R. Rich's Island",
+   "matchNames": [
+    "Sir R. Rich's Island",
+    "SIR R. RICH'S ISLAND"
+   ],
+   "units": [
+    "v2/c4/61",
+    "v2/c4/62"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "slingers-bay",
+   "label": "Slingers Bay",
+   "matchNames": [
+    "Slingers Bay"
+   ],
+   "units": [
+    "v2/c4/2",
+    "v2/c4/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "south-sea",
+   "label": "South Sea",
+   "matchNames": [
+    "South Sea"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/55",
+    "v1/voyage-to-terra-australis/c3/71"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "squally-island",
+   "label": "Squally Island",
+   "matchNames": [
+    "Squally Island",
+    "SQUALLY ISLAND"
+   ],
+   "units": [
+    "v2/c3/72",
+    "v2/c3/73"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-antonio",
+   "label": "St. Antonio",
+   "matchNames": [
+    "St. Antonio"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/16",
+    "v1/voyage-to-terra-australis/c2/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-john-s-island",
+   "label": "St. John's Island",
+   "matchNames": [
+    "St. John's Island"
+   ],
+   "units": [
+    "v2/c4/19",
+    "v2/c4/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thwart-the-way",
+   "label": "Thwart-the-way",
+   "matchNames": [
+    "Thwart-the-way"
+   ],
+   "units": [
+    "v2/c5/52",
+    "v2/c5/57"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "timor-coast",
+   "label": "Timor coast",
+   "matchNames": [
+    "Timor coast"
+   ],
+   "units": [
+    "v2/c1/26",
+    "v2/c1/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turtle-islands",
+   "label": "Turtle Islands",
+   "matchNames": [
+    "Turtle Islands"
+   ],
+   "units": [
+    "v2/c3/13",
+    "v2/c3/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "turtle-isles",
+   "label": "Turtle Isles",
+   "matchNames": [
+    "Turtle Isles"
+   ],
+   "units": [
+    "v2/c3/10",
+    "v2/c3/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "west-india",
+   "label": "West India",
+   "matchNames": [
+    "West India"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/32",
+    "v1/voyage-to-terra-australis/c2/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abrolho-shoal",
+   "label": "Abrolho Shoal",
+   "matchNames": [
+    "Abrolho Shoal"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abrolho-shoals",
+   "label": "Abrolho Shoals",
+   "matchNames": [
+    "Abrolho Shoals"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abrolhos",
+   "label": "Abrolhos",
+   "matchNames": [
+    "Abrolhos"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/37"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q55364413"
+   },
+   "point": {
+    "lon": 110.6391,
+    "lat": -27.7501,
+    "featureId": "wikidata:Q55364413",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "achin",
+   "label": "Achin",
+   "matchNames": [
+    "Achin"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/55"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "african-shore",
+   "label": "African shore",
+   "matchNames": [
+    "African shore"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "allegrance",
+   "label": "Allegrance",
+   "matchNames": [
+    "Allegrance"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ampoulo",
+   "label": "Ampoulo",
+   "matchNames": [
+    "Ampoulo"
+   ],
+   "units": [
+    "v2/c5/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amsterdam",
+   "label": "Amsterdam",
+   "matchNames": [
+    "Amsterdam"
+   ],
+   "units": [
+    "v2/c6/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anabao-shore",
+   "label": "Anabao shore",
+   "matchNames": [
+    "Anabao shore"
+   ],
+   "units": [
+    "v2/c1/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atlantic-sea",
+   "label": "Atlantic Sea",
+   "matchNames": [
+    "Atlantic Sea"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "babao-bay",
+   "label": "BABAO BAY",
+   "matchNames": [
+    "BABAO BAY"
+   ],
+   "units": [
+    "v2/c5/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "banda-isles",
+   "label": "Banda Isles",
+   "matchNames": [
+    "Banda Isles"
+   ],
+   "units": [
+    "v2/c3/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q739411"
+   },
+   "point": {
+    "lon": 129.91666666667,
+    "lat": -4.5833333333333,
+    "featureId": "wikidata:Q739411",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bay-of-all-saints",
+   "label": "Bay of All Saints",
+   "matchNames": [
+    "Bay of All Saints"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1310944"
+   },
+   "point": {
+    "lon": -38.6,
+    "lat": -12.85,
+    "featureId": "wikidata:Q1310944",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bay-of-bengal",
+   "label": "Bay of Bengal",
+   "matchNames": [
+    "Bay of Bengal"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "benjarr",
+   "label": "Benjarr",
+   "matchNames": [
+    "Benjarr"
+   ],
+   "units": [
+    "v2/c6/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bird-island",
+   "label": "Bird Island",
+   "matchNames": [
+    "Bird Island"
+   ],
+   "units": [
+    "v2/c3/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bird-isle",
+   "label": "Bird Isle",
+   "matchNames": [
+    "Bird Isle"
+   ],
+   "units": [
+    "v2/c3/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "button",
+   "label": "Button",
+   "matchNames": [
+    "Button"
+   ],
+   "units": [
+    "v2/c5/57"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "button-and-cap",
+   "label": "Button and Cap",
+   "matchNames": [
+    "Button and Cap"
+   ],
+   "units": [
+    "v2/c5/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cambusses",
+   "label": "Cambusses",
+   "matchNames": [
+    "Cambusses"
+   ],
+   "units": [
+    "v2/c5/61"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-and-bay-st-george",
+   "label": "CAPE AND BAY ST. GEORGE",
+   "matchNames": [
+    "CAPE AND BAY ST. GEORGE"
+   ],
+   "units": [
+    "v2/c4/27"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-anne",
+   "label": "Cape Anne",
+   "matchNames": [
+    "Cape Anne"
+   ],
+   "units": [
+    "v2/c4/51"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-de-hague",
+   "label": "Cape de Hague",
+   "matchNames": [
+    "Cape de Hague"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-finisterre",
+   "label": "Cape Finisterre",
+   "matchNames": [
+    "Cape Finisterre"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-gloucester",
+   "label": "Cape Gloucester",
+   "matchNames": [
+    "Cape Gloucester"
+   ],
+   "units": [
+    "v2/c4/51"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q34830577"
+   },
+   "point": {
+    "lon": 148.41361111111,
+    "lat": -5.4447222222222,
+    "featureId": "wikidata:Q34830577",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-la-hague",
+   "label": "Cape la Hague",
+   "matchNames": [
+    "Cape la Hague"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-orford-2",
+   "label": "CAPE ORFORD",
+   "matchNames": [
+    "CAPE ORFORD"
+   ],
+   "units": [
+    "v2/c4/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-salvador-2",
+   "label": "CAPE SALVADOR",
+   "matchNames": [
+    "CAPE SALVADOR"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-solomaswer",
+   "label": "Cape Solomaswer",
+   "matchNames": [
+    "Cape Solomaswer"
+   ],
+   "units": [
+    "v2/c3/76"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-st-maries",
+   "label": "Cape St. Maries",
+   "matchNames": [
+    "Cape St. Maries"
+   ],
+   "units": [
+    "v2/c4/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cayman",
+   "label": "Cayman",
+   "matchNames": [
+    "Cayman"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/90"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "celebes",
+   "label": "Celebes",
+   "matchNames": [
+    "Celebes"
+   ],
+   "units": [
+    "v2/c3/44"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3812"
+   },
+   "point": {
+    "lon": 121,
+    "lat": -2,
+    "featureId": "wikidata:Q3812",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ciccale",
+   "label": "Ciccale",
+   "matchNames": [
+    "Ciccale"
+   ],
+   "units": [
+    "v2/c2/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cockle-island",
+   "label": "COCKLE ISLAND",
+   "matchNames": [
+    "COCKLE ISLAND"
+   ],
+   "units": [
+    "v2/c3/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crockadore-island",
+   "label": "Crockadore Island",
+   "matchNames": [
+    "Crockadore Island"
+   ],
+   "units": [
+    "v2/c5/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cross-island",
+   "label": "Cross Island",
+   "matchNames": [
+    "Cross Island"
+   ],
+   "units": [
+    "v2/c1/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crown-island",
+   "label": "Crown Island",
+   "matchNames": [
+    "Crown Island"
+   ],
+   "units": [
+    "v2/c4/60"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2115331"
+   },
+   "point": {
+    "lon": 146.96027777778,
+    "lat": -5.1180555555556,
+    "featureId": "wikidata:Q2115331",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "crown-island-2",
+   "label": "CROWN ISLAND",
+   "matchNames": [
+    "CROWN ISLAND"
+   ],
+   "units": [
+    "v2/c4/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crown-isle",
+   "label": "Crown Isle",
+   "matchNames": [
+    "Crown Isle"
+   ],
+   "units": [
+    "v2/c4/60"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dampier-s-passage-and-islands-on-the-coast-of-new-guinea",
+   "label": "DAMPIER'S PASSAGE AND ISLANDS ON THE COAST OF NEW GUINEA",
+   "matchNames": [
+    "DAMPIER'S PASSAGE AND ISLANDS ON THE COAST OF NEW GUINEA"
+   ],
+   "units": [
+    "v2/c4/53"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "downs",
+   "label": "Downs",
+   "matchNames": [
+    "Downs"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dungeness",
+   "label": "Dungeness",
+   "matchNames": [
+    "Dungeness"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dutch-fort",
+   "label": "Dutch Fort",
+   "matchNames": [
+    "Dutch Fort"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "east-indies",
+   "label": "East Indies",
+   "matchNames": [
+    "East Indies",
+    "East"
+   ],
+   "notNames": [
+    "Canterbury East India ship",
+    "Canterbury East India",
+    "East India Waggoner"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/38"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "enchiehoust",
+   "label": "Enchiehoust",
+   "matchNames": [
+    "Enchiehoust"
+   ],
+   "units": [
+    "v2/c6/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "english-channel",
+   "label": "English Channel",
+   "matchNames": [
+    "English Channel"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q34640"
+   },
+   "point": {
+    "lon": -2,
+    "lat": 50,
+    "featureId": "wikidata:Q34640",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "europe-2",
+   "label": "EUROPE",
+   "matchNames": [
+    "EUROPE"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fayal",
+   "label": "Fayal",
+   "matchNames": [
+    "Fayal"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fogo",
+   "label": "Fogo",
+   "matchNames": [
+    "Fogo"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/47"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fort-st-george",
+   "label": "Fort St. George",
+   "matchNames": [
+    "Fort St. George"
+   ],
+   "units": [
+    "v2/c5/59"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1438739"
+   },
+   "point": {
+    "lon": 80.28694444,
+    "lat": 13.07972222,
+    "featureId": "wikidata:Q1438739",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "forteventura",
+   "label": "Forteventura",
+   "matchNames": [
+    "Forteventura"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gambia",
+   "label": "Gambia",
+   "matchNames": [
+    "Gambia"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1005"
+   },
+   "point": {
+    "lon": -15.5,
+    "lat": 13.5,
+    "featureId": "wikidata:Q1005",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gomera",
+   "label": "Gomera",
+   "matchNames": [
+    "Gomera"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goram",
+   "label": "Goram",
+   "matchNames": [
+    "Goram"
+   ],
+   "units": [
+    "v2/c3/36"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11905047"
+   },
+   "point": {
+    "lon": 131.412778,
+    "lat": -4.006667,
+    "featureId": "wikidata:Q11905047",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "holland",
+   "label": "Holland",
+   "matchNames": [
+    "Holland"
+   ],
+   "units": [
+    "v2/c5/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "island-of-ascension",
+   "label": "ISLAND OF ASCENSION",
+   "matchNames": [
+    "ISLAND OF ASCENSION"
+   ],
+   "units": [
+    "v2/c6/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "island-of-mayo",
+   "label": "Island of Mayo",
+   "matchNames": [
+    "Island of Mayo",
+    "isle of Mayo"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kosiway",
+   "label": "Kosiway",
+   "matchNames": [
+    "Kosiway"
+   ],
+   "units": [
+    "v2/c3/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lagoa",
+   "label": "Lagoa",
+   "matchNames": [
+    "Lagoa"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lake-of-gennesareth",
+   "label": "Lake of Gennesareth",
+   "matchNames": [
+    "Lake of Gennesareth"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "laphao-bay",
+   "label": "Laphao Bay",
+   "matchNames": [
+    "Laphao Bay"
+   ],
+   "units": [
+    "v2/c1/60"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "laphao-bay-2",
+   "label": "LAPHAO BAY",
+   "matchNames": [
+    "LAPHAO BAY"
+   ],
+   "units": [
+    "v2/c1/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lisbon",
+   "label": "Lisbon",
+   "matchNames": [
+    "Lisbon"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q597"
+   },
+   "point": {
+    "lon": -9.139016,
+    "lat": 38.708042,
+    "featureId": "wikidata:Q597",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "long-island",
+   "label": "Long island",
+   "matchNames": [
+    "Long island"
+   ],
+   "units": [
+    "v2/c4/60"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "long-island-2",
+   "label": "LONG ISLAND",
+   "matchNames": [
+    "LONG ISLAND"
+   ],
+   "units": [
+    "v2/c4/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lortribie",
+   "label": "Lortribie",
+   "matchNames": [
+    "Lortribie"
+   ],
+   "units": [
+    "v2/c2/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "madagascar",
+   "label": "Madagascar",
+   "matchNames": [
+    "Madagascar"
+   ],
+   "units": [
+    "v2/c6/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1019"
+   },
+   "point": {
+    "lon": 47,
+    "lat": -20,
+    "featureId": "wikidata:Q1019",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "magellanic-strait",
+   "label": "Magellanic Strait",
+   "matchNames": [
+    "Magellanic Strait"
+   ],
+   "units": [
+    "v2/c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "malacca",
+   "label": "Malacca",
+   "matchNames": [
+    "Malacca"
+   ],
+   "units": [
+    "v2/c6/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q61089"
+   },
+   "point": {
+    "lon": 102.25111111111,
+    "lat": 2.1888888888889,
+    "featureId": "wikidata:Q61089",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mansheters-island",
+   "label": "Mansheters Island",
+   "matchNames": [
+    "Mansheters Island"
+   ],
+   "units": [
+    "v2/c5/61"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matthias",
+   "label": "Matthias",
+   "matchNames": [
+    "Matthias"
+   ],
+   "units": [
+    "v2/c3/71"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matthias-isle",
+   "label": "Matthias Isle",
+   "matchNames": [
+    "Matthias Isle"
+   ],
+   "units": [
+    "v2/c3/73"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mayo-road",
+   "label": "Mayo Road",
+   "matchNames": [
+    "Mayo Road"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/38"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "menippe",
+   "label": "Menippe",
+   "matchNames": [
+    "Menippe"
+   ],
+   "units": [
+    "v2/c5/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mindanao",
+   "label": "Mindanao",
+   "matchNames": [
+    "Mindanao"
+   ],
+   "units": [
+    "v2/c3/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "misacombi",
+   "label": "MISACOMBI",
+   "matchNames": [
+    "MISACOMBI"
+   ],
+   "units": [
+    "v2/c5/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "misicomba-or-omba-pintare",
+   "label": "Misicomba (or Omba) Pintare",
+   "matchNames": [
+    "Misicomba (or Omba) Pintare"
+   ],
+   "units": [
+    "v2/c1/48"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mohoh-insulae-timor",
+   "label": "Mohoh Insulae Timor",
+   "matchNames": [
+    "Mohoh Insulae Timor"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/opening/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mount-gloucester",
+   "label": "Mount Gloucester",
+   "matchNames": [
+    "Mount Gloucester"
+   ],
+   "units": [
+    "v2/c4/51"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "namquimal",
+   "label": "Namquimal",
+   "matchNames": [
+    "Namquimal"
+   ],
+   "units": [
+    "v2/c2/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "palma",
+   "label": "Palma",
+   "matchNames": [
+    "Palma"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "panama",
+   "label": "Panama",
+   "matchNames": [
+    "Panama"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q804"
+   },
+   "point": {
+    "lon": -80.366667,
+    "lat": 8.616667,
+    "featureId": "wikidata:Q804",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pinose",
+   "label": "Pinose",
+   "matchNames": [
+    "Pinose"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "plymouth",
+   "label": "Plymouth",
+   "matchNames": [
+    "Plymouth"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pobumbie",
+   "label": "Pobumbie",
+   "matchNames": [
+    "Pobumbie"
+   ],
+   "units": [
+    "v2/c2/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-babao",
+   "label": "Port Babao",
+   "matchNames": [
+    "Port Babao"
+   ],
+   "units": [
+    "v2/c3/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-ciccale",
+   "label": "PORT CICCALE",
+   "matchNames": [
+    "PORT CICCALE"
+   ],
+   "units": [
+    "v2/c2/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-montague",
+   "label": "port Montague",
+   "matchNames": [
+    "port Montague"
+   ],
+   "units": [
+    "v2/c4/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-montague-2",
+   "label": "Port Montague",
+   "matchNames": [
+    "Port Montague"
+   ],
+   "units": [
+    "v2/c4/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q104329733"
+   },
+   "point": {
+    "lon": 150.79472222222222,
+    "lat": -6.026388888888889,
+    "featureId": "wikidata:Q104329733",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "port-montague-3",
+   "label": "PORT MONTAGUE",
+   "matchNames": [
+    "PORT MONTAGUE"
+   ],
+   "units": [
+    "v2/c4/44"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-sesial-2",
+   "label": "port Sesial",
+   "matchNames": [
+    "port Sesial"
+   ],
+   "units": [
+    "v2/c1/64"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-sesial-3",
+   "label": "PORT SESIAL",
+   "matchNames": [
+    "PORT SESIAL"
+   ],
+   "units": [
+    "v2/c1/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "porto-del-roy-de-portugal",
+   "label": "Porto del Roy de Portugal",
+   "matchNames": [
+    "Porto del Roy de Portugal"
+   ],
+   "units": [
+    "v2/c1/67"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pulo-baby",
+   "label": "Pulo Baby",
+   "matchNames": [
+    "Pulo Baby"
+   ],
+   "units": [
+    "v2/c5/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pulo-sabuda-2",
+   "label": "PULO SABUDA",
+   "matchNames": [
+    "PULO SABUDA"
+   ],
+   "units": [
+    "v2/c3/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "river-of-plate",
+   "label": "river of Plate",
+   "matchNames": [
+    "river of Plate"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/75"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rosemary-islands",
+   "label": "Rosemary Islands",
+   "matchNames": [
+    "Rosemary Islands"
+   ],
+   "units": [
+    "v2/c1/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santa-cruz-in-tenerife",
+   "label": "SANTA CRUZ IN TENERIFE",
+   "matchNames": [
+    "SANTA CRUZ IN TENERIFE"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sesial",
+   "label": "Sesial",
+   "matchNames": [
+    "Sesial"
+   ],
+   "units": [
+    "v2/c1/67"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shark-s-bay-2",
+   "label": "SHARK'S BAY",
+   "matchNames": [
+    "SHARK'S BAY"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/38"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-george-rook-s-island",
+   "label": "Sir George Rook's Island",
+   "matchNames": [
+    "Sir George Rook's Island"
+   ],
+   "units": [
+    "v2/c4/55"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-george-rook-s-island-2",
+   "label": "SIR GEORGE ROOK'S ISLAND",
+   "matchNames": [
+    "SIR GEORGE ROOK'S ISLAND"
+   ],
+   "units": [
+    "v2/c4/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "slingers-bay-2",
+   "label": "SLINGERS BAY",
+   "matchNames": [
+    "SLINGERS BAY"
+   ],
+   "units": [
+    "v2/c4/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "south-seas",
+   "label": "South Seas",
+   "matchNames": [
+    "South Seas"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spithead",
+   "label": "Spithead",
+   "matchNames": [
+    "Spithead"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1783560"
+   },
+   "point": {
+    "lon": -1.13667,
+    "lat": 50.7514,
+    "featureId": "wikidata:Q1783560",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-barbara",
+   "label": "St. Barbara",
+   "matchNames": [
+    "St. Barbara"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-diego",
+   "label": "St. Diego",
+   "matchNames": [
+    "St. Diego"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-francis",
+   "label": "St. Francis",
+   "matchNames": [
+    "St. Francis"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-george-s-bay",
+   "label": "St. George's Bay",
+   "matchNames": [
+    "St. George's Bay"
+   ],
+   "units": [
+    "v2/c4/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-george-s-isle",
+   "label": "St. George's Isle",
+   "matchNames": [
+    "St. George's Isle"
+   ],
+   "units": [
+    "v2/c4/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-helena",
+   "label": "St. Helena",
+   "matchNames": [
+    "St. Helena"
+   ],
+   "units": [
+    "v1/preface/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q34497"
+   },
+   "point": {
+    "lon": -5.715,
+    "lat": -15.965,
+    "featureId": "wikidata:Q34497",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-helena-road",
+   "label": "St. Helena Road",
+   "matchNames": [
+    "St. Helena Road"
+   ],
+   "units": [
+    "v2/c6/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-jago-road",
+   "label": "St. Jago Road",
+   "matchNames": [
+    "St. Jago Road"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/47"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-john-s-isle",
+   "label": "St. John's Isle",
+   "matchNames": [
+    "St. John's Isle"
+   ],
+   "units": [
+    "v2/c4/75"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-paul",
+   "label": "St. Paul",
+   "matchNames": [
+    "St. Paul"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/91"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-magellan",
+   "label": "Straits of Magellan",
+   "matchNames": [
+    "Straits of Magellan"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/75"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-malacca",
+   "label": "Straits of Malacca",
+   "matchNames": [
+    "Straits of Malacca"
+   ],
+   "units": [
+    "v2/c6/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ternate",
+   "label": "Ternate",
+   "matchNames": [
+    "Ternate"
+   ],
+   "units": [
+    "v2/c5/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q333483"
+   },
+   "point": {
+    "lon": 127.341388888889,
+    "lat": 0.809441666666667,
+    "featureId": "wikidata:Q333483",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "the-lizard",
+   "label": "the Lizard",
+   "matchNames": [
+    "the Lizard"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-main-of-new-guinea",
+   "label": "THE MAIN OF NEW GUINEA",
+   "matchNames": [
+    "THE MAIN OF NEW GUINEA"
+   ],
+   "units": [
+    "v2/c3/75"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thwart-the-way-island",
+   "label": "THWART-THE-WAY ISLAND",
+   "matchNames": [
+    "THWART-THE-WAY ISLAND"
+   ],
+   "units": [
+    "v2/c5/51"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tierra-del-fuego",
+   "label": "Tierra del Fuego",
+   "matchNames": [
+    "Tierra del Fuego"
+   ],
+   "units": [
+    "v2/c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tristan-d-acunha",
+   "label": "Tristan d'Acunha",
+   "matchNames": [
+    "Tristan d'Acunha"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220982"
+   },
+   "point": {
+    "lon": -12.3,
+    "lat": -37.15,
+    "featureId": "wikidata:Q220982",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "white-island",
+   "label": "White Island",
+   "matchNames": [
+    "White Island"
+   ],
+   "units": [
+    "v2/c3/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-schouten-s-island",
+   "label": "William Schouten's Island",
+   "matchNames": [
+    "William Schouten's Island"
+   ],
+   "units": [
+    "v2/c3/64"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wishart-s-island",
+   "label": "Wishart's Island",
+   "matchNames": [
+    "Wishart's Island"
+   ],
+   "units": [
+    "v2/c3/71"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wishart-s-isle",
+   "label": "Wishart's Isle",
+   "matchNames": [
+    "Wishart's Isle"
+   ],
+   "units": [
+    "v2/c3/78"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zealand",
+   "label": "Zealand",
+   "matchNames": [
+    "Zealand"
+   ],
+   "units": [
+    "v2/c6/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [],
+ "groups": [
+  {
+   "key": "indians",
+   "label": "Indians",
+   "matchNames": [
+    "Indians"
+   ],
+   "units": [
+    "v2/c1/32",
+    "v2/c1/36",
+    "v2/c1/38",
+    "v2/c1/69",
+    "v2/c2/20",
+    "v2/c2/22",
+    "v2/c2/23",
+    "v2/c2/54",
+    "v2/c2/58",
+    "v2/c2/59",
+    "v2/c3/34",
+    "v2/c4/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "europeans",
+   "label": "Europeans",
+   "matchNames": [
+    "Europeans"
+   ],
+   "units": [
+    "v1/preface/1",
+    "v2/c1/38",
+    "v2/c1/72",
+    "v2/c2/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kupang",
+   "label": "Kupang",
+   "matchNames": [
+    "Kupang"
+   ],
+   "units": [
+    "v2/c1/35",
+    "v2/c2/4",
+    "v2/c2/58",
+    "v2/c2/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spaniards",
+   "label": "Spaniards",
+   "matchNames": [
+    "Spaniards"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/18",
+    "v1/voyage-to-terra-australis/c2/90",
+    "v2/c2/28"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jesuits",
+   "label": "Jesuits",
+   "matchNames": [
+    "Jesuits"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/18",
+    "v1/voyage-to-terra-australis/c2/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kupangayans",
+   "label": "Kupangayans",
+   "matchNames": [
+    "Kupangayans"
+   ],
+   "units": [
+    "v2/c2/58",
+    "v2/c2/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "malayans",
+   "label": "Malayans",
+   "matchNames": [
+    "Malayans"
+   ],
+   "units": [
+    "v2/c2/12",
+    "v2/c3/36"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-hollanders",
+   "label": "New Hollanders",
+   "matchNames": [
+    "New Hollanders"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/69",
+    "v2/c1/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amabia",
+   "label": "Amabia",
+   "matchNames": [
+    "Amabia"
+   ],
+   "units": [
+    "v2/c2/58"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amabie",
+   "label": "Amabie",
+   "matchNames": [
+    "Amabie"
+   ],
+   "units": [
+    "v2/c2/58"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anamabeans",
+   "label": "Anamabeans",
+   "matchNames": [
+    "Anamabeans"
+   ],
+   "units": [
+    "v2/c1/42"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carmelites",
+   "label": "Carmelites",
+   "matchNames": [
+    "Carmelites"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ceramers",
+   "label": "Ceramers",
+   "matchNames": [
+    "Ceramers"
+   ],
+   "units": [
+    "v2/c5/21"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "company",
+   "label": "Company",
+   "matchNames": [
+    "Company"
+   ],
+   "units": [
+    "v2/c2/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dominicans",
+   "label": "Dominicans",
+   "matchNames": [
+    "Dominicans"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "east-india-company",
+   "label": "East India Company",
+   "matchNames": [
+    "East India Company"
+   ],
+   "units": [
+    "v2/c1/38"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "franciscans",
+   "label": "Franciscans",
+   "matchNames": [
+    "Franciscans"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greeks",
+   "label": "Greeks",
+   "matchNames": [
+    "Greeks"
+   ],
+   "units": [
+    "v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hottentots",
+   "label": "Hottentots",
+   "matchNames": [
+    "Hottentots"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/67"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inquisition",
+   "label": "Inquisition",
+   "matchNames": [
+    "Inquisition"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lancaster",
+   "label": "Lancaster",
+   "matchNames": [
+    "Lancaster"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c2/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mindanayans",
+   "label": "Mindanayans",
+   "matchNames": [
+    "Mindanayans"
+   ],
+   "units": [
+    "v2/c3/34"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-east-india-company",
+   "label": "New-East-India Company",
+   "matchNames": [
+    "New-East-India Company"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c3/25"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spain",
+   "label": "Spain",
+   "matchNames": [
+    "Spain"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-austin",
+   "label": "St. Austin",
+   "matchNames": [
+    "St. Austin"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-dominick",
+   "label": "St. Dominick",
+   "matchNames": [
+    "St. Dominick"
+   ],
+   "units": [
+    "v1/voyage-to-terra-australis/c1/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Portuguese",
+   "kind": "other"
+  },
+  {
+   "label": "Dutch",
+   "kind": "other"
+  },
+  {
+   "label": "English",
+   "kind": "other"
+  },
+  {
+   "label": "French",
+   "kind": "other"
+  },
+  {
+   "label": "India",
+   "kind": "other"
+  },
+  {
+   "label": "the Line",
+   "kind": "other"
+  },
+  {
+   "label": "Englishmen",
+   "kind": "no name"
+  },
+  {
+   "label": "Voyage round the World",
+   "kind": "other"
+  },
+  {
+   "label": "A BURNING ISLAND",
+   "kind": "other"
+  },
+  {
+   "label": "A STRANGE SPOUT",
+   "kind": "other"
+  },
+  {
+   "label": "Anglesey",
+   "kind": "other"
+  },
+  {
+   "label": "ANOTHER ABROLHO SHOAL AND STORM",
+   "kind": "other"
+  },
+  {
+   "label": "Antelope",
+   "kind": "other"
+  },
+  {
+   "label": "Antelope of London",
+   "kind": "other"
+  },
+  {
+   "label": "Brasiliana",
+   "kind": "other"
+  },
+  {
+   "label": "Brazilian",
+   "kind": "other"
+  },
+  {
+   "label": "BRAZILIAN",
+   "kind": "other"
+  },
+  {
+   "label": "Breynii",
+   "kind": "other"
+  },
+  {
+   "label": "Canterbury",
+   "kind": "other"
+  },
+  {
+   "label": "Canterbury East India",
+   "kind": "other"
+  },
+  {
+   "label": "Canterbury East India ship",
+   "kind": "other"
+  },
+  {
+   "label": "Chinese",
+   "kind": "other"
+  },
+  {
+   "label": "Cygnet",
+   "kind": "other"
+  },
+  {
+   "label": "Dutch fort",
+   "kind": "no name"
+  },
+  {
+   "label": "East India Waggoner",
+   "kind": "other"
+  },
+  {
+   "label": "East-Indiamen",
+   "kind": "other"
+  },
+  {
+   "label": "European",
+   "kind": "other"
+  },
+  {
+   "label": "FOGO",
+   "kind": "other"
+  },
+  {
+   "label": "French king",
+   "kind": "other"
+  },
+  {
+   "label": "Guaperva maxima caudata",
+   "kind": "other"
+  },
+  {
+   "label": "Hastings",
+   "kind": "other"
+  },
+  {
+   "label": "Javians",
+   "kind": "other"
+  },
+  {
+   "label": "King of England",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "King of Portugal",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Lizard",
+   "kind": "other"
+  },
+  {
+   "label": "Malayan",
+   "kind": "other"
+  },
+  {
+   "label": "Newport of London",
+   "kind": "other"
+  },
+  {
+   "label": "Roebuck",
+   "kind": "other"
+  },
+  {
+   "label": "SMALL ISLANDS",
+   "kind": "other"
+  },
+  {
+   "label": "THE TRYAL ROCKS",
+   "kind": "other"
+  },
+  {
+   "label": "Tropic of Capricorn",
+   "kind": "other"
+  },
+  {
+   "label": "Tuscany",
+   "kind": "other"
+  },
+  {
+   "label": "Waiela",
+   "kind": "other"
+  },
+  {
+   "label": "Willughby's Ichthyol",
+   "kind": "other"
+  },
+  {
+   "label": "Cape of Good Hope",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Hammond",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "St.John",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Indies",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Cape St",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Campeachy",
+   "kind": "printed only inside a longer name"
+  }
+ ]
+}

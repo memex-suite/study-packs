@@ -1,0 +1,2726 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "eiriks-saga-rauda",
+ "editionId": "sephton-gutenberg-eiriks-saga-rauda",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-16",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-16",
+ "setting": {
+  "startYear": 980,
+  "endYear": 1030
+ },
+ "counts": {
+  "people": 87,
+  "places": 89,
+  "events": 1,
+  "groups": 5,
+  "identified": 3,
+  "located": 14
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c8",
+   "c15"
+  ],
+  "reference": {
+   "names": 67,
+   "recurring": 18
+  },
+  "coverage": 1,
+  "correctness": 0.9861,
+  "checkedEntries": 72
+ },
+ "people": [
+  {
+   "key": "karlsefni",
+   "label": "Karlsefni",
+   "matchNames": [
+    "Karlsefni"
+   ],
+   "units": [
+    "c6/1",
+    "c7/1",
+    "c7/4",
+    "c8/1",
+    "c8/3",
+    "c9/1",
+    "c10/1",
+    "c11/1",
+    "c12/1",
+    "c13/1",
+    "c13/2",
+    "c13/3",
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorbjorn",
+   "label": "Thorbjorn",
+   "matchNames": [
+    "Thorbjorn"
+   ],
+   "units": [
+    "c1/1",
+    "c2/1",
+    "c3/1",
+    "c3/3",
+    "c3/4",
+    "c4/2",
+    "c5/1",
+    "c7/1",
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eirik",
+   "label": "Eirik",
+   "matchNames": [
+    "Eirik"
+   ],
+   "units": [
+    "c2/1",
+    "c3/4",
+    "c4/1",
+    "c4/2",
+    "c5/1",
+    "c6/1",
+    "c7/1",
+    "c7/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "snorri",
+   "label": "Snorri",
+   "matchNames": [
+    "Snorri"
+   ],
+   "units": [
+    "c6/1",
+    "c7/1",
+    "c9/1",
+    "c10/1",
+    "c11/1",
+    "c12/1",
+    "c13/3",
+    "c15/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q141585628"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thorhall",
+   "label": "Thorhall",
+   "matchNames": [
+    "Thorhall"
+   ],
+   "units": [
+    "c6/1",
+    "c7/1",
+    "c7/4",
+    "c8/1",
+    "c8/3",
+    "c8/5",
+    "c12/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bjarni",
+   "label": "Bjarni",
+   "matchNames": [
+    "Bjarni"
+   ],
+   "units": [
+    "c6/1",
+    "c7/1",
+    "c7/4",
+    "c9/1",
+    "c12/1",
+    "c14/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eirik-the-red",
+   "label": "Eirik the Red",
+   "matchNames": [
+    "Eirik the Red"
+   ],
+   "units": [
+    "c3/3",
+    "c6/1",
+    "c7/1",
+    "c13/1",
+    "c13/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gudrid",
+   "label": "Gudrid",
+   "matchNames": [
+    "Gudrid"
+   ],
+   "units": [
+    "c3/1",
+    "c3/4",
+    "c5/1",
+    "c6/1",
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgeir",
+   "label": "Thorgeir",
+   "matchNames": [
+    "Thorgeir"
+   ],
+   "units": [
+    "c1/1",
+    "c2/1",
+    "c3/1",
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorstein",
+   "label": "Thorstein",
+   "matchNames": [
+    "Thorstein"
+   ],
+   "units": [
+    "c1/1",
+    "c4/1",
+    "c4/2",
+    "c5/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "freydis",
+   "label": "Freydis",
+   "matchNames": [
+    "Freydis"
+   ],
+   "units": [
+    "c7/1",
+    "c11/1",
+    "c12/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "halldis",
+   "label": "Halldis",
+   "matchNames": [
+    "Halldis"
+   ],
+   "units": [
+    "c3/1",
+    "c3/3",
+    "c3/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "leif",
+   "label": "Leif",
+   "matchNames": [
+    "Leif the Lucky",
+    "Leif"
+   ],
+   "units": [
+    "c4/1",
+    "c4/2",
+    "c7/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q42838"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thorbrand",
+   "label": "Thorbrand",
+   "matchNames": [
+    "Thorbrand"
+   ],
+   "units": [
+    "c2/1",
+    "c6/1",
+    "c11/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorvald",
+   "label": "Thorvald",
+   "matchNames": [
+    "Thorvald"
+   ],
+   "units": [
+    "c2/1",
+    "c7/1",
+    "c13/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grimolf",
+   "label": "Grimolf",
+   "matchNames": [
+    "Grimolf"
+   ],
+   "units": [
+    "c6/1",
+    "c14/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-olaf-tryggvason",
+   "label": "King Olaf Tryggvason",
+   "matchNames": [
+    "King Olaf Tryggvason"
+   ],
+   "units": [
+    "c4/1",
+    "c7/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "one-footer",
+   "label": "One-footer",
+   "matchNames": [
+    "One-footer"
+   ],
+   "units": [
+    "c13/1",
+    "c13/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orm",
+   "label": "Orm",
+   "matchNames": [
+    "Orm"
+   ],
+   "units": [
+    "c3/1",
+    "c3/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thjodhild",
+   "label": "Thjodhild",
+   "matchNames": [
+    "Thjodhild"
+   ],
+   "units": [
+    "c2/1",
+    "c4/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorbjorg",
+   "label": "Thorbjorg",
+   "matchNames": [
+    "Thorbjorg"
+   ],
+   "units": [
+    "c2/1",
+    "c3/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorbjorn-vifilsson",
+   "label": "Thorbjorn Vifilsson",
+   "matchNames": [
+    "Thorbjorn Vifilsson"
+   ],
+   "units": [
+    "c2/1",
+    "c3/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorkell",
+   "label": "Thorkell",
+   "matchNames": [
+    "Thorkell"
+   ],
+   "units": [
+    "c3/3",
+    "c3/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorun",
+   "label": "Thorun",
+   "matchNames": [
+    "Thorun"
+   ],
+   "units": [
+    "c6/1",
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vigfusson",
+   "label": "Vigfusson",
+   "matchNames": [
+    "Vigfusson"
+   ],
+   "units": [
+    "c13/4",
+    "c15/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arnora",
+   "label": "Arnora",
+   "matchNames": [
+    "Arnora"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aslak",
+   "label": "Aslak",
+   "matchNames": [
+    "Aslak"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aud",
+   "label": "Aud",
+   "matchNames": [
+    "Aud"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aud-the-deep-minded",
+   "label": "Aud the Deep-minded",
+   "matchNames": [
+    "Aud the Deep-minded"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "avalldamon",
+   "label": "Avalldamon",
+   "matchNames": [
+    "Avalldamon"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bjarn",
+   "label": "Bjarn",
+   "matchNames": [
+    "Bjarn"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bjorn",
+   "label": "Bjorn",
+   "matchNames": [
+    "Bjorn"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bjorn-the-ungartered",
+   "label": "Bjorn the Ungartered",
+   "matchNames": [
+    "Bjorn the Ungartered"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brand",
+   "label": "Brand",
+   "matchNames": [
+    "Brand"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carl-christian-rafn",
+   "label": "Carl Christian Rafn",
+   "matchNames": [
+    "Carl Christian Rafn"
+   ],
+   "units": [
+    "c15/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "einar",
+   "label": "Einar",
+   "matchNames": [
+    "Einar"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyjolf",
+   "label": "Eyjolf",
+   "matchNames": [
+    "Eyjolf"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyjolf-the-foul",
+   "label": "Eyjolf the Foul",
+   "matchNames": [
+    "Eyjolf the Foul"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eystein-the-rattler",
+   "label": "Eystein the Rattler",
+   "matchNames": [
+    "Eystein the Rattler"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyvind-the-easterling",
+   "label": "Eyvind the Easterling",
+   "matchNames": [
+    "Eyvind the Easterling"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gamli",
+   "label": "Gamli",
+   "matchNames": [
+    "Gamli"
+   ],
+   "units": [
+    "c6/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "garth",
+   "label": "Garth",
+   "matchNames": [
+    "Garth"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gerstein",
+   "label": "Gerstein",
+   "matchNames": [
+    "Gerstein"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grelad",
+   "label": "Grelad",
+   "matchNames": [
+    "Grelad"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gro",
+   "label": "Gro",
+   "matchNames": [
+    "Gro"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gudbrand-vigfusson",
+   "label": "Gudbrand Vigfusson",
+   "matchNames": [
+    "Gudbrand Vigfusson"
+   ],
+   "units": [
+    "c15/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gudred",
+   "label": "Gudred",
+   "matchNames": [
+    "Gudred"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnbjorn",
+   "label": "Gunnbjorn",
+   "matchNames": [
+    "Gunnbjorn"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hækja",
+   "label": "Hækja",
+   "matchNames": [
+    "Hækja"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "haki",
+   "label": "Haki",
+   "matchNames": [
+    "Haki"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "halfdan-whiteleg",
+   "label": "Halfdan Whiteleg",
+   "matchNames": [
+    "Halfdan Whiteleg"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hallfrid",
+   "label": "Hallfrid",
+   "matchNames": [
+    "Hallfrid"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hallveig",
+   "label": "Hallveig",
+   "matchNames": [
+    "Hallveig"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helgi",
+   "label": "Helgi",
+   "matchNames": [
+    "Helgi"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helgi-the-lean",
+   "label": "Helgi the Lean",
+   "matchNames": [
+    "Helgi the Lean"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hrafn-the-dueller",
+   "label": "Hrafn the Dueller",
+   "matchNames": [
+    "Hrafn the Dueller"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "illugi",
+   "label": "Illugi",
+   "matchNames": [
+    "Illugi"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ingjald",
+   "label": "Ingjald",
+   "matchNames": [
+    "Ingjald"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ingolf",
+   "label": "Ingolf",
+   "matchNames": [
+    "Ingolf"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ketil-flatnose",
+   "label": "Ketil Flatnose",
+   "matchNames": [
+    "Ketil Flatnose"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ketil-thistil",
+   "label": "Ketil-Thistil",
+   "matchNames": [
+    "Ketil-Thistil"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "litilvolva",
+   "label": "Litilvolva",
+   "matchNames": [
+    "Litilvolva"
+   ],
+   "units": [
+    "c3/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "odd-of-jorfi",
+   "label": "Odd of Jorfi",
+   "matchNames": [
+    "Odd of Jorfi"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "olaf",
+   "label": "Olaf",
+   "matchNames": [
+    "Olaf"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "redbeard",
+   "label": "Redbeard",
+   "matchNames": [
+    "Redbeard"
+   ],
+   "units": [
+    "c7/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "runolf",
+   "label": "Runolf",
+   "matchNames": [
+    "Runolf"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigmund",
+   "label": "Sigmund",
+   "matchNames": [
+    "Sigmund"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigrid",
+   "label": "Sigrid",
+   "matchNames": [
+    "Sigrid"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigurd-the-great",
+   "label": "Sigurd the Great",
+   "matchNames": [
+    "Sigurd the Great"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "styr",
+   "label": "Styr",
+   "matchNames": [
+    "Styr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thor",
+   "label": "Thor",
+   "matchNames": [
+    "Thor"
+   ],
+   "units": [
+    "c7/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thord-gellir",
+   "label": "Thord Gellir",
+   "matchNames": [
+    "Thord Gellir"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thord-horsehead",
+   "label": "Thord Horsehead",
+   "matchNames": [
+    "Thord Horsehead"
+   ],
+   "units": [
+    "c6/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorfinn",
+   "label": "Thorfinn",
+   "matchNames": [
+    "Thorfinn"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorfinn-karlsefni",
+   "label": "Thorfinn Karlsefni",
+   "matchNames": [
+    "Thorfinn Karlsefni"
+   ],
+   "units": [
+    "c6/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q137732"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thorgeir-vifilsson",
+   "label": "Thorgeir Vifilsson",
+   "matchNames": [
+    "Thorgeir Vifilsson"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgest",
+   "label": "Thorgest",
+   "matchNames": [
+    "Thorgest"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorid",
+   "label": "Thorid",
+   "matchNames": [
+    "Thorid"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorlak",
+   "label": "Thorlak",
+   "matchNames": [
+    "Thorlak"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorstein-the-red",
+   "label": "Thorstein the Red",
+   "matchNames": [
+    "Thorstein the Red"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorvard",
+   "label": "Thorvard",
+   "matchNames": [
+    "Thorvard"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ulf-the-crow",
+   "label": "Ulf the Crow",
+   "matchNames": [
+    "Ulf the Crow"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "uvœgi",
+   "label": "Uvœgi",
+   "matchNames": [
+    "Uvœgi"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valldidida",
+   "label": "Valldidida",
+   "matchNames": [
+    "Valldidida"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vifil",
+   "label": "Vifil",
+   "matchNames": [
+    "Vifil"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vœtilldi",
+   "label": "Vœtilldi",
+   "matchNames": [
+    "Vœtilldi"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yngvild",
+   "label": "Yngvild",
+   "matchNames": [
+    "Yngvild"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "greenland",
+   "label": "Greenland",
+   "matchNames": [
+    "Greenland"
+   ],
+   "units": [
+    "c2/1",
+    "c3/3",
+    "c3/4",
+    "c4/1",
+    "c5/1",
+    "c6/1",
+    "c7/1",
+    "c13/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4148644"
+   },
+   "point": {
+    "lon": -40,
+    "lat": 72,
+    "featureId": "wikidata:Q4148644",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "iceland",
+   "label": "Iceland",
+   "matchNames": [
+    "Iceland"
+   ],
+   "units": [
+    "c1/1",
+    "c2/1",
+    "c3/1",
+    "c3/4",
+    "c4/2",
+    "c6/1",
+    "c14/1",
+    "c15/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3740828"
+   },
+   "point": {
+    "lon": -18,
+    "lat": 65,
+    "featureId": "wikidata:Q3740828",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "brattahlid",
+   "label": "Brattahlid",
+   "matchNames": [
+    "Brattahlid"
+   ],
+   "units": [
+    "c3/4",
+    "c4/1",
+    "c5/1",
+    "c6/1",
+    "c7/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eiriksfjordr",
+   "label": "Eiriksfjordr",
+   "matchNames": [
+    "Eiriksfjordr"
+   ],
+   "units": [
+    "c2/1",
+    "c4/1",
+    "c4/2",
+    "c5/1",
+    "c6/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "furdustrandir",
+   "label": "Furdustrandir",
+   "matchNames": [
+    "Furdustrandir"
+   ],
+   "units": [
+    "c7/1",
+    "c8/1",
+    "c8/4",
+    "c8/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hop",
+   "label": "Hop",
+   "matchNames": [
+    "Hop"
+   ],
+   "units": [
+    "c9/1",
+    "c12/1",
+    "c13/3",
+    "c15/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kjalarnes",
+   "label": "Kjalarnes",
+   "matchNames": [
+    "Kjalarnes"
+   ],
+   "units": [
+    "c8/1",
+    "c8/5",
+    "c12/1",
+    "c15/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norway",
+   "label": "Norway",
+   "matchNames": [
+    "Norway"
+   ],
+   "units": [
+    "c1/1",
+    "c2/1",
+    "c3/1",
+    "c4/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q20"
+   },
+   "point": {
+    "lon": 10.683333333333334,
+    "lat": 59.93333333333333,
+    "featureId": "wikidata:Q20",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "straumsfjordr",
+   "label": "Straumsfjordr",
+   "matchNames": [
+    "Straumsfjordr"
+   ],
+   "units": [
+    "c7/4",
+    "c12/1",
+    "c13/3",
+    "c15/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "breidafjordr",
+   "label": "Breidafjordr",
+   "matchNames": [
+    "Breidafjordr"
+   ],
+   "units": [
+    "c2/1",
+    "c3/3",
+    "c6/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ireland",
+   "label": "Ireland",
+   "matchNames": [
+    "Ireland"
+   ],
+   "units": [
+    "c1/1",
+    "c4/2",
+    "c8/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22890"
+   },
+   "point": {
+    "lon": -7.921,
+    "lat": 53.351,
+    "featureId": "wikidata:Q22890",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vestribygd",
+   "label": "Vestribygd",
+   "matchNames": [
+    "Vestribygd"
+   ],
+   "units": [
+    "c2/1",
+    "c5/1",
+    "c7/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vinland",
+   "label": "Vinland",
+   "matchNames": [
+    "Vinland"
+   ],
+   "units": [
+    "c7/1",
+    "c8/1",
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alptafjordr",
+   "label": "Alptafjordr",
+   "matchNames": [
+    "Alptafjordr"
+   ],
+   "units": [
+    "c2/1",
+    "c6/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arnarstapi",
+   "label": "Arnarstapi",
+   "matchNames": [
+    "Arnarstapi"
+   ],
+   "units": [
+    "c3/1",
+    "c3/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q774048"
+   },
+   "point": {
+    "lon": -23.62232222,
+    "lat": 64.76988333,
+    "featureId": "wikidata:Q774048",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "markland",
+   "label": "Markland",
+   "matchNames": [
+    "Markland"
+   ],
+   "units": [
+    "c7/1",
+    "c13/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6771085"
+   },
+   "point": {
+    "lon": -53.546,
+    "lat": 47.378,
+    "featureId": "wikidata:Q6771085",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "reynines",
+   "label": "Reynines",
+   "matchNames": [
+    "Reynines"
+   ],
+   "units": [
+    "c6/1",
+    "c15/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sudreyjar",
+   "label": "Sudreyjar",
+   "matchNames": [
+    "Sudreyjar"
+   ],
+   "units": [
+    "c1/1",
+    "c4/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bjarnarhofn",
+   "label": "Bjarnarhofn",
+   "matchNames": [
+    "Bjarnarhofn",
+    "Bjornshaven"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bjarney",
+   "label": "Bjarney",
+   "matchNames": [
+    "Bjarney"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bjarneyjar",
+   "label": "Bjarneyjar",
+   "matchNames": [
+    "Bjarneyjar (the Bear Islands",
+    "Bjarneyjar"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "blaserkr",
+   "label": "Blaserkr",
+   "matchNames": [
+    "Blaserkr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "breidabolstadr",
+   "label": "Breidabolstadr",
+   "matchNames": [
+    "Breidabolstadr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brokey",
+   "label": "Brokey",
+   "matchNames": [
+    "Brokey"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "buzzard-s-bay",
+   "label": "Buzzard's Bay",
+   "matchNames": [
+    "Buzzard's Bay"
+   ],
+   "units": [
+    "c15/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caithness",
+   "label": "Caithness",
+   "matchNames": [
+    "Caithness"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q864668"
+   },
+   "point": {
+    "lon": -3.5,
+    "lat": 58.416666666667,
+    "featureId": "wikidata:Q864668",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-cod",
+   "label": "Cape Cod",
+   "matchNames": [
+    "Cape Cod"
+   ],
+   "units": [
+    "c15/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q49152"
+   },
+   "point": {
+    "lon": -70.296944,
+    "lat": 41.688889,
+    "featureId": "wikidata:Q49152",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "dale",
+   "label": "Dale",
+   "matchNames": [
+    "Dale"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dogurdara",
+   "label": "Dogurdara",
+   "matchNames": [
+    "Dogurdara"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "drangar",
+   "label": "Drangar",
+   "matchNames": [
+    "Drangar"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dublin",
+   "label": "Dublin",
+   "matchNames": [
+    "Dublin"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1761"
+   },
+   "point": {
+    "lon": -6.260277777777778,
+    "lat": 53.34972222222222,
+    "featureId": "wikidata:Q1761",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "dublinshire",
+   "label": "Dublinshire",
+   "matchNames": [
+    "Dublinshire"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eiriksey",
+   "label": "Eiriksey",
+   "matchNames": [
+    "Eiriksey"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eiriksholmar",
+   "label": "Eiriksholmar",
+   "matchNames": [
+    "Eiriksholmar"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eiriksstadr",
+   "label": "Eiriksstadr",
+   "matchNames": [
+    "Eiriksstadr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eiriksvagr",
+   "label": "Eiriksvagr",
+   "matchNames": [
+    "Eiriksvagr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyxney",
+   "label": "Eyxney",
+   "matchNames": [
+    "Eyxney"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnbjarnarsker",
+   "label": "Gunnbjarnarsker",
+   "matchNames": [
+    "Gunnbjarnarsker"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hebrides",
+   "label": "Hebrides",
+   "matchNames": [
+    "Hebrides"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q123377"
+   },
+   "point": {
+    "lon": -7,
+    "lat": 58,
+    "featureId": "wikidata:Q123377",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hellisvollr",
+   "label": "Hellisvollr",
+   "matchNames": [
+    "Hellisvollr"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helluland",
+   "label": "Helluland",
+   "matchNames": [
+    "Helluland"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "herjolfsnes",
+   "label": "Herjolfsnes",
+   "matchNames": [
+    "Herjolfsnes"
+   ],
+   "units": [
+    "c3/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q16427626"
+   },
+   "point": {
+    "lon": -44.723,
+    "lat": 59.99375,
+    "featureId": "wikidata:Q16427626",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hitardalr",
+   "label": "Hitardalr",
+   "matchNames": [
+    "Hitardalr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "holmlatr",
+   "label": "Holmlatr",
+   "matchNames": [
+    "Holmlatr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hotdale",
+   "label": "Hotdale",
+   "matchNames": [
+    "Hotdale"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hrafnsfjordr",
+   "label": "Hrafnsfjordr",
+   "matchNames": [
+    "Hrafnsfjordr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hraunhofn",
+   "label": "Hraunhofn",
+   "matchNames": [
+    "Hraunhofn"
+   ],
+   "units": [
+    "c3/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hvamm",
+   "label": "Hvamm",
+   "matchNames": [
+    "Hvamm"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hvarfsgnupr",
+   "label": "Hvarfsgnupr",
+   "matchNames": [
+    "Hvarfsgnupr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hvitramannaland",
+   "label": "Hvitramannaland",
+   "matchNames": [
+    "Hvitramannaland"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "irish-ocean",
+   "label": "Irish Ocean",
+   "matchNames": [
+    "Irish Ocean"
+   ],
+   "units": [
+    "c14/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kjalar-nes",
+   "label": "Kjalar-nes",
+   "matchNames": [
+    "Kjalar-nes"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "krossholar",
+   "label": "Krossholar",
+   "matchNames": [
+    "Crosshills",
+    "Krossholar"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "langadalr",
+   "label": "Langadalr",
+   "matchNames": [
+    "Langadalr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "laugarbrekka",
+   "label": "Laugarbrekka",
+   "matchNames": [
+    "Laugarbrekka"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "leikskalar",
+   "label": "Leikskalar",
+   "matchNames": [
+    "Leikskalar"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "longdale",
+   "label": "Longdale",
+   "matchNames": [
+    "Longdale"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lysufjordr",
+   "label": "Lysufjordr",
+   "matchNames": [
+    "Lysufjordr"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martha-s-vineyard",
+   "label": "Martha's Vineyard",
+   "matchNames": [
+    "Martha's Vineyard"
+   ],
+   "units": [
+    "c15/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moray",
+   "label": "Moray",
+   "matchNames": [
+    "Moray"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mount-haup-bay",
+   "label": "Mount Haup Bay",
+   "matchNames": [
+    "Mount Haup Bay"
+   ],
+   "units": [
+    "c15/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orkneys",
+   "label": "Orkneys",
+   "matchNames": [
+    "Orkneys"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q100166"
+   },
+   "point": {
+    "lon": -3,
+    "lat": 59,
+    "featureId": "wikidata:Q100166",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ross",
+   "label": "Ross",
+   "matchNames": [
+    "Ross"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scotland",
+   "label": "Scotland",
+   "matchNames": [
+    "Scotland"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q230791"
+   },
+   "point": {
+    "lon": -5,
+    "lat": 57,
+    "featureId": "wikidata:Q230791",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "skagafjordr",
+   "label": "Skagafjordr",
+   "matchNames": [
+    "Skagafjordr"
+   ],
+   "units": [
+    "c6/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skeidsbrekkur",
+   "label": "Skeidsbrekkur",
+   "matchNames": [
+    "Skeidsbrekkur"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skraumuhlaupsa",
+   "label": "Skraumuhlaupsa",
+   "matchNames": [
+    "Skraumuhlaupsa"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "snœfell",
+   "label": "Snœfell",
+   "matchNames": [
+    "Snœfell"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "snœfellsjokull",
+   "label": "Snœfellsjokull",
+   "matchNames": [
+    "Snœfellsjokull"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "snœfellsnes",
+   "label": "Snœfellsnes",
+   "matchNames": [
+    "Snœfellsnes"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stokknes",
+   "label": "Stokknes",
+   "matchNames": [
+    "Stokknes"
+   ],
+   "units": [
+    "c3/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straums-ey",
+   "label": "Straums-ey",
+   "matchNames": [
+    "Straums-ey"
+   ],
+   "units": [
+    "c7/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straumsey",
+   "label": "Straumsey",
+   "matchNames": [
+    "Straumsey"
+   ],
+   "units": [
+    "c15/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sudrey",
+   "label": "Sudrey",
+   "matchNames": [
+    "Sudrey"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sutherland",
+   "label": "Sutherland",
+   "matchNames": [
+    "Sutherland"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1061313"
+   },
+   "point": {
+    "lon": -4.032167,
+    "lat": 58.08204,
+    "featureId": "wikidata:Q1061313",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sviney",
+   "label": "Sviney",
+   "matchNames": [
+    "Sviney"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swanfirth",
+   "label": "Swanfirth",
+   "matchNames": [
+    "Swanfirth"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "taunton",
+   "label": "Taunton",
+   "matchNames": [
+    "Taunton"
+   ],
+   "units": [
+    "c15/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thistilsfjordr",
+   "label": "Thistilsfjordr",
+   "matchNames": [
+    "Thistilsfjordr"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thjodhild-s-church",
+   "label": "Thjodhild's Church",
+   "matchNames": [
+    "Thjodhild's Church"
+   ],
+   "units": [
+    "c4/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgeirsfjall",
+   "label": "Thorgeirsfjall",
+   "matchNames": [
+    "Thorgeirsfjall"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tradir",
+   "label": "Tradir",
+   "matchNames": [
+    "Tradir"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "uplands",
+   "label": "Uplands",
+   "matchNames": [
+    "Uplands"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valthjof",
+   "label": "Valthjof",
+   "matchNames": [
+    "Valthjof"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valthjofsstadr",
+   "label": "Valthjofsstadr",
+   "matchNames": [
+    "Valthjofsstadr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vatzhorn",
+   "label": "Vatzhorn",
+   "matchNames": [
+    "Vatzhorn"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vifilsdalr",
+   "label": "Vifilsdalr",
+   "matchNames": [
+    "Vifilsdale",
+    "Vifilsdalr"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vinland-the-good",
+   "label": "Vinland the Good",
+   "matchNames": [
+    "Vinland the Good"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "worm-sea",
+   "label": "Worm-sea",
+   "matchNames": [
+    "Worm-sea"
+   ],
+   "units": [
+    "c14/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "thorsnes-thing",
+   "label": "Thorsnes Thing",
+   "matchNames": [
+    "Thorsnes Thing"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "skrœlingar",
+   "label": "Skrœlingar",
+   "matchNames": [
+    "Skrœlingar"
+   ],
+   "units": [
+    "c10/1",
+    "c11/1",
+    "c12/1",
+    "c13/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "clarendon-press",
+   "label": "Clarendon Press",
+   "matchNames": [
+    "Clarendon Press"
+   ],
+   "units": [
+    "c15/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "esquimaux",
+   "label": "Esquimaux",
+   "matchNames": [
+    "Esquimaux"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "haukadalr",
+   "label": "Haukadalr",
+   "matchNames": [
+    "Haukadalr"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scots",
+   "label": "Scots",
+   "matchNames": [
+    "Scots"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Greenlanders",
+   "kind": "other"
+  },
+  {
+   "label": "Scotch people",
+   "kind": "no name"
+  },
+  {
+   "label": "Sturlunga Saga",
+   "kind": "other"
+  },
+  {
+   "label": "Weird-songs",
+   "kind": "other"
+  },
+  {
+   "label": "Olaf Tryggvason",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Jorfi",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Scotch",
+   "kind": "printed only inside a longer name"
+  }
+ ]
+}

@@ -1,0 +1,3748 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#greenland",
+      "type": "Feature",
+      "properties": {
+        "title": "Greenland"
+      },
+      "names": [
+        {
+          "toponym": "Greenland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40,
+          72
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q4148644"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#iceland",
+      "type": "Feature",
+      "properties": {
+        "title": "Iceland"
+      },
+      "names": [
+        {
+          "toponym": "Iceland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18,
+          65
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3740828"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#brattahlid",
+      "type": "Feature",
+      "properties": {
+        "title": "Brattahlid"
+      },
+      "names": [
+        {
+          "toponym": "Brattahlid",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#eiriksfjordr",
+      "type": "Feature",
+      "properties": {
+        "title": "Eiriksfjordr"
+      },
+      "names": [
+        {
+          "toponym": "Eiriksfjordr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#furdustrandir",
+      "type": "Feature",
+      "properties": {
+        "title": "Furdustrandir"
+      },
+      "names": [
+        {
+          "toponym": "Furdustrandir",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hop",
+      "type": "Feature",
+      "properties": {
+        "title": "Hop"
+      },
+      "names": [
+        {
+          "toponym": "Hop",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#kjalarnes",
+      "type": "Feature",
+      "properties": {
+        "title": "Kjalarnes"
+      },
+      "names": [
+        {
+          "toponym": "Kjalarnes",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#norway",
+      "type": "Feature",
+      "properties": {
+        "title": "Norway"
+      },
+      "names": [
+        {
+          "toponym": "Norway",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.683333333333334,
+          59.93333333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q20"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#straumsfjordr",
+      "type": "Feature",
+      "properties": {
+        "title": "Straumsfjordr"
+      },
+      "names": [
+        {
+          "toponym": "Straumsfjordr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#breidafjordr",
+      "type": "Feature",
+      "properties": {
+        "title": "Breidafjordr"
+      },
+      "names": [
+        {
+          "toponym": "Breidafjordr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#ireland",
+      "type": "Feature",
+      "properties": {
+        "title": "Ireland"
+      },
+      "names": [
+        {
+          "toponym": "Ireland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.921,
+          53.351
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q22890"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#vestribygd",
+      "type": "Feature",
+      "properties": {
+        "title": "Vestribygd"
+      },
+      "names": [
+        {
+          "toponym": "Vestribygd",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#vinland",
+      "type": "Feature",
+      "properties": {
+        "title": "Vinland"
+      },
+      "names": [
+        {
+          "toponym": "Vinland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#alptafjordr",
+      "type": "Feature",
+      "properties": {
+        "title": "Alptafjordr"
+      },
+      "names": [
+        {
+          "toponym": "Alptafjordr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#arnarstapi",
+      "type": "Feature",
+      "properties": {
+        "title": "Arnarstapi"
+      },
+      "names": [
+        {
+          "toponym": "Arnarstapi",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.62232222,
+          64.76988333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q774048"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#markland",
+      "type": "Feature",
+      "properties": {
+        "title": "Markland"
+      },
+      "names": [
+        {
+          "toponym": "Markland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.546,
+          47.378
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6771085"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#reynines",
+      "type": "Feature",
+      "properties": {
+        "title": "Reynines"
+      },
+      "names": [
+        {
+          "toponym": "Reynines",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#sudreyjar",
+      "type": "Feature",
+      "properties": {
+        "title": "Sudreyjar"
+      },
+      "names": [
+        {
+          "toponym": "Sudreyjar",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#bjarnarhofn",
+      "type": "Feature",
+      "properties": {
+        "title": "Bjarnarhofn"
+      },
+      "names": [
+        {
+          "toponym": "Bjarnarhofn",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Bjornshaven",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#bjarney",
+      "type": "Feature",
+      "properties": {
+        "title": "Bjarney"
+      },
+      "names": [
+        {
+          "toponym": "Bjarney",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#bjarneyjar",
+      "type": "Feature",
+      "properties": {
+        "title": "Bjarneyjar"
+      },
+      "names": [
+        {
+          "toponym": "Bjarneyjar (the Bear Islands",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Bjarneyjar",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#blaserkr",
+      "type": "Feature",
+      "properties": {
+        "title": "Blaserkr"
+      },
+      "names": [
+        {
+          "toponym": "Blaserkr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#breidabolstadr",
+      "type": "Feature",
+      "properties": {
+        "title": "Breidabolstadr"
+      },
+      "names": [
+        {
+          "toponym": "Breidabolstadr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#brokey",
+      "type": "Feature",
+      "properties": {
+        "title": "Brokey"
+      },
+      "names": [
+        {
+          "toponym": "Brokey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#buzzard-s-bay",
+      "type": "Feature",
+      "properties": {
+        "title": "Buzzard's Bay"
+      },
+      "names": [
+        {
+          "toponym": "Buzzard's Bay",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#caithness",
+      "type": "Feature",
+      "properties": {
+        "title": "Caithness"
+      },
+      "names": [
+        {
+          "toponym": "Caithness",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5,
+          58.416666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q864668"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#cape-cod",
+      "type": "Feature",
+      "properties": {
+        "title": "Cape Cod"
+      },
+      "names": [
+        {
+          "toponym": "Cape Cod",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.296944,
+          41.688889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q49152"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#dale",
+      "type": "Feature",
+      "properties": {
+        "title": "Dale"
+      },
+      "names": [
+        {
+          "toponym": "Dale",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#dogurdara",
+      "type": "Feature",
+      "properties": {
+        "title": "Dogurdara"
+      },
+      "names": [
+        {
+          "toponym": "Dogurdara",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#drangar",
+      "type": "Feature",
+      "properties": {
+        "title": "Drangar"
+      },
+      "names": [
+        {
+          "toponym": "Drangar",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#dublin",
+      "type": "Feature",
+      "properties": {
+        "title": "Dublin"
+      },
+      "names": [
+        {
+          "toponym": "Dublin",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.260277777777778,
+          53.34972222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1761"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#dublinshire",
+      "type": "Feature",
+      "properties": {
+        "title": "Dublinshire"
+      },
+      "names": [
+        {
+          "toponym": "Dublinshire",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#eiriksey",
+      "type": "Feature",
+      "properties": {
+        "title": "Eiriksey"
+      },
+      "names": [
+        {
+          "toponym": "Eiriksey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#eiriksholmar",
+      "type": "Feature",
+      "properties": {
+        "title": "Eiriksholmar"
+      },
+      "names": [
+        {
+          "toponym": "Eiriksholmar",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#eiriksstadr",
+      "type": "Feature",
+      "properties": {
+        "title": "Eiriksstadr"
+      },
+      "names": [
+        {
+          "toponym": "Eiriksstadr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#eiriksvagr",
+      "type": "Feature",
+      "properties": {
+        "title": "Eiriksvagr"
+      },
+      "names": [
+        {
+          "toponym": "Eiriksvagr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#eyxney",
+      "type": "Feature",
+      "properties": {
+        "title": "Eyxney"
+      },
+      "names": [
+        {
+          "toponym": "Eyxney",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#gunnbjarnarsker",
+      "type": "Feature",
+      "properties": {
+        "title": "Gunnbjarnarsker"
+      },
+      "names": [
+        {
+          "toponym": "Gunnbjarnarsker",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hebrides",
+      "type": "Feature",
+      "properties": {
+        "title": "Hebrides"
+      },
+      "names": [
+        {
+          "toponym": "Hebrides",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7,
+          58
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q123377"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hellisvollr",
+      "type": "Feature",
+      "properties": {
+        "title": "Hellisvollr"
+      },
+      "names": [
+        {
+          "toponym": "Hellisvollr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#helluland",
+      "type": "Feature",
+      "properties": {
+        "title": "Helluland"
+      },
+      "names": [
+        {
+          "toponym": "Helluland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#herjolfsnes",
+      "type": "Feature",
+      "properties": {
+        "title": "Herjolfsnes"
+      },
+      "names": [
+        {
+          "toponym": "Herjolfsnes",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.723,
+          59.99375
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q16427626"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hitardalr",
+      "type": "Feature",
+      "properties": {
+        "title": "Hitardalr"
+      },
+      "names": [
+        {
+          "toponym": "Hitardalr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#holmlatr",
+      "type": "Feature",
+      "properties": {
+        "title": "Holmlatr"
+      },
+      "names": [
+        {
+          "toponym": "Holmlatr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hotdale",
+      "type": "Feature",
+      "properties": {
+        "title": "Hotdale"
+      },
+      "names": [
+        {
+          "toponym": "Hotdale",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hrafnsfjordr",
+      "type": "Feature",
+      "properties": {
+        "title": "Hrafnsfjordr"
+      },
+      "names": [
+        {
+          "toponym": "Hrafnsfjordr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hraunhofn",
+      "type": "Feature",
+      "properties": {
+        "title": "Hraunhofn"
+      },
+      "names": [
+        {
+          "toponym": "Hraunhofn",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hvamm",
+      "type": "Feature",
+      "properties": {
+        "title": "Hvamm"
+      },
+      "names": [
+        {
+          "toponym": "Hvamm",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hvarfsgnupr",
+      "type": "Feature",
+      "properties": {
+        "title": "Hvarfsgnupr"
+      },
+      "names": [
+        {
+          "toponym": "Hvarfsgnupr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#hvitramannaland",
+      "type": "Feature",
+      "properties": {
+        "title": "Hvitramannaland"
+      },
+      "names": [
+        {
+          "toponym": "Hvitramannaland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#irish-ocean",
+      "type": "Feature",
+      "properties": {
+        "title": "Irish Ocean"
+      },
+      "names": [
+        {
+          "toponym": "Irish Ocean",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#kjalar-nes",
+      "type": "Feature",
+      "properties": {
+        "title": "Kjalar-nes"
+      },
+      "names": [
+        {
+          "toponym": "Kjalar-nes",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#krossholar",
+      "type": "Feature",
+      "properties": {
+        "title": "Krossholar"
+      },
+      "names": [
+        {
+          "toponym": "Crosshills",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Krossholar",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#langadalr",
+      "type": "Feature",
+      "properties": {
+        "title": "Langadalr"
+      },
+      "names": [
+        {
+          "toponym": "Langadalr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#laugarbrekka",
+      "type": "Feature",
+      "properties": {
+        "title": "Laugarbrekka"
+      },
+      "names": [
+        {
+          "toponym": "Laugarbrekka",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#leikskalar",
+      "type": "Feature",
+      "properties": {
+        "title": "Leikskalar"
+      },
+      "names": [
+        {
+          "toponym": "Leikskalar",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#longdale",
+      "type": "Feature",
+      "properties": {
+        "title": "Longdale"
+      },
+      "names": [
+        {
+          "toponym": "Longdale",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#lysufjordr",
+      "type": "Feature",
+      "properties": {
+        "title": "Lysufjordr"
+      },
+      "names": [
+        {
+          "toponym": "Lysufjordr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#martha-s-vineyard",
+      "type": "Feature",
+      "properties": {
+        "title": "Martha's Vineyard"
+      },
+      "names": [
+        {
+          "toponym": "Martha's Vineyard",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#moray",
+      "type": "Feature",
+      "properties": {
+        "title": "Moray"
+      },
+      "names": [
+        {
+          "toponym": "Moray",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#mount-haup-bay",
+      "type": "Feature",
+      "properties": {
+        "title": "Mount Haup Bay"
+      },
+      "names": [
+        {
+          "toponym": "Mount Haup Bay",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#orkneys",
+      "type": "Feature",
+      "properties": {
+        "title": "Orkneys"
+      },
+      "names": [
+        {
+          "toponym": "Orkneys",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3,
+          59
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q100166"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#ross",
+      "type": "Feature",
+      "properties": {
+        "title": "Ross"
+      },
+      "names": [
+        {
+          "toponym": "Ross",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#scotland",
+      "type": "Feature",
+      "properties": {
+        "title": "Scotland"
+      },
+      "names": [
+        {
+          "toponym": "Scotland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5,
+          57
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q230791"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#skagafjordr",
+      "type": "Feature",
+      "properties": {
+        "title": "Skagafjordr"
+      },
+      "names": [
+        {
+          "toponym": "Skagafjordr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#skeidsbrekkur",
+      "type": "Feature",
+      "properties": {
+        "title": "Skeidsbrekkur"
+      },
+      "names": [
+        {
+          "toponym": "Skeidsbrekkur",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#skraumuhlaupsa",
+      "type": "Feature",
+      "properties": {
+        "title": "Skraumuhlaupsa"
+      },
+      "names": [
+        {
+          "toponym": "Skraumuhlaupsa",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#snœfell",
+      "type": "Feature",
+      "properties": {
+        "title": "Snœfell"
+      },
+      "names": [
+        {
+          "toponym": "Snœfell",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#snœfellsjokull",
+      "type": "Feature",
+      "properties": {
+        "title": "Snœfellsjokull"
+      },
+      "names": [
+        {
+          "toponym": "Snœfellsjokull",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#snœfellsnes",
+      "type": "Feature",
+      "properties": {
+        "title": "Snœfellsnes"
+      },
+      "names": [
+        {
+          "toponym": "Snœfellsnes",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#stokknes",
+      "type": "Feature",
+      "properties": {
+        "title": "Stokknes"
+      },
+      "names": [
+        {
+          "toponym": "Stokknes",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#straums-ey",
+      "type": "Feature",
+      "properties": {
+        "title": "Straums-ey"
+      },
+      "names": [
+        {
+          "toponym": "Straums-ey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#straumsey",
+      "type": "Feature",
+      "properties": {
+        "title": "Straumsey"
+      },
+      "names": [
+        {
+          "toponym": "Straumsey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#sudrey",
+      "type": "Feature",
+      "properties": {
+        "title": "Sudrey"
+      },
+      "names": [
+        {
+          "toponym": "Sudrey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#sutherland",
+      "type": "Feature",
+      "properties": {
+        "title": "Sutherland"
+      },
+      "names": [
+        {
+          "toponym": "Sutherland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.032167,
+          58.08204
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1061313"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#sviney",
+      "type": "Feature",
+      "properties": {
+        "title": "Sviney"
+      },
+      "names": [
+        {
+          "toponym": "Sviney",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#swanfirth",
+      "type": "Feature",
+      "properties": {
+        "title": "Swanfirth"
+      },
+      "names": [
+        {
+          "toponym": "Swanfirth",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#taunton",
+      "type": "Feature",
+      "properties": {
+        "title": "Taunton"
+      },
+      "names": [
+        {
+          "toponym": "Taunton",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#thistilsfjordr",
+      "type": "Feature",
+      "properties": {
+        "title": "Thistilsfjordr"
+      },
+      "names": [
+        {
+          "toponym": "Thistilsfjordr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#thjodhild-s-church",
+      "type": "Feature",
+      "properties": {
+        "title": "Thjodhild's Church"
+      },
+      "names": [
+        {
+          "toponym": "Thjodhild's Church",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#thorgeirsfjall",
+      "type": "Feature",
+      "properties": {
+        "title": "Thorgeirsfjall"
+      },
+      "names": [
+        {
+          "toponym": "Thorgeirsfjall",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#tradir",
+      "type": "Feature",
+      "properties": {
+        "title": "Tradir"
+      },
+      "names": [
+        {
+          "toponym": "Tradir",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#uplands",
+      "type": "Feature",
+      "properties": {
+        "title": "Uplands"
+      },
+      "names": [
+        {
+          "toponym": "Uplands",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#valthjof",
+      "type": "Feature",
+      "properties": {
+        "title": "Valthjof"
+      },
+      "names": [
+        {
+          "toponym": "Valthjof",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#valthjofsstadr",
+      "type": "Feature",
+      "properties": {
+        "title": "Valthjofsstadr"
+      },
+      "names": [
+        {
+          "toponym": "Valthjofsstadr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#vatzhorn",
+      "type": "Feature",
+      "properties": {
+        "title": "Vatzhorn"
+      },
+      "names": [
+        {
+          "toponym": "Vatzhorn",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#vifilsdalr",
+      "type": "Feature",
+      "properties": {
+        "title": "Vifilsdalr"
+      },
+      "names": [
+        {
+          "toponym": "Vifilsdale",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Vifilsdalr",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#vinland-the-good",
+      "type": "Feature",
+      "properties": {
+        "title": "Vinland the Good"
+      },
+      "names": [
+        {
+          "toponym": "Vinland the Good",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/eiriks-saga-rauda.names.tei.xml#worm-sea",
+      "type": "Feature",
+      "properties": {
+        "title": "Worm-sea"
+      },
+      "names": [
+        {
+          "toponym": "Worm-sea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Eirik the Red’s Saga, Eirik the Red's Saga, Project Gutenberg, eBook #17946 as plain text, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/17946"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0980"
+                },
+                "end": {
+                  "in": "1030"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    }
+  ]
+}

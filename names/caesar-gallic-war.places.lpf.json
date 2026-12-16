@@ -1,0 +1,5849 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#gaul",
+      "type": "Feature",
+      "properties": {
+        "title": "Gaul"
+      },
+      "names": [
+        {
+          "toponym": "Gaul",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9,
+          46.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q38060"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#rhine",
+      "type": "Feature",
+      "properties": {
+        "title": "Rhine"
+      },
+      "names": [
+        {
+          "toponym": "Rhine",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0930555555556,
+          51.980833333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q584"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#britain",
+      "type": "Feature",
+      "properties": {
+        "title": "Britain"
+      },
+      "names": [
+        {
+          "toponym": "Britain",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.59,
+          52.33
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3240725"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#italy",
+      "type": "Feature",
+      "properties": {
+        "title": "Italy"
+      },
+      "names": [
+        {
+          "toponym": "Italy",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14,
+          42
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q145694"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#rome",
+      "type": "Feature",
+      "properties": {
+        "title": "Rome"
+      },
+      "names": [
+        {
+          "toponym": "Rome",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5,
+          41.9
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q17167"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#gergovia",
+      "type": "Feature",
+      "properties": {
+        "title": "Gergovia"
+      },
+      "names": [
+        {
+          "toponym": "Gergovia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.125,
+          45.708333333333336
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q55950714"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#province",
+      "type": "Feature",
+      "properties": {
+        "title": "Province"
+      },
+      "names": [
+        {
+          "toponym": "Province",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#avaricum",
+      "type": "Feature",
+      "properties": {
+        "title": "Avaricum"
+      },
+      "names": [
+        {
+          "toponym": "Avaricum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.39638888889,
+          47.0844444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q281826"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#alesia",
+      "type": "Feature",
+      "properties": {
+        "title": "Alesia"
+      },
+      "names": [
+        {
+          "toponym": "Alesia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.500555555555556,
+          47.53916666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q835966"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#aquitania",
+      "type": "Feature",
+      "properties": {
+        "title": "Aquitania"
+      },
+      "names": [
+        {
+          "toponym": "Aquitania",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.579444,
+          44.837778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q715376"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#rhone",
+      "type": "Feature",
+      "properties": {
+        "title": "Rhone"
+      },
+      "names": [
+        {
+          "toponym": "Rhone",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3804,
+          46.5742
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q602"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#germany",
+      "type": "Feature",
+      "properties": {
+        "title": "Germany"
+      },
+      "names": [
+        {
+          "toponym": "Germany",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#hither-gaul",
+      "type": "Feature",
+      "properties": {
+        "title": "Hither Gaul"
+      },
+      "names": [
+        {
+          "toponym": "Hither Gaul",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#genabum",
+      "type": "Feature",
+      "properties": {
+        "title": "Genabum"
+      },
+      "names": [
+        {
+          "toponym": "Genabum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.909,
+          47.9025
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2710144"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#loire",
+      "type": "Feature",
+      "properties": {
+        "title": "Loire"
+      },
+      "names": [
+        {
+          "toponym": "Loire",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2186111111111,
+          44.841666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1469"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#meuse",
+      "type": "Feature",
+      "properties": {
+        "title": "Meuse"
+      },
+      "names": [
+        {
+          "toponym": "Meuse",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.018889,
+          51.866389
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q41986"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#spain",
+      "type": "Feature",
+      "properties": {
+        "title": "Spain"
+      },
+      "names": [
+        {
+          "toponym": "Spain",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#alps",
+      "type": "Feature",
+      "properties": {
+        "title": "Alps"
+      },
+      "names": [
+        {
+          "toponym": "Alps",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.615,
+          46.57805555555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1286"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#bibracte",
+      "type": "Feature",
+      "properties": {
+        "title": "Bibracte"
+      },
+      "names": [
+        {
+          "toponym": "Bibracte",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0375,
+          46.923055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q650053"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#agendicum",
+      "type": "Feature",
+      "properties": {
+        "title": "Agendicum"
+      },
+      "names": [
+        {
+          "toponym": "Agendicum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#saone",
+      "type": "Feature",
+      "properties": {
+        "title": "Saone"
+      },
+      "names": [
+        {
+          "toponym": "Saone",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.81861111,
+          45.72833333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q187834"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#arduenna",
+      "type": "Feature",
+      "properties": {
+        "title": "Arduenna"
+      },
+      "names": [
+        {
+          "toponym": "Arduenna",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6666666666667,
+          50.25
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q151985"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#geneva",
+      "type": "Feature",
+      "properties": {
+        "title": "Geneva"
+      },
+      "names": [
+        {
+          "toponym": "Geneva",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15,
+          46.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q71"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#noviodunum",
+      "type": "Feature",
+      "properties": {
+        "title": "Noviodunum"
+      },
+      "names": [
+        {
+          "toponym": "Noviodunum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#allier",
+      "type": "Feature",
+      "properties": {
+        "title": "Allier"
+      },
+      "names": [
+        {
+          "toponym": "Allier",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0788888888889,
+          46.959444444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2464"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#atlantic",
+      "type": "Feature",
+      "properties": {
+        "title": "Atlantic"
+      },
+      "names": [
+        {
+          "toponym": "Atlantic",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30,
+          0
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q97"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#belgium",
+      "type": "Feature",
+      "properties": {
+        "title": "Belgium"
+      },
+      "names": [
+        {
+          "toponym": "Belgium",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#cisalpine-gaul",
+      "type": "Feature",
+      "properties": {
+        "title": "Cisalpine Gaul"
+      },
+      "names": [
+        {
+          "toponym": "Cisalpine Gaul",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11,
+          45
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q199728"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#illyricum",
+      "type": "Feature",
+      "properties": {
+        "title": "Illyricum"
+      },
+      "names": [
+        {
+          "toponym": "Illyricum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#kent",
+      "type": "Feature",
+      "properties": {
+        "title": "Kent"
+      },
+      "names": [
+        {
+          "toponym": "Kent",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#lutetia",
+      "type": "Feature",
+      "properties": {
+        "title": "Lutetia"
+      },
+      "names": [
+        {
+          "toponym": "Lutetia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3475,
+          48.85472222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q270273"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#narbo",
+      "type": "Feature",
+      "properties": {
+        "title": "Narbo"
+      },
+      "names": [
+        {
+          "toponym": "Narbo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.004192,
+          43.183567
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q11938382"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#samarobriva",
+      "type": "Feature",
+      "properties": {
+        "title": "Samarobriva"
+      },
+      "names": [
+        {
+          "toponym": "Samarobriva",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3,
+          49.9
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2728193"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#sambre",
+      "type": "Feature",
+      "properties": {
+        "title": "Sambre"
+      },
+      "names": [
+        {
+          "toponym": "Sambre",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8414,
+          50.0303
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q208267"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#seine",
+      "type": "Feature",
+      "properties": {
+        "title": "Seine"
+      },
+      "names": [
+        {
+          "toponym": "Seine",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1175,
+          49.434722222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1471"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#aduatuca",
+      "type": "Feature",
+      "properties": {
+        "title": "Aduatuca"
+      },
+      "names": [
+        {
+          "toponym": "Aduatuca",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#africa",
+      "type": "Feature",
+      "properties": {
+        "title": "Africa"
+      },
+      "names": [
+        {
+          "toponym": "African",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Africa",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.74,
+          31.8
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q181238"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#aisne",
+      "type": "Feature",
+      "properties": {
+        "title": "Aisne"
+      },
+      "names": [
+        {
+          "toponym": "Aisne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8469444444444,
+          49.434166666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q41962"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#danube",
+      "type": "Feature",
+      "properties": {
+        "title": "Danube"
+      },
+      "names": [
+        {
+          "toponym": "Danube",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.743333333333332,
+          45.221944444444446
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1653"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#decuman-gate",
+      "type": "Feature",
+      "properties": {
+        "title": "Decuman gate"
+      },
+      "names": [
+        {
+          "toponym": "Decuman gate",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#england",
+      "type": "Feature",
+      "properties": {
+        "title": "England"
+      },
+      "names": [
+        {
+          "toponym": "England",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#further-gaul",
+      "type": "Feature",
+      "properties": {
+        "title": "Further Gaul"
+      },
+      "names": [
+        {
+          "toponym": "Further Gaul",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#hercynian-forest",
+      "type": "Feature",
+      "properties": {
+        "title": "Hercynian forest"
+      },
+      "names": [
+        {
+          "toponym": "Hercynian forest",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#melodunum",
+      "type": "Feature",
+      "properties": {
+        "title": "Melodunum"
+      },
+      "names": [
+        {
+          "toponym": "Melodunum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6591666666667,
+          48.539722222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q41139"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#mount-cevennes",
+      "type": "Feature",
+      "properties": {
+        "title": "mount Cevennes"
+      },
+      "names": [
+        {
+          "toponym": "mount Cevennes",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Cevennes",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.73926389,
+          44.42623611
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q626655"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#mount-jura",
+      "type": "Feature",
+      "properties": {
+        "title": "Mount Jura"
+      },
+      "names": [
+        {
+          "toponym": "Mount Jura",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#nemetocenna",
+      "type": "Feature",
+      "properties": {
+        "title": "Nemetocenna"
+      },
+      "names": [
+        {
+          "toponym": "Nemetocenna",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.78,
+          50.289166666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q131329"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#norican",
+      "type": "Feature",
+      "properties": {
+        "title": "Norican"
+      },
+      "names": [
+        {
+          "toponym": "Norican",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#port-itius",
+      "type": "Feature",
+      "properties": {
+        "title": "port Itius"
+      },
+      "names": [
+        {
+          "toponym": "port Itius",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#thames",
+      "type": "Feature",
+      "properties": {
+        "title": "Thames"
+      },
+      "names": [
+        {
+          "toponym": "Thames",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.61,
+          51.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q19686"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#tolosa",
+      "type": "Feature",
+      "properties": {
+        "title": "Tolosa"
+      },
+      "names": [
+        {
+          "toponym": "Tolosa",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4433333333333334,
+          43.60444444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q7880"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#transalpine-gaul",
+      "type": "Feature",
+      "properties": {
+        "title": "Transalpine Gaul"
+      },
+      "names": [
+        {
+          "toponym": "Transalpine Gaul",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#uxellodunum",
+      "type": "Feature",
+      "properties": {
+        "title": "Uxellodunum"
+      },
+      "names": [
+        {
+          "toponym": "Uxellodunum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.69722222,
+          44.95
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1290232"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#vellaunodunum",
+      "type": "Feature",
+      "properties": {
+        "title": "Vellaunodunum"
+      },
+      "names": [
+        {
+          "toponym": "Vellaunodunum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5,
+          48.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q673209"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#vesontio",
+      "type": "Feature",
+      "properties": {
+        "title": "Vesontio"
+      },
+      "names": [
+        {
+          "toponym": "Vesontio",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0213888888889,
+          47.242222222222
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q37776"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#affghanistan",
+      "type": "Feature",
+      "properties": {
+        "title": "Affghanistan"
+      },
+      "names": [
+        {
+          "toponym": "Affghanistan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#aquileia",
+      "type": "Feature",
+      "properties": {
+        "title": "Aquileia"
+      },
+      "names": [
+        {
+          "toponym": "Aquileia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.36650855486905,
+          45.77329089051733
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2859274"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#bacenis",
+      "type": "Feature",
+      "properties": {
+        "title": "Bacenis"
+      },
+      "names": [
+        {
+          "toponym": "Bacenis",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#batavia",
+      "type": "Feature",
+      "properties": {
+        "title": "Batavia"
+      },
+      "names": [
+        {
+          "toponym": "Batavia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#bibrax",
+      "type": "Feature",
+      "properties": {
+        "title": "Bibrax"
+      },
+      "names": [
+        {
+          "toponym": "Bibrax",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#boia",
+      "type": "Feature",
+      "properties": {
+        "title": "Boia"
+      },
+      "names": [
+        {
+          "toponym": "Boia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#bosphorus",
+      "type": "Feature",
+      "properties": {
+        "title": "Bosphorus"
+      },
+      "names": [
+        {
+          "toponym": "Bosphorus",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#bratuspantium",
+      "type": "Feature",
+      "properties": {
+        "title": "Bratuspantium"
+      },
+      "names": [
+        {
+          "toponym": "Bratuspantium",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0875,
+          49.434166666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q174257"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#britannia",
+      "type": "Feature",
+      "properties": {
+        "title": "Britannia"
+      },
+      "names": [
+        {
+          "toponym": "Britannia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#cabillo",
+      "type": "Feature",
+      "properties": {
+        "title": "Cabillo"
+      },
+      "names": [
+        {
+          "toponym": "Cabillo",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#cabillonus",
+      "type": "Feature",
+      "properties": {
+        "title": "Cabillonus"
+      },
+      "names": [
+        {
+          "toponym": "Cabillonus",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#cambridge",
+      "type": "Feature",
+      "properties": {
+        "title": "Cambridge"
+      },
+      "names": [
+        {
+          "toponym": "Cambridge",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#campus-martius",
+      "type": "Feature",
+      "properties": {
+        "title": "Campus Martius"
+      },
+      "names": [
+        {
+          "toponym": "Campus Martius",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47722222,
+          41.89777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q242839"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#carcaso",
+      "type": "Feature",
+      "properties": {
+        "title": "Carcaso"
+      },
+      "names": [
+        {
+          "toponym": "Carcaso",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3513888888889,
+          43.215833333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6582"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#dacia",
+      "type": "Feature",
+      "properties": {
+        "title": "Dacia"
+      },
+      "names": [
+        {
+          "toponym": "Dacia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#decetia",
+      "type": "Feature",
+      "properties": {
+        "title": "Decetia"
+      },
+      "names": [
+        {
+          "toponym": "Decetia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.46142,
+          46.8282
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q132527666"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#decuman-gate-2",
+      "type": "Feature",
+      "properties": {
+        "title": "Decuman Gate"
+      },
+      "names": [
+        {
+          "toponym": "Decuman Gate",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#doubs",
+      "type": "Feature",
+      "properties": {
+        "title": "Doubs"
+      },
+      "names": [
+        {
+          "toponym": "Doubs",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2094,
+          46.7049
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q14372"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#dublin",
+      "type": "Feature",
+      "properties": {
+        "title": "Dublin"
+      },
+      "names": [
+        {
+          "toponym": "Dublin",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#durocortorum",
+      "type": "Feature",
+      "properties": {
+        "title": "Durocortorum"
+      },
+      "names": [
+        {
+          "toponym": "Durocortorum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.842223,
+          49.26278
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q4896307"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#esslingen",
+      "type": "Feature",
+      "properties": {
+        "title": "Esslingen"
+      },
+      "names": [
+        {
+          "toponym": "Esslingen",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#florence",
+      "type": "Feature",
+      "properties": {
+        "title": "Florence"
+      },
+      "names": [
+        {
+          "toponym": "Florence",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#france",
+      "type": "Feature",
+      "properties": {
+        "title": "France"
+      },
+      "names": [
+        {
+          "toponym": "France",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#further-province",
+      "type": "Feature",
+      "properties": {
+        "title": "Further Province"
+      },
+      "names": [
+        {
+          "toponym": "Further Province",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#gallia",
+      "type": "Feature",
+      "properties": {
+        "title": "Gallia"
+      },
+      "names": [
+        {
+          "toponym": "Gallia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9,
+          46.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q38060"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#ganges",
+      "type": "Feature",
+      "properties": {
+        "title": "Ganges"
+      },
+      "names": [
+        {
+          "toponym": "Ganges",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#garonne",
+      "type": "Feature",
+      "properties": {
+        "title": "Garonne"
+      },
+      "names": [
+        {
+          "toponym": "Garonne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.9689,
+          42.6178
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5077"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#helvetia",
+      "type": "Feature",
+      "properties": {
+        "title": "Helvetia"
+      },
+      "names": [
+        {
+          "toponym": "Helvetia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#hindustan",
+      "type": "Feature",
+      "properties": {
+        "title": "Hindustan"
+      },
+      "names": [
+        {
+          "toponym": "Hindustan",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78,
+          20
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q853968"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#hispania",
+      "type": "Feature",
+      "properties": {
+        "title": "Hispania"
+      },
+      "names": [
+        {
+          "toponym": "Hispania",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.35,
+          40.21
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q186513"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#hither-province",
+      "type": "Feature",
+      "properties": {
+        "title": "Hither Province"
+      },
+      "names": [
+        {
+          "toponym": "Hither Province",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#hither-spain",
+      "type": "Feature",
+      "properties": {
+        "title": "Hither Spain"
+      },
+      "names": [
+        {
+          "toponym": "Hither Spain",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#holland",
+      "type": "Feature",
+      "properties": {
+        "title": "Holland"
+      },
+      "names": [
+        {
+          "toponym": "Holland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#hurdwar",
+      "type": "Feature",
+      "properties": {
+        "title": "Hurdwar"
+      },
+      "names": [
+        {
+          "toponym": "Hurdwar",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#india",
+      "type": "Feature",
+      "properties": {
+        "title": "India"
+      },
+      "names": [
+        {
+          "toponym": "India",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83,
+          22.8
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q668"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#ireland",
+      "type": "Feature",
+      "properties": {
+        "title": "Ireland"
+      },
+      "names": [
+        {
+          "toponym": "Ireland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.921,
+          53.351
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q22890"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#isthmus-of-corinth",
+      "type": "Feature",
+      "properties": {
+        "title": "Isthmus of Corinth"
+      },
+      "names": [
+        {
+          "toponym": "Isthmus of Corinth",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#jura",
+      "type": "Feature",
+      "properties": {
+        "title": "Jura"
+      },
+      "names": [
+        {
+          "toponym": "Jura",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0219,
+          47.2431
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q178611"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#lake-of-geneva",
+      "type": "Feature",
+      "properties": {
+        "title": "Lake of Geneva"
+      },
+      "names": [
+        {
+          "toponym": "Lake of Geneva",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.55,
+          46.45
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6403"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#le-vosge",
+      "type": "Feature",
+      "properties": {
+        "title": "Le Vosge"
+      },
+      "names": [
+        {
+          "toponym": "Le Vosge",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#limonum",
+      "type": "Feature",
+      "properties": {
+        "title": "Limonum"
+      },
+      "names": [
+        {
+          "toponym": "Limonum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.336112,
+          46.581945
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q20107054"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#london",
+      "type": "Feature",
+      "properties": {
+        "title": "London"
+      },
+      "names": [
+        {
+          "toponym": "London",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#magetobria",
+      "type": "Feature",
+      "properties": {
+        "title": "Magetobria"
+      },
+      "names": [
+        {
+          "toponym": "Magetobria",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4936111111111,
+          47.8375
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q16010634"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#marne",
+      "type": "Feature",
+      "properties": {
+        "title": "Marne"
+      },
+      "names": [
+        {
+          "toponym": "Marne",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35,
+          47.818333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q41983"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#matisco",
+      "type": "Feature",
+      "properties": {
+        "title": "Matisco"
+      },
+      "names": [
+        {
+          "toponym": "Matisco",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8319444444444,
+          46.306666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q174247"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#menappii",
+      "type": "Feature",
+      "properties": {
+        "title": "Menappii"
+      },
+      "names": [
+        {
+          "toponym": "Menappii",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#metiosedum",
+      "type": "Feature",
+      "properties": {
+        "title": "Metiosedum"
+      },
+      "names": [
+        {
+          "toponym": "Metiosedum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.66,
+          48.54055556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q16664184"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#mona",
+      "type": "Feature",
+      "properties": {
+        "title": "Mona"
+      },
+      "names": [
+        {
+          "toponym": "Mona",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.376666666666667,
+          53.29388888888889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q168159"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#noreia",
+      "type": "Feature",
+      "properties": {
+        "title": "Noreia"
+      },
+      "names": [
+        {
+          "toponym": "Noreia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.52793285542393,
+          47.013715683174176
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q701206"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#ocelum",
+      "type": "Feature",
+      "properties": {
+        "title": "Ocelum"
+      },
+      "names": [
+        {
+          "toponym": "Ocelum",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#octodurus",
+      "type": "Feature",
+      "properties": {
+        "title": "Octodurus"
+      },
+      "names": [
+        {
+          "toponym": "Octodurus",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.072778,
+          46.100278
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3008539"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#orcynia",
+      "type": "Feature",
+      "properties": {
+        "title": "Orcynia"
+      },
+      "names": [
+        {
+          "toponym": "Orcynia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#oxford",
+      "type": "Feature",
+      "properties": {
+        "title": "Oxford"
+      },
+      "names": [
+        {
+          "toponym": "Oxford",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#parthia",
+      "type": "Feature",
+      "properties": {
+        "title": "Parthia"
+      },
+      "names": [
+        {
+          "toponym": "Parthia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#po",
+      "type": "Feature",
+      "properties": {
+        "title": "Po"
+      },
+      "names": [
+        {
+          "toponym": "Po",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#pyrenaean-mountains",
+      "type": "Feature",
+      "properties": {
+        "title": "Pyrenaean mountains"
+      },
+      "names": [
+        {
+          "toponym": "Pyrenaean mountains",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#pyrenees",
+      "type": "Feature",
+      "properties": {
+        "title": "Pyrenees"
+      },
+      "names": [
+        {
+          "toponym": "Pyrenees",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.6,
+          42.7
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q12431"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#savoy",
+      "type": "Feature",
+      "properties": {
+        "title": "Savoy"
+      },
+      "names": [
+        {
+          "toponym": "Savoy",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#switzerland",
+      "type": "Feature",
+      "properties": {
+        "title": "Switzerland"
+      },
+      "names": [
+        {
+          "toponym": "Switzerland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#toulouse",
+      "type": "Feature",
+      "properties": {
+        "title": "Toulouse"
+      },
+      "names": [
+        {
+          "toponym": "Toulouse",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.443888888888889,
+          43.604438888888886
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q60845861"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#venetia",
+      "type": "Feature",
+      "properties": {
+        "title": "Venetia"
+      },
+      "names": [
+        {
+          "toponym": "Venetia",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#venice",
+      "type": "Feature",
+      "properties": {
+        "title": "Venice"
+      },
+      "names": [
+        {
+          "toponym": "Venice",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#verbigene",
+      "type": "Feature",
+      "properties": {
+        "title": "Verbigene"
+      },
+      "names": [
+        {
+          "toponym": "Verbigene",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#vienna",
+      "type": "Feature",
+      "properties": {
+        "title": "Vienna"
+      },
+      "names": [
+        {
+          "toponym": "Vienna",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#waal",
+      "type": "Feature",
+      "properties": {
+        "title": "Waal"
+      },
+      "names": [
+        {
+          "toponym": "Waal",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.513605059892678,
+          51.889855420045926
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q216171"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/caesar-gallic-war.names.tei.xml#westmoreland",
+      "type": "Feature",
+      "properties": {
+        "title": "Westmoreland"
+      },
+      "names": [
+        {
+          "toponym": "Westmoreland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Commentaries on the Gallic War, Project Gutenberg, eBook #10657, file 10657-0.txt, read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/10657"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "-0058"
+                },
+                "end": {
+                  "in": "-0050"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    }
+  ]
+}

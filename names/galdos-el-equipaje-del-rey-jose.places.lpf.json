@@ -1,0 +1,5511 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#la-puebla",
+      "type": "Feature",
+      "properties": {
+        "title": "la Puebla"
+      },
+      "names": [
+        {
+          "toponym": "la Puebla",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Puebla",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#españa",
+      "type": "Feature",
+      "properties": {
+        "title": "España"
+      },
+      "names": [
+        {
+          "toponym": "España",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5,
+          40.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q29"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#madrid",
+      "type": "Feature",
+      "properties": {
+        "title": "Madrid"
+      },
+      "names": [
+        {
+          "toponym": "Madrid",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.703333333333333,
+          40.41694444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2807"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#vitoria",
+      "type": "Feature",
+      "properties": {
+        "title": "Vitoria"
+      },
+      "names": [
+        {
+          "toponym": "Vitoria",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6730555555556,
+          42.846666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q14318"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#francia",
+      "type": "Feature",
+      "properties": {
+        "title": "Francia"
+      },
+      "names": [
+        {
+          "toponym": "Francia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2,
+          47
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q142"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#valladolid",
+      "type": "Feature",
+      "properties": {
+        "title": "Valladolid"
+      },
+      "names": [
+        {
+          "toponym": "Valladolid",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7285611111111,
+          41.651980555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q8356"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#pipaón",
+      "type": "Feature",
+      "properties": {
+        "title": "Pipaón"
+      },
+      "names": [
+        {
+          "toponym": "Pipaón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.65,
+          42.61666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2744545"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#álava",
+      "type": "Feature",
+      "properties": {
+        "title": "Álava"
+      },
+      "names": [
+        {
+          "toponym": "Álava",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.75,
+          42.833333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q81801"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#treviño",
+      "type": "Feature",
+      "properties": {
+        "title": "Treviño"
+      },
+      "names": [
+        {
+          "toponym": "Treviño",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.75048246,
+          42.73388554
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q427099"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#zadorra",
+      "type": "Feature",
+      "properties": {
+        "title": "Zadorra"
+      },
+      "names": [
+        {
+          "toponym": "Zadorra",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.89972,
+          42.6675
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q20339"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#aríñez",
+      "type": "Feature",
+      "properties": {
+        "title": "Aríñez"
+      },
+      "names": [
+        {
+          "toponym": "Aríñez",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7530381844867886,
+          42.82773560525401
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q138708375"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#ebro",
+      "type": "Feature",
+      "properties": {
+        "title": "Ebro"
+      },
+      "names": [
+        {
+          "toponym": "Ebro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.869293,
+          40.728527
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10965"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#palacio",
+      "type": "Feature",
+      "properties": {
+        "title": "Palacio"
+      },
+      "names": [
+        {
+          "toponym": "Palacio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71333333,
+          40.415
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2136510"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#salamanca",
+      "type": "Feature",
+      "properties": {
+        "title": "Salamanca"
+      },
+      "names": [
+        {
+          "toponym": "Salamanca",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664166666666667,
+          40.965
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15695"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#uralde",
+      "type": "Feature",
+      "properties": {
+        "title": "Uralde"
+      },
+      "names": [
+        {
+          "toponym": "Uralde",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7811,
+          42.7268
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q12268601"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#zaragoza",
+      "type": "Feature",
+      "properties": {
+        "title": "Zaragoza"
+      },
+      "names": [
+        {
+          "toponym": "Zaragoza",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.88333333333333,
+          41.65
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10305"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#crispijana",
+      "type": "Feature",
+      "properties": {
+        "title": "Crispijana"
+      },
+      "names": [
+        {
+          "toponym": "Crispijana",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.730556,
+          42.853056
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q621777"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#la-villa",
+      "type": "Feature",
+      "properties": {
+        "title": "la Villa"
+      },
+      "names": [
+        {
+          "toponym": "la Villa",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Villa",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#peñacerrada",
+      "type": "Feature",
+      "properties": {
+        "title": "Peñacerrada"
+      },
+      "names": [
+        {
+          "toponym": "Peñacerrada",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7135349,
+          42.6442584
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1452675"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#burgos",
+      "type": "Feature",
+      "properties": {
+        "title": "Burgos"
+      },
+      "names": [
+        {
+          "toponym": "Burgos",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6997222222222,
+          42.340833333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q9580"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#cava-baja",
+      "type": "Feature",
+      "properties": {
+        "title": "Cava Baja"
+      },
+      "names": [
+        {
+          "toponym": "Cava Baja",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#europa",
+      "type": "Feature",
+      "properties": {
+        "title": "Europa"
+      },
+      "names": [
+        {
+          "toponym": "Europa",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#gomecha",
+      "type": "Feature",
+      "properties": {
+        "title": "Gomecha"
+      },
+      "names": [
+        {
+          "toponym": "Gomecha",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.731816,
+          42.827238
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q627124"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#miranda",
+      "type": "Feature",
+      "properties": {
+        "title": "Miranda"
+      },
+      "names": [
+        {
+          "toponym": "Miranda",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#nájera",
+      "type": "Feature",
+      "properties": {
+        "title": "Nájera"
+      },
+      "names": [
+        {
+          "toponym": "Nájera",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7341666666667,
+          42.415833333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q776113"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#pamplona",
+      "type": "Feature",
+      "properties": {
+        "title": "Pamplona"
+      },
+      "names": [
+        {
+          "toponym": "Pamplona",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.65,
+          42.816666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10282"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#rusia",
+      "type": "Feature",
+      "properties": {
+        "title": "Rusia"
+      },
+      "names": [
+        {
+          "toponym": "Rusia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.1167,
+          58.65
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q34266"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#virgen-del-puerto",
+      "type": "Feature",
+      "properties": {
+        "title": "Virgen del Puerto"
+      },
+      "names": [
+        {
+          "toponym": "Virgen del Puerto",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#visita-de-propios",
+      "type": "Feature",
+      "properties": {
+        "title": "Visita de Propios"
+      },
+      "names": [
+        {
+          "toponym": "Visita de Propios",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#alcalá",
+      "type": "Feature",
+      "properties": {
+        "title": "Alcalá"
+      },
+      "names": [
+        {
+          "toponym": "Alcalá",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.364305,
+          40.481815
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q46940"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#alemania",
+      "type": "Feature",
+      "properties": {
+        "title": "Alemania"
+      },
+      "names": [
+        {
+          "toponym": "Alemania",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#añastro",
+      "type": "Feature",
+      "properties": {
+        "title": "Añastro"
+      },
+      "names": [
+        {
+          "toponym": "Añastro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.78994008,
+          42.74115147
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10751118"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#asturias",
+      "type": "Feature",
+      "properties": {
+        "title": "Asturias"
+      },
+      "names": [
+        {
+          "toponym": "Asturias",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.86112,
+          43.36662
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q24004403"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#avechuco",
+      "type": "Feature",
+      "properties": {
+        "title": "Avechuco"
+      },
+      "names": [
+        {
+          "toponym": "Avechuco",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#caballerizas",
+      "type": "Feature",
+      "properties": {
+        "title": "Caballerizas"
+      },
+      "names": [
+        {
+          "toponym": "Caballerizas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#cádiz",
+      "type": "Feature",
+      "properties": {
+        "title": "Cádiz"
+      },
+      "names": [
+        {
+          "toponym": "Cádiz",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2975,
+          36.535
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15682"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#duero",
+      "type": "Feature",
+      "properties": {
+        "title": "Duero"
+      },
+      "names": [
+        {
+          "toponym": "Duero",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9,
+          41.983333333333334
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q14299"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#escorial",
+      "type": "Feature",
+      "properties": {
+        "title": "Escorial"
+      },
+      "names": [
+        {
+          "toponym": "Escorial",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.147778,
+          40.589167
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q28471"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#extremadura",
+      "type": "Feature",
+      "properties": {
+        "title": "Extremadura"
+      },
+      "names": [
+        {
+          "toponym": "Extremadura",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.15,
+          39.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5777"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#fregeneda",
+      "type": "Feature",
+      "properties": {
+        "title": "Fregeneda"
+      },
+      "names": [
+        {
+          "toponym": "Fregeneda",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#gamarra",
+      "type": "Feature",
+      "properties": {
+        "title": "Gamarra"
+      },
+      "names": [
+        {
+          "toponym": "Gamarra",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.437243346611567,
+          36.723178832913895
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q6438510"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#la-nava",
+      "type": "Feature",
+      "properties": {
+        "title": "la Nava"
+      },
+      "names": [
+        {
+          "toponym": "la Nava",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#la-rioja",
+      "type": "Feature",
+      "properties": {
+        "title": "la Rioja"
+      },
+      "names": [
+        {
+          "toponym": "la Rioja",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#murguía",
+      "type": "Feature",
+      "properties": {
+        "title": "Murguía"
+      },
+      "names": [
+        {
+          "toponym": "Murguía",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.397454818417976,
+          43.02355459069969
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q108072244"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#pardo",
+      "type": "Feature",
+      "properties": {
+        "title": "Pardo"
+      },
+      "names": [
+        {
+          "toponym": "Pardo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#puerta-de-hierro",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta de Hierro"
+      },
+      "names": [
+        {
+          "toponym": "Puerta de Hierro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.744602,
+          40.453327
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q962107"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#real-palacio",
+      "type": "Feature",
+      "properties": {
+        "title": "Real Palacio"
+      },
+      "names": [
+        {
+          "toponym": "Real Palacio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#retiro",
+      "type": "Feature",
+      "properties": {
+        "title": "Retiro"
+      },
+      "names": [
+        {
+          "toponym": "Retiro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6838888888888888,
+          40.415
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1131807"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#salvatierra",
+      "type": "Feature",
+      "properties": {
+        "title": "Salvatierra"
+      },
+      "names": [
+        {
+          "toponym": "Salvatierra",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3890554,
+          42.8492849
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q398698"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#san-vicente",
+      "type": "Feature",
+      "properties": {
+        "title": "San Vicente"
+      },
+      "names": [
+        {
+          "toponym": "San Vicente",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#segovia",
+      "type": "Feature",
+      "properties": {
+        "title": "Segovia"
+      },
+      "names": [
+        {
+          "toponym": "Segovia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1183333333333,
+          40.948055555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15684"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#subijana",
+      "type": "Feature",
+      "properties": {
+        "title": "Subijana"
+      },
+      "names": [
+        {
+          "toponym": "Subijana",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8958333333333335,
+          42.82361111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q138744683"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#vizcaya",
+      "type": "Feature",
+      "properties": {
+        "title": "Vizcaya"
+      },
+      "names": [
+        {
+          "toponym": "Vizcaya",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9322222222222223,
+          43.261944444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q93366"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#alcobendas",
+      "type": "Feature",
+      "properties": {
+        "title": "Alcobendas"
+      },
+      "names": [
+        {
+          "toponym": "Alcobendas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#andía",
+      "type": "Feature",
+      "properties": {
+        "title": "Andía"
+      },
+      "names": [
+        {
+          "toponym": "Andía",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#armiñón",
+      "type": "Feature",
+      "properties": {
+        "title": "Armiñón"
+      },
+      "names": [
+        {
+          "toponym": "Armiñón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8722115,
+          42.722587
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1113519"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#austria",
+      "type": "Feature",
+      "properties": {
+        "title": "Austria"
+      },
+      "names": [
+        {
+          "toponym": "Austria",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.35,
+          48.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q131964"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#bayas",
+      "type": "Feature",
+      "properties": {
+        "title": "Bayas"
+      },
+      "names": [
+        {
+          "toponym": "Bayas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.92916667,
+          42.67527778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q812108"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#berrosteguieta",
+      "type": "Feature",
+      "properties": {
+        "title": "Berrosteguieta"
+      },
+      "names": [
+        {
+          "toponym": "Berrosteguieta",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.710278,
+          42.813056
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q627163"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#bilbao",
+      "type": "Feature",
+      "properties": {
+        "title": "Bilbao"
+      },
+      "names": [
+        {
+          "toponym": "Bilbao",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.935,
+          43.26305555555555
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q8692"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#burgueta",
+      "type": "Feature",
+      "properties": {
+        "title": "Burgueta"
+      },
+      "names": [
+        {
+          "toponym": "Burgueta",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.84527778,
+          42.74
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q12255538"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#calle-de-toledo",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Toledo"
+      },
+      "names": [
+        {
+          "toponym": "calle de Toledo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7089805555556,
+          40.410627777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5740883"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#calle-real",
+      "type": "Feature",
+      "properties": {
+        "title": "calle Real"
+      },
+      "names": [
+        {
+          "toponym": "calle Real",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#cameros",
+      "type": "Feature",
+      "properties": {
+        "title": "Cameros"
+      },
+      "names": [
+        {
+          "toponym": "Cameros",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.630713,
+          42.256087
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2984661"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#campo-del-moro",
+      "type": "Feature",
+      "properties": {
+        "title": "campo del Moro"
+      },
+      "names": [
+        {
+          "toponym": "campo del Moro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#cerrillo-de-san-blas",
+      "type": "Feature",
+      "properties": {
+        "title": "cerrillo de San Blas"
+      },
+      "names": [
+        {
+          "toponym": "cerrillo de San Blas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#ciudad-rodrigo",
+      "type": "Feature",
+      "properties": {
+        "title": "Ciudad Rodrigo"
+      },
+      "names": [
+        {
+          "toponym": "Ciudad Rodrigo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#cuéllar",
+      "type": "Feature",
+      "properties": {
+        "title": "Cuéllar"
+      },
+      "names": [
+        {
+          "toponym": "Cuéllar",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.317391,
+          41.40369757
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q24001796"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#el-castillo",
+      "type": "Feature",
+      "properties": {
+        "title": "El Castillo"
+      },
+      "names": [
+        {
+          "toponym": "El Castillo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#essling",
+      "type": "Feature",
+      "properties": {
+        "title": "Essling"
+      },
+      "names": [
+        {
+          "toponym": "Essling",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#fuencarral",
+      "type": "Feature",
+      "properties": {
+        "title": "Fuencarral"
+      },
+      "names": [
+        {
+          "toponym": "Fuencarral",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68333333,
+          40.5
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1059853"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#galicia",
+      "type": "Feature",
+      "properties": {
+        "title": "Galicia"
+      },
+      "names": [
+        {
+          "toponym": "Galicia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9,
+          42.8
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3908"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#gamarra-menor",
+      "type": "Feature",
+      "properties": {
+        "title": "Gamarra Menor"
+      },
+      "names": [
+        {
+          "toponym": "Gamarra Menor",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.646825,
+          42.884157
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q623416"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#gerona",
+      "type": "Feature",
+      "properties": {
+        "title": "Gerona"
+      },
+      "names": [
+        {
+          "toponym": "Gerona",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8166666666667,
+          41.983333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q7038"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#gibraltar",
+      "type": "Feature",
+      "properties": {
+        "title": "Gibraltar"
+      },
+      "names": [
+        {
+          "toponym": "Gibraltar",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.35,
+          36.14
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1410"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#godoy",
+      "type": "Feature",
+      "properties": {
+        "title": "Godoy"
+      },
+      "names": [
+        {
+          "toponym": "Godoy",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#gólgota",
+      "type": "Feature",
+      "properties": {
+        "title": "Gólgota"
+      },
+      "names": [
+        {
+          "toponym": "Gólgota",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#guadarrama",
+      "type": "Feature",
+      "properties": {
+        "title": "Guadarrama"
+      },
+      "names": [
+        {
+          "toponym": "Guadarrama",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.088888888888889,
+          40.672777777777775
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q517450"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#harrazo",
+      "type": "Feature",
+      "properties": {
+        "title": "Harrazo"
+      },
+      "names": [
+        {
+          "toponym": "Harrazo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#india",
+      "type": "Feature",
+      "properties": {
+        "title": "India"
+      },
+      "names": [
+        {
+          "toponym": "India",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#indias",
+      "type": "Feature",
+      "properties": {
+        "title": "Indias"
+      },
+      "names": [
+        {
+          "toponym": "Indias",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#italia",
+      "type": "Feature",
+      "properties": {
+        "title": "Italia"
+      },
+      "names": [
+        {
+          "toponym": "Italia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#la-seca",
+      "type": "Feature",
+      "properties": {
+        "title": "la Seca"
+      },
+      "names": [
+        {
+          "toponym": "la Seca",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#macedonia",
+      "type": "Feature",
+      "properties": {
+        "title": "Macedonia"
+      },
+      "names": [
+        {
+          "toponym": "Macedonia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#maestrich",
+      "type": "Feature",
+      "properties": {
+        "title": "Maestrich"
+      },
+      "names": [
+        {
+          "toponym": "Maestrich",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#mil-y-quinientas",
+      "type": "Feature",
+      "properties": {
+        "title": "Mil y Quinientas"
+      },
+      "names": [
+        {
+          "toponym": "Mil y Quinientas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#moscowa",
+      "type": "Feature",
+      "properties": {
+        "title": "Moscowa"
+      },
+      "names": [
+        {
+          "toponym": "Moscowa",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#navarra",
+      "type": "Feature",
+      "properties": {
+        "title": "Navarra"
+      },
+      "names": [
+        {
+          "toponym": "Navarra",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.65,
+          42.816666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q4018"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#nuestra-señora-de-la-asunción",
+      "type": "Feature",
+      "properties": {
+        "title": "Nuestra Señora de la Asunción"
+      },
+      "names": [
+        {
+          "toponym": "Nuestra Señora de la Asunción",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#nuncio-de-toledo",
+      "type": "Feature",
+      "properties": {
+        "title": "Nuncio de Toledo"
+      },
+      "names": [
+        {
+          "toponym": "Nuncio de Toledo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#ocaña",
+      "type": "Feature",
+      "properties": {
+        "title": "Ocaña"
+      },
+      "names": [
+        {
+          "toponym": "Ocaña",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4966666666667,
+          39.956944444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q957767"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#palacio-real",
+      "type": "Feature",
+      "properties": {
+        "title": "Palacio Real"
+      },
+      "names": [
+        {
+          "toponym": "Palacio Real",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.714312,
+          40.417955
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q171517"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#portugal",
+      "type": "Feature",
+      "properties": {
+        "title": "Portugal"
+      },
+      "names": [
+        {
+          "toponym": "Portugal",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.183333333333334,
+          38.7
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q45"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#pozos-de-nieve",
+      "type": "Feature",
+      "properties": {
+        "title": "Pozos de Nieve"
+      },
+      "names": [
+        {
+          "toponym": "Pozos de Nieve",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#puebla-de-arganzón",
+      "type": "Feature",
+      "properties": {
+        "title": "Puebla de Arganzón"
+      },
+      "names": [
+        {
+          "toponym": "La Puebla de Arganzón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Puebla de Arganzón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#puerta-cerrada",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta Cerrada"
+      },
+      "names": [
+        {
+          "toponym": "Puerta Cerrada",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#puerta-de-san-vicente",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta de San Vicente"
+      },
+      "names": [
+        {
+          "toponym": "Puerta de San Vicente",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7204,
+          40.4202
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q860191"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#puerta-del-sol",
+      "type": "Feature",
+      "properties": {
+        "title": "Puerta del Sol"
+      },
+      "names": [
+        {
+          "toponym": "Puerta del Sol",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70361,
+          40.41694
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q427163"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#rastro",
+      "type": "Feature",
+      "properties": {
+        "title": "Rastro"
+      },
+      "names": [
+        {
+          "toponym": "Rastro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#rioja",
+      "type": "Feature",
+      "properties": {
+        "title": "Rioja"
+      },
+      "names": [
+        {
+          "toponym": "Rioja",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#roma",
+      "type": "Feature",
+      "properties": {
+        "title": "Roma"
+      },
+      "names": [
+        {
+          "toponym": "Roma",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#rueda",
+      "type": "Feature",
+      "properties": {
+        "title": "Rueda"
+      },
+      "names": [
+        {
+          "toponym": "Rueda",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#san-gil",
+      "type": "Feature",
+      "properties": {
+        "title": "San Gil"
+      },
+      "names": [
+        {
+          "toponym": "San Gil",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#simancas",
+      "type": "Feature",
+      "properties": {
+        "title": "Simancas"
+      },
+      "names": [
+        {
+          "toponym": "Simancas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8268456,
+          41.5904328
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q986572"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#subijana-de-álava",
+      "type": "Feature",
+      "properties": {
+        "title": "Subijana de Álava"
+      },
+      "names": [
+        {
+          "toponym": "Subijana de Álava",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7776666666666667,
+          42.80736111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q630983"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#tarancón",
+      "type": "Feature",
+      "properties": {
+        "title": "Tarancón"
+      },
+      "names": [
+        {
+          "toponym": "Tarancón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#tarragona",
+      "type": "Feature",
+      "properties": {
+        "title": "Tarragona"
+      },
+      "names": [
+        {
+          "toponym": "Tarragona",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2527777777777778,
+          41.1175
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15088"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#toledo",
+      "type": "Feature",
+      "properties": {
+        "title": "Toledo"
+      },
+      "names": [
+        {
+          "toponym": "Toledo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0333333333333,
+          39.866666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5836"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#tordesillas",
+      "type": "Feature",
+      "properties": {
+        "title": "Tordesillas"
+      },
+      "names": [
+        {
+          "toponym": "Tordesillas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.0004844,
+          41.5008635
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q286004"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#tres-puentes",
+      "type": "Feature",
+      "properties": {
+        "title": "Tres Puentes"
+      },
+      "names": [
+        {
+          "toponym": "Tres Puentes",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-el-equipaje-del-rey-jose.names.tei.xml#tudela-de-duero",
+      "type": "Feature",
+      "properties": {
+        "title": "Tudela de Duero"
+      },
+      "names": [
+        {
+          "toponym": "Tudela de Duero",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "El equipaje del rey José, Project Gutenberg, eBook #69578 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/69578"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1813"
+                },
+                "end": {
+                  "in": "1813"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5802535,
+          41.5846943
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1651692"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2668 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#færeys",
+      "type": "Feature",
+      "properties": {
+        "title": "Færeys"
+      },
+      "names": [
+        {
+          "toponym": "Færeys",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#norway",
+      "type": "Feature",
+      "properties": {
+        "title": "Norway"
+      },
+      "names": [
+        {
+          "toponym": "Norway",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.683333333333334,
+          59.93333333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q20"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#scufey",
+      "type": "Feature",
+      "properties": {
+        "title": "Scufey"
+      },
+      "names": [
+        {
+          "toponym": "Scufey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#streamsey",
+      "type": "Feature",
+      "properties": {
+        "title": "Streamsey"
+      },
+      "names": [
+        {
+          "toponym": "Streamsey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#southrey",
+      "type": "Feature",
+      "properties": {
+        "title": "Southrey"
+      },
+      "names": [
+        {
+          "toponym": "Southrey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#eastrey",
+      "type": "Feature",
+      "properties": {
+        "title": "Eastrey"
+      },
+      "names": [
+        {
+          "toponym": "Eastrey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#gate",
+      "type": "Feature",
+      "properties": {
+        "title": "Gate"
+      },
+      "names": [
+        {
+          "toponym": "Gate",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#dimun",
+      "type": "Feature",
+      "properties": {
+        "title": "Dimun"
+      },
+      "names": [
+        {
+          "toponym": "Dimun",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.7562,
+          61.6848
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q9249099"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#the-wick",
+      "type": "Feature",
+      "properties": {
+        "title": "the Wick"
+      },
+      "names": [
+        {
+          "toponym": "the Wick",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#throndham",
+      "type": "Feature",
+      "properties": {
+        "title": "Throndham"
+      },
+      "names": [
+        {
+          "toponym": "Throndham",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#denmark",
+      "type": "Feature",
+      "properties": {
+        "title": "Denmark"
+      },
+      "names": [
+        {
+          "toponym": "Denmark",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10,
+          56
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q35"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#swiney",
+      "type": "Feature",
+      "properties": {
+        "title": "Swiney"
+      },
+      "names": [
+        {
+          "toponym": "Swiney",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#thorshaven",
+      "type": "Feature",
+      "properties": {
+        "title": "Thorshaven"
+      },
+      "names": [
+        {
+          "toponym": "Thorshaven",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#holmgard",
+      "type": "Feature",
+      "properties": {
+        "title": "Holmgard"
+      },
+      "names": [
+        {
+          "toponym": "Holmgard",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#iceland",
+      "type": "Feature",
+      "properties": {
+        "title": "Iceland"
+      },
+      "names": [
+        {
+          "toponym": "Iceland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18,
+          65
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q3740828"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#sandey",
+      "type": "Feature",
+      "properties": {
+        "title": "Sandey"
+      },
+      "names": [
+        {
+          "toponym": "Sandey",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.7833333333333,
+          61.85
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q208321"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#temple",
+      "type": "Feature",
+      "properties": {
+        "title": "Temple"
+      },
+      "names": [
+        {
+          "toponym": "Temple",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#upland",
+      "type": "Feature",
+      "properties": {
+        "title": "Upland"
+      },
+      "names": [
+        {
+          "toponym": "Upland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#haleyre",
+      "type": "Feature",
+      "properties": {
+        "title": "Haleyre"
+      },
+      "names": [
+        {
+          "toponym": "Haleyre",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#hlathe",
+      "type": "Feature",
+      "properties": {
+        "title": "Hlathe"
+      },
+      "names": [
+        {
+          "toponym": "Hlathe",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#lyger",
+      "type": "Feature",
+      "properties": {
+        "title": "Lyger"
+      },
+      "names": [
+        {
+          "toponym": "Lyger",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#nithoyce",
+      "type": "Feature",
+      "properties": {
+        "title": "Nithoyce"
+      },
+      "names": [
+        {
+          "toponym": "Nithoyce",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#northern-islands",
+      "type": "Feature",
+      "properties": {
+        "title": "Northern Islands"
+      },
+      "names": [
+        {
+          "toponym": "Northern Islands",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#northlands",
+      "type": "Feature",
+      "properties": {
+        "title": "Northlands"
+      },
+      "names": [
+        {
+          "toponym": "Northlands",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#orkneys",
+      "type": "Feature",
+      "properties": {
+        "title": "Orkneys"
+      },
+      "names": [
+        {
+          "toponym": "Orkneys",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3,
+          59
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q100166"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#sandwick",
+      "type": "Feature",
+      "properties": {
+        "title": "Sandwick"
+      },
+      "names": [
+        {
+          "toponym": "Sandwick",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#south-mære",
+      "type": "Feature",
+      "properties": {
+        "title": "South Mære"
+      },
+      "names": [
+        {
+          "toponym": "South Mære",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#sweden",
+      "type": "Feature",
+      "properties": {
+        "title": "Sweden"
+      },
+      "names": [
+        {
+          "toponym": "Sweden",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15,
+          61
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q34"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#thorshavn",
+      "type": "Feature",
+      "properties": {
+        "title": "Thorshavn"
+      },
+      "names": [
+        {
+          "toponym": "Thorshavn",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.77135,
+          62.00981
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10704"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#angelsay",
+      "type": "Feature",
+      "properties": {
+        "title": "Angelsay"
+      },
+      "names": [
+        {
+          "toponym": "Angelsay",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#bergund",
+      "type": "Feature",
+      "properties": {
+        "title": "Bergund"
+      },
+      "names": [
+        {
+          "toponym": "Bergund",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#dover-fells",
+      "type": "Feature",
+      "properties": {
+        "title": "Dover-fells"
+      },
+      "names": [
+        {
+          "toponym": "Dover-fells",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#doverfell",
+      "type": "Feature",
+      "properties": {
+        "title": "Doverfell"
+      },
+      "names": [
+        {
+          "toponym": "Doverfell",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#east-sea",
+      "type": "Feature",
+      "properties": {
+        "title": "East Sea"
+      },
+      "names": [
+        {
+          "toponym": "East Sea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#elf-scaur",
+      "type": "Feature",
+      "properties": {
+        "title": "Elf Scaur"
+      },
+      "names": [
+        {
+          "toponym": "Elf Scaur",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#england",
+      "type": "Feature",
+      "properties": {
+        "title": "England"
+      },
+      "names": [
+        {
+          "toponym": "England",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#english-sea",
+      "type": "Feature",
+      "properties": {
+        "title": "English Sea"
+      },
+      "names": [
+        {
+          "toponym": "English Sea",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#eyre-sound",
+      "type": "Feature",
+      "properties": {
+        "title": "Eyre Sound"
+      },
+      "names": [
+        {
+          "toponym": "Eyre Sound",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#garthric",
+      "type": "Feature",
+      "properties": {
+        "title": "Garthric"
+      },
+      "names": [
+        {
+          "toponym": "Garthric",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#greenland",
+      "type": "Feature",
+      "properties": {
+        "title": "Greenland"
+      },
+      "names": [
+        {
+          "toponym": "Greenland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40,
+          72
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q4148644"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#halgoland",
+      "type": "Feature",
+      "properties": {
+        "title": "Halgoland"
+      },
+      "names": [
+        {
+          "toponym": "Halgoland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#heath-mark",
+      "type": "Feature",
+      "properties": {
+        "title": "Heath-mark"
+      },
+      "names": [
+        {
+          "toponym": "Heath-mark",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#heathmark",
+      "type": "Feature",
+      "properties": {
+        "title": "Heathmark"
+      },
+      "names": [
+        {
+          "toponym": "Heathmark",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#hereys",
+      "type": "Feature",
+      "properties": {
+        "title": "Hereys"
+      },
+      "names": [
+        {
+          "toponym": "Hereys",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#hern",
+      "type": "Feature",
+      "properties": {
+        "title": "Hern"
+      },
+      "names": [
+        {
+          "toponym": "Hern",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#hordaland",
+      "type": "Feature",
+      "properties": {
+        "title": "Hordaland"
+      },
+      "names": [
+        {
+          "toponym": "Hordaland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6,
+          60.25
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q50625"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#lathe",
+      "type": "Feature",
+      "properties": {
+        "title": "Lathe"
+      },
+      "names": [
+        {
+          "toponym": "Lathe",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#mýre",
+      "type": "Feature",
+      "properties": {
+        "title": "Mýre"
+      },
+      "names": [
+        {
+          "toponym": "Mýre",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#north-mæri",
+      "type": "Feature",
+      "properties": {
+        "title": "North Mæri"
+      },
+      "names": [
+        {
+          "toponym": "North Mæri",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#one-man-s-path",
+      "type": "Feature",
+      "properties": {
+        "title": "One-Man's-Path"
+      },
+      "names": [
+        {
+          "toponym": "One-Man's-Path",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#orcdale",
+      "type": "Feature",
+      "properties": {
+        "title": "Orcdale"
+      },
+      "names": [
+        {
+          "toponym": "Orcdale",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#orkdale",
+      "type": "Feature",
+      "properties": {
+        "title": "Orkdale"
+      },
+      "names": [
+        {
+          "toponym": "Orkdale",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#reamsdale",
+      "type": "Feature",
+      "properties": {
+        "title": "Reamsdale"
+      },
+      "names": [
+        {
+          "toponym": "Reamsdale",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#shetland",
+      "type": "Feature",
+      "properties": {
+        "title": "Shetland"
+      },
+      "names": [
+        {
+          "toponym": "Shetland",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2605555555555554,
+          60.35666666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q47134"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#sigurd-s-homestead",
+      "type": "Feature",
+      "properties": {
+        "title": "Sigurd's homestead"
+      },
+      "names": [
+        {
+          "toponym": "Sigurd's homestead",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#south-mýre",
+      "type": "Feature",
+      "properties": {
+        "title": "South Mýre"
+      },
+      "names": [
+        {
+          "toponym": "South Mýre",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#stone-voe",
+      "type": "Feature",
+      "properties": {
+        "title": "Stone-voe"
+      },
+      "names": [
+        {
+          "toponym": "Stone-voe",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#streameymoot",
+      "type": "Feature",
+      "properties": {
+        "title": "Streameymoot"
+      },
+      "names": [
+        {
+          "toponym": "Streameymoot",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#sweverick",
+      "type": "Feature",
+      "properties": {
+        "title": "Sweverick"
+      },
+      "names": [
+        {
+          "toponym": "Sweverick",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#swold",
+      "type": "Feature",
+      "properties": {
+        "title": "Swold"
+      },
+      "names": [
+        {
+          "toponym": "Swold",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#the-gate",
+      "type": "Feature",
+      "properties": {
+        "title": "the Gate"
+      },
+      "names": [
+        {
+          "toponym": "the Gate",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#throndheim",
+      "type": "Feature",
+      "properties": {
+        "title": "Throndheim"
+      },
+      "names": [
+        {
+          "toponym": "Throndheim",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#tunsberg",
+      "type": "Feature",
+      "properties": {
+        "title": "Tunsberg"
+      },
+      "names": [
+        {
+          "toponym": "Tunsberg",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/faereyinga-saga.names.tei.xml#uplands",
+      "type": "Feature",
+      "properties": {
+        "title": "Uplands"
+      },
+      "names": [
+        {
+          "toponym": "Uplands",
+          "lang": "en",
+          "citations": [
+            {
+              "label": "Færeyinga saga (The Tale of Thrond of Gate), The Saga of Thrond of Gate, Icelandic Saga Database, EPUB file as read on 2026-12-14",
+              "@id": "https://sagadb.org/faereyinga_saga.en"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "0870"
+                },
+                "end": {
+                  "in": "1035"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.34,
+          61.41
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q14944091"
+        }
+      ]
+    }
+  ]
+}

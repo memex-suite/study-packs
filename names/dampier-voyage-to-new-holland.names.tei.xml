@@ -1,0 +1,3242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>People, places, events and groups named in A Voyage to New Holland</title>
+      </titleStmt>
+      <extent>
+        <measure unit="person" quantity="34"/>
+        <measure unit="place" quantity="241"/>
+        <measure unit="event" quantity="0"/>
+        <measure unit="group" quantity="26"/>
+        <measure unit="identified" quantity="5"/>
+        <measure unit="located" quantity="58"/>
+      </extent>
+      <publicationStmt>
+        <publisher>Memex Study</publisher>
+        <idno type="workId">dampier-voyage-to-new-holland</idno>
+        <idno type="editionId">gutenberg-dampier-voyage-to-new-holland</idno>
+        <idno type="release">names-2026-12-15</idno>
+        <idno type="URI">https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/dampier-voyage-to-new-holland.names.tei.xml</idno>
+        <date when="2026-12-15"/>
+        <availability status="free">
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>The people and places list was made by Memex from the text and holds no text of the book; its locations and identities come from Wikidata (CC0 1.0).</p>
+          <p>People and places: Wikidata contributors.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">
+          <title type="main">A Voyage to New Holland</title>
+          <author>William Dampier</author>
+          <edition>eBooks #15675 and #15685 as HTML, read on 2026-12-14</edition>
+          <publisher>Project Gutenberg</publisher>
+          <idno type="editionId">gutenberg-dampier-voyage-to-new-holland</idno>
+          <ref target="https://www.gutenberg.org/ebooks/15675">https://www.gutenberg.org/ebooks/15675</ref>
+          <note type="attribution">A Voyage to New Holland by William Dampier; electronic text from Project Gutenberg.</note>
+          <relatedItem type="file"><bibl><ref target="https://www.gutenberg.org/files/15675/15675-h/15675-h.htm">https://www.gutenberg.org/files/15675/15675-h/15675-h.htm</ref><idno type="sha256">723d44c8aaf599ccea5de532a68ea6468171d0a3ca00033d0cc2038527f8ed8a</idno><measure unit="byte" quantity="244071"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://www.gutenberg.org/files/15685/15685-h/15685-h.htm">https://www.gutenberg.org/files/15685/15685-h/15685-h.htm</ref><idno type="sha256">bcdb9c8495a5c58abb1b9d88f95a835e879ea7fd4d783b7db365447dc58d7160</idno><measure unit="byte" quantity="273600"/></bibl></relatedItem>
+        </bibl>
+        <listBibl type="data">
+          <bibl xml:id="data-wikidata">
+            <title>Wikidata</title>
+            <edition>items as read on or before 2026-12-15</edition>
+            <ref target="https://www.wikidata.org/">https://www.wikidata.org/</ref>
+            <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence></availability>
+            <note type="attribution">Wikidata contributors.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="memex-work-names" version="2">
+          <label>Memex names builder, format memex.work-names/2</label>
+          <p>Names read by the model gemma-4-26b-a4b-it through Memex Node.</p>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <interpretation>
+          <p>An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.</p>
+          <p>Chapters measured: <ref cRef="v1/voyage-to-terra-australis/c1"/> <ref cRef="v2/c2"/> <ref cRef="v2/c6"/></p>
+          <p><measure type="coverage" quantity="0.94"/><measure type="correctness" quantity="0.9827"/><measure type="checkedEntries" quantity="116"/><measure type="referenceNames" quantity="115"/><measure type="referenceRecurring" quantity="50"/></p>
+        </interpretation>
+        <normalization>
+          <p>Each xml:id in the standOff is the key of the entry in the names pack; a character an XML name does not allow there, and _ itself, is written as _, its Unicode code point in hexadecimal, and _.</p>
+          <p>The printed forms are the names exactly as the edition prints them, a line-break hyphen included.</p>
+        </normalization>
+      </editorialDecl>
+      <refsDecl>
+        <p>An occurrence is given as a cRef of the form division/paragraph: the division path as Memex Study divides the pinned files of the edition (#edition), then the number of the paragraph in that division, counting from 1. A cRef is not an address inside a source file.</p>
+      </refsDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q\d+)" replacementPattern="http://www.wikidata.org/entity/$1"><p>A Wikidata item.</p></prefixDef>
+      </listPrefixDef>
+      <geoDecl datum="WGS84">Each geo gives latitude, then longitude, in decimal degrees.</geoDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="en">The names are printed in the language of the edition (en).</language></langUsage>
+      <settingDesc>
+        <setting><date from="1699" to="1701">1699 to 1701</date></setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="captain-more">
+        <persName type="main" xml:lang="en">Captain More</persName>
+        <persName type="printed" xml:lang="en">Captain More</persName>
+        <persName type="printed" xml:lang="en">More</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/65"/>
+          <ptr cRef="v2/c2/22"/>
+          <ptr cRef="v2/c2/23"/>
+          <ptr cRef="v2/c2/58"/>
+          <ptr cRef="v2/c2/64"/>
+        </listRef>
+      </person>
+      <person xml:id="alexis-mendosa">
+        <persName type="main" xml:lang="en">Alexis Mendosa</persName>
+        <persName type="printed" xml:lang="en">Alexis Mendosa</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/66"/>
+          <ptr cRef="v2/c2/22"/>
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </person>
+      <person xml:id="captain-hammond">
+        <persName type="main" xml:lang="en">Captain Hammond</persName>
+        <persName type="printed" xml:lang="en">Captain Hammond</persName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/2"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/25"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/26"/>
+        </listRef>
+      </person>
+      <person xml:id="piso">
+        <persName type="main" xml:lang="en">Piso</persName>
+        <persName type="printed" xml:lang="en">Piso</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1385325</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/1"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/2"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/5"/>
+        </listRef>
+      </person>
+      <person xml:id="barefoot">
+        <persName type="main" xml:lang="en">Barefoot</persName>
+        <persName type="printed" xml:lang="en">Barefoot</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/28"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/47"/>
+        </listRef>
+      </person>
+      <person xml:id="captain-halley">
+        <persName type="main" xml:lang="en">Captain Halley</persName>
+        <persName type="printed" xml:lang="en">Captain Halley</persName>
+        <persName type="printed" xml:lang="en">Halley</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/5"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/22"/>
+        </listRef>
+      </person>
+      <person xml:id="merry">
+        <persName type="main" xml:lang="en">Merry</persName>
+        <persName type="printed" xml:lang="en">Merry</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/2"/>
+          <ptr cRef="v2/c6/6"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-cock">
+        <persName type="main" xml:lang="en">Mr. Cock</persName>
+        <persName type="printed" xml:lang="en">Mr. Cock</persName>
+        <persName type="printed" xml:lang="en">Cock</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/22"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/8"/>
+        </listRef>
+      </person>
+      <person xml:id="ray">
+        <persName type="main" xml:lang="en">Ray</persName>
+        <persName type="printed" xml:lang="en">Ray</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q316949</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/1"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/14"/>
+        </listRef>
+      </person>
+      <person xml:id="antonio-henriquez">
+        <persName type="main" xml:lang="en">Antonio Henriquez</persName>
+        <persName type="printed" xml:lang="en">Antonio Henriquez</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/22"/>
+        </listRef>
+      </person>
+      <person xml:id="aristotle">
+        <persName type="main" xml:lang="en">Aristotle</persName>
+        <persName type="printed" xml:lang="en">Aristotle</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/4"/>
+        </listRef>
+      </person>
+      <person xml:id="barbae-jovis">
+        <persName type="main" xml:lang="en">Barbae Jovis</persName>
+        <persName type="printed" xml:lang="en">Barbae Jovis</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/17"/>
+        </listRef>
+      </person>
+      <person xml:id="blake">
+        <persName type="main" xml:lang="en">Blake</persName>
+        <persName type="printed" xml:lang="en">Blake</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/12"/>
+        </listRef>
+      </person>
+      <person xml:id="clerk">
+        <persName type="main" xml:lang="en">Clerk</persName>
+        <persName type="printed" xml:lang="en">Clerk</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/5"/>
+        </listRef>
+      </person>
+      <person xml:id="don-pedro-de-ponto">
+        <persName type="main" xml:lang="en">Don Pedro de Ponto</persName>
+        <persName type="printed" xml:lang="en">Don Pedro de Ponto</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/22"/>
+        </listRef>
+      </person>
+      <person xml:id="dr-woodward">
+        <persName type="main" xml:lang="en">Dr. Woodward</persName>
+        <persName type="printed" xml:lang="en">Dr. Woodward</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/8"/>
+        </listRef>
+      </person>
+      <person xml:id="edward-littleton">
+        <persName type="main" xml:lang="en">Edward Littleton</persName>
+        <persName type="printed" xml:lang="en">Edward Littleton</persName>
+        <persName type="printed" xml:lang="en">Edward</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q7526587</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/25"/>
+        </listRef>
+      </person>
+      <person xml:id="hedges">
+        <persName type="main" xml:lang="en">Hedges</persName>
+        <persName type="printed" xml:lang="en">Hedges</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/25"/>
+        </listRef>
+      </person>
+      <person xml:id="jacob-uncright">
+        <persName type="main" xml:lang="en">Jacob Uncright</persName>
+        <persName type="printed" xml:lang="en">Jacob Uncright</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/7"/>
+        </listRef>
+      </person>
+      <person xml:id="john-de-lancastrio">
+        <persName type="main" xml:lang="en">John de Lancastrio</persName>
+        <persName type="printed" xml:lang="en">John de Lancastrio</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/20"/>
+        </listRef>
+      </person>
+      <person xml:id="king-william">
+        <persName type="main" xml:lang="en">King William</persName>
+        <persName type="printed" xml:lang="en">King William</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/72"/>
+        </listRef>
+      </person>
+      <person xml:id="marcgrave">
+        <persName type="main" xml:lang="en">Marcgrave</persName>
+        <persName type="printed" xml:lang="en">Marcgrave</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/5"/>
+        </listRef>
+      </person>
+      <person xml:id="monk">
+        <persName type="main" xml:lang="en">Monk</persName>
+        <persName type="printed" xml:lang="en">Monk</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/5"/>
+        </listRef>
+      </person>
+      <person xml:id="petiver">
+        <persName type="main" xml:lang="en">Petiver</persName>
+        <persName type="printed" xml:lang="en">Petiver</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q1680975</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/14"/>
+        </listRef>
+      </person>
+      <person xml:id="pisanae-j-b">
+        <persName type="main" xml:lang="en">Pisanae J.B</persName>
+        <persName type="printed" xml:lang="en">Pisanae J.B</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/22"/>
+        </listRef>
+      </person>
+      <person xml:id="robinson">
+        <persName type="main" xml:lang="en">Robinson</persName>
+        <persName type="printed" xml:lang="en">Robinson</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/5"/>
+        </listRef>
+      </person>
+      <person xml:id="rumphius">
+        <persName type="main" xml:lang="en">Rumphius</persName>
+        <persName type="printed" xml:lang="en">Rumphius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/14"/>
+        </listRef>
+      </person>
+      <person xml:id="st-peter">
+        <persName type="main" xml:lang="en">St. Peter</persName>
+        <persName type="printed" xml:lang="en">St. Peter</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/17"/>
+        </listRef>
+      </person>
+      <person xml:id="tasman">
+        <persName type="main" xml:lang="en">Tasman</persName>
+        <persName type="printed" xml:lang="en">Mr. Tasman</persName>
+        <persName type="printed" xml:lang="en">Tasman</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q120885546</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/55"/>
+        </listRef>
+      </person>
+      <person xml:id="thomas-earl-of-pembroke">
+        <persName type="main" xml:lang="en">Thomas, Earl of Pembroke</persName>
+        <persName type="printed" xml:lang="en">Thomas, Earl of Pembroke</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/dedication/1"/>
+        </listRef>
+      </person>
+      <person xml:id="virgin-mary">
+        <persName type="main" xml:lang="en">Virgin Mary</persName>
+        <persName type="printed" xml:lang="en">Virgin Mary</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/13"/>
+        </listRef>
+      </person>
+      <person xml:id="warren">
+        <persName type="main" xml:lang="en">Warren</persName>
+        <persName type="printed" xml:lang="en">Warren</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/59"/>
+        </listRef>
+      </person>
+      <person xml:id="will-dampier">
+        <persName type="main" xml:lang="en">WILL. DAMPIER</persName>
+        <persName type="printed" xml:lang="en">WILL. DAMPIER</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/dedication/8"/>
+        </listRef>
+      </person>
+      <person xml:id="willughby">
+        <persName type="main" xml:lang="en">Willughby</persName>
+        <persName type="printed" xml:lang="en">Willughby</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/1"/>
+        </listRef>
+      </person>
+    </listPerson>
+    <listPlace>
+      <place xml:id="timor">
+        <placeName type="main" xml:lang="en">Timor</placeName>
+        <placeName type="printed" xml:lang="en">the island Timor</placeName>
+        <placeName type="printed" xml:lang="en">THE ISLAND TIMOR</placeName>
+        <placeName type="printed" xml:lang="en">Timor</placeName>
+        <placeName type="printed" xml:lang="en">TIMOR</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q83067" cert="medium"><geo>-9.083333333333334 125.08333333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q83067</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/9"/>
+          <ptr cRef="v1/preface/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/34"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/30"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/78"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/20"/>
+          <ptr cRef="v2/c1/9"/>
+          <ptr cRef="v2/c1/10"/>
+          <ptr cRef="v2/c1/11"/>
+          <ptr cRef="v2/c1/12"/>
+          <ptr cRef="v2/c1/13"/>
+          <ptr cRef="v2/c1/17"/>
+          <ptr cRef="v2/c1/18"/>
+          <ptr cRef="v2/c1/26"/>
+          <ptr cRef="v2/c1/27"/>
+          <ptr cRef="v2/c1/28"/>
+          <ptr cRef="v2/c1/29"/>
+          <ptr cRef="v2/c1/30"/>
+          <ptr cRef="v2/c1/32"/>
+          <ptr cRef="v2/c1/33"/>
+          <ptr cRef="v2/c1/35"/>
+          <ptr cRef="v2/c1/44"/>
+          <ptr cRef="v2/c1/45"/>
+          <ptr cRef="v2/c1/58"/>
+          <ptr cRef="v2/c1/69"/>
+          <ptr cRef="v2/c2/1"/>
+          <ptr cRef="v2/c2/2"/>
+          <ptr cRef="v2/c2/3"/>
+          <ptr cRef="v2/c2/4"/>
+          <ptr cRef="v2/c2/10"/>
+          <ptr cRef="v2/c2/17"/>
+          <ptr cRef="v2/c2/27"/>
+          <ptr cRef="v2/c2/28"/>
+          <ptr cRef="v2/c2/64"/>
+          <ptr cRef="v2/c2/65"/>
+          <ptr cRef="v2/c2/66"/>
+          <ptr cRef="v2/c2/67"/>
+          <ptr cRef="v2/c3/1"/>
+          <ptr cRef="v2/c3/2"/>
+          <ptr cRef="v2/c3/11"/>
+          <ptr cRef="v2/c3/16"/>
+          <ptr cRef="v2/c3/33"/>
+          <ptr cRef="v2/c3/48"/>
+          <ptr cRef="v2/c5/31"/>
+          <ptr cRef="v2/c5/32"/>
+          <ptr cRef="v2/c5/33"/>
+          <ptr cRef="v2/c5/42"/>
+          <ptr cRef="v2/c5/52"/>
+        </listRef>
+      </place>
+      <place xml:id="brazil">
+        <placeName type="main" xml:lang="en">Brazil</placeName>
+        <placeName type="printed" xml:lang="en">Brazil</placeName>
+        <placeName type="printed" xml:lang="en">BRAZIL</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q155" cert="medium"><geo>-14 -53</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q155</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/34"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/38"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/41"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/43"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/2"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/6"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/8"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/9"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/14"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/16"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/24"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/26"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/75"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/90"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/91"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/3"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/15"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/20"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/26"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/34"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/37"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/64"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/1"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/5"/>
+          <ptr cRef="v2/c1/3"/>
+          <ptr cRef="v2/c1/60"/>
+          <ptr cRef="v2/c2/39"/>
+        </listRef>
+      </place>
+      <place xml:id="new-guinea">
+        <placeName type="main" xml:lang="en">New Guinea</placeName>
+        <placeName type="printed" xml:lang="en">New Guinea</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q40285" cert="medium"><geo>-5 140</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q40285</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/9"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/37"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/55"/>
+          <ptr cRef="v2/c1/3"/>
+          <ptr cRef="v2/c1/4"/>
+          <ptr cRef="v2/c1/9"/>
+          <ptr cRef="v2/c1/17"/>
+          <ptr cRef="v2/c3/2"/>
+          <ptr cRef="v2/c3/20"/>
+          <ptr cRef="v2/c3/29"/>
+          <ptr cRef="v2/c3/32"/>
+          <ptr cRef="v2/c3/34"/>
+          <ptr cRef="v2/c3/36"/>
+          <ptr cRef="v2/c3/42"/>
+          <ptr cRef="v2/c3/50"/>
+          <ptr cRef="v2/c3/57"/>
+          <ptr cRef="v2/c3/59"/>
+          <ptr cRef="v2/c4/21"/>
+          <ptr cRef="v2/c4/51"/>
+          <ptr cRef="v2/c4/62"/>
+          <ptr cRef="v2/c4/69"/>
+          <ptr cRef="v2/c5/17"/>
+          <ptr cRef="v2/c6/6"/>
+        </listRef>
+      </place>
+      <place xml:id="england">
+        <placeName type="main" xml:lang="en">England</placeName>
+        <placeName type="printed" xml:lang="en">England</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q179876" cert="medium"><geo>52.066666666667 -1.3166666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q179876</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/6"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/16"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/9"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/26"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/36"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/39"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/69"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/72"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/26"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/37"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/40"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/44"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/76"/>
+          <ptr cRef="v2/c1/3"/>
+          <ptr cRef="v2/c1/69"/>
+          <ptr cRef="v2/c2/32"/>
+          <ptr cRef="v2/c3/32"/>
+          <ptr cRef="v2/c4/45"/>
+          <ptr cRef="v2/c4/51"/>
+          <ptr cRef="v2/c6/5"/>
+          <ptr cRef="v2/c6/23"/>
+        </listRef>
+      </place>
+      <place xml:id="new-holland">
+        <placeName type="main" xml:lang="en">New Holland</placeName>
+        <placeName type="printed" xml:lang="en">New Holland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3960" cert="medium"><geo>-26 141</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3960</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/8"/>
+          <ptr cRef="v1/preface/9"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/2"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/15"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/26"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/28"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/33"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/37"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/48"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/53"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/54"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/55"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/57"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/73"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/75"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/7"/>
+          <ptr cRef="v2/c1/2"/>
+          <ptr cRef="v2/c1/3"/>
+          <ptr cRef="v2/c1/4"/>
+          <ptr cRef="v2/c1/9"/>
+          <ptr cRef="v2/c5/42"/>
+          <ptr cRef="v2/c5/47"/>
+        </listRef>
+      </place>
+      <place xml:id="the-cape">
+        <placeName type="main" xml:lang="en">the Cape</placeName>
+        <placeName type="printed" xml:lang="en">the Cape</placeName>
+        <placeName type="printed" xml:lang="en">Cape</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q5465" cert="medium"><geo>-33.92527777777778 18.42388888888889</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q5465</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/28"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/36"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/38"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/39"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/2"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/2"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/15"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/20"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/22"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/25"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/26"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/28"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/30"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/32"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/34"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/42"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/67"/>
+          <ptr cRef="v2/c1/3"/>
+          <ptr cRef="v2/c3/59"/>
+          <ptr cRef="v2/c6/12"/>
+        </listRef>
+      </place>
+      <place xml:id="bahia">
+        <placeName type="main" xml:lang="en">Bahia</placeName>
+        <placeName type="printed" xml:lang="en">Bahia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1310944" cert="medium"><geo>-12.85 -38.6</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1310944</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/15"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/30"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/34"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/55"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/57"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/75"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/76"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/87"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/89"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/90"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/91"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/2"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/3"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/1"/>
+        </listRef>
+      </place>
+      <place xml:id="new-holland-2">
+        <placeName type="main" xml:lang="en">NEW HOLLAND</placeName>
+        <placeName type="printed" xml:lang="en">NEW HOLLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/6"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/31"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/35"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/41"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/47"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/52"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/56"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/61"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/10"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/15"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/20"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/3"/>
+          <ptr cRef="v2/c1/1"/>
+          <ptr cRef="v2/c5/46"/>
+        </listRef>
+      </place>
+      <place xml:id="west-indies">
+        <placeName type="main" xml:lang="en">West Indies</placeName>
+        <placeName type="printed" xml:lang="en">West Indies</placeName>
+        <placeName type="printed" xml:lang="en">West</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q669037" cert="medium"><geo>21.98333333 -79.03333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q669037</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/19"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/31"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/43"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/36"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/38"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/66"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/72"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/90"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/48"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/64"/>
+          <ptr cRef="v2/c2/8"/>
+          <ptr cRef="v2/c2/33"/>
+          <ptr cRef="v2/c2/45"/>
+          <ptr cRef="v2/c3/48"/>
+        </listRef>
+      </place>
+      <place xml:id="st-jago">
+        <placeName type="main" xml:lang="en">St. Jago</placeName>
+        <placeName type="printed" xml:lang="en">St. Jago</placeName>
+        <placeName type="printed" xml:lang="en">ST. JAGO</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/36"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/37"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/38"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/42"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/45"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/1"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/4"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/8"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/23"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/29"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/5"/>
+          <ptr cRef="v2/c1/39"/>
+          <ptr cRef="v2/c6/23"/>
+        </listRef>
+      </place>
+      <place xml:id="babao">
+        <placeName type="main" xml:lang="en">Babao</placeName>
+        <placeName type="printed" xml:lang="en">Babao</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/43"/>
+          <ptr cRef="v2/c1/64"/>
+          <ptr cRef="v2/c1/69"/>
+          <ptr cRef="v2/c1/70"/>
+          <ptr cRef="v2/c2/10"/>
+          <ptr cRef="v2/c2/13"/>
+          <ptr cRef="v2/c2/67"/>
+          <ptr cRef="v2/c3/2"/>
+          <ptr cRef="v2/c3/5"/>
+          <ptr cRef="v2/c3/28"/>
+          <ptr cRef="v2/c5/33"/>
+          <ptr cRef="v2/c5/35"/>
+        </listRef>
+      </place>
+      <place xml:id="laphao">
+        <placeName type="main" xml:lang="en">Laphao</placeName>
+        <placeName type="printed" xml:lang="en">Laphao</placeName>
+        <placeName type="printed" xml:lang="en">LAPHAO</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/64"/>
+          <ptr cRef="v2/c1/67"/>
+          <ptr cRef="v2/c1/74"/>
+          <ptr cRef="v2/c2/16"/>
+          <ptr cRef="v2/c2/17"/>
+          <ptr cRef="v2/c2/22"/>
+          <ptr cRef="v2/c2/26"/>
+          <ptr cRef="v2/c2/58"/>
+          <ptr cRef="v2/c2/65"/>
+          <ptr cRef="v2/c3/2"/>
+          <ptr cRef="v2/c5/32"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-mabo">
+        <placeName type="main" xml:lang="en">Cape Mabo</placeName>
+        <placeName type="printed" xml:lang="en">Dutch Cape Mabo</placeName>
+        <placeName type="printed" xml:lang="en">Cape Mabo</placeName>
+        <placeName type="printed" xml:lang="en">CAPE MABO</placeName>
+        <placeName type="printed" xml:lang="en">MABO</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/41"/>
+          <ptr cRef="v2/c3/42"/>
+          <ptr cRef="v2/c3/57"/>
+          <ptr cRef="v2/c3/59"/>
+          <ptr cRef="v2/c4/13"/>
+          <ptr cRef="v2/c4/25"/>
+          <ptr cRef="v2/c4/28"/>
+          <ptr cRef="v2/c4/74"/>
+          <ptr cRef="v2/c4/75"/>
+          <ptr cRef="v2/c4/76"/>
+        </listRef>
+      </place>
+      <place xml:id="europe">
+        <placeName type="main" xml:lang="en">Europe</placeName>
+        <placeName type="printed" xml:lang="en">Europe</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/8"/>
+          <ptr cRef="v1/preface/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/19"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/22"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/30"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/41"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/2"/>
+          <ptr cRef="v2/c5/59"/>
+          <ptr cRef="v2/c6/7"/>
+        </listRef>
+      </place>
+      <place xml:id="new-guinea-2">
+        <placeName type="main" xml:lang="en">NEW GUINEA</placeName>
+        <placeName type="printed" xml:lang="en">NEW GUINEA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/23"/>
+          <ptr cRef="v2/c3/11"/>
+          <ptr cRef="v2/c3/17"/>
+          <ptr cRef="v2/c3/37"/>
+          <ptr cRef="v2/c3/39"/>
+          <ptr cRef="v2/c3/41"/>
+          <ptr cRef="v2/c3/60"/>
+          <ptr cRef="v2/c4/1"/>
+          <ptr cRef="v2/c4/20"/>
+          <ptr cRef="v2/c5/18"/>
+        </listRef>
+      </place>
+      <place xml:id="batavia">
+        <placeName type="main" xml:lang="en">Batavia</placeName>
+        <placeName type="printed" xml:lang="en">Batavia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3630" cert="medium"><geo>-6.175277777777778 106.82694444444445</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3630</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/11"/>
+          <ptr cRef="v2/c2/20"/>
+          <ptr cRef="v2/c2/23"/>
+          <ptr cRef="v2/c2/59"/>
+          <ptr cRef="v2/c5/54"/>
+          <ptr cRef="v2/c5/59"/>
+          <ptr cRef="v2/c5/61"/>
+          <ptr cRef="v2/c6/6"/>
+          <ptr cRef="v2/c6/9"/>
+        </listRef>
+      </place>
+      <place xml:id="king-william-s-island">
+        <placeName type="main" xml:lang="en">King William's Island</placeName>
+        <placeName type="printed" xml:lang="en">King William's Island</placeName>
+        <placeName type="printed" xml:lang="en">KING WILLIAM'S ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/53"/>
+          <ptr cRef="v2/c3/54"/>
+          <ptr cRef="v2/c3/55"/>
+          <ptr cRef="v2/c3/57"/>
+          <ptr cRef="v2/c3/58"/>
+          <ptr cRef="v2/c4/70"/>
+          <ptr cRef="v2/c4/71"/>
+          <ptr cRef="v2/c4/75"/>
+          <ptr cRef="v2/c5/22"/>
+        </listRef>
+      </place>
+      <place xml:id="concordia">
+        <placeName type="main" xml:lang="en">Concordia</placeName>
+        <placeName type="printed" xml:lang="en">Concordia</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/32"/>
+          <ptr cRef="v2/c1/35"/>
+          <ptr cRef="v2/c1/72"/>
+          <ptr cRef="v2/c2/6"/>
+          <ptr cRef="v2/c2/8"/>
+          <ptr cRef="v2/c2/10"/>
+          <ptr cRef="v2/c2/47"/>
+          <ptr cRef="v2/c2/60"/>
+        </listRef>
+      </place>
+      <place xml:id="goa">
+        <placeName type="main" xml:lang="en">Goa</placeName>
+        <placeName type="printed" xml:lang="en">Goa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1171" cert="medium"><geo>15.401944444444444 74.04333333333334</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1171</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/2"/>
+          <ptr cRef="v2/c2/21"/>
+          <ptr cRef="v2/c2/22"/>
+          <ptr cRef="v2/c2/23"/>
+          <ptr cRef="v2/c2/58"/>
+          <ptr cRef="v2/c2/59"/>
+          <ptr cRef="v2/c2/60"/>
+          <ptr cRef="v2/c2/64"/>
+        </listRef>
+      </place>
+      <place xml:id="kupang-bay">
+        <placeName type="main" xml:lang="en">Kupang Bay</placeName>
+        <placeName type="printed" xml:lang="en">Kupang Bay</placeName>
+        <placeName type="printed" xml:lang="en">KUPANG BAY</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/41"/>
+          <ptr cRef="v2/c1/43"/>
+          <ptr cRef="v2/c1/45"/>
+          <ptr cRef="v2/c1/64"/>
+          <ptr cRef="v2/c1/68"/>
+          <ptr cRef="v2/c1/69"/>
+          <ptr cRef="v2/c2/5"/>
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </place>
+      <place xml:id="laguna">
+        <placeName type="main" xml:lang="en">Laguna</placeName>
+        <placeName type="printed" xml:lang="en">Laguna</placeName>
+        <placeName type="printed" xml:lang="en">LAGUNA</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1615291" cert="medium"><geo>-28.482777777778 -48.780833333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1615291</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/13"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/14"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/15"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/16"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/19"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/22"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/23"/>
+        </listRef>
+      </place>
+      <place xml:id="mayo">
+        <placeName type="main" xml:lang="en">Mayo</placeName>
+        <placeName type="printed" xml:lang="en">Mayo</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/29"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/31"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/34"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/35"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/36"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/38"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/45"/>
+        </listRef>
+      </place>
+      <place xml:id="novae-hollandiae">
+        <placeName type="main" xml:lang="en">Novae Hollandiae</placeName>
+        <placeName type="printed" xml:lang="en">Novae Hollandiae</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/6"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/8"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/9"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/11"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/12"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/16"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/17"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/18"/>
+        </listRef>
+      </place>
+      <place xml:id="shark-s-bay">
+        <placeName type="main" xml:lang="en">Shark's Bay</placeName>
+        <placeName type="printed" xml:lang="en">Shark's Bay</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/42"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/49"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/51"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/54"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/55"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/62"/>
+          <ptr cRef="v2/c1/4"/>
+          <ptr cRef="v2/c1/10"/>
+        </listRef>
+      </place>
+      <place xml:id="coast-of-new-guinea">
+        <placeName type="main" xml:lang="en">COAST OF NEW GUINEA</placeName>
+        <placeName type="printed" xml:lang="en">COAST OF NEW GUINEA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/19"/>
+          <ptr cRef="v2/c3/21"/>
+          <ptr cRef="v2/c3/56"/>
+          <ptr cRef="v2/c3/77"/>
+          <ptr cRef="v2/c4/35"/>
+          <ptr cRef="v2/c4/67"/>
+          <ptr cRef="v2/c5/1"/>
+        </listRef>
+      </place>
+      <place xml:id="java">
+        <placeName type="main" xml:lang="en">Java</placeName>
+        <placeName type="printed" xml:lang="en">Java</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3757" cert="medium"><geo>-7.3116666666666665 109.41833333333334</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3757</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/30"/>
+          <ptr cRef="v2/c5/42"/>
+          <ptr cRef="v2/c5/52"/>
+          <ptr cRef="v2/c5/57"/>
+          <ptr cRef="v2/c5/58"/>
+          <ptr cRef="v2/c5/59"/>
+        </listRef>
+      </place>
+      <place xml:id="santa-cruz">
+        <placeName type="main" xml:lang="en">Santa Cruz</placeName>
+        <placeName type="printed" xml:lang="en">Santa Cruz</placeName>
+        <placeName type="printed" xml:lang="en">SANTA CRUZ</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q14328" cert="medium"><geo>28.466666666667 -16.25</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q14328</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/12"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/14"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/19"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/23"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+        </listRef>
+      </place>
+      <place xml:id="the-east-indies">
+        <placeName type="main" xml:lang="en">the East Indies</placeName>
+        <placeName type="printed" xml:lang="en">the East Indies</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/43"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/28"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/41"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/28"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/30"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/64"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/73"/>
+        </listRef>
+      </place>
+      <place xml:id="america">
+        <placeName type="main" xml:lang="en">America</placeName>
+        <placeName type="printed" xml:lang="en">America</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/4"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/22"/>
+          <ptr cRef="v2/c1/3"/>
+          <ptr cRef="v2/c2/28"/>
+          <ptr cRef="v2/c2/30"/>
+          <ptr cRef="v2/c2/36"/>
+        </listRef>
+      </place>
+      <place xml:id="anabao">
+        <placeName type="main" xml:lang="en">Anabao</placeName>
+        <placeName type="printed" xml:lang="en">Anabao</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/28"/>
+          <ptr cRef="v2/c1/32"/>
+          <ptr cRef="v2/c1/33"/>
+          <ptr cRef="v2/c1/35"/>
+          <ptr cRef="v2/c2/4"/>
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </place>
+      <place xml:id="ascension">
+        <placeName type="main" xml:lang="en">Ascension</placeName>
+        <placeName type="printed" xml:lang="en">Ascension</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q46197" cert="medium"><geo>-7.95 -14.35</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q46197</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/dedication/5"/>
+          <ptr cRef="v1/preface/8"/>
+          <ptr cRef="v1/preface/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/18"/>
+          <ptr cRef="v2/c6/16"/>
+          <ptr cRef="v2/c6/23"/>
+        </listRef>
+      </place>
+      <place xml:id="bouro">
+        <placeName type="main" xml:lang="en">Bouro</placeName>
+        <placeName type="printed" xml:lang="en">Bouro</placeName>
+        <placeName type="printed" xml:lang="en">BOURO</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/5"/>
+          <ptr cRef="v2/c5/19"/>
+          <ptr cRef="v2/c5/22"/>
+          <ptr cRef="v2/c5/23"/>
+          <ptr cRef="v2/c5/24"/>
+          <ptr cRef="v2/c5/25"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-st-george">
+        <placeName type="main" xml:lang="en">Cape St. George</placeName>
+        <placeName type="printed" xml:lang="en">Cape St. George</placeName>
+        <placeName type="printed" xml:lang="en">CAPE ST. GEORGE</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q5035067" cert="medium"><geo>-4.85 152.877</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q5035067</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/28"/>
+          <ptr cRef="v2/c4/31"/>
+          <ptr cRef="v2/c4/45"/>
+          <ptr cRef="v2/c4/49"/>
+          <ptr cRef="v2/c4/74"/>
+          <ptr cRef="v2/c4/75"/>
+        </listRef>
+      </place>
+      <place xml:id="ceram">
+        <placeName type="main" xml:lang="en">Ceram</placeName>
+        <placeName type="printed" xml:lang="en">Ceram</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q185532" cert="medium"><geo>-3 129</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q185532</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/16"/>
+          <ptr cRef="v2/c5/11"/>
+          <ptr cRef="v2/c5/12"/>
+          <ptr cRef="v2/c5/20"/>
+          <ptr cRef="v2/c5/21"/>
+          <ptr cRef="v2/c5/24"/>
+        </listRef>
+      </place>
+      <place xml:id="providence-island">
+        <placeName type="main" xml:lang="en">Providence Island</placeName>
+        <placeName type="printed" xml:lang="en">Providence Island</placeName>
+        <placeName type="printed" xml:lang="en">PROVIDENCE ISLAND</placeName>
+        <placeName type="printed" xml:lang="en">Providence</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/36"/>
+          <ptr cRef="v2/c3/63"/>
+          <ptr cRef="v2/c3/64"/>
+          <ptr cRef="v2/c3/65"/>
+          <ptr cRef="v2/c4/71"/>
+          <ptr cRef="v2/c6/20"/>
+        </listRef>
+      </place>
+      <place xml:id="bonao">
+        <placeName type="main" xml:lang="en">Bonao</placeName>
+        <placeName type="printed" xml:lang="en">Bonao</placeName>
+        <placeName type="printed" xml:lang="en">BONAO</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/12"/>
+          <ptr cRef="v2/c5/19"/>
+          <ptr cRef="v2/c5/20"/>
+          <ptr cRef="v2/c5/21"/>
+          <ptr cRef="v2/c5/24"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-salvador">
+        <placeName type="main" xml:lang="en">Cape Salvador</placeName>
+        <placeName type="printed" xml:lang="en">Cape Salvador</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/10"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/12"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/13"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/15"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/20"/>
+        </listRef>
+      </place>
+      <place xml:id="ende">
+        <placeName type="main" xml:lang="en">Ende</placeName>
+        <placeName type="printed" xml:lang="en">Ende</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1340301" cert="medium"><geo>-8.8333333333333 121.65</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1340301</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/48"/>
+          <ptr cRef="v2/c1/65"/>
+          <ptr cRef="v2/c1/66"/>
+          <ptr cRef="v2/c2/64"/>
+          <ptr cRef="v2/c2/65"/>
+        </listRef>
+      </place>
+      <place xml:id="laubana">
+        <placeName type="main" xml:lang="en">Laubana</placeName>
+        <placeName type="printed" xml:lang="en">Laubana</placeName>
+        <placeName type="printed" xml:lang="en">LAUBANA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/48"/>
+          <ptr cRef="v2/c5/19"/>
+          <ptr cRef="v2/c5/28"/>
+          <ptr cRef="v2/c5/29"/>
+          <ptr cRef="v2/c5/30"/>
+        </listRef>
+      </place>
+      <place xml:id="new-britain">
+        <placeName type="main" xml:lang="en">New Britain</placeName>
+        <placeName type="printed" xml:lang="en">New Britain</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q59771" cert="medium"><geo>-5.75 150.6</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q59771</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/9"/>
+          <ptr cRef="v2/c4/51"/>
+          <ptr cRef="v2/c4/52"/>
+          <ptr cRef="v2/c4/64"/>
+          <ptr cRef="v2/c4/69"/>
+        </listRef>
+      </place>
+      <place xml:id="omba">
+        <placeName type="main" xml:lang="en">Omba</placeName>
+        <placeName type="printed" xml:lang="en">Omba</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q25022693" cert="medium"><geo>-2.03421388888889 130.056627777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q25022693</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/4"/>
+          <ptr cRef="v2/c3/5"/>
+          <ptr cRef="v2/c3/13"/>
+          <ptr cRef="v2/c5/26"/>
+          <ptr cRef="v2/c5/30"/>
+        </listRef>
+      </place>
+      <place xml:id="pentare">
+        <placeName type="main" xml:lang="en">Pentare</placeName>
+        <placeName type="printed" xml:lang="en">Pentare</placeName>
+        <placeName type="printed" xml:lang="en">PENTARE</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/19"/>
+          <ptr cRef="v2/c5/27"/>
+          <ptr cRef="v2/c5/28"/>
+          <ptr cRef="v2/c5/29"/>
+          <ptr cRef="v2/c5/30"/>
+        </listRef>
+      </place>
+      <place xml:id="portugal">
+        <placeName type="main" xml:lang="en">Portugal</placeName>
+        <placeName type="printed" xml:lang="en">Portugal</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q45" cert="medium"><geo>38.7 -9.183333333333334</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q45</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/36"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/41"/>
+          <ptr cRef="v2/c2/23"/>
+          <ptr cRef="v2/c2/58"/>
+          <ptr cRef="v2/c2/60"/>
+        </listRef>
+      </place>
+      <place xml:id="amboina">
+        <placeName type="main" xml:lang="en">Amboina</placeName>
+        <placeName type="printed" xml:lang="en">Amboina</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q219608" cert="medium"><geo>-3.6147194444444444 128.16583055555554</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q219608</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/14"/>
+          <ptr cRef="v2/c5/12"/>
+          <ptr cRef="v2/c5/24"/>
+          <ptr cRef="v2/c6/6"/>
+        </listRef>
+      </place>
+      <place xml:id="bahia-de-todos-los-santos">
+        <placeName type="main" xml:lang="en">Bahia de todos los Santos</placeName>
+        <placeName type="printed" xml:lang="en">Bahia de todos los Santos</placeName>
+        <placeName type="printed" xml:lang="en">Santos</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q81882" cert="medium"><geo>-23.9335988 -46.3286399</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q81882</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/8"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/9"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/16"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/91"/>
+        </listRef>
+      </place>
+      <place xml:id="batavia-road">
+        <placeName type="main" xml:lang="en">Batavia Road</placeName>
+        <placeName type="printed" xml:lang="en">Batavia Road</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/11"/>
+          <ptr cRef="v2/c5/59"/>
+          <ptr cRef="v2/c5/61"/>
+          <ptr cRef="v2/c6/2"/>
+        </listRef>
+      </place>
+      <place xml:id="canary-islands">
+        <placeName type="main" xml:lang="en">Canary Islands</placeName>
+        <placeName type="printed" xml:lang="en">Canary Islands</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23988230" cert="medium"><geo>28 -15.5</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23988230</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/8"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/20"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/22"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+        </listRef>
+      </place>
+      <place xml:id="cave-s-island">
+        <placeName type="main" xml:lang="en">Cave's Island</placeName>
+        <placeName type="printed" xml:lang="en">Cave's Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/15"/>
+          <ptr cRef="v2/c4/17"/>
+          <ptr cRef="v2/c4/19"/>
+          <ptr cRef="v2/c4/23"/>
+        </listRef>
+      </place>
+      <place xml:id="china">
+        <placeName type="main" xml:lang="en">China</placeName>
+        <placeName type="printed" xml:lang="en">China</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/30"/>
+          <ptr cRef="v2/c2/59"/>
+          <ptr cRef="v2/c6/2"/>
+          <ptr cRef="v2/c6/5"/>
+        </listRef>
+      </place>
+      <place xml:id="guinea">
+        <placeName type="main" xml:lang="en">Guinea</placeName>
+        <placeName type="printed" xml:lang="en">Guinea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/29"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/32"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/73"/>
+        </listRef>
+      </place>
+      <place xml:id="pulo-sabuda">
+        <placeName type="main" xml:lang="en">Pulo Sabuda</placeName>
+        <placeName type="printed" xml:lang="en">Pulo Sabuda</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/9"/>
+          <ptr cRef="v2/c3/32"/>
+          <ptr cRef="v2/c3/46"/>
+          <ptr cRef="v2/c6/6"/>
+        </listRef>
+      </place>
+      <place xml:id="rosemary-island">
+        <placeName type="main" xml:lang="en">Rosemary Island</placeName>
+        <placeName type="printed" xml:lang="en">Rosemary Island</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q7368382" cert="medium"><geo>-20.46666667 116.61666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q7368382</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/58"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/71"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/73"/>
+          <ptr cRef="v2/c1/4"/>
+        </listRef>
+      </place>
+      <place xml:id="roti">
+        <placeName type="main" xml:lang="en">Roti</placeName>
+        <placeName type="printed" xml:lang="en">THE ISLAND ROTI</placeName>
+        <placeName type="printed" xml:lang="en">Roti</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q686196" cert="medium"><geo>-10.743611111111111 123.11833333333334</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q686196</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/25"/>
+          <ptr cRef="v2/c1/26"/>
+          <ptr cRef="v2/c5/38"/>
+          <ptr cRef="v2/c5/39"/>
+        </listRef>
+      </place>
+      <place xml:id="st-jago-town">
+        <placeName type="main" xml:lang="en">St. Jago Town</placeName>
+        <placeName type="printed" xml:lang="en">St. Jago Town</placeName>
+        <placeName type="printed" xml:lang="en">ST. JAGO TOWN</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/37"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/38"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/39"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/41"/>
+        </listRef>
+      </place>
+      <place xml:id="straits-of-sunda">
+        <placeName type="main" xml:lang="en">Straits of Sunda</placeName>
+        <placeName type="printed" xml:lang="en">Straits of Sunda</placeName>
+        <placeName type="printed" xml:lang="en">STRAITS OF SUNDA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/28"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/30"/>
+          <ptr cRef="v2/c5/51"/>
+          <ptr cRef="v2/c5/52"/>
+        </listRef>
+      </place>
+      <place xml:id="sumatra">
+        <placeName type="main" xml:lang="en">Sumatra</placeName>
+        <placeName type="printed" xml:lang="en">Sumatra</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3492" cert="medium"><geo>-0.298888888888889 101.270830555556</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3492</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/55"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/30"/>
+          <ptr cRef="v2/c5/52"/>
+          <ptr cRef="v2/c5/58"/>
+        </listRef>
+      </place>
+      <place xml:id="tenerife">
+        <placeName type="main" xml:lang="en">Tenerife</placeName>
+        <placeName type="printed" xml:lang="en">Tenerife</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q40846" cert="medium"><geo>28.268611111111 -16.605555555556</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q40846</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/20"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/22"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+        </listRef>
+      </place>
+      <place xml:id="africa">
+        <placeName type="main" xml:lang="en">Africa</placeName>
+        <placeName type="printed" xml:lang="en">Africa</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/75"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/4"/>
+        </listRef>
+      </place>
+      <place xml:id="anamabao">
+        <placeName type="main" xml:lang="en">Anamabao</placeName>
+        <placeName type="printed" xml:lang="en">Anamabao</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/28"/>
+          <ptr cRef="v2/c1/35"/>
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </place>
+      <place xml:id="angola">
+        <placeName type="main" xml:lang="en">Angola</placeName>
+        <placeName type="printed" xml:lang="en">Angola</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2826232" cert="medium"><geo>-12.35 17.35</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2826232</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/21"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/23"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/32"/>
+        </listRef>
+      </place>
+      <place xml:id="babao-2">
+        <placeName type="main" xml:lang="en">BABAO</placeName>
+        <placeName type="printed" xml:lang="en">BABAO</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/68"/>
+          <ptr cRef="v2/c1/73"/>
+          <ptr cRef="v2/c2/9"/>
+        </listRef>
+      </place>
+      <place xml:id="barbados">
+        <placeName type="main" xml:lang="en">Barbados</placeName>
+        <placeName type="printed" xml:lang="en">Barbados</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q30151210" cert="medium"><geo>13.1500331 -59.5250305</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q30151210</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/36"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/38"/>
+          <ptr cRef="v2/c6/23"/>
+        </listRef>
+      </place>
+      <place xml:id="bay-of-campeachy">
+        <placeName type="main" xml:lang="en">Bay of Campeachy</placeName>
+        <placeName type="printed" xml:lang="en">Bay of Campeachy</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/45"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/68"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/72"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-verde-islands">
+        <placeName type="main" xml:lang="en">Cape Verde Islands</placeName>
+        <placeName type="printed" xml:lang="en">Cape Verde Islands</placeName>
+        <placeName type="printed" xml:lang="en">CAPE VERDE ISLANDS</placeName>
+        <placeName type="printed" xml:lang="en">Cape Verde</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q31878253" cert="medium"><geo>16 -24</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q31878253</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/26"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/30"/>
+        </listRef>
+      </place>
+      <place xml:id="east-and-west-indies">
+        <placeName type="main" xml:lang="en">East and West Indies</placeName>
+        <placeName type="printed" xml:lang="en">East and West Indies</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/32"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/43"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/44"/>
+        </listRef>
+      </place>
+      <place xml:id="gerrit-dennis-island">
+        <placeName type="main" xml:lang="en">Gerrit Dennis Island</placeName>
+        <placeName type="printed" xml:lang="en">Gerrit Dennis Island</placeName>
+        <placeName type="printed" xml:lang="en">GERRIT DENNIS ISLE</placeName>
+        <placeName type="printed" xml:lang="en">Gerrit Denis Isle</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/6"/>
+          <ptr cRef="v2/c4/7"/>
+          <ptr cRef="v2/c4/13"/>
+        </listRef>
+      </place>
+      <place xml:id="grand-canary">
+        <placeName type="main" xml:lang="en">Grand Canary</placeName>
+        <placeName type="printed" xml:lang="en">Grand Canary</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/16"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/20"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/22"/>
+        </listRef>
+      </place>
+      <place xml:id="jamaica">
+        <placeName type="main" xml:lang="en">Jamaica</placeName>
+        <placeName type="printed" xml:lang="en">Jamaica</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2526023" cert="medium"><geo>17.98333333333 -76.8</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2526023</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/34"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/90"/>
+          <ptr cRef="v2/c3/32"/>
+        </listRef>
+      </place>
+      <place xml:id="keelang">
+        <placeName type="main" xml:lang="en">Keelang</placeName>
+        <placeName type="printed" xml:lang="en">Keelang</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/22"/>
+          <ptr cRef="v2/c5/23"/>
+          <ptr cRef="v2/c5/24"/>
+        </listRef>
+      </place>
+      <place xml:id="larentuca">
+        <placeName type="main" xml:lang="en">Larentuca</placeName>
+        <placeName type="printed" xml:lang="en">Larentuca</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/65"/>
+          <ptr cRef="v2/c1/66"/>
+          <ptr cRef="v2/c1/67"/>
+        </listRef>
+      </place>
+      <place xml:id="new-britain-2">
+        <placeName type="main" xml:lang="en">NEW BRITAIN</placeName>
+        <placeName type="printed" xml:lang="en">NEW BRITAIN</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/74"/>
+          <ptr cRef="v2/c4/29"/>
+          <ptr cRef="v2/c4/50"/>
+        </listRef>
+      </place>
+      <place xml:id="oratavia">
+        <placeName type="main" xml:lang="en">Oratavia</placeName>
+        <placeName type="printed" xml:lang="en">Oratavia</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/11"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/12"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/19"/>
+        </listRef>
+      </place>
+      <place xml:id="pernambuco">
+        <placeName type="main" xml:lang="en">Pernambuco</placeName>
+        <placeName type="printed" xml:lang="en">Pernambuco</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q40942" cert="medium"><geo>-8.34 -37.81</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q40942</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/8"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/9"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/91"/>
+        </listRef>
+      </place>
+      <place xml:id="porta-nova">
+        <placeName type="main" xml:lang="en">Porta Nova</placeName>
+        <placeName type="printed" xml:lang="en">Porta Nova</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/20"/>
+          <ptr cRef="v2/c2/22"/>
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </place>
+      <place xml:id="praya">
+        <placeName type="main" xml:lang="en">Praya</placeName>
+        <placeName type="printed" xml:lang="en">Praya</placeName>
+        <placeName type="printed" xml:lang="en">PRAYA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/37"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/38"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/41"/>
+        </listRef>
+      </place>
+      <place xml:id="schouten-s-island">
+        <placeName type="main" xml:lang="en">Schouten's Island</placeName>
+        <placeName type="printed" xml:lang="en">Schouten's Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/67"/>
+          <ptr cRef="v2/c4/71"/>
+          <ptr cRef="v2/c6/6"/>
+        </listRef>
+      </place>
+      <place xml:id="solor">
+        <placeName type="main" xml:lang="en">Solor</placeName>
+        <placeName type="printed" xml:lang="en">Solor</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1421494" cert="medium"><geo>-8.47638888888889 122.98388888888888</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1421494</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/65"/>
+          <ptr cRef="v2/c2/64"/>
+          <ptr cRef="v2/c2/65"/>
+        </listRef>
+      </place>
+      <place xml:id="terra-australis">
+        <placeName type="main" xml:lang="en">Terra Australis</placeName>
+        <placeName type="printed" xml:lang="en">Terra Australis</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/2"/>
+          <ptr cRef="v2/c1/3"/>
+          <ptr cRef="v2/c1/4"/>
+        </listRef>
+      </place>
+      <place xml:id="anthony-cave-s-island">
+        <placeName type="main" xml:lang="en">Anthony Cave's Island</placeName>
+        <placeName type="printed" xml:lang="en">Anthony Cave's Island</placeName>
+        <placeName type="printed" xml:lang="en">ANTHONY CAVE'S ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/12"/>
+          <ptr cRef="v2/c4/13"/>
+        </listRef>
+      </place>
+      <place xml:id="bencola">
+        <placeName type="main" xml:lang="en">Bencola</placeName>
+        <placeName type="printed" xml:lang="en">Bencola</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/12"/>
+          <ptr cRef="v2/c5/59"/>
+        </listRef>
+      </place>
+      <place xml:id="bengal">
+        <placeName type="main" xml:lang="en">Bengal</placeName>
+        <placeName type="printed" xml:lang="en">Bengal</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q80338" cert="medium"><geo>23.9888 88.7311</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q80338</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/5"/>
+          <ptr cRef="v2/c6/6"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-orford">
+        <placeName type="main" xml:lang="en">Cape Orford</placeName>
+        <placeName type="printed" xml:lang="en">Cape Orford</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q34832261" cert="medium"><geo>-5.45 152.0775</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q34832261</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/31"/>
+          <ptr cRef="v2/c4/32"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-st-augustine">
+        <placeName type="main" xml:lang="en">Cape St. Augustine</placeName>
+        <placeName type="printed" xml:lang="en">Cape St. Augustine</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/8"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/9"/>
+        </listRef>
+      </place>
+      <place xml:id="channel">
+        <placeName type="main" xml:lang="en">Channel</placeName>
+        <placeName type="printed" xml:lang="en">Channel</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/5"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/8"/>
+        </listRef>
+      </place>
+      <place xml:id="fetter">
+        <placeName type="main" xml:lang="en">Fetter</placeName>
+        <placeName type="printed" xml:lang="en">Fetter</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/4"/>
+          <ptr cRef="v2/c3/5"/>
+        </listRef>
+      </place>
+      <place xml:id="flamborough-head">
+        <placeName type="main" xml:lang="en">Flamborough Head</placeName>
+        <placeName type="printed" xml:lang="en">Flamborough Head</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/50"/>
+          <ptr cRef="v2/c2/13"/>
+        </listRef>
+      </place>
+      <place xml:id="king-william-s-cape">
+        <placeName type="main" xml:lang="en">King William's Cape</placeName>
+        <placeName type="printed" xml:lang="en">King William's Cape</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/51"/>
+          <ptr cRef="v2/c4/69"/>
+        </listRef>
+      </place>
+      <place xml:id="lancerota">
+        <placeName type="main" xml:lang="en">Lancerota</placeName>
+        <placeName type="printed" xml:lang="en">Lancerota</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/8"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/20"/>
+        </listRef>
+      </place>
+      <place xml:id="lorantuca">
+        <placeName type="main" xml:lang="en">Lorantuca</placeName>
+        <placeName type="printed" xml:lang="en">Lorantuca</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/64"/>
+          <ptr cRef="v2/c2/65"/>
+        </listRef>
+      </place>
+      <place xml:id="luca-paros">
+        <placeName type="main" xml:lang="en">Luca Paros</placeName>
+        <placeName type="printed" xml:lang="en">Luca Paros</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/10"/>
+          <ptr cRef="v2/c3/13"/>
+        </listRef>
+      </place>
+      <place xml:id="macao">
+        <placeName type="main" xml:lang="en">Macao</placeName>
+        <placeName type="printed" xml:lang="en">Macao</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3916279" cert="medium"><geo>22.200555555555557 113.54611111111112</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3916279</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/21"/>
+          <ptr cRef="v2/c2/59"/>
+        </listRef>
+      </place>
+      <place xml:id="misacomba">
+        <placeName type="main" xml:lang="en">Misacomba</placeName>
+        <placeName type="printed" xml:lang="en">Misacomba</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/26"/>
+          <ptr cRef="v2/c5/27"/>
+        </listRef>
+      </place>
+      <place xml:id="new-holland-i">
+        <placeName type="main" xml:lang="en">New Holland I</placeName>
+        <placeName type="printed" xml:lang="en">New Holland I</placeName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/71"/>
+          <ptr cRef="v2/c1/3"/>
+        </listRef>
+      </place>
+      <place xml:id="newfoundland">
+        <placeName type="main" xml:lang="en">Newfoundland</placeName>
+        <placeName type="printed" xml:lang="en">Newfoundland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q48335" cert="medium"><geo>48.5416666 -56.1249997</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q48335</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/28"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/36"/>
+        </listRef>
+      </place>
+      <place xml:id="nova-guinea">
+        <placeName type="main" xml:lang="en">Nova Guinea</placeName>
+        <placeName type="printed" xml:lang="en">Nova Guinea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/21"/>
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/22"/>
+        </listRef>
+      </place>
+      <place xml:id="pigeon-island">
+        <placeName type="main" xml:lang="en">Pigeon Island</placeName>
+        <placeName type="printed" xml:lang="en">Pigeon Island</placeName>
+        <placeName type="printed" xml:lang="en">PIGEON ISLAND</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q7193295" cert="medium"><geo>-28.455 113.72611111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q7193295</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/47"/>
+          <ptr cRef="v2/c3/52"/>
+        </listRef>
+      </place>
+      <place xml:id="pike-of-tenerife">
+        <placeName type="main" xml:lang="en">Pike of Tenerife</placeName>
+        <placeName type="printed" xml:lang="en">Pike of Tenerife</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/17"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+        </listRef>
+      </place>
+      <place xml:id="port-sesial">
+        <placeName type="main" xml:lang="en">Port Sesial</placeName>
+        <placeName type="printed" xml:lang="en">Port Sesial</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/66"/>
+          <ptr cRef="v2/c1/67"/>
+        </listRef>
+      </place>
+      <place xml:id="potoro">
+        <placeName type="main" xml:lang="en">Potoro</placeName>
+        <placeName type="printed" xml:lang="en">Potoro</placeName>
+        <placeName type="printed" xml:lang="en">POTORO</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/19"/>
+          <ptr cRef="v2/c5/29"/>
+        </listRef>
+      </place>
+      <place xml:id="princes-isle">
+        <placeName type="main" xml:lang="en">Princes Isle</placeName>
+        <placeName type="printed" xml:lang="en">Princes Isle</placeName>
+        <placeName type="printed" xml:lang="en">PRINCES ISLE</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/51"/>
+          <ptr cRef="v2/c5/52"/>
+        </listRef>
+      </place>
+      <place xml:id="rio-de-janeiro">
+        <placeName type="main" xml:lang="en">Rio de Janeiro</placeName>
+        <placeName type="printed" xml:lang="en">Rio de Janeiro</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1971157" cert="medium"><geo>-22.908055555555556 -43.17777777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1971157</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/8"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/91"/>
+        </listRef>
+      </place>
+      <place xml:id="salt-tortuga">
+        <placeName type="main" xml:lang="en">Salt Tortuga</placeName>
+        <placeName type="printed" xml:lang="en">Salt Tortuga</placeName>
+        <placeName type="printed" xml:lang="en">SALT TORTUGA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/30"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c1/31"/>
+        </listRef>
+      </place>
+      <place xml:id="sir-r-rich-s-island">
+        <placeName type="main" xml:lang="en">Sir R. Rich's Island</placeName>
+        <placeName type="printed" xml:lang="en">Sir R. Rich's Island</placeName>
+        <placeName type="printed" xml:lang="en">SIR R. RICH'S ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/61"/>
+          <ptr cRef="v2/c4/62"/>
+        </listRef>
+      </place>
+      <place xml:id="slingers-bay">
+        <placeName type="main" xml:lang="en">Slingers Bay</placeName>
+        <placeName type="printed" xml:lang="en">Slingers Bay</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/2"/>
+          <ptr cRef="v2/c4/11"/>
+        </listRef>
+      </place>
+      <place xml:id="south-sea">
+        <placeName type="main" xml:lang="en">South Sea</placeName>
+        <placeName type="printed" xml:lang="en">South Sea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/55"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c3/71"/>
+        </listRef>
+      </place>
+      <place xml:id="squally-island">
+        <placeName type="main" xml:lang="en">Squally Island</placeName>
+        <placeName type="printed" xml:lang="en">Squally Island</placeName>
+        <placeName type="printed" xml:lang="en">SQUALLY ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/72"/>
+          <ptr cRef="v2/c3/73"/>
+        </listRef>
+      </place>
+      <place xml:id="st-antonio">
+        <placeName type="main" xml:lang="en">St. Antonio</placeName>
+        <placeName type="printed" xml:lang="en">St. Antonio</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/16"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/18"/>
+        </listRef>
+      </place>
+      <place xml:id="st-john-s-island">
+        <placeName type="main" xml:lang="en">St. John's Island</placeName>
+        <placeName type="printed" xml:lang="en">St. John's Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/19"/>
+          <ptr cRef="v2/c4/21"/>
+        </listRef>
+      </place>
+      <place xml:id="thwart-the-way">
+        <placeName type="main" xml:lang="en">Thwart-the-way</placeName>
+        <placeName type="printed" xml:lang="en">Thwart-the-way</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/52"/>
+          <ptr cRef="v2/c5/57"/>
+        </listRef>
+      </place>
+      <place xml:id="timor-coast">
+        <placeName type="main" xml:lang="en">Timor coast</placeName>
+        <placeName type="printed" xml:lang="en">Timor coast</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/26"/>
+          <ptr cRef="v2/c1/30"/>
+        </listRef>
+      </place>
+      <place xml:id="turtle-islands">
+        <placeName type="main" xml:lang="en">Turtle Islands</placeName>
+        <placeName type="printed" xml:lang="en">Turtle Islands</placeName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/13"/>
+          <ptr cRef="v2/c3/15"/>
+        </listRef>
+      </place>
+      <place xml:id="turtle-isles">
+        <placeName type="main" xml:lang="en">Turtle Isles</placeName>
+        <placeName type="printed" xml:lang="en">Turtle Isles</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/10"/>
+          <ptr cRef="v2/c3/13"/>
+        </listRef>
+      </place>
+      <place xml:id="west-india">
+        <placeName type="main" xml:lang="en">West India</placeName>
+        <placeName type="printed" xml:lang="en">West India</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/32"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/39"/>
+        </listRef>
+      </place>
+      <place xml:id="abrolho-shoal">
+        <placeName type="main" xml:lang="en">Abrolho Shoal</placeName>
+        <placeName type="printed" xml:lang="en">Abrolho Shoal</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/54"/>
+        </listRef>
+      </place>
+      <place xml:id="abrolho-shoals">
+        <placeName type="main" xml:lang="en">Abrolho Shoals</placeName>
+        <placeName type="printed" xml:lang="en">Abrolho Shoals</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/12"/>
+        </listRef>
+      </place>
+      <place xml:id="abrolhos">
+        <placeName type="main" xml:lang="en">Abrolhos</placeName>
+        <placeName type="printed" xml:lang="en">Abrolhos</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q55364413" cert="medium"><geo>-27.7501 110.6391</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q55364413</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/37"/>
+        </listRef>
+      </place>
+      <place xml:id="achin">
+        <placeName type="main" xml:lang="en">Achin</placeName>
+        <placeName type="printed" xml:lang="en">Achin</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/55"/>
+        </listRef>
+      </place>
+      <place xml:id="african-shore">
+        <placeName type="main" xml:lang="en">African shore</placeName>
+        <placeName type="printed" xml:lang="en">African shore</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+        </listRef>
+      </place>
+      <place xml:id="allegrance">
+        <placeName type="main" xml:lang="en">Allegrance</placeName>
+        <placeName type="printed" xml:lang="en">Allegrance</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/8"/>
+        </listRef>
+      </place>
+      <place xml:id="ampoulo">
+        <placeName type="main" xml:lang="en">Ampoulo</placeName>
+        <placeName type="printed" xml:lang="en">Ampoulo</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/24"/>
+        </listRef>
+      </place>
+      <place xml:id="amsterdam">
+        <placeName type="main" xml:lang="en">Amsterdam</placeName>
+        <placeName type="printed" xml:lang="en">Amsterdam</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/7"/>
+        </listRef>
+      </place>
+      <place xml:id="anabao-shore">
+        <placeName type="main" xml:lang="en">Anabao shore</placeName>
+        <placeName type="printed" xml:lang="en">Anabao shore</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/30"/>
+        </listRef>
+      </place>
+      <place xml:id="atlantic-sea">
+        <placeName type="main" xml:lang="en">Atlantic Sea</placeName>
+        <placeName type="printed" xml:lang="en">Atlantic Sea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/22"/>
+        </listRef>
+      </place>
+      <place xml:id="babao-bay">
+        <placeName type="main" xml:lang="en">BABAO BAY</placeName>
+        <placeName type="printed" xml:lang="en">BABAO BAY</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/34"/>
+        </listRef>
+      </place>
+      <place xml:id="banda-isles">
+        <placeName type="main" xml:lang="en">Banda Isles</placeName>
+        <placeName type="printed" xml:lang="en">Banda Isles</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q739411" cert="medium"><geo>-4.5833333333333 129.91666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q739411</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/13"/>
+        </listRef>
+      </place>
+      <place xml:id="bay-of-all-saints">
+        <placeName type="main" xml:lang="en">Bay of All Saints</placeName>
+        <placeName type="printed" xml:lang="en">Bay of All Saints</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1310944" cert="medium"><geo>-12.85 -38.6</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1310944</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/9"/>
+        </listRef>
+      </place>
+      <place xml:id="bay-of-bengal">
+        <placeName type="main" xml:lang="en">Bay of Bengal</placeName>
+        <placeName type="printed" xml:lang="en">Bay of Bengal</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/25"/>
+        </listRef>
+      </place>
+      <place xml:id="benjarr">
+        <placeName type="main" xml:lang="en">Benjarr</placeName>
+        <placeName type="printed" xml:lang="en">Benjarr</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/5"/>
+        </listRef>
+      </place>
+      <place xml:id="bird-island">
+        <placeName type="main" xml:lang="en">Bird Island</placeName>
+        <placeName type="printed" xml:lang="en">Bird Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/16"/>
+        </listRef>
+      </place>
+      <place xml:id="bird-isle">
+        <placeName type="main" xml:lang="en">Bird Isle</placeName>
+        <placeName type="printed" xml:lang="en">Bird Isle</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/15"/>
+        </listRef>
+      </place>
+      <place xml:id="button">
+        <placeName type="main" xml:lang="en">Button</placeName>
+        <placeName type="printed" xml:lang="en">Button</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/57"/>
+        </listRef>
+      </place>
+      <place xml:id="button-and-cap">
+        <placeName type="main" xml:lang="en">Button and Cap</placeName>
+        <placeName type="printed" xml:lang="en">Button and Cap</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/59"/>
+        </listRef>
+      </place>
+      <place xml:id="cambusses">
+        <placeName type="main" xml:lang="en">Cambusses</placeName>
+        <placeName type="printed" xml:lang="en">Cambusses</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/61"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-and-bay-st-george">
+        <placeName type="main" xml:lang="en">CAPE AND BAY ST. GEORGE</placeName>
+        <placeName type="printed" xml:lang="en">CAPE AND BAY ST. GEORGE</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/27"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-anne">
+        <placeName type="main" xml:lang="en">Cape Anne</placeName>
+        <placeName type="printed" xml:lang="en">Cape Anne</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/51"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-de-hague">
+        <placeName type="main" xml:lang="en">Cape de Hague</placeName>
+        <placeName type="printed" xml:lang="en">Cape de Hague</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/5"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-finisterre">
+        <placeName type="main" xml:lang="en">Cape Finisterre</placeName>
+        <placeName type="printed" xml:lang="en">Cape Finisterre</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/8"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-gloucester">
+        <placeName type="main" xml:lang="en">Cape Gloucester</placeName>
+        <placeName type="printed" xml:lang="en">Cape Gloucester</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q34830577" cert="medium"><geo>-5.4447222222222 148.41361111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q34830577</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/51"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-la-hague">
+        <placeName type="main" xml:lang="en">Cape la Hague</placeName>
+        <placeName type="printed" xml:lang="en">Cape la Hague</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/6"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-orford-2">
+        <placeName type="main" xml:lang="en">CAPE ORFORD</placeName>
+        <placeName type="printed" xml:lang="en">CAPE ORFORD</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/30"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-salvador-2">
+        <placeName type="main" xml:lang="en">CAPE SALVADOR</placeName>
+        <placeName type="printed" xml:lang="en">CAPE SALVADOR</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/9"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-solomaswer">
+        <placeName type="main" xml:lang="en">Cape Solomaswer</placeName>
+        <placeName type="printed" xml:lang="en">Cape Solomaswer</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/76"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-st-maries">
+        <placeName type="main" xml:lang="en">Cape St. Maries</placeName>
+        <placeName type="printed" xml:lang="en">Cape St. Maries</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/25"/>
+        </listRef>
+      </place>
+      <place xml:id="cayman">
+        <placeName type="main" xml:lang="en">Cayman</placeName>
+        <placeName type="printed" xml:lang="en">Cayman</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/90"/>
+        </listRef>
+      </place>
+      <place xml:id="celebes">
+        <placeName type="main" xml:lang="en">Celebes</placeName>
+        <placeName type="printed" xml:lang="en">Celebes</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3812" cert="medium"><geo>-2 121</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3812</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/44"/>
+        </listRef>
+      </place>
+      <place xml:id="ciccale">
+        <placeName type="main" xml:lang="en">Ciccale</placeName>
+        <placeName type="printed" xml:lang="en">Ciccale</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/26"/>
+        </listRef>
+      </place>
+      <place xml:id="cockle-island">
+        <placeName type="main" xml:lang="en">COCKLE ISLAND</placeName>
+        <placeName type="printed" xml:lang="en">COCKLE ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/43"/>
+        </listRef>
+      </place>
+      <place xml:id="crockadore-island">
+        <placeName type="main" xml:lang="en">Crockadore Island</placeName>
+        <placeName type="printed" xml:lang="en">Crockadore Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/52"/>
+        </listRef>
+      </place>
+      <place xml:id="cross-island">
+        <placeName type="main" xml:lang="en">Cross Island</placeName>
+        <placeName type="printed" xml:lang="en">Cross Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/69"/>
+        </listRef>
+      </place>
+      <place xml:id="crown-island">
+        <placeName type="main" xml:lang="en">Crown Island</placeName>
+        <placeName type="printed" xml:lang="en">Crown Island</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2115331" cert="medium"><geo>-5.1180555555556 146.96027777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2115331</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/60"/>
+        </listRef>
+      </place>
+      <place xml:id="crown-island-2">
+        <placeName type="main" xml:lang="en">CROWN ISLAND</placeName>
+        <placeName type="printed" xml:lang="en">CROWN ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/56"/>
+        </listRef>
+      </place>
+      <place xml:id="crown-isle">
+        <placeName type="main" xml:lang="en">Crown Isle</placeName>
+        <placeName type="printed" xml:lang="en">Crown Isle</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/60"/>
+        </listRef>
+      </place>
+      <place xml:id="dampier-s-passage-and-islands-on-the-coast-of-new-guinea">
+        <placeName type="main" xml:lang="en">DAMPIER'S PASSAGE AND ISLANDS ON THE COAST OF NEW GUINEA</placeName>
+        <placeName type="printed" xml:lang="en">DAMPIER'S PASSAGE AND ISLANDS ON THE COAST OF NEW GUINEA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/53"/>
+        </listRef>
+      </place>
+      <place xml:id="downs">
+        <placeName type="main" xml:lang="en">Downs</placeName>
+        <placeName type="printed" xml:lang="en">Downs</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/3"/>
+        </listRef>
+      </place>
+      <place xml:id="dungeness">
+        <placeName type="main" xml:lang="en">Dungeness</placeName>
+        <placeName type="printed" xml:lang="en">Dungeness</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/3"/>
+        </listRef>
+      </place>
+      <place xml:id="dutch-fort">
+        <placeName type="main" xml:lang="en">Dutch Fort</placeName>
+        <placeName type="printed" xml:lang="en">Dutch Fort</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/16"/>
+        </listRef>
+      </place>
+      <place xml:id="east-indies">
+        <placeName type="main" xml:lang="en">East Indies</placeName>
+        <placeName type="printed" xml:lang="en">East Indies</placeName>
+        <placeName type="printed" xml:lang="en">East</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/38"/>
+        </listRef>
+      </place>
+      <place xml:id="enchiehoust">
+        <placeName type="main" xml:lang="en">Enchiehoust</placeName>
+        <placeName type="printed" xml:lang="en">Enchiehoust</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/7"/>
+        </listRef>
+      </place>
+      <place xml:id="english-channel">
+        <placeName type="main" xml:lang="en">English Channel</placeName>
+        <placeName type="printed" xml:lang="en">English Channel</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q34640" cert="medium"><geo>50 -2</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q34640</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/5"/>
+        </listRef>
+      </place>
+      <place xml:id="europe-2">
+        <placeName type="main" xml:lang="en">EUROPE</placeName>
+        <placeName type="printed" xml:lang="en">EUROPE</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/19"/>
+        </listRef>
+      </place>
+      <place xml:id="fayal">
+        <placeName type="main" xml:lang="en">Fayal</placeName>
+        <placeName type="printed" xml:lang="en">Fayal</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/28"/>
+        </listRef>
+      </place>
+      <place xml:id="fogo">
+        <placeName type="main" xml:lang="en">Fogo</placeName>
+        <placeName type="printed" xml:lang="en">Fogo</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/47"/>
+        </listRef>
+      </place>
+      <place xml:id="fort-st-george">
+        <placeName type="main" xml:lang="en">Fort St. George</placeName>
+        <placeName type="printed" xml:lang="en">Fort St. George</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1438739" cert="medium"><geo>13.07972222 80.28694444</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1438739</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/59"/>
+        </listRef>
+      </place>
+      <place xml:id="forteventura">
+        <placeName type="main" xml:lang="en">Forteventura</placeName>
+        <placeName type="printed" xml:lang="en">Forteventura</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/20"/>
+        </listRef>
+      </place>
+      <place xml:id="gambia">
+        <placeName type="main" xml:lang="en">Gambia</placeName>
+        <placeName type="printed" xml:lang="en">Gambia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1005" cert="medium"><geo>13.5 -15.5</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1005</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/21"/>
+        </listRef>
+      </place>
+      <place xml:id="gomera">
+        <placeName type="main" xml:lang="en">Gomera</placeName>
+        <placeName type="printed" xml:lang="en">Gomera</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/20"/>
+        </listRef>
+      </place>
+      <place xml:id="goram">
+        <placeName type="main" xml:lang="en">Goram</placeName>
+        <placeName type="printed" xml:lang="en">Goram</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q11905047" cert="medium"><geo>-4.006667 131.412778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q11905047</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/36"/>
+        </listRef>
+      </place>
+      <place xml:id="holland">
+        <placeName type="main" xml:lang="en">Holland</placeName>
+        <placeName type="printed" xml:lang="en">Holland</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/59"/>
+        </listRef>
+      </place>
+      <place xml:id="island-of-ascension">
+        <placeName type="main" xml:lang="en">ISLAND OF ASCENSION</placeName>
+        <placeName type="printed" xml:lang="en">ISLAND OF ASCENSION</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/15"/>
+        </listRef>
+      </place>
+      <place xml:id="island-of-mayo">
+        <placeName type="main" xml:lang="en">Island of Mayo</placeName>
+        <placeName type="printed" xml:lang="en">Island of Mayo</placeName>
+        <placeName type="printed" xml:lang="en">isle of Mayo</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/25"/>
+        </listRef>
+      </place>
+      <place xml:id="kosiway">
+        <placeName type="main" xml:lang="en">Kosiway</placeName>
+        <placeName type="printed" xml:lang="en">Kosiway</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/16"/>
+        </listRef>
+      </place>
+      <place xml:id="lagoa">
+        <placeName type="main" xml:lang="en">Lagoa</placeName>
+        <placeName type="printed" xml:lang="en">Lagoa</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/34"/>
+        </listRef>
+      </place>
+      <place xml:id="lake-of-gennesareth">
+        <placeName type="main" xml:lang="en">Lake of Gennesareth</placeName>
+        <placeName type="printed" xml:lang="en">Lake of Gennesareth</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/17"/>
+        </listRef>
+      </place>
+      <place xml:id="laphao-bay">
+        <placeName type="main" xml:lang="en">Laphao Bay</placeName>
+        <placeName type="printed" xml:lang="en">Laphao Bay</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/60"/>
+        </listRef>
+      </place>
+      <place xml:id="laphao-bay-2">
+        <placeName type="main" xml:lang="en">LAPHAO BAY</placeName>
+        <placeName type="printed" xml:lang="en">LAPHAO BAY</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/59"/>
+        </listRef>
+      </place>
+      <place xml:id="lisbon">
+        <placeName type="main" xml:lang="en">Lisbon</placeName>
+        <placeName type="printed" xml:lang="en">Lisbon</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q597" cert="medium"><geo>38.708042 -9.139016</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q597</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/2"/>
+        </listRef>
+      </place>
+      <place xml:id="long-island">
+        <placeName type="main" xml:lang="en">Long island</placeName>
+        <placeName type="printed" xml:lang="en">Long island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/60"/>
+        </listRef>
+      </place>
+      <place xml:id="long-island-2">
+        <placeName type="main" xml:lang="en">LONG ISLAND</placeName>
+        <placeName type="printed" xml:lang="en">LONG ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/56"/>
+        </listRef>
+      </place>
+      <place xml:id="lortribie">
+        <placeName type="main" xml:lang="en">Lortribie</placeName>
+        <placeName type="printed" xml:lang="en">Lortribie</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </place>
+      <place xml:id="madagascar">
+        <placeName type="main" xml:lang="en">Madagascar</placeName>
+        <placeName type="printed" xml:lang="en">Madagascar</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1019" cert="medium"><geo>-20 47</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1019</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/9"/>
+        </listRef>
+      </place>
+      <place xml:id="magellanic-strait">
+        <placeName type="main" xml:lang="en">Magellanic Strait</placeName>
+        <placeName type="printed" xml:lang="en">Magellanic Strait</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/3"/>
+        </listRef>
+      </place>
+      <place xml:id="malacca">
+        <placeName type="main" xml:lang="en">Malacca</placeName>
+        <placeName type="printed" xml:lang="en">Malacca</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q61089" cert="medium"><geo>2.1888888888889 102.25111111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q61089</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/5"/>
+        </listRef>
+      </place>
+      <place xml:id="mansheters-island">
+        <placeName type="main" xml:lang="en">Mansheters Island</placeName>
+        <placeName type="printed" xml:lang="en">Mansheters Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/61"/>
+        </listRef>
+      </place>
+      <place xml:id="matthias">
+        <placeName type="main" xml:lang="en">Matthias</placeName>
+        <placeName type="printed" xml:lang="en">Matthias</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/71"/>
+        </listRef>
+      </place>
+      <place xml:id="matthias-isle">
+        <placeName type="main" xml:lang="en">Matthias Isle</placeName>
+        <placeName type="printed" xml:lang="en">Matthias Isle</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/73"/>
+        </listRef>
+      </place>
+      <place xml:id="mayo-road">
+        <placeName type="main" xml:lang="en">Mayo Road</placeName>
+        <placeName type="printed" xml:lang="en">Mayo Road</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/38"/>
+        </listRef>
+      </place>
+      <place xml:id="menippe">
+        <placeName type="main" xml:lang="en">Menippe</placeName>
+        <placeName type="printed" xml:lang="en">Menippe</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/24"/>
+        </listRef>
+      </place>
+      <place xml:id="mindanao">
+        <placeName type="main" xml:lang="en">Mindanao</placeName>
+        <placeName type="printed" xml:lang="en">Mindanao</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/34"/>
+        </listRef>
+      </place>
+      <place xml:id="misacombi">
+        <placeName type="main" xml:lang="en">MISACOMBI</placeName>
+        <placeName type="printed" xml:lang="en">MISACOMBI</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/19"/>
+        </listRef>
+      </place>
+      <place xml:id="misicomba-or-omba-pintare">
+        <placeName type="main" xml:lang="en">Misicomba (or Omba) Pintare</placeName>
+        <placeName type="printed" xml:lang="en">Misicomba (or Omba) Pintare</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/48"/>
+        </listRef>
+      </place>
+      <place xml:id="mohoh-insulae-timor">
+        <placeName type="main" xml:lang="en">Mohoh Insulae Timor</placeName>
+        <placeName type="printed" xml:lang="en">Mohoh Insulae Timor</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/opening/19"/>
+        </listRef>
+      </place>
+      <place xml:id="mount-gloucester">
+        <placeName type="main" xml:lang="en">Mount Gloucester</placeName>
+        <placeName type="printed" xml:lang="en">Mount Gloucester</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/51"/>
+        </listRef>
+      </place>
+      <place xml:id="namquimal">
+        <placeName type="main" xml:lang="en">Namquimal</placeName>
+        <placeName type="printed" xml:lang="en">Namquimal</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </place>
+      <place xml:id="palma">
+        <placeName type="main" xml:lang="en">Palma</placeName>
+        <placeName type="printed" xml:lang="en">Palma</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/20"/>
+        </listRef>
+      </place>
+      <place xml:id="panama">
+        <placeName type="main" xml:lang="en">Panama</placeName>
+        <placeName type="printed" xml:lang="en">Panama</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q804" cert="medium"><geo>8.616667 -80.366667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q804</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/22"/>
+        </listRef>
+      </place>
+      <place xml:id="pinose">
+        <placeName type="main" xml:lang="en">Pinose</placeName>
+        <placeName type="printed" xml:lang="en">Pinose</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/34"/>
+        </listRef>
+      </place>
+      <place xml:id="plymouth">
+        <placeName type="main" xml:lang="en">Plymouth</placeName>
+        <placeName type="printed" xml:lang="en">Plymouth</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/3"/>
+        </listRef>
+      </place>
+      <place xml:id="pobumbie">
+        <placeName type="main" xml:lang="en">Pobumbie</placeName>
+        <placeName type="printed" xml:lang="en">Pobumbie</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </place>
+      <place xml:id="port-babao">
+        <placeName type="main" xml:lang="en">Port Babao</placeName>
+        <placeName type="printed" xml:lang="en">Port Babao</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/33"/>
+        </listRef>
+      </place>
+      <place xml:id="port-ciccale">
+        <placeName type="main" xml:lang="en">PORT CICCALE</placeName>
+        <placeName type="printed" xml:lang="en">PORT CICCALE</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/25"/>
+        </listRef>
+      </place>
+      <place xml:id="port-montague">
+        <placeName type="main" xml:lang="en">port Montague</placeName>
+        <placeName type="printed" xml:lang="en">port Montague</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/45"/>
+        </listRef>
+      </place>
+      <place xml:id="port-montague-2">
+        <placeName type="main" xml:lang="en">Port Montague</placeName>
+        <placeName type="printed" xml:lang="en">Port Montague</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q104329733" cert="medium"><geo>-6.026388888888889 150.79472222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q104329733</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/52"/>
+        </listRef>
+      </place>
+      <place xml:id="port-montague-3">
+        <placeName type="main" xml:lang="en">PORT MONTAGUE</placeName>
+        <placeName type="printed" xml:lang="en">PORT MONTAGUE</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/44"/>
+        </listRef>
+      </place>
+      <place xml:id="port-sesial-2">
+        <placeName type="main" xml:lang="en">port Sesial</placeName>
+        <placeName type="printed" xml:lang="en">port Sesial</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/64"/>
+        </listRef>
+      </place>
+      <place xml:id="port-sesial-3">
+        <placeName type="main" xml:lang="en">PORT SESIAL</placeName>
+        <placeName type="printed" xml:lang="en">PORT SESIAL</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/63"/>
+        </listRef>
+      </place>
+      <place xml:id="porto-del-roy-de-portugal">
+        <placeName type="main" xml:lang="en">Porto del Roy de Portugal</placeName>
+        <placeName type="printed" xml:lang="en">Porto del Roy de Portugal</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/67"/>
+        </listRef>
+      </place>
+      <place xml:id="pulo-baby">
+        <placeName type="main" xml:lang="en">Pulo Baby</placeName>
+        <placeName type="printed" xml:lang="en">Pulo Baby</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/59"/>
+        </listRef>
+      </place>
+      <place xml:id="pulo-sabuda-2">
+        <placeName type="main" xml:lang="en">PULO SABUDA</placeName>
+        <placeName type="printed" xml:lang="en">PULO SABUDA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/30"/>
+        </listRef>
+      </place>
+      <place xml:id="river-of-plate">
+        <placeName type="main" xml:lang="en">river of Plate</placeName>
+        <placeName type="printed" xml:lang="en">river of Plate</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/75"/>
+        </listRef>
+      </place>
+      <place xml:id="rosemary-islands">
+        <placeName type="main" xml:lang="en">Rosemary Islands</placeName>
+        <placeName type="printed" xml:lang="en">Rosemary Islands</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/4"/>
+        </listRef>
+      </place>
+      <place xml:id="santa-cruz-in-tenerife">
+        <placeName type="main" xml:lang="en">SANTA CRUZ IN TENERIFE</placeName>
+        <placeName type="printed" xml:lang="en">SANTA CRUZ IN TENERIFE</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/10"/>
+        </listRef>
+      </place>
+      <place xml:id="sesial">
+        <placeName type="main" xml:lang="en">Sesial</placeName>
+        <placeName type="printed" xml:lang="en">Sesial</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/67"/>
+        </listRef>
+      </place>
+      <place xml:id="shark-s-bay-2">
+        <placeName type="main" xml:lang="en">SHARK'S BAY</placeName>
+        <placeName type="printed" xml:lang="en">SHARK'S BAY</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/38"/>
+        </listRef>
+      </place>
+      <place xml:id="sir-george-rook-s-island">
+        <placeName type="main" xml:lang="en">Sir George Rook's Island</placeName>
+        <placeName type="printed" xml:lang="en">Sir George Rook's Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/55"/>
+        </listRef>
+      </place>
+      <place xml:id="sir-george-rook-s-island-2">
+        <placeName type="main" xml:lang="en">SIR GEORGE ROOK'S ISLAND</placeName>
+        <placeName type="printed" xml:lang="en">SIR GEORGE ROOK'S ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/54"/>
+        </listRef>
+      </place>
+      <place xml:id="slingers-bay-2">
+        <placeName type="main" xml:lang="en">SLINGERS BAY</placeName>
+        <placeName type="printed" xml:lang="en">SLINGERS BAY</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/1"/>
+        </listRef>
+      </place>
+      <place xml:id="south-seas">
+        <placeName type="main" xml:lang="en">South Seas</placeName>
+        <placeName type="printed" xml:lang="en">South Seas</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/22"/>
+        </listRef>
+      </place>
+      <place xml:id="spithead">
+        <placeName type="main" xml:lang="en">Spithead</placeName>
+        <placeName type="printed" xml:lang="en">Spithead</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1783560" cert="medium"><geo>50.7514 -1.13667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1783560</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/3"/>
+        </listRef>
+      </place>
+      <place xml:id="st-barbara">
+        <placeName type="main" xml:lang="en">St. Barbara</placeName>
+        <placeName type="printed" xml:lang="en">St. Barbara</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/18"/>
+        </listRef>
+      </place>
+      <place xml:id="st-diego">
+        <placeName type="main" xml:lang="en">St. Diego</placeName>
+        <placeName type="printed" xml:lang="en">St. Diego</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/15"/>
+        </listRef>
+      </place>
+      <place xml:id="st-francis">
+        <placeName type="main" xml:lang="en">St. Francis</placeName>
+        <placeName type="printed" xml:lang="en">St. Francis</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/15"/>
+        </listRef>
+      </place>
+      <place xml:id="st-george-s-bay">
+        <placeName type="main" xml:lang="en">St. George's Bay</placeName>
+        <placeName type="printed" xml:lang="en">St. George's Bay</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/28"/>
+        </listRef>
+      </place>
+      <place xml:id="st-george-s-isle">
+        <placeName type="main" xml:lang="en">St. George's Isle</placeName>
+        <placeName type="printed" xml:lang="en">St. George's Isle</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/28"/>
+        </listRef>
+      </place>
+      <place xml:id="st-helena">
+        <placeName type="main" xml:lang="en">St. Helena</placeName>
+        <placeName type="printed" xml:lang="en">St. Helena</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q34497" cert="medium"><geo>-15.965 -5.715</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q34497</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/11"/>
+        </listRef>
+      </place>
+      <place xml:id="st-helena-road">
+        <placeName type="main" xml:lang="en">St. Helena Road</placeName>
+        <placeName type="printed" xml:lang="en">St. Helena Road</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/14"/>
+        </listRef>
+      </place>
+      <place xml:id="st-jago-road">
+        <placeName type="main" xml:lang="en">St. Jago Road</placeName>
+        <placeName type="printed" xml:lang="en">St. Jago Road</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/47"/>
+        </listRef>
+      </place>
+      <place xml:id="st-john-s-isle">
+        <placeName type="main" xml:lang="en">St. John's Isle</placeName>
+        <placeName type="printed" xml:lang="en">St. John's Isle</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c4/75"/>
+        </listRef>
+      </place>
+      <place xml:id="st-paul">
+        <placeName type="main" xml:lang="en">St. Paul</placeName>
+        <placeName type="printed" xml:lang="en">St. Paul</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/91"/>
+        </listRef>
+      </place>
+      <place xml:id="straits-of-magellan">
+        <placeName type="main" xml:lang="en">Straits of Magellan</placeName>
+        <placeName type="printed" xml:lang="en">Straits of Magellan</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/75"/>
+        </listRef>
+      </place>
+      <place xml:id="straits-of-malacca">
+        <placeName type="main" xml:lang="en">Straits of Malacca</placeName>
+        <placeName type="printed" xml:lang="en">Straits of Malacca</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/6"/>
+        </listRef>
+      </place>
+      <place xml:id="ternate">
+        <placeName type="main" xml:lang="en">Ternate</placeName>
+        <placeName type="printed" xml:lang="en">Ternate</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q333483" cert="medium"><geo>0.809441666666667 127.341388888889</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q333483</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/12"/>
+        </listRef>
+      </place>
+      <place xml:id="the-lizard">
+        <placeName type="main" xml:lang="en">the Lizard</placeName>
+        <placeName type="printed" xml:lang="en">the Lizard</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/6"/>
+        </listRef>
+      </place>
+      <place xml:id="the-main-of-new-guinea">
+        <placeName type="main" xml:lang="en">THE MAIN OF NEW GUINEA</placeName>
+        <placeName type="printed" xml:lang="en">THE MAIN OF NEW GUINEA</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/75"/>
+        </listRef>
+      </place>
+      <place xml:id="thwart-the-way-island">
+        <placeName type="main" xml:lang="en">THWART-THE-WAY ISLAND</placeName>
+        <placeName type="printed" xml:lang="en">THWART-THE-WAY ISLAND</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/51"/>
+        </listRef>
+      </place>
+      <place xml:id="tierra-del-fuego">
+        <placeName type="main" xml:lang="en">Tierra del Fuego</placeName>
+        <placeName type="printed" xml:lang="en">Tierra del Fuego</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/3"/>
+        </listRef>
+      </place>
+      <place xml:id="tristan-d-acunha">
+        <placeName type="main" xml:lang="en">Tristan d'Acunha</placeName>
+        <placeName type="printed" xml:lang="en">Tristan d'Acunha</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q220982" cert="medium"><geo>-37.15 -12.3</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q220982</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/18"/>
+        </listRef>
+      </place>
+      <place xml:id="white-island">
+        <placeName type="main" xml:lang="en">White Island</placeName>
+        <placeName type="printed" xml:lang="en">White Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/28"/>
+        </listRef>
+      </place>
+      <place xml:id="william-schouten-s-island">
+        <placeName type="main" xml:lang="en">William Schouten's Island</placeName>
+        <placeName type="printed" xml:lang="en">William Schouten's Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/64"/>
+        </listRef>
+      </place>
+      <place xml:id="wishart-s-island">
+        <placeName type="main" xml:lang="en">Wishart's Island</placeName>
+        <placeName type="printed" xml:lang="en">Wishart's Island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/71"/>
+        </listRef>
+      </place>
+      <place xml:id="wishart-s-isle">
+        <placeName type="main" xml:lang="en">Wishart's Isle</placeName>
+        <placeName type="printed" xml:lang="en">Wishart's Isle</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/78"/>
+        </listRef>
+      </place>
+      <place xml:id="zealand">
+        <placeName type="main" xml:lang="en">Zealand</placeName>
+        <placeName type="printed" xml:lang="en">Zealand</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c6/7"/>
+        </listRef>
+      </place>
+    </listPlace>
+    <listOrg>
+      <org xml:id="indians">
+        <orgName type="main" xml:lang="en">Indians</orgName>
+        <orgName type="printed" xml:lang="en">Indians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/32"/>
+          <ptr cRef="v2/c1/36"/>
+          <ptr cRef="v2/c1/38"/>
+          <ptr cRef="v2/c1/69"/>
+          <ptr cRef="v2/c2/20"/>
+          <ptr cRef="v2/c2/22"/>
+          <ptr cRef="v2/c2/23"/>
+          <ptr cRef="v2/c2/54"/>
+          <ptr cRef="v2/c2/58"/>
+          <ptr cRef="v2/c2/59"/>
+          <ptr cRef="v2/c3/34"/>
+          <ptr cRef="v2/c4/15"/>
+        </listRef>
+      </org>
+      <org xml:id="europeans">
+        <orgName type="main" xml:lang="en">Europeans</orgName>
+        <orgName type="printed" xml:lang="en">Europeans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/preface/1"/>
+          <ptr cRef="v2/c1/38"/>
+          <ptr cRef="v2/c1/72"/>
+          <ptr cRef="v2/c2/12"/>
+        </listRef>
+      </org>
+      <org xml:id="kupang">
+        <orgName type="main" xml:lang="en">Kupang</orgName>
+        <orgName type="printed" xml:lang="en">Kupang</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/35"/>
+          <ptr cRef="v2/c2/4"/>
+          <ptr cRef="v2/c2/58"/>
+          <ptr cRef="v2/c2/60"/>
+        </listRef>
+      </org>
+      <org xml:id="spaniards">
+        <orgName type="main" xml:lang="en">Spaniards</orgName>
+        <orgName type="printed" xml:lang="en">Spaniards</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/18"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/90"/>
+          <ptr cRef="v2/c2/28"/>
+        </listRef>
+      </org>
+      <org xml:id="jesuits">
+        <orgName type="main" xml:lang="en">Jesuits</orgName>
+        <orgName type="printed" xml:lang="en">Jesuits</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/18"/>
+          <ptr cRef="v1/voyage-to-terra-australis/c2/41"/>
+        </listRef>
+      </org>
+      <org xml:id="kupangayans">
+        <orgName type="main" xml:lang="en">Kupangayans</orgName>
+        <orgName type="printed" xml:lang="en">Kupangayans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/58"/>
+          <ptr cRef="v2/c2/60"/>
+        </listRef>
+      </org>
+      <org xml:id="malayans">
+        <orgName type="main" xml:lang="en">Malayans</orgName>
+        <orgName type="printed" xml:lang="en">Malayans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/12"/>
+          <ptr cRef="v2/c3/36"/>
+        </listRef>
+      </org>
+      <org xml:id="new-hollanders">
+        <orgName type="main" xml:lang="en">New Hollanders</orgName>
+        <orgName type="printed" xml:lang="en">New Hollanders</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/69"/>
+          <ptr cRef="v2/c1/2"/>
+        </listRef>
+      </org>
+      <org xml:id="amabia">
+        <orgName type="main" xml:lang="en">Amabia</orgName>
+        <orgName type="printed" xml:lang="en">Amabia</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </org>
+      <org xml:id="amabie">
+        <orgName type="main" xml:lang="en">Amabie</orgName>
+        <orgName type="printed" xml:lang="en">Amabie</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/58"/>
+        </listRef>
+      </org>
+      <org xml:id="anamabeans">
+        <orgName type="main" xml:lang="en">Anamabeans</orgName>
+        <orgName type="printed" xml:lang="en">Anamabeans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/42"/>
+        </listRef>
+      </org>
+      <org xml:id="carmelites">
+        <orgName type="main" xml:lang="en">Carmelites</orgName>
+        <orgName type="printed" xml:lang="en">Carmelites</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/18"/>
+        </listRef>
+      </org>
+      <org xml:id="ceramers">
+        <orgName type="main" xml:lang="en">Ceramers</orgName>
+        <orgName type="printed" xml:lang="en">Ceramers</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c5/21"/>
+        </listRef>
+      </org>
+      <org xml:id="company">
+        <orgName type="main" xml:lang="en">Company</orgName>
+        <orgName type="printed" xml:lang="en">Company</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c2/6"/>
+        </listRef>
+      </org>
+      <org xml:id="dominicans">
+        <orgName type="main" xml:lang="en">Dominicans</orgName>
+        <orgName type="printed" xml:lang="en">Dominicans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/18"/>
+        </listRef>
+      </org>
+      <org xml:id="east-india-company">
+        <orgName type="main" xml:lang="en">East India Company</orgName>
+        <orgName type="printed" xml:lang="en">East India Company</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c1/38"/>
+        </listRef>
+      </org>
+      <org xml:id="franciscans">
+        <orgName type="main" xml:lang="en">Franciscans</orgName>
+        <orgName type="printed" xml:lang="en">Franciscans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/18"/>
+        </listRef>
+      </org>
+      <org xml:id="greeks">
+        <orgName type="main" xml:lang="en">Greeks</orgName>
+        <orgName type="printed" xml:lang="en">Greeks</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/account-of-several-plants-collected-in/account-of-some-fishes-that-are/4"/>
+        </listRef>
+      </org>
+      <org xml:id="hottentots">
+        <orgName type="main" xml:lang="en">Hottentots</orgName>
+        <orgName type="printed" xml:lang="en">Hottentots</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/67"/>
+        </listRef>
+      </org>
+      <org xml:id="inquisition">
+        <orgName type="main" xml:lang="en">Inquisition</orgName>
+        <orgName type="printed" xml:lang="en">Inquisition</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/5"/>
+        </listRef>
+      </org>
+      <org xml:id="lancaster">
+        <orgName type="main" xml:lang="en">Lancaster</orgName>
+        <orgName type="printed" xml:lang="en">Lancaster</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c2/20"/>
+        </listRef>
+      </org>
+      <org xml:id="mindanayans">
+        <orgName type="main" xml:lang="en">Mindanayans</orgName>
+        <orgName type="printed" xml:lang="en">Mindanayans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v2/c3/34"/>
+        </listRef>
+      </org>
+      <org xml:id="new-east-india-company">
+        <orgName type="main" xml:lang="en">New-East-India Company</orgName>
+        <orgName type="printed" xml:lang="en">New-East-India Company</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c3/25"/>
+        </listRef>
+      </org>
+      <org xml:id="spain">
+        <orgName type="main" xml:lang="en">Spain</orgName>
+        <orgName type="printed" xml:lang="en">Spain</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/22"/>
+        </listRef>
+      </org>
+      <org xml:id="st-austin">
+        <orgName type="main" xml:lang="en">St. Austin</orgName>
+        <orgName type="printed" xml:lang="en">St. Austin</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/15"/>
+        </listRef>
+      </org>
+      <org xml:id="st-dominick">
+        <orgName type="main" xml:lang="en">St. Dominick</orgName>
+        <orgName type="printed" xml:lang="en">St. Dominick</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="v1/voyage-to-terra-australis/c1/15"/>
+        </listRef>
+      </org>
+    </listOrg>
+  </standOff>
+</TEI>

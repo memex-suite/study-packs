@@ -1,0 +1,4819 @@
+{
+  "type": "FeatureCollection",
+  "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+  "license": "CC0-1.0",
+  "attribution": "People and places: Wikidata contributors.",
+  "features": [
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#españa",
+      "type": "Feature",
+      "properties": {
+        "title": "España"
+      },
+      "names": [
+        {
+          "toponym": "España",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5,
+          40.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q29"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#madrid",
+      "type": "Feature",
+      "properties": {
+        "title": "Madrid"
+      },
+      "names": [
+        {
+          "toponym": "Madrid",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.703333333333333,
+          40.41694444444445
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2807"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#palacio",
+      "type": "Feature",
+      "properties": {
+        "title": "Palacio"
+      },
+      "names": [
+        {
+          "toponym": "Palacio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71333333,
+          40.415
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2136510"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#portugal",
+      "type": "Feature",
+      "properties": {
+        "title": "Portugal"
+      },
+      "names": [
+        {
+          "toponym": "Portugal",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.18333333,
+          38.7
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q45670"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#escorial",
+      "type": "Feature",
+      "properties": {
+        "title": "Escorial"
+      },
+      "names": [
+        {
+          "toponym": "Escorial",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.147778,
+          40.589167
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q28471"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#francia",
+      "type": "Feature",
+      "properties": {
+        "title": "Francia"
+      },
+      "names": [
+        {
+          "toponym": "Francia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2,
+          47
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q142"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#europa",
+      "type": "Feature",
+      "properties": {
+        "title": "Europa"
+      },
+      "names": [
+        {
+          "toponym": "Europa",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14062,
+          48.690959
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q46"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#corte",
+      "type": "Feature",
+      "properties": {
+        "title": "Corte"
+      },
+      "names": [
+        {
+          "toponym": "Corte",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#real-sitio",
+      "type": "Feature",
+      "properties": {
+        "title": "Real Sitio"
+      },
+      "names": [
+        {
+          "toponym": "Real Sitio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#américa",
+      "type": "Feature",
+      "properties": {
+        "title": "América"
+      },
+      "names": [
+        {
+          "toponym": "América",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96,
+          19
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q828"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#cádiz",
+      "type": "Feature",
+      "properties": {
+        "title": "Cádiz"
+      },
+      "names": [
+        {
+          "toponym": "Cádiz",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2975,
+          36.535
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15682"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#calle-de-cañizares",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de Cañizares"
+      },
+      "names": [
+        {
+          "toponym": "calle de Cañizares",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        },
+        {
+          "toponym": "Cañizares",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7016333333333,
+          40.412863888889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q28032988"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#parís",
+      "type": "Feature",
+      "properties": {
+        "title": "París"
+      },
+      "names": [
+        {
+          "toponym": "París",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.352222222222222,
+          48.85666666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q90"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#algarbes",
+      "type": "Feature",
+      "properties": {
+        "title": "Algarbes"
+      },
+      "names": [
+        {
+          "toponym": "Algarbes",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#aranjuez",
+      "type": "Feature",
+      "properties": {
+        "title": "Aranjuez"
+      },
+      "names": [
+        {
+          "toponym": "Aranjuez",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6027777777778,
+          40.033333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q486792"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#austria",
+      "type": "Feature",
+      "properties": {
+        "title": "Austria"
+      },
+      "names": [
+        {
+          "toponym": "Austria",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.35,
+          48.2
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q131964"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#inglaterra",
+      "type": "Feature",
+      "properties": {
+        "title": "Inglaterra"
+      },
+      "names": [
+        {
+          "toponym": "Inglaterra",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1,
+          53
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q21"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#norte",
+      "type": "Feature",
+      "properties": {
+        "title": "Norte"
+      },
+      "names": [
+        {
+          "toponym": "Norte",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#toledo",
+      "type": "Feature",
+      "properties": {
+        "title": "Toledo"
+      },
+      "names": [
+        {
+          "toponym": "Toledo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0333333333333,
+          39.866666666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5836"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#alemania",
+      "type": "Feature",
+      "properties": {
+        "title": "Alemania"
+      },
+      "names": [
+        {
+          "toponym": "Alemania",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#calle-del-desengaño",
+      "type": "Feature",
+      "properties": {
+        "title": "calle del Desengaño"
+      },
+      "names": [
+        {
+          "toponym": "calle del Desengaño",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7033138888889,
+          40.420886111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5741000"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#canal",
+      "type": "Feature",
+      "properties": {
+        "title": "Canal"
+      },
+      "names": [
+        {
+          "toponym": "Canal",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#caños-del-peral",
+      "type": "Feature",
+      "properties": {
+        "title": "Caños del Peral"
+      },
+      "names": [
+        {
+          "toponym": "Caños del Peral",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#el-noviciado",
+      "type": "Feature",
+      "properties": {
+        "title": "el Noviciado"
+      },
+      "names": [
+        {
+          "toponym": "el Noviciado",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#etruria",
+      "type": "Feature",
+      "properties": {
+        "title": "Etruria"
+      },
+      "names": [
+        {
+          "toponym": "Etruria",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#florida",
+      "type": "Feature",
+      "properties": {
+        "title": "Florida"
+      },
+      "names": [
+        {
+          "toponym": "Florida",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#fuente-del-berro",
+      "type": "Feature",
+      "properties": {
+        "title": "fuente del Berro"
+      },
+      "names": [
+        {
+          "toponym": "fuente del Berro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#italia",
+      "type": "Feature",
+      "properties": {
+        "title": "Italia"
+      },
+      "names": [
+        {
+          "toponym": "Italia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#manzanares",
+      "type": "Feature",
+      "properties": {
+        "title": "Manzanares"
+      },
+      "names": [
+        {
+          "toponym": "Manzanares",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.539275,
+          40.30406
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q16512"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#moscovia",
+      "type": "Feature",
+      "properties": {
+        "title": "Moscovia"
+      },
+      "names": [
+        {
+          "toponym": "Moscovia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#prusia",
+      "type": "Feature",
+      "properties": {
+        "title": "Prusia"
+      },
+      "names": [
+        {
+          "toponym": "Prusia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14,
+          53
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q27306"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#rastro",
+      "type": "Feature",
+      "properties": {
+        "title": "Rastro"
+      },
+      "names": [
+        {
+          "toponym": "Rastro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#rusia",
+      "type": "Feature",
+      "properties": {
+        "title": "Rusia"
+      },
+      "names": [
+        {
+          "toponym": "Rusia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.1167,
+          58.65
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q34266"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#teatro-del-príncipe",
+      "type": "Feature",
+      "properties": {
+        "title": "teatro del Príncipe"
+      },
+      "names": [
+        {
+          "toponym": "teatro del Príncipe",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#venecia",
+      "type": "Feature",
+      "properties": {
+        "title": "Venecia"
+      },
+      "names": [
+        {
+          "toponym": "Venecia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#albión",
+      "type": "Feature",
+      "properties": {
+        "title": "Albión"
+      },
+      "names": [
+        {
+          "toponym": "Albión",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#alburquerque",
+      "type": "Feature",
+      "properties": {
+        "title": "ALBURQUERQUE"
+      },
+      "names": [
+        {
+          "toponym": "ALBURQUERQUE",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#algarbes-y-alentejo",
+      "type": "Feature",
+      "properties": {
+        "title": "Algarbes y Alentejo"
+      },
+      "names": [
+        {
+          "toponym": "Algarbes y Alentejo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#andalucía",
+      "type": "Feature",
+      "properties": {
+        "title": "Andalucía"
+      },
+      "names": [
+        {
+          "toponym": "Andalucía",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9875,
+          37.405
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5783"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#barajas",
+      "type": "Feature",
+      "properties": {
+        "title": "Barajas"
+      },
+      "names": [
+        {
+          "toponym": "Barajas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#bellver",
+      "type": "Feature",
+      "properties": {
+        "title": "Bellver"
+      },
+      "names": [
+        {
+          "toponym": "Bellver",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6204444444444444,
+          39.56502777777778
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q5725267"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#buen-retiro",
+      "type": "Feature",
+      "properties": {
+        "title": "Buen Retiro"
+      },
+      "names": [
+        {
+          "toponym": "Buen Retiro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6838888888888888,
+          40.415
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1131807"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#cacabelos",
+      "type": "Feature",
+      "properties": {
+        "title": "Cacabelos"
+      },
+      "names": [
+        {
+          "toponym": "Cacabelos",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#calle-de-la-berenjena",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de la Berenjena"
+      },
+      "names": [
+        {
+          "toponym": "calle de la Berenjena",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6951777777778,
+          40.412755555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q24666817"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#calle-de-la-pasión",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de la Pasión"
+      },
+      "names": [
+        {
+          "toponym": "calle de la Pasión",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#calle-de-la-reina",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de la Reina"
+      },
+      "names": [
+        {
+          "toponym": "calle de la Reina",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6990472222222,
+          40.419991666667
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q28492319"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#calle-de-la-sal",
+      "type": "Feature",
+      "properties": {
+        "title": "calle de la Sal"
+      },
+      "names": [
+        {
+          "toponym": "calle de la Sal",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7064611111111,
+          40.415736111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q28503197"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#calle-del-baño",
+      "type": "Feature",
+      "properties": {
+        "title": "calle del Baño"
+      },
+      "names": [
+        {
+          "toponym": "calle del Baño",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#campo-formio",
+      "type": "Feature",
+      "properties": {
+        "title": "Campo-Formio"
+      },
+      "names": [
+        {
+          "toponym": "Campo-Formio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#castilla",
+      "type": "Feature",
+      "properties": {
+        "title": "Castilla"
+      },
+      "names": [
+        {
+          "toponym": "Castilla",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.81666667,
+          42.35
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q173063"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#cáucaso",
+      "type": "Feature",
+      "properties": {
+        "title": "Cáucaso"
+      },
+      "names": [
+        {
+          "toponym": "Cáucaso",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#chafarinas",
+      "type": "Feature",
+      "properties": {
+        "title": "Chafarinas"
+      },
+      "names": [
+        {
+          "toponym": "Chafarinas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#china",
+      "type": "Feature",
+      "properties": {
+        "title": "China"
+      },
+      "names": [
+        {
+          "toponym": "China",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#chinchón",
+      "type": "Feature",
+      "properties": {
+        "title": "Chinchón"
+      },
+      "names": [
+        {
+          "toponym": "Chinchón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.426388888888889,
+          40.13944444444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q915395"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#coblenza",
+      "type": "Feature",
+      "properties": {
+        "title": "Coblenza"
+      },
+      "names": [
+        {
+          "toponym": "Coblenza",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#cuacos",
+      "type": "Feature",
+      "properties": {
+        "title": "Cuacos"
+      },
+      "names": [
+        {
+          "toponym": "Cuacos",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7231944444444,
+          40.105305555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q24001767"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#danubio",
+      "type": "Feature",
+      "properties": {
+        "title": "Danubio"
+      },
+      "names": [
+        {
+          "toponym": "Danubio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#elvas",
+      "type": "Feature",
+      "properties": {
+        "title": "Elvas"
+      },
+      "names": [
+        {
+          "toponym": "Elvas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1627777777778,
+          38.88
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q243849"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#fontainebleau",
+      "type": "Feature",
+      "properties": {
+        "title": "Fontainebleau"
+      },
+      "names": [
+        {
+          "toponym": "Fontainebleau",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7016666666667,
+          48.408888888889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q182872"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#galias",
+      "type": "Feature",
+      "properties": {
+        "title": "Galias"
+      },
+      "names": [
+        {
+          "toponym": "Galias",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#grecia",
+      "type": "Feature",
+      "properties": {
+        "title": "Grecia"
+      },
+      "names": [
+        {
+          "toponym": "Grecia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#guadalajara",
+      "type": "Feature",
+      "properties": {
+        "title": "Guadalajara"
+      },
+      "names": [
+        {
+          "toponym": "Guadalajara",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1666666666667,
+          40.633333333333
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q11953"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#guadarrama",
+      "type": "Feature",
+      "properties": {
+        "title": "Guadarrama"
+      },
+      "names": [
+        {
+          "toponym": "Guadarrama",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#isla-de-león",
+      "type": "Feature",
+      "properties": {
+        "title": "isla de León"
+      },
+      "names": [
+        {
+          "toponym": "isla de León",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#istro",
+      "type": "Feature",
+      "properties": {
+        "title": "Istro"
+      },
+      "names": [
+        {
+          "toponym": "Istro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#josafat",
+      "type": "Feature",
+      "properties": {
+        "title": "Josafat"
+      },
+      "names": [
+        {
+          "toponym": "Josafat",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#la-cruz-y-los-caños",
+      "type": "Feature",
+      "properties": {
+        "title": "la Cruz y los Caños"
+      },
+      "names": [
+        {
+          "toponym": "la Cruz y los Caños",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#la-real-capilla",
+      "type": "Feature",
+      "properties": {
+        "title": "la Real capilla"
+      },
+      "names": [
+        {
+          "toponym": "la Real capilla",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#lavapiés",
+      "type": "Feature",
+      "properties": {
+        "title": "Lavapiés"
+      },
+      "names": [
+        {
+          "toponym": "Lavapiés",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.701,
+          40.4085
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q2566034"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#león",
+      "type": "Feature",
+      "properties": {
+        "title": "León"
+      },
+      "names": [
+        {
+          "toponym": "León",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5669444444444,
+          42.598888888889
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q15699"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#los-sitios",
+      "type": "Feature",
+      "properties": {
+        "title": "los Sitios"
+      },
+      "names": [
+        {
+          "toponym": "los Sitios",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#luneville",
+      "type": "Feature",
+      "properties": {
+        "title": "Luneville"
+      },
+      "names": [
+        {
+          "toponym": "Luneville",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#marañón",
+      "type": "Feature",
+      "properties": {
+        "title": "Marañón"
+      },
+      "names": [
+        {
+          "toponym": "Marañón",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#maravillas",
+      "type": "Feature",
+      "properties": {
+        "title": "Maravillas"
+      },
+      "names": [
+        {
+          "toponym": "Maravillas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#mesón-de-paños",
+      "type": "Feature",
+      "properties": {
+        "title": "Mesón de Paños"
+      },
+      "names": [
+        {
+          "toponym": "Mesón de Paños",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#milán",
+      "type": "Feature",
+      "properties": {
+        "title": "Milán"
+      },
+      "names": [
+        {
+          "toponym": "Milán",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19,
+          45.466944444444
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q490"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#mongolia",
+      "type": "Feature",
+      "properties": {
+        "title": "Mongolia"
+      },
+      "names": [
+        {
+          "toponym": "Mongolia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#olimpo",
+      "type": "Feature",
+      "properties": {
+        "title": "Olimpo"
+      },
+      "names": [
+        {
+          "toponym": "Olimpo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#olivenza",
+      "type": "Feature",
+      "properties": {
+        "title": "Olivenza"
+      },
+      "names": [
+        {
+          "toponym": "Olivenza",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.10046,
+          38.68269
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q120170977"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#pinto",
+      "type": "Feature",
+      "properties": {
+        "title": "Pinto"
+      },
+      "names": [
+        {
+          "toponym": "Pinto",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6994444444444445,
+          40.24111111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q909718"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#plazuela-de-santa-ana",
+      "type": "Feature",
+      "properties": {
+        "title": "plazuela de Santa Ana"
+      },
+      "names": [
+        {
+          "toponym": "plazuela de Santa Ana",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#postas",
+      "type": "Feature",
+      "properties": {
+        "title": "Postas"
+      },
+      "names": [
+        {
+          "toponym": "Postas",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#presburgo",
+      "type": "Feature",
+      "properties": {
+        "title": "Presburgo"
+      },
+      "names": [
+        {
+          "toponym": "Presburgo",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#pultowa",
+      "type": "Feature",
+      "properties": {
+        "title": "Pultowa"
+      },
+      "names": [
+        {
+          "toponym": "Pultowa",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#real-sitio-2",
+      "type": "Feature",
+      "properties": {
+        "title": "real Sitio"
+      },
+      "names": [
+        {
+          "toponym": "real Sitio",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#retiro",
+      "type": "Feature",
+      "properties": {
+        "title": "Retiro"
+      },
+      "names": [
+        {
+          "toponym": "Retiro",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6838888888888888,
+          40.415
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q1131807"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#reyes-nuevos",
+      "type": "Feature",
+      "properties": {
+        "title": "Reyes Nuevos"
+      },
+      "names": [
+        {
+          "toponym": "Reyes Nuevos",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#roma",
+      "type": "Feature",
+      "properties": {
+        "title": "Roma"
+      },
+      "names": [
+        {
+          "toponym": "Roma",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#salamanca",
+      "type": "Feature",
+      "properties": {
+        "title": "Salamanca"
+      },
+      "names": [
+        {
+          "toponym": "Salamanca",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#san-bernardino",
+      "type": "Feature",
+      "properties": {
+        "title": "San Bernardino"
+      },
+      "names": [
+        {
+          "toponym": "San Bernardino",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#santa-bárbara",
+      "type": "Feature",
+      "properties": {
+        "title": "Santa Bárbara"
+      },
+      "names": [
+        {
+          "toponym": "Santa Bárbara",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#senado",
+      "type": "Feature",
+      "properties": {
+        "title": "Senado"
+      },
+      "names": [
+        {
+          "toponym": "Senado",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#sevilla",
+      "type": "Feature",
+      "properties": {
+        "title": "Sevilla"
+      },
+      "names": [
+        {
+          "toponym": "Sevilla",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.995,
+          37.38861111111111
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q8717"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#talavera",
+      "type": "Feature",
+      "properties": {
+        "title": "Talavera"
+      },
+      "names": [
+        {
+          "toponym": "Talavera",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#tarifa",
+      "type": "Feature",
+      "properties": {
+        "title": "Tarifa"
+      },
+      "names": [
+        {
+          "toponym": "Tarifa",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6056666666667,
+          36.015305555556
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q222702"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#teatro-de-la-cruz",
+      "type": "Feature",
+      "properties": {
+        "title": "teatro de la Cruz"
+      },
+      "names": [
+        {
+          "toponym": "teatro de la Cruz",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#torrelodones",
+      "type": "Feature",
+      "properties": {
+        "title": "Torrelodones"
+      },
+      "names": [
+        {
+          "toponym": "Torrelodones",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.92658,
+          40.57654
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q23991207"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#tres-cruces",
+      "type": "Feature",
+      "properties": {
+        "title": "Tres Cruces"
+      },
+      "names": [
+        {
+          "toponym": "Tres Cruces",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#trucha",
+      "type": "Feature",
+      "properties": {
+        "title": "Trucha"
+      },
+      "names": [
+        {
+          "toponym": "Trucha",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#truria",
+      "type": "Feature",
+      "properties": {
+        "title": "Truria"
+      },
+      "names": [
+        {
+          "toponym": "Truria",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#turquía",
+      "type": "Feature",
+      "properties": {
+        "title": "Turquía"
+      },
+      "names": [
+        {
+          "toponym": "Turquía",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29,
+          41
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q12560"
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#valencey",
+      "type": "Feature",
+      "properties": {
+        "title": "Valencey"
+      },
+      "names": [
+        {
+          "toponym": "Valencey",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#varsovia",
+      "type": "Feature",
+      "properties": {
+        "title": "Varsovia"
+      },
+      "names": [
+        {
+          "toponym": "Varsovia",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#viena",
+      "type": "Feature",
+      "properties": {
+        "title": "Viena"
+      },
+      "names": [
+        {
+          "toponym": "Viena",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": null
+    },
+    {
+      "@id": "https://github.com/memex-suite/study-packs/releases/download/names-2026-12-15/galdos-la-corte-de-carlos-iv.names.tei.xml#zaragoza",
+      "type": "Feature",
+      "properties": {
+        "title": "Zaragoza"
+      },
+      "names": [
+        {
+          "toponym": "Zaragoza",
+          "lang": "es",
+          "citations": [
+            {
+              "label": "La corte de Carlos IV, Project Gutenberg, eBook #67155 as read on 2026-12-14",
+              "@id": "https://www.gutenberg.org/ebooks/67155"
+            }
+          ],
+          "when": {
+            "timespans": [
+              {
+                "start": {
+                  "in": "1807"
+                },
+                "end": {
+                  "in": "1808"
+                }
+              }
+            ],
+            "label": "the years the work is set in"
+          }
+        }
+      ],
+      "types": [
+        {
+          "label": "place named in the text"
+        }
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.88333333333333,
+          41.65
+        ],
+        "certainty": "less-certain",
+        "citations": [
+          {
+            "label": "Wikidata contributors.",
+            "@id": "https://www.wikidata.org/"
+          }
+        ]
+      },
+      "links": [
+        {
+          "type": "closeMatch",
+          "identifier": "http://www.wikidata.org/entity/Q10305"
+        }
+      ]
+    }
+  ]
+}

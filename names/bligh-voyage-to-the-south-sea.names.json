@@ -1,0 +1,7795 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "bligh-voyage-to-the-south-sea",
+ "editionId": "gutenberg-bligh-voyage-to-the-south-sea",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma4:26b-a4b-it-qat",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-15",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-15",
+ "setting": {
+  "startYear": 1787,
+  "endYear": 1790
+ },
+ "counts": {
+  "people": 183,
+  "places": 222,
+  "events": 4,
+  "groups": 21,
+  "identified": 30,
+  "located": 75
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma4:31b-it-qat through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma4:31b-it-qat judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c11",
+   "c20"
+  ],
+  "reference": {
+   "names": 131,
+   "recurring": 57
+  },
+  "coverage": 0.9649,
+  "correctness": 0.9924,
+  "checkedEntries": 133
+ },
+ "people": [
+  {
+   "key": "tinah",
+   "label": "Tinah",
+   "matchNames": [
+    "Tinah"
+   ],
+   "units": [
+    "c6/14",
+    "c6/15",
+    "c6/16",
+    "c6/17",
+    "c6/20",
+    "c6/21",
+    "c6/23",
+    "c6/27",
+    "c6/28",
+    "c6/30",
+    "c6/31",
+    "c6/32",
+    "c6/34",
+    "c6/35",
+    "c6/36",
+    "c6/37",
+    "c6/39",
+    "c6/42",
+    "c6/44",
+    "c6/46",
+    "c6/47",
+    "c6/48",
+    "c7/4",
+    "c7/5",
+    "c7/6",
+    "c7/9",
+    "c7/14",
+    "c7/15",
+    "c7/16",
+    "c7/22",
+    "c7/25",
+    "c7/26",
+    "c7/29",
+    "c7/31",
+    "c7/32",
+    "c8/3",
+    "c8/5",
+    "c8/6",
+    "c8/10",
+    "c8/13",
+    "c8/16",
+    "c8/19",
+    "c8/21",
+    "c8/25",
+    "c8/28",
+    "c8/32",
+    "c8/36",
+    "c8/38",
+    "c8/46",
+    "c9/1",
+    "c9/10",
+    "c9/22",
+    "c9/23",
+    "c9/28",
+    "c9/30",
+    "c9/31",
+    "c9/34",
+    "c9/38",
+    "c9/40",
+    "c9/41",
+    "c9/45",
+    "c9/48",
+    "c9/54",
+    "c9/61",
+    "c9/68",
+    "c9/69",
+    "c9/70",
+    "c10/1",
+    "c10/6",
+    "c10/8",
+    "c10/12",
+    "c10/17",
+    "c10/19",
+    "c10/20",
+    "c10/21",
+    "c10/25",
+    "c10/27",
+    "c10/34",
+    "c10/36",
+    "c10/37",
+    "c11/1",
+    "c11/5",
+    "c11/9",
+    "c11/16",
+    "c11/23",
+    "c11/26",
+    "c11/27",
+    "c11/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "captain-cook",
+   "label": "Captain Cook",
+   "matchNames": [
+    "Captain Cook"
+   ],
+   "units": [
+    "c1/12",
+    "c1/31",
+    "c1/54",
+    "c1/60",
+    "c1/62",
+    "c2/85",
+    "c2/86",
+    "c3/9",
+    "c4/25",
+    "c4/45",
+    "c4/46",
+    "c5/7",
+    "c5/13",
+    "c5/22",
+    "c6/1",
+    "c6/4",
+    "c6/9",
+    "c6/12",
+    "c6/32",
+    "c7/9",
+    "c7/20",
+    "c7/35",
+    "c7/36",
+    "c8/5",
+    "c8/13",
+    "c8/16",
+    "c8/23",
+    "c8/26",
+    "c9/67",
+    "c10/17",
+    "c11/21",
+    "c11/27",
+    "c11/32",
+    "c12/15",
+    "c12/25",
+    "c12/26",
+    "c12/31",
+    "c14/33",
+    "c15/13",
+    "c15/68",
+    "c15/112",
+    "c15/122",
+    "c16/19",
+    "c16/28",
+    "c16/36",
+    "c16/69",
+    "c18/12",
+    "c18/20",
+    "c18/22",
+    "c18/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q7324"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "nelson",
+   "label": "Nelson",
+   "matchNames": [
+    "Mr. Nelson",
+    "Nelson"
+   ],
+   "units": [
+    "c2/18",
+    "c4/29",
+    "c4/31",
+    "c4/32",
+    "c4/38",
+    "c4/43",
+    "c6/18",
+    "c6/31",
+    "c6/38",
+    "c6/45",
+    "c7/17",
+    "c8/42",
+    "c9/3",
+    "c9/7",
+    "c12/26",
+    "c12/34",
+    "c13/5",
+    "c14/11",
+    "c14/12",
+    "c14/25",
+    "c15/57",
+    "c16/13",
+    "c16/14",
+    "c16/36",
+    "c16/41",
+    "c16/42",
+    "c16/59",
+    "c17/63",
+    "c18/5",
+    "c18/10",
+    "c18/12"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1175873"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "iddeah",
+   "label": "Iddeah",
+   "matchNames": [
+    "Iddeah"
+   ],
+   "units": [
+    "c6/14",
+    "c6/15",
+    "c6/31",
+    "c6/35",
+    "c7/26",
+    "c7/29",
+    "c8/10",
+    "c8/13",
+    "c8/17",
+    "c8/36",
+    "c8/38",
+    "c9/68",
+    "c10/6",
+    "c10/10",
+    "c10/17",
+    "c10/19",
+    "c10/20",
+    "c10/23",
+    "c10/27",
+    "c10/29",
+    "c10/31",
+    "c10/32",
+    "c10/36",
+    "c10/37",
+    "c11/3",
+    "c11/5",
+    "c11/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oreepyah",
+   "label": "Oreepyah",
+   "matchNames": [
+    "Oreepyah"
+   ],
+   "units": [
+    "c6/7",
+    "c6/11",
+    "c6/15",
+    "c6/23",
+    "c6/28",
+    "c6/30",
+    "c6/33",
+    "c6/34",
+    "c6/35",
+    "c6/37",
+    "c7/4",
+    "c7/22",
+    "c8/5",
+    "c8/10",
+    "c8/25",
+    "c9/22",
+    "c9/34",
+    "c9/36",
+    "c9/43",
+    "c9/59",
+    "c9/61",
+    "c9/64",
+    "c10/7",
+    "c10/34",
+    "c11/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poeeno",
+   "label": "Poeeno",
+   "matchNames": [
+    "Poeeno"
+   ],
+   "units": [
+    "c6/7",
+    "c6/8",
+    "c6/15",
+    "c6/22",
+    "c6/23",
+    "c6/31",
+    "c6/37",
+    "c6/42",
+    "c6/44",
+    "c7/4",
+    "c7/20",
+    "c8/5",
+    "c8/15",
+    "c8/25",
+    "c8/26",
+    "c8/38",
+    "c9/38",
+    "c9/41",
+    "c9/50",
+    "c9/52",
+    "c9/54",
+    "c9/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moannah",
+   "label": "Moannah",
+   "matchNames": [
+    "Moannah"
+   ],
+   "units": [
+    "c6/22",
+    "c6/23",
+    "c6/30",
+    "c6/31",
+    "c6/44",
+    "c7/3",
+    "c7/4",
+    "c7/14",
+    "c8/25",
+    "c8/36",
+    "c9/3",
+    "c9/4",
+    "c9/12",
+    "c9/22",
+    "c9/34",
+    "c9/36",
+    "c9/45",
+    "c9/59",
+    "c9/61",
+    "c9/64",
+    "c10/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christian",
+   "label": "Christian",
+   "matchNames": [
+    "Mr. Christian",
+    "Christian"
+   ],
+   "units": [
+    "c2/14",
+    "c4/29",
+    "c6/14",
+    "c6/44",
+    "c13/3",
+    "c13/5",
+    "c13/8",
+    "c13/10",
+    "c13/11",
+    "c13/16",
+    "c13/17",
+    "c13/19",
+    "c13/26",
+    "c13/27",
+    "c13/30",
+    "c13/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "teppahoo",
+   "label": "Teppahoo",
+   "matchNames": [
+    "Teppahoo"
+   ],
+   "units": [
+    "c6/50",
+    "c6/54",
+    "c8/5",
+    "c8/6",
+    "c8/9",
+    "c8/12",
+    "c8/15",
+    "c9/56",
+    "c9/57",
+    "c9/65",
+    "c9/69",
+    "c10/6",
+    "c10/10",
+    "c10/14",
+    "c11/11",
+    "c11/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otow",
+   "label": "Otow",
+   "matchNames": [
+    "Otow"
+   ],
+   "units": [
+    "c6/7",
+    "c6/15",
+    "c6/42",
+    "c6/50",
+    "c7/4",
+    "c9/12",
+    "c9/69",
+    "c9/70",
+    "c10/6",
+    "c10/10",
+    "c10/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otoo",
+   "label": "Otoo",
+   "matchNames": [
+    "Otoo"
+   ],
+   "units": [
+    "c6/1",
+    "c6/4",
+    "c6/7",
+    "c6/12",
+    "c6/14",
+    "c6/31",
+    "c6/34",
+    "c6/35",
+    "c11/5",
+    "c11/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-samuel",
+   "label": "Mr. Samuel",
+   "matchNames": [
+    "Mr. Samuel",
+    "Samuel"
+   ],
+   "units": [
+    "c13/5",
+    "c13/6",
+    "c13/9",
+    "c13/15",
+    "c13/21",
+    "c14/7",
+    "c14/11",
+    "c16/48",
+    "c16/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "omai",
+   "label": "Omai",
+   "matchNames": [
+    "Omai"
+   ],
+   "units": [
+    "c6/1",
+    "c6/4",
+    "c7/1",
+    "c7/36",
+    "c7/37",
+    "c12/1",
+    "c12/3"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q457143"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "king-george",
+   "label": "King George",
+   "matchNames": [
+    "King George"
+   ],
+   "units": [
+    "c6/32",
+    "c7/5",
+    "c7/34",
+    "c9/22",
+    "c9/69",
+    "c11/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "mr-peckover",
+   "label": "Mr. Peckover",
+   "matchNames": [
+    "Mr. Peckover"
+   ],
+   "units": [
+    "c6/16",
+    "c7/3",
+    "c10/31",
+    "c10/34",
+    "c16/48",
+    "c16/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oedidee",
+   "label": "Oedidee",
+   "matchNames": [
+    "Oedidee"
+   ],
+   "units": [
+    "c7/9",
+    "c9/56",
+    "c9/70",
+    "c10/34",
+    "c10/37",
+    "c11/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oberreeroah",
+   "label": "Oberreeroah",
+   "matchNames": [
+    "Oberreeroah"
+   ],
+   "units": [
+    "c8/21",
+    "c8/23",
+    "c8/25",
+    "c8/26",
+    "c8/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poulaho",
+   "label": "Poulaho",
+   "matchNames": [
+    "Poulaho"
+   ],
+   "units": [
+    "c12/25",
+    "c14/3",
+    "c14/24",
+    "c14/28",
+    "c14/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-joseph-banks",
+   "label": "Sir Joseph Banks",
+   "matchNames": [
+    "Sir Joseph Banks"
+   ],
+   "units": [
+    "c1/3",
+    "c1/12",
+    "c6/4",
+    "c11/20",
+    "c18/12"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q153408"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "tepa",
+   "label": "Tepa",
+   "matchNames": [
+    "Tepa"
+   ],
+   "units": [
+    "c12/25",
+    "c12/26",
+    "c12/29",
+    "c12/31",
+    "c12/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "david-nelson",
+   "label": "David Nelson",
+   "matchNames": [
+    "David Nelson"
+   ],
+   "units": [
+    "c1/12",
+    "c1/30",
+    "c13/21",
+    "c18/8"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1175873"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "eefow",
+   "label": "Eefow",
+   "matchNames": [
+    "Eefow"
+   ],
+   "units": [
+    "c14/24",
+    "c14/25",
+    "c14/28",
+    "c14/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lebogue",
+   "label": "Lebogue",
+   "matchNames": [
+    "Lebogue"
+   ],
+   "units": [
+    "c17/25",
+    "c17/29",
+    "c17/39",
+    "c17/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sparling",
+   "label": "Sparling",
+   "matchNames": [
+    "Sparling"
+   ],
+   "units": [
+    "c20/8",
+    "c20/11",
+    "c20/12",
+    "c20/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spikerman",
+   "label": "Spikerman",
+   "matchNames": [
+    "Spikerman"
+   ],
+   "units": [
+    "c17/58",
+    "c17/61",
+    "c17/62",
+    "c17/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wanjon",
+   "label": "Wanjon",
+   "matchNames": [
+    "Wanjon"
+   ],
+   "units": [
+    "c17/66",
+    "c18/6",
+    "c18/21",
+    "c18/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-bligh",
+   "label": "William Bligh",
+   "matchNames": [
+    "William Bligh"
+   ],
+   "units": [
+    "c1/37",
+    "c1/45",
+    "c15/12",
+    "c17/73"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q294147"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "captain-king",
+   "label": "Captain King",
+   "matchNames": [
+    "Captain King"
+   ],
+   "units": [
+    "c1/64",
+    "c1/65",
+    "c1/66"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fletcher-christian",
+   "label": "Fletcher Christian",
+   "matchNames": [
+    "Fletcher Christian"
+   ],
+   "units": [
+    "c2/33",
+    "c2/66",
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q316070"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "fryer",
+   "label": "Fryer",
+   "matchNames": [
+    "Fryer"
+   ],
+   "units": [
+    "c9/50",
+    "c10/39",
+    "c20/40"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isaac-martin",
+   "label": "Isaac Martin",
+   "matchNames": [
+    "Isaac Martin",
+    "Martin"
+   ],
+   "units": [
+    "c9/63",
+    "c13/12",
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q11282127"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "ledward",
+   "label": "Ledward",
+   "matchNames": [
+    "Ledward"
+   ],
+   "units": [
+    "c9/65",
+    "c17/20",
+    "c20/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "m-de-bose",
+   "label": "M. de Bose",
+   "matchNames": [
+    "M. de Bose"
+   ],
+   "units": [
+    "c19/33",
+    "c19/35",
+    "c19/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nageete",
+   "label": "Nageete",
+   "matchNames": [
+    "Nageete"
+   ],
+   "units": [
+    "c14/24",
+    "c14/28",
+    "c14/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "robert-lamb",
+   "label": "Robert Lamb",
+   "matchNames": [
+    "Robert Lamb"
+   ],
+   "units": [
+    "c13/21",
+    "c16/52",
+    "c20/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thomas-hall",
+   "label": "Thomas Hall",
+   "matchNames": [
+    "Thomas Hall"
+   ],
+   "units": [
+    "c13/21",
+    "c20/9",
+    "c20/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "whydooah",
+   "label": "Whydooah",
+   "matchNames": [
+    "Whydooah"
+   ],
+   "units": [
+    "c6/12",
+    "c6/15",
+    "c8/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-brown",
+   "label": "William Brown",
+   "matchNames": [
+    "William Brown"
+   ],
+   "units": [
+    "c1/12",
+    "c1/30",
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barringtonia-of-forster",
+   "label": "Barringtonia of Forster",
+   "matchNames": [
+    "Barringtonia of Forster"
+   ],
+   "units": [
+    "c12/29",
+    "c15/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bligh",
+   "label": "Bligh",
+   "matchNames": [
+    "captain Bligh",
+    "Bligh"
+   ],
+   "units": [
+    "c13/19",
+    "c13/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "captain-couvret",
+   "label": "Captain Couvret",
+   "matchNames": [
+    "Captain Couvret"
+   ],
+   "units": [
+    "c20/45",
+    "c20/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "captain-wallis",
+   "label": "Captain Wallis",
+   "matchNames": [
+    "Captain Wallis"
+   ],
+   "units": [
+    "c2/68",
+    "c5/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "charles-brett",
+   "label": "CHARLES BRETT",
+   "matchNames": [
+    "CHARLES BRETT"
+   ],
+   "units": [
+    "c1/36",
+    "c1/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charles-churchill",
+   "label": "Charles Churchill",
+   "matchNames": [
+    "Charles Churchill"
+   ],
+   "units": [
+    "c9/33",
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q97358489"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "elphinstone",
+   "label": "Elphinstone",
+   "matchNames": [
+    "Elphinstone"
+   ],
+   "units": [
+    "c13/5",
+    "c20/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "feenow",
+   "label": "Feenow",
+   "matchNames": [
+    "Feenow"
+   ],
+   "units": [
+    "c12/25",
+    "c14/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "haywood",
+   "label": "Haywood",
+   "matchNames": [
+    "Haywood"
+   ],
+   "units": [
+    "c13/27",
+    "c13/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "howe",
+   "label": "HOWE",
+   "matchNames": [
+    "HOWE"
+   ],
+   "units": [
+    "c1/36",
+    "c1/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-millward",
+   "label": "John Millward",
+   "matchNames": [
+    "John Millward"
+   ],
+   "units": [
+    "c9/33",
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q130468397"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "john-norton",
+   "label": "John Norton",
+   "matchNames": [
+    "John Norton"
+   ],
+   "units": [
+    "c13/21",
+    "c14/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-smith",
+   "label": "John Smith",
+   "matchNames": [
+    "John Smith"
+   ],
+   "units": [
+    "c13/21",
+    "c20/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joseph-coleman",
+   "label": "Joseph Coleman",
+   "matchNames": [
+    "Joseph Coleman"
+   ],
+   "units": [
+    "c13/13",
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q131346688"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "kunocappo",
+   "label": "Kunocappo",
+   "matchNames": [
+    "Kunocappo"
+   ],
+   "units": [
+    "c12/25",
+    "c12/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "latoomy-lange",
+   "label": "Latoomy-lange",
+   "matchNames": [
+    "Latoomy-lange"
+   ],
+   "units": [
+    "c12/22",
+    "c12/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lawrence-lebogue",
+   "label": "Lawrence Lebogue",
+   "matchNames": [
+    "Lawrence Lebogue"
+   ],
+   "units": [
+    "c13/21",
+    "c17/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "m-vander-graaf",
+   "label": "M. Vander Graaf",
+   "matchNames": [
+    "M. Vander Graaf",
+    "Vander Graaf"
+   ],
+   "units": [
+    "c3/17",
+    "c20/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maccaackavow",
+   "label": "Maccaackavow",
+   "matchNames": [
+    "Maccaackavow"
+   ],
+   "units": [
+    "c14/24",
+    "c14/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matthew-quintal",
+   "label": "Matthew Quintal",
+   "matchNames": [
+    "Matthew Quintal"
+   ],
+   "units": [
+    "c2/71",
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3031331"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "michael-byrne",
+   "label": "Michael Byrne",
+   "matchNames": [
+    "Michael Byrne"
+   ],
+   "units": [
+    "c13/13",
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q6828994"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "mr-east",
+   "label": "Mr. East",
+   "matchNames": [
+    "Mr. East"
+   ],
+   "units": [
+    "c1/33",
+    "c1/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-hayward",
+   "label": "Mr. Hayward",
+   "matchNames": [
+    "Mr. Hayward",
+    "Hayward"
+   ],
+   "units": [
+    "c13/6",
+    "c16/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oedidde",
+   "label": "Oedidde",
+   "matchNames": [
+    "Oedidde"
+   ],
+   "units": [
+    "c8/10",
+    "c8/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peter-linkletter",
+   "label": "Peter Linkletter",
+   "matchNames": [
+    "Peter Linkletter"
+   ],
+   "units": [
+    "c13/21",
+    "c20/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stewart",
+   "label": "Stewart",
+   "matchNames": [
+    "Stewart"
+   ],
+   "units": [
+    "c13/29",
+    "c13/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tetteehowdeeah",
+   "label": "Tetteehowdeeah",
+   "matchNames": [
+    "Tetteehowdeeah"
+   ],
+   "units": [
+    "c6/50",
+    "c6/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thomas-burkitt",
+   "label": "Thomas Burkitt",
+   "matchNames": [
+    "Thomas Burkitt"
+   ],
+   "units": [
+    "c13/5",
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tubow",
+   "label": "Tubow",
+   "matchNames": [
+    "Tubow"
+   ],
+   "units": [
+    "c12/25",
+    "c12/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "van-este",
+   "label": "van Este",
+   "matchNames": [
+    "van Este"
+   ],
+   "units": [
+    "c18/24",
+    "c20/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-musprat",
+   "label": "William Musprat",
+   "matchNames": [
+    "William Musprat"
+   ],
+   "units": [
+    "c9/33",
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "young",
+   "label": "Young",
+   "matchNames": [
+    "Young"
+   ],
+   "units": [
+    "c13/28",
+    "c13/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aansorp",
+   "label": "Aansorp",
+   "matchNames": [
+    "Aansorp"
+   ],
+   "units": [
+    "c20/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abegg",
+   "label": "Abegg",
+   "matchNames": [
+    "Abegg"
+   ],
+   "units": [
+    "c19/44"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q132227676"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "adrian-van-rye",
+   "label": "Adrian van Rye",
+   "matchNames": [
+    "Adrian van Rye"
+   ],
+   "units": [
+    "c19/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alexander-smith",
+   "label": "Alexander Smith",
+   "matchNames": [
+    "Alexander Smith"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bachee-bannock",
+   "label": "Bachee Bannock",
+   "matchNames": [
+    "Bachee Bannock"
+   ],
+   "units": [
+    "c18/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "balfour",
+   "label": "Balfour",
+   "matchNames": [
+    "Balfour"
+   ],
+   "units": [
+    "c3/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barnardus",
+   "label": "Barnardus",
+   "matchNames": [
+    "Barnardus"
+   ],
+   "units": [
+    "c18/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bayham",
+   "label": "BAYHAM",
+   "matchNames": [
+    "BAYHAM"
+   ],
+   "units": [
+    "c1/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bose",
+   "label": "Bose",
+   "matchNames": [
+    "Baron de Bose",
+    "Bose"
+   ],
+   "units": [
+    "c19/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brown",
+   "label": "Brown",
+   "matchNames": [
+    "Brown"
+   ],
+   "units": [
+    "c4/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "captain-adams",
+   "label": "Captain Adams",
+   "matchNames": [
+    "Captain Adams"
+   ],
+   "units": [
+    "c2/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charles-norman",
+   "label": "Charles Norman",
+   "matchNames": [
+    "Charles Norman"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q131364236"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "charles-the-second",
+   "label": "Charles the Second",
+   "matchNames": [
+    "Charles the Second"
+   ],
+   "units": [
+    "c16/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chevalier-d-entrecasteaux",
+   "label": "Chevalier d'Entrecasteaux",
+   "matchNames": [
+    "Chevalier d'Entrecasteaux"
+   ],
+   "units": [
+    "c20/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "coah",
+   "label": "Coah",
+   "matchNames": [
+    "Coah"
+   ],
+   "units": [
+    "c7/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cook",
+   "label": "Cook",
+   "matchNames": [
+    "Cook"
+   ],
+   "units": [
+    "c14/24"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q7324"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "count-de-st-rivel",
+   "label": "Count de St. Rivel",
+   "matchNames": [
+    "Count de St. Rivel"
+   ],
+   "units": [
+    "c20/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cox",
+   "label": "Cox",
+   "matchNames": [
+    "Cox"
+   ],
+   "units": [
+    "c4/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "earee-no-otaheite",
+   "label": "Earee no Otaheite",
+   "matchNames": [
+    "Earee no Otaheite"
+   ],
+   "units": [
+    "c6/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "edward-young",
+   "label": "Edward Young",
+   "matchNames": [
+    "Edward Young"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eghee",
+   "label": "Eghee",
+   "matchNames": [
+    "Eghee"
+   ],
+   "units": [
+    "c14/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egij",
+   "label": "Egij",
+   "matchNames": [
+    "Egij"
+   ],
+   "units": [
+    "c14/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egijeefow",
+   "label": "Egijeefow",
+   "matchNames": [
+    "Egijeefow"
+   ],
+   "units": [
+    "c14/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "engelhard",
+   "label": "Engelhard",
+   "matchNames": [
+    "Engelhard"
+   ],
+   "units": [
+    "c20/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "furneaux",
+   "label": "Furneaux",
+   "matchNames": [
+    "Furneaux"
+   ],
+   "units": [
+    "c4/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "george-simpson",
+   "label": "George Simpson",
+   "matchNames": [
+    "George Simpson"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "george-stewart",
+   "label": "George Stewart",
+   "matchNames": [
+    "George Stewart"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gordon",
+   "label": "Gordon",
+   "matchNames": [
+    "Gordon"
+   ],
+   "units": [
+    "c3/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hallet",
+   "label": "Hallet",
+   "matchNames": [
+    "Hallet"
+   ],
+   "units": [
+    "c13/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "henry-hillbrant",
+   "label": "Henry Hillbrant",
+   "matchNames": [
+    "Henry Hillbrant"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q138646042"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "holhousen",
+   "label": "Holhousen",
+   "matchNames": [
+    "Holhousen"
+   ],
+   "units": [
+    "c3/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hood",
+   "label": "Hood",
+   "matchNames": [
+    "Hood"
+   ],
+   "units": [
+    "c1/22"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q332623"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "huheine-moyere",
+   "label": "Huheine Moyere",
+   "matchNames": [
+    "Huheine Moyere"
+   ],
+   "units": [
+    "c11/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "j-leveson-gower",
+   "label": "J. LEVESON GOWER",
+   "matchNames": [
+    "J. LEVESON GOWER"
+   ],
+   "units": [
+    "c1/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "james-morrison",
+   "label": "James Morrison",
+   "matchNames": [
+    "James Morrison"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q6140055"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "james-valentine",
+   "label": "James Valentine",
+   "matchNames": [
+    "James Valentine"
+   ],
+   "units": [
+    "c5/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-eddie",
+   "label": "John Eddie",
+   "matchNames": [
+    "John Eddie"
+   ],
+   "units": [
+    "c20/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-fryer",
+   "label": "John Fryer",
+   "matchNames": [
+    "John Fryer"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q204236"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "john-hallet",
+   "label": "John Hallet",
+   "matchNames": [
+    "John Hallet"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-mills",
+   "label": "John Mills",
+   "matchNames": [
+    "John Mills"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-samwell",
+   "label": "John Samwell",
+   "matchNames": [
+    "John Samwell"
+   ],
+   "units": [
+    "c20/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-sumner",
+   "label": "John Sumner",
+   "matchNames": [
+    "John Sumner"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q130478334"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "john-williams",
+   "label": "John Williams",
+   "matchNames": [
+    "John Williams"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kendal",
+   "label": "Kendal",
+   "matchNames": [
+    "Kendal"
+   ],
+   "units": [
+    "c1/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "keyfer",
+   "label": "Keyfer",
+   "matchNames": [
+    "Keyfer"
+   ],
+   "units": [
+    "c18/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lieutenant-king",
+   "label": "Lieutenant King",
+   "matchNames": [
+    "Lieutenant King"
+   ],
+   "units": [
+    "c14/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lloyd",
+   "label": "Lloyd",
+   "matchNames": [
+    "Lloyd"
+   ],
+   "units": [
+    "c20/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-anson",
+   "label": "Lord Anson",
+   "matchNames": [
+    "Lord Anson"
+   ],
+   "units": [
+    "c2/117"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-cornwallis",
+   "label": "Lord Cornwallis",
+   "matchNames": [
+    "Lord Cornwallis"
+   ],
+   "units": [
+    "c20/52"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q164723"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "lord-sydney",
+   "label": "Lord Sydney",
+   "matchNames": [
+    "Lord Sydney"
+   ],
+   "units": [
+    "c1/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lt-bligh",
+   "label": "Lt. Bligh",
+   "matchNames": [
+    "Lt. Bligh"
+   ],
+   "units": [
+    "c16/70"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "m-ant-barkay",
+   "label": "M. Ant. Barkay",
+   "matchNames": [
+    "M. Ant. Barkay"
+   ],
+   "units": [
+    "c19/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maheine",
+   "label": "Maheine",
+   "matchNames": [
+    "Maheine"
+   ],
+   "units": [
+    "c8/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marquis-de-brancheforte",
+   "label": "Marquis de Brancheforte",
+   "matchNames": [
+    "Marquis de Brancheforte"
+   ],
+   "units": [
+    "c2/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marremarre",
+   "label": "Marremarre",
+   "matchNames": [
+    "Marremarre"
+   ],
+   "units": [
+    "c6/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matthew-thompson",
+   "label": "Matthew Thompson",
+   "matchNames": [
+    "Matthew Thompson"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q127700098"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "mattie",
+   "label": "Mattie",
+   "matchNames": [
+    "Mattie"
+   ],
+   "units": [
+    "c14/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "max",
+   "label": "Max",
+   "matchNames": [
+    "Max"
+   ],
+   "units": [
+    "c18/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mcintosh",
+   "label": "McIntosh",
+   "matchNames": [
+    "McIntosh"
+   ],
+   "units": [
+    "c13/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "monsieur-bougainville",
+   "label": "Monsieur Bougainville",
+   "matchNames": [
+    "Monsieur Bougainville"
+   ],
+   "units": [
+    "c15/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mowworoah",
+   "label": "Mowworoah",
+   "matchNames": [
+    "Mowworoah"
+   ],
+   "units": [
+    "c6/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-elphinston",
+   "label": "Mr. Elphinston",
+   "matchNames": [
+    "Mr. Elphinston"
+   ],
+   "units": [
+    "c16/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-walter",
+   "label": "Mr. Walter",
+   "matchNames": [
+    "Mr. Walter"
+   ],
+   "units": [
+    "c1/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "noocaboo",
+   "label": "Noocaboo",
+   "matchNames": [
+    "Noocaboo"
+   ],
+   "units": [
+    "c12/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norman",
+   "label": "Norman",
+   "matchNames": [
+    "Norman"
+   ],
+   "units": [
+    "c13/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oberree-roah",
+   "label": "Oberree-roah",
+   "matchNames": [
+    "Oberree-roah"
+   ],
+   "units": [
+    "c9/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oediddee",
+   "label": "Oediddee",
+   "matchNames": [
+    "Oediddee"
+   ],
+   "units": [
+    "c7/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oweevee",
+   "label": "Oweevee",
+   "matchNames": [
+    "Oweevee"
+   ],
+   "units": [
+    "c9/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "p-stephens",
+   "label": "P. Stephens",
+   "matchNames": [
+    "P. Stephens"
+   ],
+   "units": [
+    "c1/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "p-stephens-2",
+   "label": "P. STEPHENS",
+   "matchNames": [
+    "P. STEPHENS"
+   ],
+   "units": [
+    "c1/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peter-couvret",
+   "label": "Peter Couvret",
+   "matchNames": [
+    "Peter Couvret"
+   ],
+   "units": [
+    "c20/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peter-haywood",
+   "label": "Peter Haywood",
+   "matchNames": [
+    "Peter Haywood"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "phillips",
+   "label": "Phillips",
+   "matchNames": [
+    "Phillips"
+   ],
+   "units": [
+    "c20/52"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poeenah",
+   "label": "Poeenah",
+   "matchNames": [
+    "Poeenah"
+   ],
+   "units": [
+    "c6/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poohaitaiah-otee",
+   "label": "Poohaitaiah Otee",
+   "matchNames": [
+    "Poohaitaiah Otee"
+   ],
+   "units": [
+    "c6/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rd-hopkins",
+   "label": "RD. HOPKINS",
+   "matchNames": [
+    "RD. HOPKINS"
+   ],
+   "units": [
+    "c1/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rennel",
+   "label": "Rennel",
+   "matchNames": [
+    "Rennel"
+   ],
+   "units": [
+    "c3/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "richard-skinner",
+   "label": "Richard Skinner",
+   "matchNames": [
+    "Richard Skinner"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "riou",
+   "label": "Riou",
+   "matchNames": [
+    "Riou"
+   ],
+   "units": [
+    "c20/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "robert-tinkler",
+   "label": "Robert Tinkler",
+   "matchNames": [
+    "Robert Tinkler"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q131347125"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "samwel",
+   "label": "Samwel",
+   "matchNames": [
+    "Samwel"
+   ],
+   "units": [
+    "c11/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "simon-paul",
+   "label": "Simon Paul",
+   "matchNames": [
+    "Simon Paul"
+   ],
+   "units": [
+    "c2/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tahamydooah",
+   "label": "Tahamydooah",
+   "matchNames": [
+    "Tahamydooah"
+   ],
+   "units": [
+    "c6/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "terreetappanooai",
+   "label": "Terreetappanooai",
+   "matchNames": [
+    "Terreetappanooai"
+   ],
+   "units": [
+    "c6/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "terrenah-oroah",
+   "label": "Terrenah Oroah",
+   "matchNames": [
+    "Terrenah Oroah"
+   ],
+   "units": [
+    "c6/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thomas-denman-ledward",
+   "label": "Thomas Denman Ledward",
+   "matchNames": [
+    "Thomas Denman Ledward"
+   ],
+   "units": [
+    "c8/47"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q131313041"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thomas-ellison",
+   "label": "Thomas Ellison",
+   "matchNames": [
+    "Thomas Ellison"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q16200255"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thomas-hayward",
+   "label": "Thomas Hayward",
+   "matchNames": [
+    "Thomas Hayward"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q6139425"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thomas-ledward",
+   "label": "Thomas Ledward",
+   "matchNames": [
+    "Thomas Ledward"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3525334"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thomas-mcintosh",
+   "label": "Thomas McIntosh",
+   "matchNames": [
+    "Thomas McIntosh"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "timotheus-wanjon",
+   "label": "Timotheus Wanjon",
+   "matchNames": [
+    "Timotheus Wanjon"
+   ],
+   "units": [
+    "c17/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tinah-s-mother",
+   "label": "Tinah's Mother",
+   "matchNames": [
+    "Tinah's Mother"
+   ],
+   "units": [
+    "c8/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tonah",
+   "label": "Tonah",
+   "matchNames": [
+    "Tonah"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "too-earee-rahie",
+   "label": "Too Earee Rahie",
+   "matchNames": [
+    "Too Earee Rahie"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tootaha",
+   "label": "Tootaha",
+   "matchNames": [
+    "Tootaha"
+   ],
+   "units": [
+    "c7/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toote",
+   "label": "Toote",
+   "matchNames": [
+    "Toote"
+   ],
+   "units": [
+    "c6/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "towah",
+   "label": "Towah",
+   "matchNames": [
+    "Towah"
+   ],
+   "units": [
+    "c10/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tupia",
+   "label": "Tupia",
+   "matchNames": [
+    "Tupia"
+   ],
+   "units": [
+    "c11/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tyvarooah",
+   "label": "Tyvarooah",
+   "matchNames": [
+    "Tyvarooah"
+   ],
+   "units": [
+    "c7/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "waheatua",
+   "label": "Waheatua",
+   "matchNames": [
+    "Waheatua"
+   ],
+   "units": [
+    "c10/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wanowoora",
+   "label": "Wanowoora",
+   "matchNames": [
+    "Wanowoora"
+   ],
+   "units": [
+    "c10/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "watts",
+   "label": "Watts",
+   "matchNames": [
+    "Watts"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "webber",
+   "label": "Webber",
+   "matchNames": [
+    "Webber"
+   ],
+   "units": [
+    "c6/12"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q323505"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "whappai",
+   "label": "Whappai",
+   "matchNames": [
+    "Whappai"
+   ],
+   "units": [
+    "c7/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-adrian-van-este",
+   "label": "William Adrian van Este",
+   "matchNames": [
+    "William Adrian van Este"
+   ],
+   "units": [
+    "c17/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-cole",
+   "label": "William Cole",
+   "matchNames": [
+    "William Cole"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-elphinston",
+   "label": "William Elphinston",
+   "matchNames": [
+    "William Elphinston"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-mckoy",
+   "label": "William McKoy",
+   "matchNames": [
+    "William McKoy"
+   ],
+   "units": [
+    "c13/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-meridith",
+   "label": "William Meridith",
+   "matchNames": [
+    "William Meridith"
+   ],
+   "units": [
+    "c2/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "william-peckover",
+   "label": "William Peckover",
+   "matchNames": [
+    "William Peckover"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q97358466"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "william-purcell",
+   "label": "William Purcell",
+   "matchNames": [
+    "William Purcell"
+   ],
+   "units": [
+    "c13/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wilson",
+   "label": "Wilson",
+   "matchNames": [
+    "Wilson"
+   ],
+   "units": [
+    "c20/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wocke",
+   "label": "Wocke",
+   "matchNames": [
+    "Wocke"
+   ],
+   "units": [
+    "c3/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "otaheite",
+   "label": "Otaheite",
+   "matchNames": [
+    "Otaheite"
+   ],
+   "units": [
+    "advertisement/1",
+    "c1/42",
+    "c1/62",
+    "c1/66",
+    "c2/34",
+    "c2/85",
+    "c2/117",
+    "c3/19",
+    "c5/1",
+    "c5/24",
+    "c5/28",
+    "c6/1",
+    "c6/4",
+    "c6/9",
+    "c6/12",
+    "c6/15",
+    "c6/25",
+    "c6/32",
+    "c6/39",
+    "c6/51",
+    "c7/7",
+    "c7/13",
+    "c7/31",
+    "c7/32",
+    "c7/35",
+    "c8/18",
+    "c8/23",
+    "c8/46",
+    "c8/54",
+    "c9/18",
+    "c9/34",
+    "c9/64",
+    "c9/67",
+    "c9/68",
+    "c9/69",
+    "c9/70",
+    "c10/11",
+    "c10/12",
+    "c10/37",
+    "c11/1",
+    "c11/7",
+    "c11/14",
+    "c11/18",
+    "c11/27",
+    "c11/28",
+    "c11/29",
+    "c11/30",
+    "c12/12",
+    "c12/15",
+    "c13/25",
+    "c13/33",
+    "c18/20",
+    "c18/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matavai",
+   "label": "Matavai",
+   "matchNames": [
+    "Matavai"
+   ],
+   "units": [
+    "c6/4",
+    "c6/7",
+    "c6/17",
+    "c6/20",
+    "c6/31",
+    "c6/32",
+    "c6/38",
+    "c6/39",
+    "c7/13",
+    "c8/6",
+    "c8/15",
+    "c8/28",
+    "c9/10",
+    "c9/12",
+    "c9/23",
+    "c9/33",
+    "c9/36",
+    "c9/38",
+    "c9/41",
+    "c9/45",
+    "c9/52",
+    "c9/68",
+    "c9/69",
+    "c10/6",
+    "c10/25",
+    "c10/34",
+    "c10/35",
+    "c11/3",
+    "c11/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tofoa",
+   "label": "Tofoa",
+   "matchNames": [
+    "Tofoa"
+   ],
+   "units": [
+    "c12/38",
+    "c13/3",
+    "c13/25",
+    "c14/1",
+    "c14/3",
+    "c14/5",
+    "c14/8",
+    "c14/35",
+    "c15/8",
+    "c15/13",
+    "c15/19",
+    "c15/20",
+    "c15/25",
+    "c15/33",
+    "c15/37",
+    "c15/38",
+    "c15/51",
+    "c15/62",
+    "c15/65",
+    "c15/72",
+    "c15/80",
+    "c15/88",
+    "c15/96",
+    "c15/100",
+    "c15/108",
+    "c15/125",
+    "c17/36",
+    "c17/70",
+    "c17/73"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "timor",
+   "label": "Timor",
+   "matchNames": [
+    "Island Timor",
+    "Timor"
+   ],
+   "units": [
+    "advertisement/2",
+    "c14/35",
+    "c15/39",
+    "c15/102",
+    "c16/9",
+    "c17/1",
+    "c17/4",
+    "c17/15",
+    "c17/25",
+    "c17/30",
+    "c17/32",
+    "c17/35",
+    "c17/36",
+    "c17/60",
+    "c17/67",
+    "c17/68",
+    "c17/73",
+    "c18/16",
+    "c18/17",
+    "c18/20",
+    "c18/21",
+    "c18/22",
+    "c19/1",
+    "c20/3",
+    "c20/19",
+    "c20/36",
+    "c20/41"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q83067"
+   },
+   "point": {
+    "lon": 125.08333333333333,
+    "lat": -9.083333333333334,
+    "featureId": "wikidata:Q83067",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "batavia",
+   "label": "Batavia",
+   "matchNames": [
+    "Batavia"
+   ],
+   "units": [
+    "c7/7",
+    "c11/9",
+    "c18/6",
+    "c18/15",
+    "c18/20",
+    "c18/21",
+    "c18/24",
+    "c19/1",
+    "c19/35",
+    "c19/43",
+    "c19/47",
+    "c19/49",
+    "c20/1",
+    "c20/3",
+    "c20/4",
+    "c20/12",
+    "c20/16",
+    "c20/23",
+    "c20/25",
+    "c20/36",
+    "c20/37",
+    "c20/41",
+    "c20/45",
+    "c20/51",
+    "c20/52",
+    "c20/55"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3630"
+   },
+   "point": {
+    "lon": 106.82694444444445,
+    "lat": -6.175277777777778,
+    "featureId": "wikidata:Q3630",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "england",
+   "label": "England",
+   "matchNames": [
+    "England"
+   ],
+   "units": [
+    "c1/1",
+    "c1/33",
+    "c1/34",
+    "c2/1",
+    "c2/30",
+    "c2/53",
+    "c2/69",
+    "c3/21",
+    "c4/37",
+    "c5/28",
+    "c7/36",
+    "c9/1",
+    "c9/8",
+    "c9/69",
+    "c10/10",
+    "c11/7",
+    "c11/9",
+    "c11/16",
+    "c11/21",
+    "c12/3",
+    "c13/26",
+    "c13/27",
+    "c13/32",
+    "c15/51",
+    "c20/1",
+    "c20/40"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21"
+   },
+   "point": {
+    "lon": -1,
+    "lat": 53,
+    "featureId": "wikidata:Q21",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-holland",
+   "label": "New Holland",
+   "matchNames": [
+    "New Holland"
+   ],
+   "units": [
+    "c1/32",
+    "c2/117",
+    "c2/120",
+    "c6/52",
+    "c6/53",
+    "c14/1",
+    "c14/35",
+    "c15/1",
+    "c15/39",
+    "c15/77",
+    "c15/112",
+    "c15/117",
+    "c16/1",
+    "c16/64",
+    "c16/68",
+    "c17/1",
+    "c17/6",
+    "c17/15",
+    "c17/30",
+    "c17/38",
+    "c17/71",
+    "c18/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3960"
+   },
+   "point": {
+    "lon": 141,
+    "lat": -26,
+    "featureId": "wikidata:Q3960",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "oparre",
+   "label": "Oparre",
+   "matchNames": [
+    "Oparre"
+   ],
+   "units": [
+    "c6/30",
+    "c6/31",
+    "c6/32",
+    "c6/33",
+    "c6/39",
+    "c7/13",
+    "c8/6",
+    "c8/7",
+    "c8/23",
+    "c8/49",
+    "c9/1",
+    "c9/10",
+    "c9/20",
+    "c9/52",
+    "c9/65",
+    "c9/69",
+    "c10/6",
+    "c10/16",
+    "c10/34",
+    "c11/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "matchNames": [
+    "Europe"
+   ],
+   "units": [
+    "advertisement/2",
+    "c3/16",
+    "c3/20",
+    "c4/14",
+    "c7/26",
+    "c18/6",
+    "c18/21",
+    "c18/24",
+    "c20/3",
+    "c20/12",
+    "c20/17",
+    "c20/21",
+    "c20/23",
+    "c20/24",
+    "c20/36",
+    "c20/37",
+    "c20/51",
+    "c20/55"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q46"
+   },
+   "point": {
+    "lon": 9.14062,
+    "lat": 48.690959,
+    "featureId": "wikidata:Q46",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-of-good-hope",
+   "label": "Cape of Good Hope",
+   "matchNames": [
+    "Cape of Good Hope"
+   ],
+   "units": [
+    "c1/33",
+    "c1/42",
+    "c2/1",
+    "c2/53",
+    "c2/117",
+    "c2/119",
+    "c2/120",
+    "c3/1",
+    "c3/3",
+    "c3/8",
+    "c3/13",
+    "c4/23",
+    "c4/38",
+    "c7/17",
+    "c20/41",
+    "c20/46",
+    "c20/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4092"
+   },
+   "point": {
+    "lon": 18.471944444444,
+    "lat": -34.358055555556,
+    "featureId": "wikidata:Q4092",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "coupang",
+   "label": "Coupang",
+   "matchNames": [
+    "Coupang"
+   ],
+   "units": [
+    "c17/1",
+    "c17/50",
+    "c17/55",
+    "c17/61",
+    "c18/1",
+    "c18/4",
+    "c18/14",
+    "c18/15",
+    "c18/16",
+    "c18/17",
+    "c18/19",
+    "c19/4",
+    "c19/6",
+    "c19/8",
+    "c19/22",
+    "c20/3",
+    "c20/41"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tethuroa",
+   "label": "Tethuroa",
+   "matchNames": [
+    "Tethuroa"
+   ],
+   "units": [
+    "c7/31",
+    "c8/21",
+    "c9/33",
+    "c9/34",
+    "c9/36",
+    "c9/38",
+    "c9/43",
+    "c9/57",
+    "c9/59",
+    "c9/64",
+    "c10/7",
+    "c10/25",
+    "c11/1",
+    "c11/3",
+    "c11/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "point-venus",
+   "label": "Point Venus",
+   "matchNames": [
+    "Point Venus",
+    "Venus"
+   ],
+   "units": [
+    "c5/23",
+    "c5/26",
+    "c6/6",
+    "c6/41",
+    "c8/5",
+    "c8/19",
+    "c8/49",
+    "c8/50",
+    "c8/54",
+    "c9/20",
+    "c9/68",
+    "c11/31"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q25049114"
+   },
+   "point": {
+    "lon": -149.49444444,
+    "lat": -17.49555556,
+    "featureId": "wikidata:Q25049114",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tenerife",
+   "label": "Tenerife",
+   "matchNames": [
+    "the island of Tenerife",
+    "Tenerife"
+   ],
+   "units": [
+    "c2/1",
+    "c2/7",
+    "c2/11",
+    "c2/12",
+    "c2/22",
+    "c2/25",
+    "c2/27",
+    "c2/28",
+    "c2/32",
+    "c2/34",
+    "c2/35",
+    "c2/37"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q40846"
+   },
+   "point": {
+    "lon": -16.605555555556,
+    "lat": 28.268611111111,
+    "featureId": "wikidata:Q40846",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "java",
+   "label": "Java",
+   "matchNames": [
+    "Java"
+   ],
+   "units": [
+    "c1/32",
+    "c1/33",
+    "c15/102",
+    "c16/52",
+    "c17/67",
+    "c18/6",
+    "c19/20",
+    "c19/24",
+    "c19/40",
+    "c19/43",
+    "c20/36"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3757"
+   },
+   "point": {
+    "lon": 109.41833333333334,
+    "lat": -7.3116666666666665,
+    "featureId": "wikidata:Q3757",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tettaha",
+   "label": "Tettaha",
+   "matchNames": [
+    "Tettaha"
+   ],
+   "units": [
+    "c6/50",
+    "c7/35",
+    "c8/5",
+    "c8/6",
+    "c9/56",
+    "c9/69",
+    "c10/14",
+    "c10/16",
+    "c10/17",
+    "c10/29",
+    "c11/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-horn",
+   "label": "Cape Horn",
+   "matchNames": [
+    "Cape Horn"
+   ],
+   "units": [
+    "c1/13",
+    "c1/31",
+    "c1/40",
+    "c1/42",
+    "c2/1",
+    "c2/120",
+    "c2/121",
+    "c2/122",
+    "c3/17",
+    "c5/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4078"
+   },
+   "point": {
+    "lon": -67.289166666667,
+    "lat": -55.98,
+    "featureId": "wikidata:Q4078",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "friendly-islands",
+   "label": "Friendly Islands",
+   "matchNames": [
+    "Friendly Islands"
+   ],
+   "units": [
+    "c7/7",
+    "c9/7",
+    "c12/4",
+    "c12/20",
+    "c12/29",
+    "c14/8",
+    "c15/35",
+    "c15/36",
+    "c17/69",
+    "c18/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q678"
+   },
+   "point": {
+    "lon": -174.810278,
+    "lat": -20.587778,
+    "featureId": "wikidata:Q678",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "eimeo",
+   "label": "Eimeo",
+   "matchNames": [
+    "Eimeo"
+   ],
+   "units": [
+    "c6/32",
+    "c7/35",
+    "c8/23",
+    "c8/32",
+    "c9/10",
+    "c9/12",
+    "c10/6",
+    "c10/7",
+    "c10/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "huaheine",
+   "label": "Huaheine",
+   "matchNames": [
+    "Huaheine"
+   ],
+   "units": [
+    "c7/15",
+    "c7/35",
+    "c7/36",
+    "c7/37",
+    "c8/26",
+    "c11/14",
+    "c12/1",
+    "c12/3",
+    "c12/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spithead",
+   "label": "Spithead",
+   "matchNames": [
+    "Spithead"
+   ],
+   "units": [
+    "c1/20",
+    "c1/22",
+    "c1/26",
+    "c1/27",
+    "c1/33",
+    "c1/37",
+    "c1/45",
+    "c2/3",
+    "c2/53"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1783560"
+   },
+   "point": {
+    "lon": -1.13667,
+    "lat": 50.7514,
+    "featureId": "wikidata:Q1783560",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-zealand",
+   "label": "New Zealand",
+   "matchNames": [
+    "New Zealand"
+   ],
+   "units": [
+    "c4/51",
+    "c5/3",
+    "c5/5",
+    "c5/7",
+    "c5/27",
+    "c6/4",
+    "c7/37",
+    "c11/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q664"
+   },
+   "point": {
+    "lon": 174,
+    "lat": -41.2,
+    "featureId": "wikidata:Q664",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "restoration-island",
+   "label": "Restoration Island",
+   "matchNames": [
+    "Restoration Island"
+   ],
+   "units": [
+    "c16/19",
+    "c16/29",
+    "c16/32",
+    "c16/35",
+    "c16/36",
+    "c16/49",
+    "c16/50",
+    "c16/63"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21905136"
+   },
+   "point": {
+    "lon": 143.44694444444,
+    "lat": -12.619444444444,
+    "featureId": "wikidata:Q21905136",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tongataboo",
+   "label": "Tongataboo",
+   "matchNames": [
+    "Tongataboo"
+   ],
+   "units": [
+    "c12/25",
+    "c12/26",
+    "c12/34",
+    "c14/3",
+    "c14/20",
+    "c14/24",
+    "c14/28",
+    "c15/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ulietea",
+   "label": "Ulietea",
+   "matchNames": [
+    "Ulietea"
+   ],
+   "units": [
+    "c6/47",
+    "c7/9",
+    "c7/36",
+    "c8/1",
+    "c8/26",
+    "c9/70",
+    "c12/3",
+    "c12/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q847008"
+   },
+   "point": {
+    "lon": -151.44,
+    "lat": -16.82,
+    "featureId": "wikidata:Q847008",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "west-indies",
+   "label": "West Indies",
+   "matchNames": [
+    "West Indies"
+   ],
+   "units": [
+    "c1/33",
+    "c2/27",
+    "c5/11",
+    "c7/7",
+    "c10/27",
+    "c16/15",
+    "c18/21",
+    "c20/51"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape",
+   "label": "Cape",
+   "matchNames": [
+    "Cape"
+   ],
+   "units": [
+    "c2/87",
+    "c2/94",
+    "c3/1",
+    "c3/20",
+    "c3/23",
+    "c20/51",
+    "c20/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maitea",
+   "label": "Maitea",
+   "matchNames": [
+    "Maitea"
+   ],
+   "units": [
+    "c5/1",
+    "c5/22",
+    "c5/23",
+    "c5/24",
+    "c5/26",
+    "c7/32",
+    "c11/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adventure-bay",
+   "label": "Adventure Bay",
+   "matchNames": [
+    "Adventure Bay"
+   ],
+   "units": [
+    "c4/1",
+    "c4/22",
+    "c4/56",
+    "c4/57",
+    "c4/58",
+    "c5/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21922661"
+   },
+   "point": {
+    "lon": 147.34,
+    "lat": -43.31,
+    "featureId": "wikidata:Q21922661",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "annamooka",
+   "label": "Annamooka",
+   "matchNames": [
+    "Annamooka"
+   ],
+   "units": [
+    "c12/1",
+    "c12/22",
+    "c12/24",
+    "c12/25",
+    "c14/24",
+    "c15/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-sandana",
+   "label": "Cape Sandana",
+   "matchNames": [
+    "Cape Sandana"
+   ],
+   "units": [
+    "c19/20",
+    "c19/22",
+    "c19/25",
+    "c19/35",
+    "c19/37",
+    "c19/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-guinea",
+   "label": "New Guinea",
+   "matchNames": [
+    "New Guinea"
+   ],
+   "units": [
+    "c1/32",
+    "c15/39",
+    "c15/69",
+    "c15/88",
+    "c16/65",
+    "c17/30"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q40285"
+   },
+   "point": {
+    "lon": 140,
+    "lat": -5,
+    "featureId": "wikidata:Q40285",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "society-islands",
+   "label": "Society Islands",
+   "matchNames": [
+    "Society Islands"
+   ],
+   "units": [
+    "c1/13",
+    "c1/31",
+    "c2/117",
+    "c5/13",
+    "c12/1",
+    "c13/34"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q118920"
+   },
+   "point": {
+    "lon": -151.4,
+    "lat": -16.85,
+    "featureId": "wikidata:Q118920",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "south-seas",
+   "label": "South Seas",
+   "matchNames": [
+    "South Seas"
+   ],
+   "units": [
+    "c1/18",
+    "c1/28",
+    "c2/120",
+    "c6/51",
+    "c13/29",
+    "c18/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "attahooroo",
+   "label": "Attahooroo",
+   "matchNames": [
+    "Attahooroo"
+   ],
+   "units": [
+    "c6/28",
+    "c6/32",
+    "c9/28",
+    "c10/6",
+    "c10/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-st-john",
+   "label": "Cape St. John",
+   "matchNames": [
+    "Cape St. John",
+    "Cape St"
+   ],
+   "units": [
+    "c2/86",
+    "c2/87",
+    "c2/89",
+    "c2/90",
+    "c2/94"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "false-bay",
+   "label": "False Bay",
+   "matchNames": [
+    "False Bay"
+   ],
+   "units": [
+    "c3/1",
+    "c3/13",
+    "c3/15",
+    "c3/23",
+    "c4/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1394912"
+   },
+   "point": {
+    "lon": 18.633333333333,
+    "lat": -34.216666666667,
+    "featureId": "wikidata:Q1394912",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "samarang",
+   "label": "Samarang",
+   "matchNames": [
+    "Samarang"
+   ],
+   "units": [
+    "c19/42",
+    "c19/43",
+    "c19/44",
+    "c19/45",
+    "c19/47"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11025"
+   },
+   "point": {
+    "lon": 110.4225,
+    "lat": -6.99,
+    "featureId": "wikidata:Q11025",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "santa-cruz",
+   "label": "Santa Cruz",
+   "matchNames": [
+    "Santa Cruz"
+   ],
+   "units": [
+    "c2/12",
+    "c2/21",
+    "c2/22",
+    "c2/29",
+    "c2/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q14328"
+   },
+   "point": {
+    "lon": -16.25,
+    "lat": 28.466666666667,
+    "featureId": "wikidata:Q14328",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sourabaya",
+   "label": "Sourabaya",
+   "matchNames": [
+    "Sourabaya"
+   ],
+   "units": [
+    "c19/24",
+    "c19/34",
+    "c19/37",
+    "c19/42",
+    "c19/44"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sunday-island",
+   "label": "Sunday Island",
+   "matchNames": [
+    "Sunday Island"
+   ],
+   "units": [
+    "c16/35",
+    "c16/40",
+    "c16/42",
+    "c16/45",
+    "c16/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7639417"
+   },
+   "point": {
+    "lon": 123.187,
+    "lat": -16.4059,
+    "featureId": "wikidata:Q7639417",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "van-diemen-s-land",
+   "label": "Van Diemen's Land",
+   "matchNames": [
+    "Van Diemen's Land",
+    "Van Diemen"
+   ],
+   "units": [
+    "c1/62",
+    "c4/1",
+    "c4/17",
+    "c4/19",
+    "c5/27"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1780114"
+   },
+   "point": {
+    "lon": 147,
+    "lat": -42,
+    "featureId": "wikidata:Q1780114",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-frederick-henry",
+   "label": "Cape Frederick Henry",
+   "matchNames": [
+    "Cape Frederick Henry"
+   ],
+   "units": [
+    "c4/41",
+    "c4/43",
+    "c4/48",
+    "c4/56"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21911393"
+   },
+   "point": {
+    "lon": 147.43333333333,
+    "lat": -43.25,
+    "featureId": "wikidata:Q21911393",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "greenwich",
+   "label": "Greenwich",
+   "matchNames": [
+    "Greenwich"
+   ],
+   "units": [
+    "c1/31",
+    "c3/25",
+    "c9/60",
+    "c15/66"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "itteah",
+   "label": "Itteah",
+   "matchNames": [
+    "Itteah"
+   ],
+   "units": [
+    "c7/35",
+    "c8/5",
+    "c8/12",
+    "c9/41"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matavai-bay",
+   "label": "Matavai bay",
+   "matchNames": [
+    "Matavai bay"
+   ],
+   "units": [
+    "c8/53",
+    "c9/10",
+    "c11/18",
+    "c11/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "morai",
+   "label": "Morai",
+   "matchNames": [
+    "Morai"
+   ],
+   "units": [
+    "c8/50",
+    "c9/4",
+    "c9/40",
+    "c14/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "penguin-island",
+   "label": "Penguin Island",
+   "matchNames": [
+    "Penguin Island"
+   ],
+   "units": [
+    "c4/22",
+    "c4/48",
+    "c4/54",
+    "c4/56"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7162777"
+   },
+   "point": {
+    "lon": 146.55,
+    "lat": -41.15,
+    "featureId": "wikidata:Q7162777",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "roti",
+   "label": "Roti",
+   "matchNames": [
+    "Roti"
+   ],
+   "units": [
+    "c17/43",
+    "c17/45",
+    "c17/47",
+    "c17/49"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q686196"
+   },
+   "point": {
+    "lon": 123.11833333333334,
+    "lat": -10.743611111111111,
+    "featureId": "wikidata:Q686196",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-paul",
+   "label": "St. Paul",
+   "matchNames": [
+    "St. Paul"
+   ],
+   "units": [
+    "c4/12",
+    "c4/14",
+    "c4/15",
+    "c4/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "staten-land",
+   "label": "Staten Land",
+   "matchNames": [
+    "Staten Land"
+   ],
+   "units": [
+    "c2/83",
+    "c2/86",
+    "c2/91",
+    "c2/111"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "table-bay",
+   "label": "Table Bay",
+   "matchNames": [
+    "Table Bay"
+   ],
+   "units": [
+    "c3/13",
+    "c3/16",
+    "c3/23",
+    "c20/49"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q531909"
+   },
+   "point": {
+    "lon": 18.45,
+    "lat": -33.85,
+    "featureId": "wikidata:Q531909",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "toahroah-harbour",
+   "label": "Toahroah harbour",
+   "matchNames": [
+    "Toahroah harbour"
+   ],
+   "units": [
+    "c9/14",
+    "c9/20",
+    "c11/26",
+    "c11/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tristan-da-cunha",
+   "label": "Tristan da Cunha",
+   "matchNames": [
+    "Tristan da Cunha"
+   ],
+   "units": [
+    "c3/1",
+    "c3/5",
+    "c3/8",
+    "c3/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2454241"
+   },
+   "point": {
+    "lon": -12.285,
+    "lat": -37.115,
+    "featureId": "wikidata:Q2454241",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bay-of-islands",
+   "label": "Bay of Islands",
+   "matchNames": [
+    "Bay of Islands"
+   ],
+   "units": [
+    "c16/63",
+    "c16/64",
+    "c16/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q812091"
+   },
+   "point": {
+    "lon": 174.16666666667,
+    "lat": -35.2,
+    "featureId": "wikidata:Q812091",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-town",
+   "label": "Cape Town",
+   "matchNames": [
+    "Cape Town"
+   ],
+   "units": [
+    "c3/16",
+    "c3/17",
+    "c3/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5465"
+   },
+   "point": {
+    "lon": 18.42388888888889,
+    "lat": -33.92527777777778,
+    "featureId": "wikidata:Q5465",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "east-indies",
+   "label": "East Indies",
+   "matchNames": [
+    "East Indies"
+   ],
+   "units": [
+    "c2/117",
+    "c14/3",
+    "c18/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "endeavour-straits",
+   "label": "Endeavour Straits",
+   "matchNames": [
+    "Endeavour Straits"
+   ],
+   "units": [
+    "c1/32",
+    "c13/31",
+    "c16/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "london",
+   "label": "London",
+   "matchNames": [
+    "London"
+   ],
+   "notNames": [
+    "London Madeira"
+   ],
+   "units": [
+    "c2/30",
+    "c2/53",
+    "c7/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q84"
+   },
+   "point": {
+    "lon": -0.1275,
+    "lat": 51.507222222222,
+    "featureId": "wikidata:Q84",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-hebrides",
+   "label": "New Hebrides",
+   "matchNames": [
+    "New Hebrides"
+   ],
+   "units": [
+    "c15/12",
+    "c15/55",
+    "c15/68"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q19399831"
+   },
+   "point": {
+    "lon": 168,
+    "lat": -17,
+    "featureId": "wikidata:Q19399831",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "passourwang",
+   "label": "Passourwang",
+   "matchNames": [
+    "Passourwang"
+   ],
+   "units": [
+    "c19/24",
+    "c19/25",
+    "c19/42"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "providential-channel",
+   "label": "Providential Channel",
+   "matchNames": [
+    "Providential channel",
+    "Providential Channel"
+   ],
+   "units": [
+    "c15/121",
+    "c15/122",
+    "c15/125"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21904674"
+   },
+   "point": {
+    "lon": 143.82083333333,
+    "lat": -12.619444444444,
+    "featureId": "wikidata:Q21904674",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "shoal-cape",
+   "label": "Shoal Cape",
+   "matchNames": [
+    "Shoal Cape"
+   ],
+   "units": [
+    "c16/67",
+    "c17/8",
+    "c17/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21885562"
+   },
+   "point": {
+    "lon": 121.17861111111,
+    "lat": -33.872777777778,
+    "featureId": "wikidata:Q21885562",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-vincent",
+   "label": "St. Vincent",
+   "matchNames": [
+    "St. Vincent"
+   ],
+   "units": [
+    "c1/33",
+    "c1/34",
+    "c18/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q379656"
+   },
+   "point": {
+    "lon": -61.2,
+    "lat": 13.25,
+    "featureId": "wikidata:Q379656",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "straits-le-maire",
+   "label": "Straits le Maire",
+   "matchNames": [
+    "Straits le Maire"
+   ],
+   "units": [
+    "c2/83",
+    "c2/90",
+    "c2/121"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toahroah",
+   "label": "Toahroah",
+   "matchNames": [
+    "Toahroah"
+   ],
+   "units": [
+    "c8/50",
+    "c9/10",
+    "c9/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "van-diemen-s-land-2",
+   "label": "Van Diemen's land",
+   "matchNames": [
+    "Van Diemen's land"
+   ],
+   "units": [
+    "c4/23",
+    "c11/14",
+    "c16/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "america",
+   "label": "America",
+   "matchNames": [
+    "America"
+   ],
+   "units": [
+    "c1/42",
+    "c2/121"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q828"
+   },
+   "point": {
+    "lon": -96,
+    "lat": 19,
+    "featureId": "wikidata:Q828",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "backennassy",
+   "label": "Backennassy",
+   "matchNames": [
+    "Backennassy"
+   ],
+   "units": [
+    "c18/17",
+    "c18/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "booby-island",
+   "label": "Booby Island",
+   "matchNames": [
+    "Booby island",
+    "Booby Island"
+   ],
+   "units": [
+    "c16/68",
+    "c16/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4942777"
+   },
+   "point": {
+    "lon": 124.32638889,
+    "lat": -15.06138889,
+    "featureId": "wikidata:Q4942777",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "brittannee",
+   "label": "Brittannee",
+   "matchNames": [
+    "Brittannee"
+   ],
+   "units": [
+    "c7/34",
+    "c9/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "direction",
+   "label": "Direction",
+   "matchNames": [
+    "Direction"
+   ],
+   "units": [
+    "c15/124",
+    "c16/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dolphin-bank",
+   "label": "Dolphin bank",
+   "matchNames": [
+    "Dolphin bank"
+   ],
+   "units": [
+    "c8/34",
+    "c9/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fair-cape",
+   "label": "Fair Cape",
+   "matchNames": [
+    "Fair Cape"
+   ],
+   "units": [
+    "c16/29",
+    "c16/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "feejee",
+   "label": "Feejee",
+   "matchNames": [
+    "Feejee"
+   ],
+   "units": [
+    "c15/8",
+    "c15/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "flores",
+   "label": "Flores",
+   "matchNames": [
+    "Flores"
+   ],
+   "units": [
+    "c19/6",
+    "c19/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q148440"
+   },
+   "point": {
+    "lon": 121.495555555556,
+    "lat": -8.715,
+    "featureId": "wikidata:Q148440",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "great-britain-and-ireland",
+   "label": "Great Britain and Ireland",
+   "matchNames": [
+    "Great Britain and Ireland"
+   ],
+   "units": [
+    "c1/29",
+    "c1/41"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q174193"
+   },
+   "point": {
+    "lon": -0.1275,
+    "lat": 51.50722222222,
+    "featureId": "wikidata:Q174193",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "holland",
+   "label": "Holland",
+   "matchNames": [
+    "Holland"
+   ],
+   "units": [
+    "c20/23",
+    "c20/51"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "matchNames": [
+    "India"
+   ],
+   "units": [
+    "c20/51",
+    "c20/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q668"
+   },
+   "point": {
+    "lon": 83,
+    "lat": 22.8,
+    "featureId": "wikidata:Q668",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "jamaica",
+   "label": "Jamaica",
+   "matchNames": [
+    "Jamaica"
+   ],
+   "units": [
+    "c1/33",
+    "c9/68"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2526023"
+   },
+   "point": {
+    "lon": -76.8,
+    "lat": 17.98333333333,
+    "featureId": "wikidata:Q2526023",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kew",
+   "label": "Kew",
+   "matchNames": [
+    "Kew"
+   ],
+   "units": [
+    "c1/34",
+    "c18/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q18748726"
+   },
+   "point": {
+    "lon": -0.29561111111111116,
+    "lat": 51.47869444444444,
+    "featureId": "wikidata:Q18748726",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kotoo",
+   "label": "Kotoo",
+   "matchNames": [
+    "Kotoo"
+   ],
+   "units": [
+    "c12/38",
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ladrone-islands",
+   "label": "Ladrone islands",
+   "matchNames": [
+    "Ladrone islands",
+    "Ladrone"
+   ],
+   "units": [
+    "c1/50",
+    "c1/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lima",
+   "label": "Lima",
+   "matchNames": [
+    "Lima"
+   ],
+   "units": [
+    "c5/26",
+    "c7/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matavai-bay-2",
+   "label": "Matavai Bay",
+   "matchNames": [
+    "Matavai Bay"
+   ],
+   "units": [
+    "c5/26",
+    "c8/39"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q803710"
+   },
+   "point": {
+    "lon": -149.5,
+    "lat": -17.5,
+    "featureId": "wikidata:Q803710",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mauritius",
+   "label": "Mauritius",
+   "matchNames": [
+    "Mauritius"
+   ],
+   "units": [
+    "c2/10",
+    "c20/36"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2656389"
+   },
+   "point": {
+    "lon": 57.583333333333,
+    "lat": -20.3,
+    "featureId": "wikidata:Q2656389",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mewstone",
+   "label": "Mewstone",
+   "matchNames": [
+    "Mewstone"
+   ],
+   "units": [
+    "c4/19",
+    "c4/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-year-s-harbour",
+   "label": "New Year's Harbour",
+   "matchNames": [
+    "New Year's Harbour"
+   ],
+   "units": [
+    "c2/85",
+    "c2/87"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-year-s-isles",
+   "label": "New Year's Isles",
+   "matchNames": [
+    "New Year's Isles"
+   ],
+   "units": [
+    "c2/84",
+    "c2/85"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "one-tree-hill",
+   "label": "One-tree hill",
+   "matchNames": [
+    "One-tree hill"
+   ],
+   "units": [
+    "c5/26",
+    "c6/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peeah-roah",
+   "label": "Peeah Roah",
+   "matchNames": [
+    "Peeah Roah"
+   ],
+   "units": [
+    "c9/1",
+    "c9/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-jackson",
+   "label": "Port Jackson",
+   "matchNames": [
+    "Port Jackson"
+   ],
+   "units": [
+    "c20/51",
+    "c20/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q54504"
+   },
+   "point": {
+    "lon": 151.23333333333,
+    "lat": -33.858333333333,
+    "featureId": "wikidata:Q54504",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "prince-s-island",
+   "label": "Prince's Island",
+   "matchNames": [
+    "Prince's Island"
+   ],
+   "units": [
+    "c1/32",
+    "c1/33"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1861129"
+   },
+   "point": {
+    "lon": 105.209033,
+    "lat": -6.591267,
+    "featureId": "wikidata:Q1861129",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "simon-s-bay",
+   "label": "Simon's Bay",
+   "matchNames": [
+    "Simon's Bay"
+   ],
+   "units": [
+    "c3/15",
+    "c3/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q32020569"
+   },
+   "point": {
+    "lon": 18.42913,
+    "lat": -34.18343,
+    "featureId": "wikidata:Q32020569",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "society-islands-2",
+   "label": "SOCIETY ISLANDS",
+   "matchNames": [
+    "SOCIETY ISLANDS"
+   ],
+   "units": [
+    "c1/55",
+    "c1/61"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sourabaya-road",
+   "label": "Sourabaya road",
+   "matchNames": [
+    "Sourabaya road"
+   ],
+   "units": [
+    "c19/29",
+    "c19/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-helen",
+   "label": "St. Helen",
+   "matchNames": [
+    "St. Helen"
+   ],
+   "units": [
+    "c1/24",
+    "c1/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-magellan",
+   "label": "Straits of Magellan",
+   "matchNames": [
+    "Straits of Magellan"
+   ],
+   "units": [
+    "c2/91",
+    "c2/116"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-mangaryn",
+   "label": "Straits of Mangaryn",
+   "matchNames": [
+    "Straits of Mangaryn"
+   ],
+   "units": [
+    "c19/10",
+    "c19/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-sunda",
+   "label": "Straits of Sunda",
+   "matchNames": [
+    "Straits of Sunda"
+   ],
+   "units": [
+    "c1/32",
+    "c20/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "taowne",
+   "label": "Taowne",
+   "matchNames": [
+    "Taowne"
+   ],
+   "units": [
+    "c8/1",
+    "c8/49"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-grand-canary",
+   "label": "the Grand Canary",
+   "matchNames": [
+    "the Grand Canary"
+   ],
+   "units": [
+    "c2/12",
+    "c2/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tiarraboo",
+   "label": "Tiarraboo",
+   "matchNames": [
+    "Tiarraboo"
+   ],
+   "units": [
+    "c10/6",
+    "c10/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toahroah-harbour-2",
+   "label": "Toahroah Harbour",
+   "matchNames": [
+    "Toahroah Harbour"
+   ],
+   "units": [
+    "c8/54",
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toopapow",
+   "label": "Toopapow",
+   "matchNames": [
+    "Toopapow"
+   ],
+   "units": [
+    "c10/31",
+    "c10/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wednesday-island",
+   "label": "Wednesday Island",
+   "matchNames": [
+    "Wednesday Island"
+   ],
+   "units": [
+    "c16/64",
+    "c16/68"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1639403"
+   },
+   "point": {
+    "lon": 142.30305556,
+    "lat": -10.52333333,
+    "featureId": "wikidata:Q1639403",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "west-india",
+   "label": "West India",
+   "matchNames": [
+    "West India"
+   ],
+   "units": [
+    "c1/3",
+    "c1/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wytootackee",
+   "label": "Wytootackee",
+   "matchNames": [
+    "Wytootackee"
+   ],
+   "units": [
+    "c12/12",
+    "c12/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "amsterdam",
+   "label": "Amsterdam",
+   "matchNames": [
+    "Amsterdam"
+   ],
+   "units": [
+    "c4/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "annamooka-road",
+   "label": "Annamooka Road",
+   "matchNames": [
+    "Annamooka Road"
+   ],
+   "units": [
+    "c12/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ascension",
+   "label": "Ascension",
+   "matchNames": [
+    "Ascension"
+   ],
+   "units": [
+    "c20/54"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q46197"
+   },
+   "point": {
+    "lon": -14.35,
+    "lat": -7.95,
+    "featureId": "wikidata:Q46197",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "barbados",
+   "label": "Barbados",
+   "matchNames": [
+    "Barbados"
+   ],
+   "units": [
+    "c2/30"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q30151210"
+   },
+   "point": {
+    "lon": -59.5250305,
+    "lat": 13.1500331,
+    "featureId": "wikidata:Q30151210",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bengal",
+   "label": "Bengal",
+   "matchNames": [
+    "Bengal"
+   ],
+   "units": [
+    "c20/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q80338"
+   },
+   "point": {
+    "lon": 88.7311,
+    "lat": 23.9888,
+    "featureId": "wikidata:Q80338",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "billaton",
+   "label": "Billaton",
+   "matchNames": [
+    "Billaton"
+   ],
+   "units": [
+    "c20/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bligh-s-islands",
+   "label": "Bligh's Islands",
+   "matchNames": [
+    "Bligh's Islands"
+   ],
+   "units": [
+    "c15/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bolabola",
+   "label": "Bolabola",
+   "matchNames": [
+    "Bolabola"
+   ],
+   "units": [
+    "c7/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boston",
+   "label": "Boston",
+   "matchNames": [
+    "Boston"
+   ],
+   "units": [
+    "c20/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bounty-isles",
+   "label": "Bounty Isles",
+   "matchNames": [
+    "Bounty Isles"
+   ],
+   "units": [
+    "c5/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brazil",
+   "label": "Brazil",
+   "matchNames": [
+    "Brazil"
+   ],
+   "units": [
+    "c2/64"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "britain",
+   "label": "Britain",
+   "matchNames": [
+    "Britain"
+   ],
+   "units": [
+    "c5/26"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23666"
+   },
+   "point": {
+    "lon": -2.4166666666667,
+    "lat": 53.833333333333,
+    "featureId": "wikidata:Q23666",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "britannia",
+   "label": "Britannia",
+   "matchNames": [
+    "Britannia"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caffre-country",
+   "label": "Caffre country",
+   "matchNames": [
+    "Caffre country"
+   ],
+   "units": [
+    "c3/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "canaries",
+   "label": "Canaries",
+   "matchNames": [
+    "Canaries"
+   ],
+   "units": [
+    "c2/28"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5813"
+   },
+   "point": {
+    "lon": -15.75,
+    "lat": 28,
+    "featureId": "wikidata:Q5813",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "caow",
+   "label": "Caow",
+   "matchNames": [
+    "Caow"
+   ],
+   "units": [
+    "c12/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-de-verde",
+   "label": "Cape de Verde",
+   "matchNames": [
+    "Cape de Verde"
+   ],
+   "units": [
+    "c20/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-deseada",
+   "label": "Cape Deseada",
+   "matchNames": [
+    "Cape Deseada"
+   ],
+   "units": [
+    "c2/116"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-frederic-henry",
+   "label": "Cape Frederic Henry",
+   "matchNames": [
+    "Cape Frederic Henry"
+   ],
+   "units": [
+    "c4/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-promontory",
+   "label": "Cape Promontory",
+   "matchNames": [
+    "Cape Promontory"
+   ],
+   "units": [
+    "c3/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-sandana-2",
+   "label": "cape Sandana",
+   "matchNames": [
+    "cape Sandana"
+   ],
+   "units": [
+    "c19/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-south",
+   "label": "Cape South",
+   "matchNames": [
+    "Cape South"
+   ],
+   "units": [
+    "c5/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-st-anthony",
+   "label": "Cape St. Anthony",
+   "matchNames": [
+    "Cape St. Anthony"
+   ],
+   "units": [
+    "c2/84"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-st-diego",
+   "label": "Cape St. Diego",
+   "matchNames": [
+    "Cape St. Diego"
+   ],
+   "units": [
+    "c2/83"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "channel",
+   "label": "Channel",
+   "matchNames": [
+    "Channel"
+   ],
+   "units": [
+    "c1/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cocos-isles",
+   "label": "Cocos Isles",
+   "matchNames": [
+    "Cocos Isles"
+   ],
+   "units": [
+    "c20/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "corunna",
+   "label": "Corunna",
+   "matchNames": [
+    "Corunna"
+   ],
+   "units": [
+    "c2/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q8757"
+   },
+   "point": {
+    "lon": -8.39611111111111,
+    "lat": 43.37111111111111,
+    "featureId": "wikidata:Q8757",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "crissey",
+   "label": "Crissey",
+   "matchNames": [
+    "Crissey"
+   ],
+   "units": [
+    "c19/37"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "deptford",
+   "label": "Deptford",
+   "matchNames": [
+    "Deptford"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2308650"
+   },
+   "point": {
+    "lon": -0.0265,
+    "lat": 51.478,
+    "featureId": "wikidata:Q2308650",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "downs",
+   "label": "Downs",
+   "matchNames": [
+    "Downs"
+   ],
+   "units": [
+    "c2/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "endeavour-straits-2",
+   "label": "Endeavour straits",
+   "matchNames": [
+    "Endeavour straits"
+   ],
+   "units": [
+    "c15/77"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "falkland-islands",
+   "label": "Falkland Islands",
+   "matchNames": [
+    "Falkland Islands"
+   ],
+   "units": [
+    "c3/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "falmouth",
+   "label": "Falmouth",
+   "matchNames": [
+    "Falmouth"
+   ],
+   "units": [
+    "c2/53"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q478029"
+   },
+   "point": {
+    "lon": -5.0666666666667,
+    "lat": 50.15,
+    "featureId": "wikidata:Q478029",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "feejee-islands",
+   "label": "Feejee Islands",
+   "matchNames": [
+    "Feejee Islands"
+   ],
+   "units": [
+    "c15/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frederick-henry",
+   "label": "Frederick Henry",
+   "matchNames": [
+    "Frederick Henry"
+   ],
+   "units": [
+    "c4/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fuego",
+   "label": "Fuego",
+   "matchNames": [
+    "Fuego"
+   ],
+   "units": [
+    "c20/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "graaf-rienet",
+   "label": "Graaf Rienet",
+   "matchNames": [
+    "Graaf Rienet"
+   ],
+   "units": [
+    "c3/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guam",
+   "label": "Guam",
+   "matchNames": [
+    "Guam"
+   ],
+   "units": [
+    "c1/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q16635"
+   },
+   "point": {
+    "lon": 144.8,
+    "lat": 13.5,
+    "featureId": "wikidata:Q16635",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hervey-s-islands",
+   "label": "Hervey's Islands",
+   "matchNames": [
+    "Hervey's Islands"
+   ],
+   "units": [
+    "c12/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hospicio",
+   "label": "Hospicio",
+   "matchNames": [
+    "Hospicio"
+   ],
+   "units": [
+    "c2/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "island-eimeo",
+   "label": "Island Eimeo",
+   "matchNames": [
+    "Island Eimeo"
+   ],
+   "units": [
+    "c6/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "island-of-st-paul",
+   "label": "Island of St. Paul",
+   "matchNames": [
+    "Island of St. Paul"
+   ],
+   "units": [
+    "c4/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "islands-of-tristan-d-acunha",
+   "label": "Islands of Tristan d'Acunha",
+   "matchNames": [
+    "Islands of Tristan d'Acunha"
+   ],
+   "units": [
+    "c3/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isle-of-france",
+   "label": "Isle of France",
+   "matchNames": [
+    "Isle of France"
+   ],
+   "units": [
+    "c20/51"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2656389"
+   },
+   "point": {
+    "lon": 57.583333333333,
+    "lat": -20.3,
+    "featureId": "wikidata:Q2656389",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "isle-of-wight",
+   "label": "Isle of Wight",
+   "matchNames": [
+    "Isle of Wight"
+   ],
+   "units": [
+    "c20/54"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q9679"
+   },
+   "point": {
+    "lon": -1.3,
+    "lat": 50.7,
+    "featureId": "wikidata:Q9679",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "itteeah",
+   "label": "Itteeah",
+   "matchNames": [
+    "Itteeah"
+   ],
+   "units": [
+    "c6/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lagoon",
+   "label": "Lagoon",
+   "matchNames": [
+    "Lagoon"
+   ],
+   "units": [
+    "c4/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lomakkayah",
+   "label": "Lomakkayah",
+   "matchNames": [
+    "Lomakkayah"
+   ],
+   "units": [
+    "c12/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lombok",
+   "label": "Lombok",
+   "matchNames": [
+    "Lombok"
+   ],
+   "units": [
+    "c19/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7564"
+   },
+   "point": {
+    "lon": 116.3175,
+    "lat": -8.63111111111111,
+    "featureId": "wikidata:Q7564",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "long-reach",
+   "label": "Long Reach",
+   "matchNames": [
+    "Long Reach"
+   ],
+   "units": [
+    "c1/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mangaryn-straits",
+   "label": "Mangaryn Straits",
+   "matchNames": [
+    "Mangaryn Straits"
+   ],
+   "units": [
+    "c19/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mango",
+   "label": "Mango",
+   "matchNames": [
+    "Mango"
+   ],
+   "units": [
+    "c12/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q20432799"
+   },
+   "point": {
+    "lon": -174.709,
+    "lat": -20.329,
+    "featureId": "wikidata:Q20432799",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "maria-s-islands",
+   "label": "Maria's Islands",
+   "matchNames": [
+    "Maria's Islands"
+   ],
+   "units": [
+    "c4/57"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maria-s-isles",
+   "label": "Maria's Isles",
+   "matchNames": [
+    "Maria's Isles"
+   ],
+   "units": [
+    "c4/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "middleburgh",
+   "label": "Middleburgh",
+   "matchNames": [
+    "Middleburgh"
+   ],
+   "units": [
+    "c20/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mozambique",
+   "label": "Mozambique",
+   "matchNames": [
+    "Mozambique"
+   ],
+   "units": [
+    "c20/51"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q889394"
+   },
+   "point": {
+    "lon": 32.57638888889,
+    "lat": -25.91527777778,
+    "featureId": "wikidata:Q889394",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ne-coast-of-new-holland",
+   "label": "NE Coast of New Holland",
+   "matchNames": [
+    "NE Coast of New Holland"
+   ],
+   "units": [
+    "c16/70"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-year-s-islands",
+   "label": "New Year's Islands",
+   "matchNames": [
+    "New Year's Islands"
+   ],
+   "units": [
+    "c2/85"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-year-s-isles-2",
+   "label": "New Year's isles",
+   "matchNames": [
+    "New Year's isles"
+   ],
+   "units": [
+    "c2/90"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oaitepeha",
+   "label": "Oaitepeha",
+   "matchNames": [
+    "Oaitepeha"
+   ],
+   "units": [
+    "c7/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oeitepeha",
+   "label": "Oeitepeha",
+   "matchNames": [
+    "Oeitepeha"
+   ],
+   "units": [
+    "c8/46"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "one-tree-hill-2",
+   "label": "One-tree Hill",
+   "matchNames": [
+    "One-tree Hill"
+   ],
+   "units": [
+    "c6/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orkneys",
+   "label": "Orkneys",
+   "matchNames": [
+    "Orkneys"
+   ],
+   "units": [
+    "c13/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q100166"
+   },
+   "point": {
+    "lon": -3,
+    "lat": 59,
+    "featureId": "wikidata:Q100166",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "osnaburg",
+   "label": "Osnaburg",
+   "matchNames": [
+    "Osnaburg"
+   ],
+   "units": [
+    "c5/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "owhyhee",
+   "label": "Owhyhee",
+   "matchNames": [
+    "Owhyhee"
+   ],
+   "units": [
+    "c14/33"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q782"
+   },
+   "point": {
+    "lon": -158,
+    "lat": 21.5,
+    "featureId": "wikidata:Q782",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "oyster-bay",
+   "label": "Oyster Bay",
+   "matchNames": [
+    "Oyster Bay"
+   ],
+   "units": [
+    "c4/57"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "port-desire",
+   "label": "Port Desire",
+   "matchNames": [
+    "Port Desire"
+   ],
+   "units": [
+    "c2/79"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "portsmouth",
+   "label": "Portsmouth",
+   "matchNames": [
+    "Portsmouth"
+   ],
+   "units": [
+    "c20/54"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q72259"
+   },
+   "point": {
+    "lon": -1.0872222222222,
+    "lat": 50.805833333333,
+    "featureId": "wikidata:Q72259",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "portsmouth-observatory",
+   "label": "Portsmouth observatory",
+   "matchNames": [
+    "Portsmouth observatory"
+   ],
+   "units": [
+    "c1/27"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pretanie",
+   "label": "Pretanie",
+   "matchNames": [
+    "Pretanie"
+   ],
+   "units": [
+    "c5/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prince-of-wales-isles",
+   "label": "Prince of Wales' Isles",
+   "matchNames": [
+    "Prince of Wales' Isles"
+   ],
+   "units": [
+    "c16/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pudding-pan-hill",
+   "label": "Pudding-pan hill",
+   "matchNames": [
+    "Pudding-pan hill"
+   ],
+   "units": [
+    "c16/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pulo-samow",
+   "label": "Pulo Samow",
+   "matchNames": [
+    "Pulo Samow"
+   ],
+   "units": [
+    "c17/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rooopow",
+   "label": "Rooopow",
+   "matchNames": [
+    "Rooopow"
+   ],
+   "units": [
+    "c7/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sandwich-islands",
+   "label": "SANDWICH ISLANDS",
+   "matchNames": [
+    "SANDWICH ISLANDS"
+   ],
+   "units": [
+    "c1/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "savage-island",
+   "label": "Savage Island",
+   "matchNames": [
+    "Savage Island"
+   ],
+   "units": [
+    "c12/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "simon-s-town",
+   "label": "Simon's Town",
+   "matchNames": [
+    "Simon's Town"
+   ],
+   "units": [
+    "c3/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1013370"
+   },
+   "point": {
+    "lon": 18.435916666666667,
+    "lat": -34.193194444444444,
+    "featureId": "wikidata:Q1013370",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "south-sea-islands",
+   "label": "South Sea islands",
+   "matchNames": [
+    "South Sea islands"
+   ],
+   "units": [
+    "c18/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "southern-ocean",
+   "label": "Southern ocean",
+   "matchNames": [
+    "Southern ocean"
+   ],
+   "units": [
+    "c1/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-eustatia",
+   "label": "St. Eustatia",
+   "matchNames": [
+    "St. Eustatia"
+   ],
+   "units": [
+    "c2/27"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-helena",
+   "label": "St. Helena",
+   "matchNames": [
+    "St. Helena"
+   ],
+   "units": [
+    "c20/54"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q34497"
+   },
+   "point": {
+    "lon": -5.715,
+    "lat": -15.965,
+    "featureId": "wikidata:Q34497",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-michael",
+   "label": "St. Michael",
+   "matchNames": [
+    "St. Michael"
+   ],
+   "units": [
+    "c20/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stadthouse",
+   "label": "Stadthouse",
+   "matchNames": [
+    "Stadthouse"
+   ],
+   "units": [
+    "c20/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "staten-island",
+   "label": "Staten Island",
+   "matchNames": [
+    "Staten Island"
+   ],
+   "units": [
+    "c2/121"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q492520"
+   },
+   "point": {
+    "lon": -64.25,
+    "lat": -54.783333333333,
+    "featureId": "wikidata:Q492520",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "straits-of-banca",
+   "label": "Straits of Banca",
+   "matchNames": [
+    "Straits of Banca"
+   ],
+   "units": [
+    "c20/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q732650"
+   },
+   "point": {
+    "lon": 105.74333,
+    "lat": -2.5425,
+    "featureId": "wikidata:Q732650",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "straits-of-madura",
+   "label": "Straits of Madura",
+   "matchNames": [
+    "Straits of Madura"
+   ],
+   "units": [
+    "c19/38"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-sapi",
+   "label": "straits of Sapi",
+   "matchNames": [
+    "straits of Sapi"
+   ],
+   "units": [
+    "c19/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sumbawa",
+   "label": "Sumbawa",
+   "matchNames": [
+    "Sumbawa"
+   ],
+   "units": [
+    "c19/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q186367"
+   },
+   "point": {
+    "lon": 117.95138888888889,
+    "lat": -8.816944444444445,
+    "featureId": "wikidata:Q186367",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "swellendam",
+   "label": "Swellendam",
+   "matchNames": [
+    "Swellendam"
+   ],
+   "units": [
+    "c3/20"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1023257"
+   },
+   "point": {
+    "lon": 20.44,
+    "lat": -34.023055555556,
+    "featureId": "wikidata:Q1023257",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "table-mountain",
+   "label": "Table Mountain",
+   "matchNames": [
+    "Table Mountain"
+   ],
+   "units": [
+    "c3/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q213360"
+   },
+   "point": {
+    "lon": 18.41352,
+    "lat": -33.96216,
+    "featureId": "wikidata:Q213360",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "taowne-harbour",
+   "label": "Taowne harbour",
+   "matchNames": [
+    "Taowne harbour"
+   ],
+   "units": [
+    "c10/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "taowne-harbour-2",
+   "label": "Taowne Harbour",
+   "matchNames": [
+    "Taowne Harbour"
+   ],
+   "units": [
+    "c8/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tappuhoi",
+   "label": "Tappuhoi",
+   "matchNames": [
+    "Tappuhoi"
+   ],
+   "units": [
+    "c7/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tarrah",
+   "label": "Tarrah",
+   "matchNames": [
+    "Tarrah"
+   ],
+   "units": [
+    "c6/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tettaba",
+   "label": "Tettaba",
+   "matchNames": [
+    "Tettaba"
+   ],
+   "units": [
+    "c8/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tettyoorah-harbour",
+   "label": "Tettyoorah Harbour",
+   "matchNames": [
+    "Tettyoorah Harbour"
+   ],
+   "units": [
+    "c8/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-brothers",
+   "label": "the Brothers",
+   "matchNames": [
+    "the Brothers"
+   ],
+   "units": [
+    "c16/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-church-of-st-francis",
+   "label": "the church of St. Francis",
+   "matchNames": [
+    "the church of St. Francis"
+   ],
+   "units": [
+    "c2/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-needles",
+   "label": "the Needles",
+   "matchNames": [
+    "the Needles"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-paps",
+   "label": "the Paps",
+   "matchNames": [
+    "the Paps"
+   ],
+   "units": [
+    "c16/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tiarrabou",
+   "label": "Tiarrabou",
+   "matchNames": [
+    "Tiarrabou"
+   ],
+   "units": [
+    "c10/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tierra-del-fuego",
+   "label": "Tierra del Fuego",
+   "matchNames": [
+    "Tierra del Fuego"
+   ],
+   "units": [
+    "c2/83"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q82601"
+   },
+   "point": {
+    "lon": -70,
+    "lat": -54,
+    "featureId": "wikidata:Q82601",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "timor-2",
+   "label": "TIMOR",
+   "matchNames": [
+    "TIMOR"
+   ],
+   "units": [
+    "c18/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tinian",
+   "label": "Tinian",
+   "matchNames": [
+    "Tinian"
+   ],
+   "units": [
+    "c1/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toahroah-harbours",
+   "label": "Toahroah Harbours",
+   "matchNames": [
+    "Toahroah Harbours"
+   ],
+   "units": [
+    "c8/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toorns-island",
+   "label": "Toorns island",
+   "matchNames": [
+    "Toorns island"
+   ],
+   "units": [
+    "c19/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "traps",
+   "label": "Traps",
+   "matchNames": [
+    "Traps"
+   ],
+   "units": [
+    "c5/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tupapow",
+   "label": "Tupapow",
+   "matchNames": [
+    "Tupapow"
+   ],
+   "units": [
+    "c8/46"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turtle-island",
+   "label": "Turtle Island",
+   "matchNames": [
+    "Turtle Island"
+   ],
+   "units": [
+    "c16/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wawry",
+   "label": "Wawry",
+   "matchNames": [
+    "Wawry"
+   ],
+   "units": [
+    "c8/49"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "west-india-islands",
+   "label": "West India Islands",
+   "matchNames": [
+    "West India Islands"
+   ],
+   "units": [
+    "c1/65"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "western-islands",
+   "label": "Western Islands",
+   "matchNames": [
+    "Western Islands"
+   ],
+   "units": [
+    "c20/54"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22599820"
+   },
+   "point": {
+    "lon": -62.73193,
+    "lat": 44.75015,
+    "featureId": "wikidata:Q22599820",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "whytootackee",
+   "label": "Whytootackee",
+   "matchNames": [
+    "Whytootackee"
+   ],
+   "units": [
+    "c12/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "windward-islands",
+   "label": "Windward Islands",
+   "matchNames": [
+    "Windward Islands"
+   ],
+   "units": [
+    "c1/33"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q183416"
+   },
+   "point": {
+    "lon": -61.2,
+    "lat": 13.25,
+    "featureId": "wikidata:Q183416",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  }
+ ],
+ "events": [
+  {
+   "key": "heiva",
+   "label": "Heiva",
+   "matchNames": [
+    "Heiva"
+   ],
+   "units": [
+    "c6/42",
+    "c10/1"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hooepippee",
+   "label": "Hooepippee",
+   "matchNames": [
+    "Hooepippee"
+   ],
+   "units": [
+    "c11/3"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-anson-s-voyage",
+   "label": "Lord Anson's Voyage",
+   "matchNames": [
+    "Lord Anson's Voyage"
+   ],
+   "units": [
+    "c1/51"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oammo",
+   "label": "Oammo",
+   "matchNames": [
+    "Oammo"
+   ],
+   "units": [
+    "c6/46"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "dutch",
+   "label": "Dutch",
+   "matchNames": [
+    "Dutch"
+   ],
+   "units": [
+    "c3/15",
+    "c3/16",
+    "c3/19",
+    "c3/20",
+    "c3/23",
+    "c4/14",
+    "c14/35",
+    "c17/37",
+    "c17/67",
+    "c18/4",
+    "c18/15",
+    "c18/16",
+    "c18/17",
+    "c18/19",
+    "c19/6",
+    "c19/14",
+    "c19/22",
+    "c19/24",
+    "c19/25",
+    "c19/37",
+    "c19/43",
+    "c19/49",
+    "c20/3",
+    "c20/21",
+    "c20/36",
+    "c20/46",
+    "c20/47",
+    "c20/51",
+    "c20/55"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indians",
+   "label": "Indians",
+   "matchNames": [
+    "Indians"
+   ],
+   "units": [
+    "c1/52",
+    "c14/13",
+    "c14/30",
+    "c14/33",
+    "c16/32",
+    "c16/34",
+    "c17/50",
+    "c17/57",
+    "c17/68",
+    "c17/70"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arreoys",
+   "label": "Arreoys",
+   "matchNames": [
+    "Arreoys"
+   ],
+   "units": [
+    "c6/1",
+    "c6/47",
+    "c6/48",
+    "c7/27",
+    "c10/21",
+    "c11/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "europeans",
+   "label": "Europeans",
+   "matchNames": [
+    "Europeans"
+   ],
+   "units": [
+    "c6/53",
+    "c10/32",
+    "c14/33",
+    "c18/11",
+    "c18/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "arreoy",
+   "label": "Arreoy",
+   "matchNames": [
+    "Arreoy"
+   ],
+   "notNames": [
+    "Arreoy Woman"
+   ],
+   "units": [
+    "c6/47",
+    "c6/48",
+    "c6/50",
+    "c11/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "malays",
+   "label": "Malays",
+   "matchNames": [
+    "Malays"
+   ],
+   "units": [
+    "c18/16",
+    "c18/20",
+    "c20/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otaheiteans",
+   "label": "Otaheiteans",
+   "matchNames": [
+    "Otaheiteans"
+   ],
+   "units": [
+    "c6/54",
+    "c7/13",
+    "c13/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chinese",
+   "label": "Chinese",
+   "matchNames": [
+    "Chinese"
+   ],
+   "units": [
+    "c18/16",
+    "c19/34"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eimeo-people",
+   "label": "Eimeo people",
+   "matchNames": [
+    "Eimeo people"
+   ],
+   "units": [
+    "c8/13",
+    "c9/10"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "javanese",
+   "label": "Javanese",
+   "matchNames": [
+    "Javanese"
+   ],
+   "units": [
+    "c19/25",
+    "c19/35"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "americans",
+   "label": "Americans",
+   "matchNames": [
+    "Americans"
+   ],
+   "units": [
+    "c2/28"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caffre",
+   "label": "Caffre",
+   "matchNames": [
+    "Caffre"
+   ],
+   "units": [
+    "c3/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caffre-hottentots",
+   "label": "Caffre Hottentots",
+   "matchNames": [
+    "Caffre Hottentots"
+   ],
+   "units": [
+    "c3/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dutch-east-india",
+   "label": "Dutch East India",
+   "matchNames": [
+    "Dutch East India"
+   ],
+   "units": [
+    "c19/49"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dutch-east-india-company",
+   "label": "Dutch East India Company",
+   "matchNames": [
+    "Dutch East India Company"
+   ],
+   "units": [
+    "c20/51"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "earee-rahie-no-britanee",
+   "label": "Earee Rahie no Britanee",
+   "matchNames": [
+    "Earee Rahie no Britanee"
+   ],
+   "units": [
+    "c6/45"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "east-india-company",
+   "label": "East India Company",
+   "matchNames": [
+    "East India Company"
+   ],
+   "units": [
+    "c20/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grosvenor-s-people",
+   "label": "Grosvenor's People",
+   "matchNames": [
+    "Grosvenor's People"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "messrs-collogan-and-sons",
+   "label": "Messrs. Collogan and sons",
+   "matchNames": [
+    "Messrs. Collogan and sons"
+   ],
+   "units": [
+    "c2/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spaniards",
+   "label": "Spaniards",
+   "matchNames": [
+    "Spaniards"
+   ],
+   "units": [
+    "c8/46"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tubows",
+   "label": "Tubows",
+   "matchNames": [
+    "Tubows"
+   ],
+   "units": [
+    "c12/35"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Bounty",
+   "kind": "other"
+  },
+  {
+   "label": "Earee Rahie",
+   "kind": "other"
+  },
+  {
+   "label": "George",
+   "kind": "other"
+  },
+  {
+   "label": "Resolution",
+   "kind": "other"
+  },
+  {
+   "label": "Earee",
+   "kind": "other"
+  },
+  {
+   "label": "Otee",
+   "kind": "other"
+  },
+  {
+   "label": "Sabandar",
+   "kind": "other"
+  },
+  {
+   "label": "Ava",
+   "kind": "other"
+  },
+  {
+   "label": "Bounty's Launch",
+   "kind": "other"
+  },
+  {
+   "label": "China",
+   "kind": "other"
+  },
+  {
+   "label": "Earees",
+   "kind": "other"
+  },
+  {
+   "label": "Eatua",
+   "kind": "other"
+  },
+  {
+   "label": "Madeira",
+   "kind": "other"
+  },
+  {
+   "label": "Windsor",
+   "kind": "other"
+  },
+  {
+   "label": "Appay",
+   "kind": "other"
+  },
+  {
+   "label": "Appeere",
+   "kind": "other"
+  },
+  {
+   "label": "Arreoy Woman",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Astree",
+   "kind": "other"
+  },
+  {
+   "label": "Avees",
+   "kind": "other"
+  },
+  {
+   "label": "Awanna",
+   "kind": "other"
+  },
+  {
+   "label": "Ayyah",
+   "kind": "other"
+  },
+  {
+   "label": "Bill of Portland",
+   "kind": "other"
+  },
+  {
+   "label": "Britannie",
+   "kind": "other"
+  },
+  {
+   "label": "British Queen",
+   "kind": "other"
+  },
+  {
+   "label": "Chance",
+   "kind": "other"
+  },
+  {
+   "label": "Clerk",
+   "kind": "other"
+  },
+  {
+   "label": "Dampier's Voyage Round the World",
+   "kind": "other"
+  },
+  {
+   "label": "Discovery",
+   "kind": "other"
+  },
+  {
+   "label": "Dublin East Indiaman",
+   "kind": "other"
+  },
+  {
+   "label": "Eddie",
+   "kind": "other"
+  },
+  {
+   "label": "Ehoah",
+   "kind": "other"
+  },
+  {
+   "label": "Endeavour",
+   "kind": "other"
+  },
+  {
+   "label": "Eroroo",
+   "kind": "other"
+  },
+  {
+   "label": "Ettee",
+   "kind": "other"
+  },
+  {
+   "label": "European",
+   "kind": "other"
+  },
+  {
+   "label": "General Elliot",
+   "kind": "other"
+  },
+  {
+   "label": "Grosvenor East Indiaman",
+   "kind": "other"
+  },
+  {
+   "label": "Harpy",
+   "kind": "other"
+  },
+  {
+   "label": "Hawkesworth",
+   "kind": "other"
+  },
+  {
+   "label": "Hottentot country",
+   "kind": "no name"
+  },
+  {
+   "label": "Islanders",
+   "kind": "no name"
+  },
+  {
+   "label": "London Madeira",
+   "kind": "other"
+  },
+  {
+   "label": "Longitude",
+   "kind": "other"
+  },
+  {
+   "label": "Malay",
+   "kind": "other"
+  },
+  {
+   "label": "Mercury",
+   "kind": "other"
+  },
+  {
+   "label": "Mi-re",
+   "kind": "other"
+  },
+  {
+   "label": "Mr. Dalrymple's Collection of Plans",
+   "kind": "other"
+  },
+  {
+   "label": "Noah's ark",
+   "kind": "other"
+  },
+  {
+   "label": "Nonsuch",
+   "kind": "other"
+  },
+  {
+   "label": "Oree",
+   "kind": "other"
+  },
+  {
+   "label": "Oro",
+   "kind": "other"
+  },
+  {
+   "label": "Patteah",
+   "kind": "other"
+  },
+  {
+   "label": "Portuguese",
+   "kind": "other"
+  },
+  {
+   "label": "Powerro",
+   "kind": "other"
+  },
+  {
+   "label": "Rambler",
+   "kind": "other"
+  },
+  {
+   "label": "Resource",
+   "kind": "other"
+  },
+  {
+   "label": "Robertson's Elements",
+   "kind": "other"
+  },
+  {
+   "label": "Rowdeeah",
+   "kind": "other"
+  },
+  {
+   "label": "South Sea",
+   "kind": "other"
+  },
+  {
+   "label": "South Sea Whaler",
+   "kind": "other"
+  },
+  {
+   "label": "Tawa",
+   "kind": "other"
+  },
+  {
+   "label": "Tutuee",
+   "kind": "other"
+  },
+  {
+   "label": "Tyah",
+   "kind": "other"
+  },
+  {
+   "label": "Tyo",
+   "kind": "other"
+  },
+  {
+   "label": "Vansittart",
+   "kind": "other"
+  },
+  {
+   "label": "Vlydte",
+   "kind": "other"
+  },
+  {
+   "label": "Joseph Banks",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Peckover",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Wallis",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Couvret",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "George Earee",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Grand Canary",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Indies",
+   "kind": "printed only inside a longer name"
+  }
+ ]
+}

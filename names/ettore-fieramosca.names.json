@@ -1,0 +1,7082 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "ettore-fieramosca",
+ "editionId": "italian-gutenberg-ettore-fieramosca",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-16",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-16",
+ "setting": {
+  "startYear": 1503,
+  "endYear": 1503
+ },
+ "counts": {
+  "people": 211,
+  "places": 121,
+  "events": 2,
+  "groups": 37,
+  "identified": 14,
+  "located": 31
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-31b-it through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-31b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c11",
+   "conclusione"
+  ],
+  "reference": {
+   "names": 71,
+   "recurring": 47
+  },
+  "coverage": 1,
+  "correctness": 0.987,
+  "checkedEntries": 77
+ },
+ "people": [
+  {
+   "key": "ginevra",
+   "label": "Ginevra",
+   "matchNames": [
+    "Ginevra"
+   ],
+   "units": [
+    "c2/35",
+    "c2/42",
+    "c3/33",
+    "c4/33",
+    "c4/34",
+    "c4/36",
+    "c4/39",
+    "c4/42",
+    "c4/43",
+    "c4/44",
+    "c4/45",
+    "c4/46",
+    "c4/48",
+    "c4/50",
+    "c4/51",
+    "c4/52",
+    "c4/54",
+    "c5/2",
+    "c5/5",
+    "c5/7",
+    "c5/18",
+    "c5/22",
+    "c5/27",
+    "c5/32",
+    "c5/34",
+    "c5/36",
+    "c5/39",
+    "c5/40",
+    "c5/41",
+    "c5/43",
+    "c5/46",
+    "c5/47",
+    "c5/52",
+    "c5/53",
+    "c6/11",
+    "c7/5",
+    "c7/11",
+    "c8/5",
+    "c8/6",
+    "c8/10",
+    "c8/12",
+    "c8/13",
+    "c8/15",
+    "c8/16",
+    "c8/18",
+    "c8/22",
+    "c8/24",
+    "c8/25",
+    "c8/28",
+    "c8/31",
+    "c8/33",
+    "c8/35",
+    "c8/36",
+    "c8/42",
+    "c8/47",
+    "c8/49",
+    "c8/57",
+    "c8/58",
+    "c9/15",
+    "c9/17",
+    "c10/59",
+    "c10/68",
+    "c10/69",
+    "c12/6",
+    "c12/7",
+    "c12/8",
+    "c12/11",
+    "c13/16",
+    "c13/19",
+    "c13/22",
+    "c13/25",
+    "c13/28",
+    "c13/30",
+    "c13/32",
+    "c13/34",
+    "c13/37",
+    "c13/42",
+    "c13/48",
+    "c13/49",
+    "c13/51",
+    "c13/57",
+    "c13/59",
+    "c14/1",
+    "c14/25",
+    "c14/26",
+    "c15/12",
+    "c15/18",
+    "c15/33",
+    "c15/35",
+    "c15/36",
+    "c15/40",
+    "c15/46",
+    "c16/3",
+    "c16/26",
+    "c16/27",
+    "c16/30",
+    "c16/31",
+    "c16/32",
+    "c16/33",
+    "c16/34",
+    "c16/35",
+    "c16/38",
+    "c16/39",
+    "c16/43",
+    "c17/5",
+    "c17/6",
+    "c17/7",
+    "c17/9",
+    "c17/11",
+    "c17/19",
+    "c17/21",
+    "c17/22",
+    "c17/26",
+    "c17/33",
+    "c17/37",
+    "c17/40",
+    "c17/41",
+    "c17/42",
+    "c17/44",
+    "c17/50",
+    "c17/53",
+    "c17/58",
+    "c17/60",
+    "c17/64",
+    "c17/65",
+    "c17/73",
+    "c17/76",
+    "c17/80",
+    "c17/84",
+    "c18/4",
+    "c18/5",
+    "c18/7",
+    "c18/11",
+    "c18/12",
+    "c18/14",
+    "c18/25",
+    "c18/26",
+    "c18/29",
+    "c18/53",
+    "c18/55",
+    "c18/58",
+    "c18/59",
+    "c18/60",
+    "c18/61",
+    "c19/18",
+    "conclusione/4",
+    "conclusione/6",
+    "conclusione/9",
+    "conclusione/16",
+    "conclusione/26",
+    "conclusione/27",
+    "conclusione/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fieramosca",
+   "label": "Fieramosca",
+   "matchNames": [
+    "Ettore Fieramosca",
+    "Fieramosca"
+   ],
+   "units": [
+    "c1/43",
+    "c2/41",
+    "c2/42",
+    "c2/45",
+    "c2/47",
+    "c2/48",
+    "c2/51",
+    "c2/64",
+    "c3/1",
+    "c3/2",
+    "c3/6",
+    "c3/11",
+    "c3/16",
+    "c3/19",
+    "c3/21",
+    "c3/26",
+    "c3/34",
+    "c4/1",
+    "c4/8",
+    "c4/15",
+    "c4/17",
+    "c4/20",
+    "c4/22",
+    "c4/25",
+    "c4/30",
+    "c4/32",
+    "c4/58",
+    "c5/1",
+    "c5/42",
+    "c6/5",
+    "c6/11",
+    "c6/14",
+    "c6/15",
+    "c6/21",
+    "c6/26",
+    "c6/28",
+    "c6/35",
+    "c6/36",
+    "c6/38",
+    "c6/41",
+    "c7/5",
+    "c7/11",
+    "c7/27",
+    "c7/29",
+    "c7/30",
+    "c7/39",
+    "c7/56",
+    "c8/5",
+    "c8/8",
+    "c8/10",
+    "c8/13",
+    "c8/14",
+    "c8/21",
+    "c8/26",
+    "c8/27",
+    "c8/48",
+    "c8/57",
+    "c9/19",
+    "c10/47",
+    "c10/54",
+    "c10/59",
+    "c10/61",
+    "c10/68",
+    "c10/73",
+    "c10/74",
+    "c11/2",
+    "c11/29",
+    "c11/30",
+    "c11/38",
+    "c12/6",
+    "c12/20",
+    "c12/29",
+    "c13/3",
+    "c13/16",
+    "c13/19",
+    "c13/25",
+    "c13/59",
+    "c13/62",
+    "c14/25",
+    "c14/26",
+    "c14/35",
+    "c14/36",
+    "c14/41",
+    "c15/12",
+    "c15/15",
+    "c15/17",
+    "c15/19",
+    "c15/22",
+    "c15/23",
+    "c15/26",
+    "c15/27",
+    "c15/30",
+    "c15/31",
+    "c15/33",
+    "c15/35",
+    "c15/36",
+    "c15/39",
+    "c15/40",
+    "c16/2",
+    "c16/28",
+    "c16/49",
+    "c17/1",
+    "c17/53",
+    "c17/72",
+    "c17/84",
+    "c18/3",
+    "c18/4",
+    "c18/6",
+    "c18/14",
+    "c18/16",
+    "c18/18",
+    "c18/35",
+    "c18/37",
+    "c18/43",
+    "c18/44",
+    "c18/47",
+    "c18/49",
+    "c18/50",
+    "c18/64",
+    "c18/65",
+    "c18/68",
+    "c18/72",
+    "c18/76",
+    "c19/17",
+    "c19/22",
+    "c19/26",
+    "c19/33",
+    "c19/35",
+    "c19/36",
+    "c19/37",
+    "c19/48",
+    "c19/50",
+    "c19/51",
+    "c19/52",
+    "c19/55",
+    "c19/58",
+    "c19/60",
+    "c19/63",
+    "conclusione/2",
+    "conclusione/4",
+    "conclusione/12",
+    "conclusione/17",
+    "conclusione/23",
+    "conclusione/25",
+    "conclusione/27",
+    "conclusione/34",
+    "conclusione/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ettore",
+   "label": "Ettore",
+   "matchNames": [
+    "Ettore",
+    "d'Ettore"
+   ],
+   "units": [
+    "c3/6",
+    "c3/14",
+    "c3/16",
+    "c3/18",
+    "c3/34",
+    "c4/9",
+    "c4/23",
+    "c4/28",
+    "c4/46",
+    "c4/57",
+    "c5/33",
+    "c5/34",
+    "c5/40",
+    "c6/4",
+    "c6/11",
+    "c6/17",
+    "c6/26",
+    "c6/43",
+    "c8/11",
+    "c8/25",
+    "c8/29",
+    "c8/33",
+    "c8/34",
+    "c8/36",
+    "c8/45",
+    "c8/47",
+    "c8/51",
+    "c8/57",
+    "c10/57",
+    "c10/60",
+    "c10/68",
+    "c11/38",
+    "c12/6",
+    "c12/7",
+    "c12/20",
+    "c13/19",
+    "c13/23",
+    "c13/24",
+    "c13/33",
+    "c13/54",
+    "c13/58",
+    "c14/27",
+    "c14/35",
+    "c14/41",
+    "c15/15",
+    "c15/16",
+    "c15/18",
+    "c15/19",
+    "c15/20",
+    "c15/21",
+    "c15/22",
+    "c15/23",
+    "c15/30",
+    "c15/31",
+    "c15/32",
+    "c15/33",
+    "c15/36",
+    "c15/40",
+    "c15/43",
+    "c15/45",
+    "c15/46",
+    "c16/29",
+    "c17/1",
+    "c17/38",
+    "c17/53",
+    "c17/69",
+    "c17/86",
+    "c18/4",
+    "c18/5",
+    "c18/7",
+    "c18/10",
+    "c18/11",
+    "c18/13",
+    "c18/24",
+    "c18/44",
+    "c18/45",
+    "c18/57",
+    "c18/59",
+    "c18/60",
+    "c18/66",
+    "c19/35",
+    "c19/39",
+    "c19/52",
+    "c19/58",
+    "c19/59",
+    "c19/64",
+    "c19/65",
+    "conclusione/5",
+    "conclusione/18",
+    "conclusione/19",
+    "conclusione/20",
+    "conclusione/22",
+    "conclusione/29",
+    "conclusione/34",
+    "conclusione/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "consalvo",
+   "label": "Consalvo",
+   "matchNames": [
+    "Consalvo"
+   ],
+   "units": [
+    "c1/1",
+    "c1/9",
+    "c1/11",
+    "c1/14",
+    "c1/48",
+    "c2/56",
+    "c2/57",
+    "c3/1",
+    "c3/32",
+    "c4/10",
+    "c4/13",
+    "c4/18",
+    "c4/58",
+    "c5/47",
+    "c6/25",
+    "c7/9",
+    "c7/11",
+    "c7/18",
+    "c7/27",
+    "c7/47",
+    "c7/50",
+    "c7/51",
+    "c7/54",
+    "c7/56",
+    "c8/48",
+    "c8/55",
+    "c9/2",
+    "c11/33",
+    "c11/35",
+    "c11/37",
+    "c12/2",
+    "c12/12",
+    "c12/20",
+    "c12/29",
+    "c12/40",
+    "c12/41",
+    "c12/43",
+    "c12/50",
+    "c12/51",
+    "c13/2",
+    "c13/16",
+    "c13/18",
+    "c13/33",
+    "c14/6",
+    "c14/12",
+    "c14/24",
+    "c14/25",
+    "c14/27",
+    "c14/34",
+    "c14/38",
+    "c14/40",
+    "c14/41",
+    "c15/14",
+    "c15/15",
+    "c15/18",
+    "c15/20",
+    "c15/26",
+    "c15/27",
+    "c16/3",
+    "c16/5",
+    "c16/12",
+    "c17/1",
+    "c17/2",
+    "c17/3",
+    "c17/6",
+    "c17/14",
+    "c17/20",
+    "c17/62",
+    "c17/64",
+    "c17/82",
+    "c17/83",
+    "c17/88",
+    "c18/2",
+    "c18/13",
+    "c18/71",
+    "c19/68",
+    "conclusione/3",
+    "conclusione/4",
+    "conclusione/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-michele",
+   "label": "Don Michele",
+   "matchNames": [
+    "Don Michele",
+    "Michele"
+   ],
+   "units": [
+    "c1/20",
+    "c1/21",
+    "c1/27",
+    "c7/1",
+    "c7/10",
+    "c7/12",
+    "c7/13",
+    "c7/14",
+    "c7/15",
+    "c7/20",
+    "c7/24",
+    "c7/26",
+    "c7/27",
+    "c7/32",
+    "c7/40",
+    "c7/41",
+    "c7/43",
+    "c7/46",
+    "c7/50",
+    "c7/51",
+    "c9/2",
+    "c9/3",
+    "c9/5",
+    "c9/13",
+    "c9/20",
+    "c9/22",
+    "c9/31",
+    "c9/32",
+    "c9/34",
+    "c9/36",
+    "c9/38",
+    "c9/40",
+    "c9/42",
+    "c9/46",
+    "c9/48",
+    "c9/50",
+    "c9/52",
+    "c9/54",
+    "c9/61",
+    "c9/64",
+    "c9/65",
+    "c9/66",
+    "c10/2",
+    "c10/5",
+    "c10/11",
+    "c10/13",
+    "c10/15",
+    "c10/19",
+    "c10/21",
+    "c10/26",
+    "c10/34",
+    "c10/36",
+    "c10/41",
+    "c10/45",
+    "c10/56",
+    "c10/67",
+    "c11/1",
+    "c11/2",
+    "c11/5",
+    "c11/20",
+    "c13/25",
+    "c14/10",
+    "c15/33",
+    "c15/46",
+    "c16/3",
+    "c16/5",
+    "c16/6",
+    "c16/18",
+    "c16/26",
+    "c16/39",
+    "c16/40",
+    "c16/42",
+    "c16/43",
+    "c16/45",
+    "c16/47",
+    "c16/48",
+    "c16/49",
+    "c16/51",
+    "c16/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brancaleone",
+   "label": "Brancaleone",
+   "matchNames": [
+    "Brancaleone"
+   ],
+   "units": [
+    "c3/22",
+    "c3/34",
+    "c4/15",
+    "c4/16",
+    "c4/20",
+    "c4/22",
+    "c4/24",
+    "c4/27",
+    "c4/28",
+    "c4/30",
+    "c4/31",
+    "c4/32",
+    "c4/58",
+    "c6/4",
+    "c6/43",
+    "c7/56",
+    "c11/29",
+    "c13/2",
+    "c13/3",
+    "c13/5",
+    "c13/9",
+    "c13/11",
+    "c13/12",
+    "c15/22",
+    "c15/23",
+    "c15/30",
+    "c15/31",
+    "c15/32",
+    "c15/33",
+    "c15/36",
+    "c17/2",
+    "c17/83",
+    "c17/84",
+    "c17/86",
+    "c18/3",
+    "c18/4",
+    "c18/6",
+    "c18/9",
+    "c18/11",
+    "c18/12",
+    "c18/14",
+    "c18/15",
+    "c18/16",
+    "c18/17",
+    "c18/19",
+    "c18/23",
+    "c18/38",
+    "c18/44",
+    "c18/46",
+    "c18/47",
+    "c18/48",
+    "c18/53",
+    "c18/60",
+    "c18/65",
+    "c18/66",
+    "c19/17",
+    "c19/44",
+    "c19/48",
+    "c19/49",
+    "c19/62",
+    "c19/64",
+    "c19/65",
+    "conclusione/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inigo",
+   "label": "Inigo",
+   "matchNames": [
+    "Inigo",
+    "d'Inigo"
+   ],
+   "units": [
+    "c1/36",
+    "c2/5",
+    "c2/13",
+    "c2/14",
+    "c2/17",
+    "c2/22",
+    "c2/25",
+    "c2/27",
+    "c2/29",
+    "c2/41",
+    "c2/43",
+    "c2/48",
+    "c2/49",
+    "c2/51",
+    "c2/55",
+    "c2/60",
+    "c2/63",
+    "c3/14",
+    "c3/16",
+    "c3/20",
+    "c3/22",
+    "c3/23",
+    "c3/25",
+    "c3/27",
+    "c3/31",
+    "c3/34",
+    "c4/1",
+    "c4/9",
+    "c8/55",
+    "c11/38",
+    "c12/46",
+    "c12/47",
+    "c12/48",
+    "c12/49",
+    "c12/50",
+    "c12/51",
+    "c13/16",
+    "c13/17",
+    "c13/18",
+    "c15/22",
+    "c15/23",
+    "c15/30",
+    "c15/31",
+    "c15/32",
+    "c15/36",
+    "c17/2",
+    "c17/5",
+    "c17/26",
+    "c17/84",
+    "c17/88",
+    "c18/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prospero-colonna",
+   "label": "Prospero Colonna",
+   "matchNames": [
+    "Prospero Colonna",
+    "Prospero"
+   ],
+   "units": [
+    "c1/22",
+    "c1/48",
+    "c3/1",
+    "c3/30",
+    "c3/32",
+    "c4/1",
+    "c4/4",
+    "c4/9",
+    "c4/11",
+    "c4/13",
+    "c4/18",
+    "c4/20",
+    "c4/30",
+    "c5/47",
+    "c5/52",
+    "c6/18",
+    "c7/27",
+    "c7/31",
+    "c9/12",
+    "c10/53",
+    "c11/25",
+    "c11/29",
+    "c11/32",
+    "c17/53",
+    "c17/83",
+    "c18/17",
+    "c18/34",
+    "c18/43",
+    "c18/44",
+    "c18/60",
+    "c18/66",
+    "c18/67",
+    "c18/76",
+    "c18/77",
+    "c19/6",
+    "c19/8",
+    "c19/10",
+    "c19/12",
+    "c19/15",
+    "c19/18",
+    "c19/29",
+    "c19/32",
+    "c19/39",
+    "c19/48",
+    "c19/52",
+    "c19/55",
+    "c19/60",
+    "c19/61",
+    "c19/67"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q721211"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "garcia",
+   "label": "Garcia",
+   "matchNames": [
+    "Diego Garcia di Paredes",
+    "Diego Garcia",
+    "D. Garcia",
+    "Don Diego",
+    "Paredes",
+    "Garcia"
+   ],
+   "units": [
+    "c1/17",
+    "c1/32",
+    "c1/36",
+    "c1/40",
+    "c1/41",
+    "c2/1",
+    "c2/2",
+    "c2/5",
+    "c2/8",
+    "c2/11",
+    "c2/51",
+    "c2/56",
+    "c2/57",
+    "c2/59",
+    "c11/26",
+    "c11/27",
+    "c11/28",
+    "c12/21",
+    "c12/22",
+    "c12/23",
+    "c12/24",
+    "c12/25",
+    "c12/26",
+    "c12/28",
+    "c12/29",
+    "c12/34",
+    "c12/35",
+    "c12/36",
+    "c12/38",
+    "c13/17",
+    "c14/12",
+    "c14/14",
+    "c14/15",
+    "c14/16",
+    "c14/18",
+    "c14/21",
+    "c14/23",
+    "c14/24",
+    "c15/20",
+    "c15/22",
+    "c17/4",
+    "c18/1",
+    "c18/2",
+    "c19/8",
+    "c19/23",
+    "c19/38",
+    "c19/62"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zoraide",
+   "label": "Zoraide",
+   "matchNames": [
+    "Zoraide"
+   ],
+   "units": [
+    "c8/10",
+    "c8/13",
+    "c8/32",
+    "c8/36",
+    "c8/39",
+    "c8/46",
+    "c8/57",
+    "c12/6",
+    "c12/8",
+    "c12/9",
+    "c12/10",
+    "c12/12",
+    "c12/13",
+    "c12/15",
+    "c12/19",
+    "c12/20",
+    "c12/29",
+    "c13/24",
+    "c13/25",
+    "c13/27",
+    "c13/28",
+    "c13/31",
+    "c13/32",
+    "c13/35",
+    "c13/36",
+    "c13/47",
+    "c13/48",
+    "c13/49",
+    "c15/35",
+    "c15/36",
+    "c15/37",
+    "c15/40",
+    "c15/41",
+    "c15/42",
+    "c15/46",
+    "c17/55",
+    "c18/4",
+    "c18/5",
+    "c18/9",
+    "c18/10",
+    "c18/11",
+    "c18/24",
+    "c18/28",
+    "c18/40",
+    "c18/61",
+    "conclusione/28",
+    "conclusione/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "donna-elvira",
+   "label": "Donna Elvira",
+   "matchNames": [
+    "Donna Elvira",
+    "Elvira"
+   ],
+   "units": [
+    "c7/58",
+    "c11/24",
+    "c11/36",
+    "c11/38",
+    "c11/40",
+    "c12/3",
+    "c12/12",
+    "c12/20",
+    "c12/41",
+    "c12/46",
+    "c12/50",
+    "c13/1",
+    "c13/18",
+    "c14/24",
+    "c14/25",
+    "c14/27",
+    "c14/30",
+    "c14/31",
+    "c14/35",
+    "c14/40",
+    "c14/41",
+    "c15/14",
+    "c15/15",
+    "c15/16",
+    "c15/17",
+    "c15/18",
+    "c15/25",
+    "c15/26",
+    "c15/27",
+    "c15/28",
+    "c16/26",
+    "c16/28",
+    "c17/1",
+    "c17/50",
+    "c17/59",
+    "c17/64",
+    "c17/65",
+    "c17/67",
+    "c17/69",
+    "c17/73",
+    "c17/75",
+    "c17/78",
+    "c17/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fanfulla",
+   "label": "Fanfulla",
+   "matchNames": [
+    "Fanfulla"
+   ],
+   "units": [
+    "c4/16",
+    "c10/50",
+    "c10/51",
+    "c10/54",
+    "c10/57",
+    "c10/60",
+    "c10/61",
+    "c10/63",
+    "c10/67",
+    "c10/68",
+    "c11/2",
+    "c12/15",
+    "c12/16",
+    "c12/17",
+    "c12/19",
+    "c12/20",
+    "c12/30",
+    "c12/40",
+    "c12/41",
+    "c14/30",
+    "c14/31",
+    "c14/33",
+    "c14/35",
+    "c14/36",
+    "c14/41",
+    "c15/15",
+    "c15/17",
+    "c15/19",
+    "c15/25",
+    "c15/26",
+    "c15/27",
+    "c15/29",
+    "c16/26",
+    "c17/1",
+    "c18/21",
+    "c19/26",
+    "c19/27",
+    "c19/32",
+    "c19/33",
+    "c19/39",
+    "c19/41",
+    "c19/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-motta",
+   "label": "La Motta",
+   "matchNames": [
+    "La Motta",
+    "Motta"
+   ],
+   "units": [
+    "c1/39",
+    "c2/1",
+    "c2/3",
+    "c2/6",
+    "c2/8",
+    "c2/9",
+    "c2/11",
+    "c2/26",
+    "c2/28",
+    "c2/29",
+    "c2/42",
+    "c2/49",
+    "c2/52",
+    "c2/53",
+    "c2/55",
+    "c2/57",
+    "c2/63",
+    "c3/19",
+    "c4/1",
+    "c6/6",
+    "c12/23",
+    "c12/27",
+    "c12/29",
+    "c12/35",
+    "c12/37",
+    "c13/17",
+    "c14/12",
+    "c15/46",
+    "c19/9",
+    "c19/12",
+    "c19/26",
+    "c19/32",
+    "c19/33",
+    "c19/37",
+    "c19/39",
+    "c19/41",
+    "c19/48",
+    "c19/50",
+    "c19/52",
+    "c19/67"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valentino",
+   "label": "Valentino",
+   "matchNames": [
+    "Valentino"
+   ],
+   "units": [
+    "c2/30",
+    "c2/33",
+    "c4/42",
+    "c4/48",
+    "c5/27",
+    "c5/38",
+    "c5/39",
+    "c5/41",
+    "c5/46",
+    "c6/21",
+    "c7/10",
+    "c7/17",
+    "c7/48",
+    "c7/51",
+    "c7/53",
+    "c7/55",
+    "c9/32",
+    "c11/15",
+    "c13/25",
+    "c14/10",
+    "c15/12",
+    "c15/20",
+    "c15/23",
+    "c15/32",
+    "c15/33",
+    "c15/46",
+    "c16/3",
+    "c16/5",
+    "c16/6",
+    "c16/12",
+    "c16/27",
+    "c16/29",
+    "c16/31",
+    "c16/38",
+    "c16/49",
+    "c16/50",
+    "c16/53",
+    "c16/54",
+    "c17/2",
+    "c17/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grajano",
+   "label": "Grajano",
+   "matchNames": [
+    "Grajano"
+   ],
+   "units": [
+    "c4/45",
+    "c4/53",
+    "c4/54",
+    "c5/38",
+    "c6/14",
+    "c6/15",
+    "c6/22",
+    "c6/36",
+    "c6/40",
+    "c8/7",
+    "c8/8",
+    "c8/15",
+    "c13/3",
+    "c13/5",
+    "c13/6",
+    "c13/12",
+    "c13/16",
+    "c13/18",
+    "c13/23",
+    "c13/45",
+    "c13/57",
+    "c14/25",
+    "c14/26",
+    "c18/76",
+    "c19/18",
+    "c19/48",
+    "c19/49",
+    "c19/50",
+    "c19/66",
+    "conclusione/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bajardo",
+   "label": "Bajardo",
+   "matchNames": [
+    "Bajardo"
+   ],
+   "units": [
+    "c2/63",
+    "c6/4",
+    "c6/11",
+    "c6/26",
+    "c6/39",
+    "c6/40",
+    "c6/41",
+    "c12/45",
+    "c12/47",
+    "c12/48",
+    "c12/51",
+    "c13/1",
+    "c13/12",
+    "c13/13",
+    "c17/88",
+    "c17/89",
+    "c19/6",
+    "c19/7",
+    "c19/14",
+    "c19/19",
+    "c19/29",
+    "c19/47",
+    "c19/51",
+    "c19/61",
+    "c19/67"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pietraccio",
+   "label": "Pietraccio",
+   "matchNames": [
+    "Pietraccio"
+   ],
+   "units": [
+    "c10/4",
+    "c10/9",
+    "c10/40",
+    "c10/42",
+    "c10/56",
+    "c11/1",
+    "c11/9",
+    "c11/13",
+    "c11/16",
+    "c11/18",
+    "c11/20",
+    "c13/25",
+    "c14/1",
+    "c14/8",
+    "c14/10",
+    "c15/12",
+    "c15/23",
+    "c15/32",
+    "c15/33",
+    "c16/46",
+    "c16/48",
+    "c16/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martino",
+   "label": "Martino",
+   "matchNames": [
+    "Martino"
+   ],
+   "units": [
+    "c10/10",
+    "c10/21",
+    "c10/23",
+    "c10/29",
+    "c10/31",
+    "c10/32",
+    "c10/34",
+    "c10/41",
+    "c10/45",
+    "c10/60",
+    "c10/62",
+    "c10/68",
+    "c10/71",
+    "c11/1",
+    "c11/20",
+    "c12/16",
+    "c12/18",
+    "c12/19",
+    "c14/3",
+    "c14/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fra-mariano",
+   "label": "Fra Mariano",
+   "matchNames": [
+    "Fra Mariano"
+   ],
+   "units": [
+    "c17/13",
+    "c17/15",
+    "c17/16",
+    "c17/25",
+    "c17/26",
+    "c17/31",
+    "c17/34",
+    "c17/38",
+    "c17/54",
+    "c17/57",
+    "c17/65",
+    "c17/82",
+    "c18/12",
+    "c18/67",
+    "conclusione/9",
+    "conclusione/28",
+    "conclusione/30",
+    "conclusione/34",
+    "conclusione/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gennaro",
+   "label": "Gennaro",
+   "matchNames": [
+    "Gennaro"
+   ],
+   "units": [
+    "c9/15",
+    "c9/19",
+    "c12/9",
+    "c12/10",
+    "c12/12",
+    "c12/15",
+    "c12/19",
+    "c12/29",
+    "c12/30",
+    "c13/25",
+    "c13/29",
+    "c13/33",
+    "c13/35",
+    "c13/45",
+    "c13/47",
+    "c13/48",
+    "c14/26",
+    "c15/1",
+    "c15/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spagnuolo",
+   "label": "Spagnuolo",
+   "matchNames": [
+    "Spagnuolo"
+   ],
+   "units": [
+    "c1/5",
+    "c1/7",
+    "c1/10",
+    "c2/1",
+    "c2/49",
+    "c2/52",
+    "c2/58",
+    "c2/64",
+    "c3/26",
+    "c7/54",
+    "c12/22",
+    "c12/23",
+    "c12/34",
+    "c12/37",
+    "c12/38",
+    "c12/48",
+    "c14/14",
+    "c16/3",
+    "c17/86"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vittoria",
+   "label": "Vittoria",
+   "matchNames": [
+    "Vittoria"
+   ],
+   "units": [
+    "c17/7",
+    "c17/8",
+    "c17/10",
+    "c17/12",
+    "c17/14",
+    "c17/16",
+    "c17/20",
+    "c17/22",
+    "c17/26",
+    "c17/60",
+    "c17/64",
+    "c17/75",
+    "c18/32",
+    "conclusione/4",
+    "conclusione/8",
+    "conclusione/12",
+    "conclusione/17",
+    "conclusione/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "duca-di-nemours",
+   "label": "duca di Nemours",
+   "matchNames": [
+    "duca di Nemours",
+    "Nemours"
+   ],
+   "units": [
+    "c4/58",
+    "c6/7",
+    "c7/56",
+    "c7/58",
+    "c7/59",
+    "c11/34",
+    "c12/3",
+    "c12/50",
+    "c14/24",
+    "c14/27",
+    "c14/38",
+    "c14/40",
+    "c15/14",
+    "c17/51",
+    "c17/62",
+    "c17/83",
+    "c18/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boscherino",
+   "label": "Boscherino",
+   "matchNames": [
+    "Boscherino"
+   ],
+   "units": [
+    "c1/24",
+    "c1/38",
+    "c1/44",
+    "c1/45",
+    "c1/46",
+    "c1/48",
+    "c1/53",
+    "c1/54",
+    "c1/55",
+    "c1/61",
+    "c9/32",
+    "c10/1",
+    "c10/54",
+    "c14/4",
+    "c14/8",
+    "c14/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "franciotto",
+   "label": "Franciotto",
+   "matchNames": [
+    "Franciotto"
+   ],
+   "units": [
+    "c4/44",
+    "c4/45",
+    "c5/3",
+    "c5/5",
+    "c5/7",
+    "c5/21",
+    "c5/22",
+    "c5/25",
+    "c5/26",
+    "c5/27",
+    "c5/30",
+    "c5/34",
+    "c5/35",
+    "c5/37",
+    "c5/40",
+    "c5/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cesare-borgia",
+   "label": "Cesare Borgia",
+   "matchNames": [
+    "Cesare Borgia"
+   ],
+   "units": [
+    "c2/32",
+    "c4/7",
+    "c7/13",
+    "c7/54",
+    "c11/10",
+    "c11/14",
+    "c14/9",
+    "c16/3",
+    "c16/9",
+    "c16/27",
+    "c16/33",
+    "c16/39",
+    "c16/48"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q187998"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "colonna",
+   "label": "Colonna",
+   "matchNames": [
+    "Colonna"
+   ],
+   "units": [
+    "c2/48",
+    "c3/34",
+    "c4/2",
+    "c6/19",
+    "c15/23",
+    "c18/15",
+    "c18/26",
+    "c18/37",
+    "c18/46",
+    "c19/14",
+    "c19/19",
+    "c19/67",
+    "conclusione/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "veleno",
+   "label": "Veleno",
+   "matchNames": [
+    "Veleno"
+   ],
+   "units": [
+    "c1/22",
+    "c1/25",
+    "c1/32",
+    "c1/36",
+    "c1/37",
+    "c1/41",
+    "c2/1",
+    "c2/10",
+    "c12/12",
+    "c12/30",
+    "c13/18",
+    "c18/75",
+    "c19/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-litterio",
+   "label": "Don Litterio",
+   "matchNames": [
+    "Don Litterio",
+    "Litterio"
+   ],
+   "units": [
+    "c7/27",
+    "c7/32",
+    "c7/37",
+    "c7/46",
+    "c9/5",
+    "c9/9",
+    "c9/17",
+    "c9/23",
+    "c9/28",
+    "c9/42",
+    "c9/44",
+    "c10/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vittoria-colonna",
+   "label": "Vittoria Colonna",
+   "matchNames": [
+    "Vittoria Colonna"
+   ],
+   "units": [
+    "c11/37",
+    "c11/40",
+    "c12/20",
+    "c14/24",
+    "c14/25",
+    "c14/27",
+    "c14/35",
+    "c14/36",
+    "c15/4",
+    "c17/6",
+    "c17/58",
+    "conclusione/4"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q255368"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "grajano-d-asti",
+   "label": "Grajano d'Asti",
+   "matchNames": [
+    "Grajano d'Asti"
+   ],
+   "units": [
+    "c4/50",
+    "c4/52",
+    "c6/11",
+    "c13/3",
+    "c13/44",
+    "c15/46",
+    "c17/51",
+    "c19/16",
+    "c19/44",
+    "c19/63",
+    "conclusione/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gran-capitano",
+   "label": "gran Capitano",
+   "matchNames": [
+    "gran Capitano"
+   ],
+   "units": [
+    "c1/2",
+    "c2/18",
+    "c7/21",
+    "c7/56",
+    "c8/50",
+    "c11/22",
+    "c11/34",
+    "c18/2",
+    "c18/78",
+    "c19/68",
+    "conclusione/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "azevedo",
+   "label": "Azevedo",
+   "matchNames": [
+    "Azevedo"
+   ],
+   "units": [
+    "c2/9",
+    "c2/14",
+    "c2/15",
+    "c2/47",
+    "c13/1",
+    "c13/17",
+    "c13/18",
+    "c17/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "masuccio",
+   "label": "Masuccio",
+   "matchNames": [
+    "Masuccio"
+   ],
+   "units": [
+    "c3/24",
+    "c3/28",
+    "c18/52",
+    "c18/61",
+    "c18/65",
+    "c18/66",
+    "conclusione/19",
+    "conclusione/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "correa",
+   "label": "Correa",
+   "matchNames": [
+    "Correa"
+   ],
+   "units": [
+    "c2/9",
+    "c2/16",
+    "c2/31",
+    "c12/46",
+    "c13/1",
+    "c17/88"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q665235"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "fabrizio",
+   "label": "Fabrizio",
+   "matchNames": [
+    "Fabrizio"
+   ],
+   "units": [
+    "c3/22",
+    "c3/33",
+    "c11/37",
+    "c11/40",
+    "c12/20",
+    "c17/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moro",
+   "label": "Moro",
+   "matchNames": [
+    "Moro"
+   ],
+   "units": [
+    "c2/18",
+    "c2/22",
+    "c2/30",
+    "c2/32",
+    "c4/33",
+    "c4/40"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capitano-di-spagna",
+   "label": "Capitano di Spagna",
+   "matchNames": [
+    "Capitano di Spagna"
+   ],
+   "units": [
+    "c7/48",
+    "c11/21",
+    "c13/22",
+    "c14/29",
+    "c14/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "carlo",
+   "label": "Carlo",
+   "matchNames": [
+    "Carlo"
+   ],
+   "units": [
+    "c2/28",
+    "c2/29",
+    "c4/38",
+    "c8/39",
+    "c13/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jacopo-da-montebuono",
+   "label": "Jacopo da Montebuono",
+   "matchNames": [
+    "maestro Jacopo da Montebuono",
+    "Jacopo da Montebuono",
+    "maestro Jacopo",
+    "Jacopo"
+   ],
+   "units": [
+    "c4/56",
+    "c5/25",
+    "c5/26",
+    "c5/27",
+    "c5/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martino-schvarzenbach",
+   "label": "Martino Schvarzenbach",
+   "matchNames": [
+    "Martino Schvarzenbach"
+   ],
+   "units": [
+    "c10/7",
+    "c10/9",
+    "c10/30",
+    "c10/55",
+    "c12/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "segredo",
+   "label": "Segredo",
+   "matchNames": [
+    "Segredo"
+   ],
+   "units": [
+    "c2/18",
+    "c2/19",
+    "c2/45",
+    "c17/88",
+    "c17/89"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-michele",
+   "label": "D. Michele",
+   "matchNames": [
+    "D. Michele"
+   ],
+   "units": [
+    "c1/46",
+    "c1/49",
+    "c1/53",
+    "c1/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-garcia",
+   "label": "Don Garcia",
+   "matchNames": [
+    "Don Garcia"
+   ],
+   "units": [
+    "c2/1",
+    "c12/34",
+    "c13/40",
+    "c17/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fabrizio-colonna",
+   "label": "Fabrizio Colonna",
+   "matchNames": [
+    "Fabrizio Colonna"
+   ],
+   "units": [
+    "c3/1",
+    "c11/25",
+    "c17/20",
+    "c19/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "il-valentino",
+   "label": "Il Valentino",
+   "matchNames": [
+    "Il Valentino"
+   ],
+   "units": [
+    "c4/52",
+    "c16/7",
+    "c16/43",
+    "c16/48"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q187998"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "jacques-de-guignes",
+   "label": "Jacques de Guignes",
+   "matchNames": [
+    "Jacques de Guignes"
+   ],
+   "units": [
+    "c2/1",
+    "c2/20",
+    "c6/27",
+    "c19/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sandro",
+   "label": "Sandro",
+   "matchNames": [
+    "Sandro"
+   ],
+   "units": [
+    "c10/27",
+    "c10/38",
+    "c10/39",
+    "c10/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valenza",
+   "label": "Valenza",
+   "matchNames": [
+    "Valenza"
+   ],
+   "units": [
+    "c7/7",
+    "c10/38",
+    "c13/8",
+    "c16/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "claudio-grajano-d-asti",
+   "label": "Claudio Grajano d'Asti",
+   "matchNames": [
+    "Claudio Grajano d'Asti"
+   ],
+   "units": [
+    "c4/45",
+    "c6/28",
+    "c6/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-alessandro-vi",
+   "label": "d'Alessandro VI",
+   "matchNames": [
+    "d'Alessandro VI"
+   ],
+   "units": [
+    "c4/7",
+    "c7/3",
+    "c16/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "duca-di-candia",
+   "label": "duca di Candia",
+   "matchNames": [
+    "duca di Candia"
+   ],
+   "units": [
+    "c4/48",
+    "c7/6",
+    "c16/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fanfulla-da-lodi",
+   "label": "Fanfulla da Lodi",
+   "matchNames": [
+    "Fanfulla da Lodi"
+   ],
+   "units": [
+    "c3/22",
+    "c10/47",
+    "c12/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giasone",
+   "label": "Giasone",
+   "matchNames": [
+    "Giasone"
+   ],
+   "units": [
+    "c15/3",
+    "c15/6",
+    "c15/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martellin-de-lambris",
+   "label": "Martellin de Lambris",
+   "matchNames": [
+    "Martellin de Lambris"
+   ],
+   "units": [
+    "c6/27",
+    "c19/26",
+    "c19/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "medea",
+   "label": "Medea",
+   "matchNames": [
+    "Medea"
+   ],
+   "units": [
+    "c15/2",
+    "c15/6",
+    "c15/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alessandro",
+   "label": "Alessandro",
+   "matchNames": [
+    "Alessandro"
+   ],
+   "units": [
+    "c4/40",
+    "c16/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "borgia",
+   "label": "Borgia",
+   "matchNames": [
+    "Borgia"
+   ],
+   "units": [
+    "c7/6",
+    "c16/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capece",
+   "label": "Capece",
+   "matchNames": [
+    "Capece"
+   ],
+   "units": [
+    "c4/40",
+    "c4/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carlo-d-angiò",
+   "label": "Carlo d'Angiò",
+   "matchNames": [
+    "Carlo d'Angiò"
+   ],
+   "units": [
+    "c2/22",
+    "c2/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "castagno",
+   "label": "Castagno",
+   "matchNames": [
+    "Castagno"
+   ],
+   "units": [
+    "c2/15",
+    "c2/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chandenier",
+   "label": "Chandenier",
+   "matchNames": [
+    "Chandenier"
+   ],
+   "units": [
+    "c6/4",
+    "c13/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "consalvo-il-duca-di-nemours",
+   "label": "Consalvo, il duca di Nemours",
+   "matchNames": [
+    "Consalvo, il duca di Nemours"
+   ],
+   "units": [
+    "c12/38",
+    "c14/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-grajano-d-asti",
+   "label": "Don Grajano d'Asti",
+   "matchNames": [
+    "Don Grajano d'Asti"
+   ],
+   "units": [
+    "c13/41",
+    "c13/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ghita",
+   "label": "Ghita",
+   "matchNames": [
+    "Ghita"
+   ],
+   "units": [
+    "c10/42",
+    "c10/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giraut-de-forses",
+   "label": "Giraut de Forses",
+   "matchNames": [
+    "Giraut de Forses"
+   ],
+   "units": [
+    "c2/1",
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giuliano",
+   "label": "Giuliano",
+   "matchNames": [
+    "Giuliano"
+   ],
+   "units": [
+    "c7/42",
+    "c7/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guy-de-la-mothe",
+   "label": "Guy de La Mothe",
+   "matchNames": [
+    "Guy de La Mothe"
+   ],
+   "units": [
+    "c6/8",
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isabella",
+   "label": "Isabella",
+   "matchNames": [
+    "Isabella"
+   ],
+   "units": [
+    "c2/18",
+    "c2/32"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q45859"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "izquierdo",
+   "label": "Izquierdo",
+   "matchNames": [
+    "Izquierdo"
+   ],
+   "units": [
+    "c14/19",
+    "c14/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lodigiano",
+   "label": "Lodigiano",
+   "matchNames": [
+    "Lodigiano"
+   ],
+   "units": [
+    "c19/26",
+    "c19/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "madonna-ginevra",
+   "label": "Madonna Ginevra",
+   "matchNames": [
+    "Madonna Ginevra"
+   ],
+   "units": [
+    "c9/12",
+    "c15/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "manfredi",
+   "label": "Manfredi",
+   "matchNames": [
+    "Manfredi"
+   ],
+   "units": [
+    "c2/22",
+    "c2/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "monreale",
+   "label": "Monreale",
+   "matchNames": [
+    "Bosio di Monreale",
+    "Monreale"
+   ],
+   "units": [
+    "c4/33",
+    "c4/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nugno",
+   "label": "Nugno",
+   "matchNames": [
+    "Nugno"
+   ],
+   "units": [
+    "c1/11",
+    "c1/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "obignì",
+   "label": "Obignì",
+   "matchNames": [
+    "Obignì"
+   ],
+   "units": [
+    "c13/17",
+    "c19/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oeta",
+   "label": "Oeta",
+   "matchNames": [
+    "Oeta"
+   ],
+   "units": [
+    "c15/6",
+    "c15/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pedro-navarro",
+   "label": "Pedro Navarro",
+   "matchNames": [
+    "Pedro Navarro"
+   ],
+   "units": [
+    "c11/26",
+    "c17/88"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q728342"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "piemontese",
+   "label": "Piemontese",
+   "matchNames": [
+    "Piemontese"
+   ],
+   "units": [
+    "c6/40",
+    "c19/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ramazzotto",
+   "label": "Ramazzotto",
+   "matchNames": [
+    "Ramazzotto"
+   ],
+   "units": [
+    "c1/42",
+    "c1/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ruy-perez",
+   "label": "Ruy Perez",
+   "matchNames": [
+    "Ruy Perez"
+   ],
+   "units": [
+    "c1/14",
+    "c1/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sacet-de-jacet",
+   "label": "Sacet de Jacet",
+   "matchNames": [
+    "Sacet de Jacet"
+   ],
+   "units": [
+    "c6/27",
+    "c19/62"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-michele",
+   "label": "San Michele",
+   "matchNames": [
+    "San Michele"
+   ],
+   "units": [
+    "c5/22",
+    "conclusione/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zamoreno",
+   "label": "Zamoreno",
+   "matchNames": [
+    "Zamoreno"
+   ],
+   "units": [
+    "c2/18",
+    "c2/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "absirto",
+   "label": "Absirto",
+   "matchNames": [
+    "Absirto"
+   ],
+   "units": [
+    "c15/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alfonso",
+   "label": "Alfonso",
+   "matchNames": [
+    "Alfonso"
+   ],
+   "units": [
+    "c3/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arione-di-metimna",
+   "label": "Arione di Metimna",
+   "matchNames": [
+    "Arione di Metimna"
+   ],
+   "units": [
+    "c14/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "astigiano",
+   "label": "Astigiano",
+   "matchNames": [
+    "Astigiano"
+   ],
+   "units": [
+    "conclusione/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "astorre-manfredi",
+   "label": "Astorre Manfredi",
+   "matchNames": [
+    "Astorre Manfredi"
+   ],
+   "units": [
+    "c16/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "baccio-da-rieti",
+   "label": "Baccio da Rieti",
+   "matchNames": [
+    "Baccio da Rieti"
+   ],
+   "units": [
+    "c1/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "biagio",
+   "label": "Biagio",
+   "matchNames": [
+    "Biagio"
+   ],
+   "units": [
+    "c18/75"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boccanera",
+   "label": "Boccanera",
+   "matchNames": [
+    "Boccanera"
+   ],
+   "units": [
+    "c18/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "braccio-da-montone",
+   "label": "Braccio da Montone",
+   "matchNames": [
+    "Braccio da Montone"
+   ],
+   "units": [
+    "c3/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brancaleone-romano",
+   "label": "Brancaleone romano",
+   "matchNames": [
+    "Brancaleone romano"
+   ],
+   "units": [
+    "c3/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "buscherino",
+   "label": "Buscherino",
+   "matchNames": [
+    "Buscherino"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "calabria",
+   "label": "Calabria",
+   "matchNames": [
+    "Calabria"
+   ],
+   "units": [
+    "c4/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capoccio",
+   "label": "Capoccio",
+   "matchNames": [
+    "Capoccio"
+   ],
+   "units": [
+    "c3/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capoccio-romano",
+   "label": "Capoccio romano",
+   "matchNames": [
+    "Capoccio romano"
+   ],
+   "units": [
+    "c19/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carlo-viii",
+   "label": "Carlo VIII",
+   "matchNames": [
+    "Carlo VIII"
+   ],
+   "units": [
+    "c3/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caterina-cornaro",
+   "label": "Caterina Cornaro",
+   "matchNames": [
+    "Caterina Cornaro"
+   ],
+   "units": [
+    "c5/50"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q149192"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "cesare-borgia-duca-valentino",
+   "label": "Cesare Borgia duca Valentino",
+   "matchNames": [
+    "Cesare Borgia duca Valentino"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charles-d-anjou",
+   "label": "Charles d'Anjou",
+   "matchNames": [
+    "Charles d'Anjou"
+   ],
+   "units": [
+    "c2/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charles-de-tourges",
+   "label": "Charles de Tourges",
+   "matchNames": [
+    "Charles de Tourges"
+   ],
+   "units": [
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "claude-grajan-d-asti",
+   "label": "Claude Grajan d'Asti",
+   "matchNames": [
+    "Claude Grajan d'Asti"
+   ],
+   "units": [
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "claudio",
+   "label": "Claudio",
+   "matchNames": [
+    "Claudio"
+   ],
+   "units": [
+    "c6/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cocco-d-oro",
+   "label": "Cocco d'Oro",
+   "matchNames": [
+    "Cocco d'Oro"
+   ],
+   "units": [
+    "c10/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-aubignì",
+   "label": "D'Aubignì",
+   "matchNames": [
+    "D'Aubignì"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "de-forses",
+   "label": "De Forses",
+   "matchNames": [
+    "De Forses"
+   ],
+   "units": [
+    "c2/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "de-guignes",
+   "label": "de Guignes",
+   "matchNames": [
+    "de Guignes"
+   ],
+   "units": [
+    "c2/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "de-guignes-2",
+   "label": "De Guignes",
+   "matchNames": [
+    "De Guignes"
+   ],
+   "units": [
+    "c2/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "de-la-palisse",
+   "label": "De la Palisse",
+   "matchNames": [
+    "De la Palisse"
+   ],
+   "units": [
+    "c13/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "de-liaye",
+   "label": "De Liaye",
+   "matchNames": [
+    "De Liaye"
+   ],
+   "units": [
+    "c19/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-diego-manrique-de-lara-conte-di-paredes",
+   "label": "Don Diego Manrique de Lara conte di Paredes",
+   "matchNames": [
+    "Don Diego Manrique de Lara conte di Paredes"
+   ],
+   "units": [
+    "c12/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-fernando",
+   "label": "Don Fernando",
+   "matchNames": [
+    "Don Fernando"
+   ],
+   "units": [
+    "c2/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-garcia-di-paredes",
+   "label": "Don Garcia di Paredes",
+   "matchNames": [
+    "Don Garcia di Paredes"
+   ],
+   "units": [
+    "c17/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-gonzalo-hernandez-de-cordova-marchese-d-almenares",
+   "label": "Don Gonzalo Hernandez, de Cordova marchese d'Almenares",
+   "matchNames": [
+    "Don Gonzalo Hernandez, de Cordova marchese d'Almenares"
+   ],
+   "units": [
+    "c12/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-inigo-lope-de-ayala",
+   "label": "Don Inigo Lope de Ayala",
+   "matchNames": [
+    "Don Inigo Lope de Ayala"
+   ],
+   "units": [
+    "c12/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-litterio-defastidiis",
+   "label": "Don Litterio Defastidiis",
+   "matchNames": [
+    "Don Litterio Defastidiis"
+   ],
+   "units": [
+    "c7/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-luis-de-correa-y-xarcio",
+   "label": "Don Luis de Correa y Xarcio",
+   "matchNames": [
+    "Don Luis de Correa y Xarcio"
+   ],
+   "units": [
+    "c12/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-ramon-blasco-de-azevedo",
+   "label": "Don Ramon Blasco de Azevedo",
+   "matchNames": [
+    "Don Ramon Blasco de Azevedo"
+   ],
+   "units": [
+    "c12/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "el-rey-chico",
+   "label": "el Rey Chico",
+   "matchNames": [
+    "el Rey Chico"
+   ],
+   "units": [
+    "c2/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eliot-de-baraut",
+   "label": "Eliot de Baraut",
+   "matchNames": [
+    "Eliot de Baraut"
+   ],
+   "units": [
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ettore-giovenale",
+   "label": "Ettore Giovenale",
+   "matchNames": [
+    "Ettore Giovenale"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fabritio-colonna",
+   "label": "FABRITIO COLONNA",
+   "matchNames": [
+    "FABRITIO COLONNA"
+   ],
+   "units": [
+    "c6/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ferdinando-re-di-castiglia",
+   "label": "Ferdinando re di Castiglia",
+   "matchNames": [
+    "Ferdinando re di Castiglia"
+   ],
+   "units": [
+    "c12/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "filippo-de-comines",
+   "label": "Filippo de Comines",
+   "matchNames": [
+    "Filippo de Comines"
+   ],
+   "units": [
+    "c2/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fra-girolamo-savonarola",
+   "label": "Fra Girolamo Savonarola",
+   "matchNames": [
+    "Fra Girolamo Savonarola"
+   ],
+   "units": [
+    "c17/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "francesco-salamone",
+   "label": "Francesco Salamone",
+   "matchNames": [
+    "Francesco Salamone"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "galeazzo",
+   "label": "Galeazzo",
+   "matchNames": [
+    "Galeazzo"
+   ],
+   "units": [
+    "c2/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gennaro-rafamillo",
+   "label": "Gennaro Rafamillo",
+   "matchNames": [
+    "Gennaro Rafamillo"
+   ],
+   "units": [
+    "c9/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gherardo-delle-notti",
+   "label": "Gherardo delle Notti",
+   "matchNames": [
+    "Gherardo delle Notti"
+   ],
+   "units": [
+    "c2/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ginevra-di-monreale",
+   "label": "Ginevra di Monreale",
+   "matchNames": [
+    "Ginevra di Monreale"
+   ],
+   "units": [
+    "c2/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ginevra-di-santa-cecilia",
+   "label": "Ginevra di Santa Cecilia",
+   "matchNames": [
+    "Ginevra di Santa Cecilia"
+   ],
+   "units": [
+    "c18/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ginevra-di-santa-orsola",
+   "label": "Ginevra di Santa Orsola",
+   "matchNames": [
+    "Ginevra di Santa Orsola"
+   ],
+   "units": [
+    "c9/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gio-pagolo-baglioni",
+   "label": "Gio. Pagolo Baglioni",
+   "matchNames": [
+    "Gio. Pagolo Baglioni"
+   ],
+   "units": [
+    "c1/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giordano",
+   "label": "Giordano",
+   "matchNames": [
+    "Giordano"
+   ],
+   "units": [
+    "c2/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giovanni-capoccio-romano",
+   "label": "Giovanni Capoccio Romano",
+   "matchNames": [
+    "Giovanni Capoccio Romano"
+   ],
+   "units": [
+    "c7/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giovenale",
+   "label": "Giovenale",
+   "matchNames": [
+    "Giovenale"
+   ],
+   "units": [
+    "c3/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giovio",
+   "label": "Giovio",
+   "matchNames": [
+    "Giovio"
+   ],
+   "units": [
+    "conclusione/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giraud-de-forses",
+   "label": "Giraud de Forses",
+   "matchNames": [
+    "Giraud de Forses"
+   ],
+   "units": [
+    "c19/52"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "girolamo-riario",
+   "label": "Girolamo Riario",
+   "matchNames": [
+    "Girolamo Riario"
+   ],
+   "units": [
+    "c10/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gonzalo",
+   "label": "Gonzalo",
+   "matchNames": [
+    "Gonzalo"
+   ],
+   "units": [
+    "c1/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gonzalo-hernandez",
+   "label": "Gonzalo Hernandez",
+   "matchNames": [
+    "Gonzalo Hernandez"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guglielmo-albimonte",
+   "label": "Guglielmo Albimonte",
+   "matchNames": [
+    "Guglielmo Albimonte"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gui-de-la-motta",
+   "label": "Gui de La Motta",
+   "matchNames": [
+    "Gui de La Motta"
+   ],
+   "units": [
+    "c12/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guicciardini",
+   "label": "Guicciardini",
+   "matchNames": [
+    "Guicciardini"
+   ],
+   "units": [
+    "conclusione/41"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q44601"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "il-rosso",
+   "label": "il Rosso",
+   "matchNames": [
+    "il Rosso"
+   ],
+   "units": [
+    "c16/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ines",
+   "label": "Ines",
+   "matchNames": [
+    "Ines"
+   ],
+   "units": [
+    "c11/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inigo-de-ayala",
+   "label": "Inigo de Ayala",
+   "matchNames": [
+    "Inigo de Ayala"
+   ],
+   "units": [
+    "c13/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inigo-lopes-de-ayala",
+   "label": "Inigo Lopes de Ayala",
+   "matchNames": [
+    "Inigo Lopes de Ayala"
+   ],
+   "units": [
+    "c11/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "issaben-jusuf",
+   "label": "Issaben-Jusuf",
+   "matchNames": [
+    "Issaben-Jusuf"
+   ],
+   "units": [
+    "c8/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ivo-d-alegre",
+   "label": "Ivo d'Alegre",
+   "matchNames": [
+    "Ivo d'Alegre"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jacques-de-la-fontaine",
+   "label": "Jacques de la Fontaine",
+   "matchNames": [
+    "Jacques de la Fontaine"
+   ],
+   "units": [
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jean-de-landes",
+   "label": "Jean de Landes",
+   "matchNames": [
+    "Jean de Landes"
+   ],
+   "units": [
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "liverotto",
+   "label": "Liverotto",
+   "matchNames": [
+    "Liverotto"
+   ],
+   "units": [
+    "c16/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lodovico",
+   "label": "Lodovico",
+   "matchNames": [
+    "Lodovico"
+   ],
+   "units": [
+    "c2/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lodovico-benavoli",
+   "label": "Lodovico Benavoli",
+   "matchNames": [
+    "Lodovico Benavoli"
+   ],
+   "units": [
+    "c3/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lombardo",
+   "label": "Lombardo",
+   "matchNames": [
+    "Lombardo"
+   ],
+   "units": [
+    "c3/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "louis-d-ars",
+   "label": "Louis d'Ars",
+   "matchNames": [
+    "Louis d'Ars"
+   ],
+   "units": [
+    "c2/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucrezia-borgia",
+   "label": "Lucrezia Borgia",
+   "matchNames": [
+    "Lucrezia Borgia"
+   ],
+   "units": [
+    "c16/38"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q191103"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "ludovico-aminale-da-terni",
+   "label": "Ludovico Aminale da Terni",
+   "matchNames": [
+    "Ludovico Aminale da Terni"
+   ],
+   "units": [
+    "c7/60"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q30076116"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "luigi-d-armagnac-duca-di-nemours",
+   "label": "Luigi d'Armagnac duca di Nemours",
+   "matchNames": [
+    "Luigi d'Armagnac duca di Nemours"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "luigi-xii",
+   "label": "Luigi XII",
+   "matchNames": [
+    "Luigi XII"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q58514"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "marc-de-frignes",
+   "label": "Marc de Frignes",
+   "matchNames": [
+    "Marc de Frignes"
+   ],
+   "units": [
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marco-carellario",
+   "label": "Marco Carellario",
+   "matchNames": [
+    "Marco Carellario"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maria-ginevra-rossi-di-monreale",
+   "label": "Maria Ginevra Rossi di Monreale",
+   "matchNames": [
+    "Maria Ginevra Rossi di Monreale"
+   ],
+   "units": [
+    "c18/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mariano-da-sarni",
+   "label": "Mariano da Sarni",
+   "matchNames": [
+    "Mariano da Sarni"
+   ],
+   "units": [
+    "c7/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mgr-de-la-palisse",
+   "label": "Mgr. de la Palisse",
+   "matchNames": [
+    "Mgr. de la Palisse"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miale",
+   "label": "Miale",
+   "matchNames": [
+    "Miale"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miale-brancaleone",
+   "label": "Miale Brancaleone",
+   "matchNames": [
+    "Miale Brancaleone"
+   ],
+   "units": [
+    "c1/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "monsignor-della-palissa",
+   "label": "monsignor della Palissa",
+   "matchNames": [
+    "monsignor della Palissa"
+   ],
+   "units": [
+    "c17/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "montpensier",
+   "label": "Montpensier",
+   "matchNames": [
+    "Montpensier"
+   ],
+   "units": [
+    "c13/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "napione",
+   "label": "Napione",
+   "matchNames": [
+    "Napione"
+   ],
+   "units": [
+    "conclusione/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "naute-de-la-fraise",
+   "label": "Naute de la Fraise",
+   "matchNames": [
+    "Naute de la Fraise"
+   ],
+   "units": [
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "niccolò-machiavelli",
+   "label": "Niccolò Machiavelli",
+   "matchNames": [
+    "Niccolò Machiavelli"
+   ],
+   "units": [
+    "c16/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1399"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "orsin",
+   "label": "Orsin",
+   "matchNames": [
+    "Orsin"
+   ],
+   "units": [
+    "c6/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orsino",
+   "label": "Orsino",
+   "matchNames": [
+    "Orsino"
+   ],
+   "units": [
+    "c16/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paciocco",
+   "label": "Paciocco",
+   "matchNames": [
+    "Paciocco"
+   ],
+   "units": [
+    "c10/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "panormita",
+   "label": "Panormita",
+   "matchNames": [
+    "Panormita"
+   ],
+   "units": [
+    "c3/8"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q599858"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "paolo-veronese",
+   "label": "Paolo Veronese",
+   "matchNames": [
+    "Paolo Veronese"
+   ],
+   "units": [
+    "c14/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paolo-vitelli",
+   "label": "Paolo Vitelli",
+   "matchNames": [
+    "Paolo Vitelli"
+   ],
+   "units": [
+    "c10/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pardo",
+   "label": "Pardo",
+   "matchNames": [
+    "Pardo"
+   ],
+   "units": [
+    "c2/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pier-capponi",
+   "label": "Pier Capponi",
+   "matchNames": [
+    "Pier Capponi"
+   ],
+   "units": [
+    "c3/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pierre-de-liaye",
+   "label": "Pierre de Liaye",
+   "matchNames": [
+    "Pierre de Liaye"
+   ],
+   "units": [
+    "c6/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pietro-de-medici",
+   "label": "Pietro de' Medici",
+   "matchNames": [
+    "Pietro de' Medici"
+   ],
+   "units": [
+    "c2/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pitigliano",
+   "label": "Pitigliano",
+   "matchNames": [
+    "Pitigliano"
+   ],
+   "units": [
+    "c18/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pontano",
+   "label": "Pontano",
+   "matchNames": [
+    "Pontano"
+   ],
+   "units": [
+    "c3/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "por-mejores-os-embié-yo-al-campo",
+   "label": "Por mejores os embié yo al campo",
+   "matchNames": [
+    "Por mejores os embié yo al campo"
+   ],
+   "units": [
+    "c18/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prospero-colonna-2",
+   "label": "PROSPERO COLONNA",
+   "matchNames": [
+    "PROSPERO COLONNA"
+   ],
+   "units": [
+    "c6/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quignones",
+   "label": "Quignones",
+   "matchNames": [
+    "Quignones"
+   ],
+   "units": [
+    "c2/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "raffaello",
+   "label": "Raffaello",
+   "matchNames": [
+    "Raffaello"
+   ],
+   "units": [
+    "c16/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "raffaello-del-moro",
+   "label": "Raffaello del Moro",
+   "matchNames": [
+    "Raffaello del Moro"
+   ],
+   "units": [
+    "c12/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "riccio",
+   "label": "Riccio",
+   "matchNames": [
+    "Riccio"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rivira",
+   "label": "Rivira",
+   "matchNames": [
+    "Rivira"
+   ],
+   "units": [
+    "c8/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rizzossi",
+   "label": "Rizzossi",
+   "matchNames": [
+    "Rizzossi"
+   ],
+   "units": [
+    "c6/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roberto-guiscardo",
+   "label": "Roberto Guiscardo",
+   "matchNames": [
+    "Roberto Guiscardo"
+   ],
+   "units": [
+    "c8/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rodrigo-lenzuoli",
+   "label": "Rodrigo Lenzuoli",
+   "matchNames": [
+    "Rodrigo Lenzuoli"
+   ],
+   "units": [
+    "c7/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "romanello",
+   "label": "Romanello",
+   "matchNames": [
+    "Romanello"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "romanello-da-forlì",
+   "label": "Romanello da Forlì",
+   "matchNames": [
+    "Romanello da Forlì"
+   ],
+   "units": [
+    "c3/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-luca",
+   "label": "San Luca",
+   "matchNames": [
+    "San Luca"
+   ],
+   "units": [
+    "c13/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-martino",
+   "label": "San Martino",
+   "matchNames": [
+    "San Martino"
+   ],
+   "units": [
+    "c14/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-rocco",
+   "label": "San Rocco",
+   "matchNames": [
+    "San Rocco"
+   ],
+   "units": [
+    "c10/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sansone",
+   "label": "Sansone",
+   "matchNames": [
+    "Sansone"
+   ],
+   "units": [
+    "c2/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santa-francesca-romana",
+   "label": "Santa Francesca romana",
+   "matchNames": [
+    "Santa Francesca romana"
+   ],
+   "units": [
+    "c5/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scannaprete",
+   "label": "Scannaprete",
+   "matchNames": [
+    "Scannaprete"
+   ],
+   "units": [
+    "c10/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "schvarzenbach",
+   "label": "Schvarzenbach",
+   "matchNames": [
+    "Schvarzenbach"
+   ],
+   "units": [
+    "c10/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vannozza",
+   "label": "Vannozza",
+   "matchNames": [
+    "Vannozza"
+   ],
+   "units": [
+    "c16/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "virginio-orsino",
+   "label": "Virginio Orsino",
+   "matchNames": [
+    "Virginio Orsino"
+   ],
+   "units": [
+    "c4/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vitellozzo",
+   "label": "Vitellozzo",
+   "matchNames": [
+    "Vitellozzo"
+   ],
+   "units": [
+    "c16/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yciar",
+   "label": "Yciar",
+   "matchNames": [
+    "Yciar"
+   ],
+   "units": [
+    "c8/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ynigo-lopez-de-ayala",
+   "label": "Ynigo Lopez de Ayala",
+   "matchNames": [
+    "Ynigo Lopez de Ayala"
+   ],
+   "units": [
+    "c6/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "barletta",
+   "label": "Barletta",
+   "matchNames": [
+    "Barletta"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c1/29",
+    "c1/36",
+    "c2/7",
+    "c2/14",
+    "c2/35",
+    "c3/1",
+    "c3/12",
+    "c5/53",
+    "c6/43",
+    "c7/4",
+    "c7/9",
+    "c7/11",
+    "c7/25",
+    "c7/42",
+    "c7/50",
+    "c7/55",
+    "c8/1",
+    "c8/10",
+    "c8/15",
+    "c9/5",
+    "c10/11",
+    "c10/15",
+    "c10/20",
+    "c10/27",
+    "c10/45",
+    "c10/53",
+    "c10/54",
+    "c11/1",
+    "c11/20",
+    "c11/22",
+    "c11/34",
+    "c12/1",
+    "c12/9",
+    "c12/10",
+    "c13/19",
+    "c13/25",
+    "c13/39",
+    "c13/46",
+    "c13/58",
+    "c13/62",
+    "c14/3",
+    "c14/5",
+    "c14/6",
+    "c14/10",
+    "c14/26",
+    "c15/12",
+    "c15/15",
+    "c15/30",
+    "c15/34",
+    "c15/36",
+    "c17/29",
+    "c17/83",
+    "c18/11",
+    "c18/59",
+    "c18/71",
+    "c18/75",
+    "c19/1",
+    "c19/2",
+    "c19/4",
+    "c19/66",
+    "c19/67",
+    "conclusione/37"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13470"
+   },
+   "point": {
+    "lon": 16.283333333333,
+    "lat": 41.316666666667,
+    "featureId": "wikidata:Q13470",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "roma",
+   "label": "Roma",
+   "matchNames": [
+    "Roma"
+   ],
+   "units": [
+    "c2/33",
+    "c2/35",
+    "c3/33",
+    "c4/7",
+    "c4/36",
+    "c4/38",
+    "c4/40",
+    "c4/41",
+    "c4/42",
+    "c4/48",
+    "c4/54",
+    "c5/37",
+    "c5/39",
+    "c5/41",
+    "c7/15",
+    "c7/17",
+    "c7/31",
+    "c10/6",
+    "c11/10",
+    "c13/8",
+    "c16/6",
+    "c16/15",
+    "c16/21",
+    "c16/33",
+    "c17/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220"
+   },
+   "point": {
+    "lon": 12.482777777778,
+    "lat": 41.893055555556,
+    "featureId": "wikidata:Q220",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "spagna",
+   "label": "Spagna",
+   "matchNames": [
+    "Spagna"
+   ],
+   "notNames": [
+    "Capitano di Spagna"
+   ],
+   "units": [
+    "c1/2",
+    "c1/22",
+    "c2/29",
+    "c2/30",
+    "c2/44",
+    "c3/11",
+    "c3/24",
+    "c5/46",
+    "c6/16",
+    "c7/15",
+    "c7/19",
+    "c7/53",
+    "c12/31",
+    "c12/32",
+    "c12/39",
+    "c14/24",
+    "c17/83",
+    "conclusione/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q80702"
+   },
+   "point": {
+    "lon": -3.68333333,
+    "lat": 40.41666667,
+    "featureId": "wikidata:Q80702",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "santa-orsola",
+   "label": "Santa Orsola",
+   "matchNames": [
+    "Santa Orsola"
+   ],
+   "units": [
+    "c8/1",
+    "c8/2",
+    "c9/8",
+    "c9/32",
+    "c9/37",
+    "c10/6",
+    "c10/11",
+    "c10/30",
+    "c11/29",
+    "c12/5",
+    "c12/16",
+    "c14/25",
+    "c15/20",
+    "c15/23",
+    "c15/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "italia",
+   "label": "Italia",
+   "matchNames": [
+    "Italia"
+   ],
+   "units": [
+    "c2/29",
+    "c2/50",
+    "c3/10",
+    "c3/11",
+    "c4/10",
+    "c6/34",
+    "c7/6",
+    "c7/7",
+    "c7/53",
+    "c8/38",
+    "c11/25",
+    "c16/4",
+    "c19/67"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sant-orsola",
+   "label": "Sant'Orsola",
+   "matchNames": [
+    "Sant'Orsola"
+   ],
+   "units": [
+    "c5/53",
+    "c16/43",
+    "c16/48",
+    "c17/55",
+    "c17/56",
+    "c18/4",
+    "c19/2",
+    "conclusione/9",
+    "conclusione/10",
+    "conclusione/13",
+    "conclusione/20",
+    "conclusione/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "francia",
+   "label": "Francia",
+   "matchNames": [
+    "Francia"
+   ],
+   "units": [
+    "c2/44",
+    "c4/57",
+    "c6/34",
+    "c7/6",
+    "c7/7",
+    "c7/53",
+    "c8/39",
+    "c12/39",
+    "c13/18",
+    "c14/40",
+    "c19/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "napoli",
+   "label": "Napoli",
+   "matchNames": [
+    "Napoli"
+   ],
+   "units": [
+    "c2/14",
+    "c2/26",
+    "c2/27",
+    "c3/8",
+    "c3/9",
+    "c3/11",
+    "c4/46",
+    "c6/4",
+    "c9/12",
+    "c15/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2634"
+   },
+   "point": {
+    "lon": 14.248611111111112,
+    "lat": 40.83583333333333,
+    "featureId": "wikidata:Q2634",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "romagna",
+   "label": "Romagna",
+   "matchNames": [
+    "Romagna"
+   ],
+   "units": [
+    "c2/32",
+    "c4/52",
+    "c5/38",
+    "c7/7",
+    "c8/15",
+    "c16/5",
+    "c16/6",
+    "c16/18",
+    "c16/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-italia",
+   "label": "d'Italia",
+   "matchNames": [
+    "d'Italia"
+   ],
+   "units": [
+    "c1/22",
+    "c4/24",
+    "c5/47",
+    "c7/8",
+    "c7/53",
+    "c19/16",
+    "conclusione/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "l-italia",
+   "label": "l'Italia",
+   "matchNames": [
+    "l'Italia"
+   ],
+   "units": [
+    "c2/28",
+    "c3/6",
+    "c3/10",
+    "c6/37",
+    "c8/22",
+    "c10/49",
+    "conclusione/42"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "sole",
+   "label": "Sole",
+   "matchNames": [
+    "Sole"
+   ],
+   "units": [
+    "c1/22",
+    "c7/1",
+    "c7/45",
+    "c9/3",
+    "c9/17",
+    "c13/36",
+    "c19/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "taranto",
+   "label": "Taranto",
+   "matchNames": [
+    "Taranto"
+   ],
+   "units": [
+    "c1/11",
+    "c1/13",
+    "c1/14",
+    "c2/15",
+    "c5/49",
+    "c8/54",
+    "c8/55"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13498"
+   },
+   "point": {
+    "lon": 17.243055555555557,
+    "lat": 40.471111111111114,
+    "featureId": "wikidata:Q13498",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gargano",
+   "label": "Gargano",
+   "matchNames": [
+    "Gargano"
+   ],
+   "units": [
+    "c3/12",
+    "c14/25",
+    "c16/6",
+    "c19/2",
+    "conclusione/37",
+    "conclusione/39"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q763332"
+   },
+   "point": {
+    "lon": 15.75,
+    "lat": 41.733,
+    "featureId": "wikidata:Q763332",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "san-domenico",
+   "label": "San Domenico",
+   "matchNames": [
+    "San Domenico"
+   ],
+   "units": [
+    "c1/1",
+    "c17/13",
+    "c17/29",
+    "c18/65",
+    "c18/66",
+    "conclusione/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "firenze",
+   "label": "Firenze",
+   "matchNames": [
+    "Firenze"
+   ],
+   "units": [
+    "c10/14",
+    "c10/50",
+    "c13/8",
+    "c16/5",
+    "c17/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capua",
+   "label": "Capua",
+   "matchNames": [
+    "Capua"
+   ],
+   "units": [
+    "c4/33",
+    "c4/36",
+    "c4/45",
+    "c18/60"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "manfredonia",
+   "label": "Manfredonia",
+   "matchNames": [
+    "Manfredonia"
+   ],
+   "units": [
+    "c1/9",
+    "c5/48",
+    "c5/49",
+    "c5/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q19286"
+   },
+   "point": {
+    "lon": 15.916666666667,
+    "lat": 41.633333333333,
+    "featureId": "wikidata:Q19286",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "milano",
+   "label": "Milano",
+   "matchNames": [
+    "Milano"
+   ],
+   "units": [
+    "c2/32",
+    "c4/33",
+    "c10/30",
+    "c18/66"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q490"
+   },
+   "point": {
+    "lon": 9.19,
+    "lat": 45.466944444444,
+    "featureId": "wikidata:Q490",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pisa",
+   "label": "Pisa",
+   "matchNames": [
+    "Pisa"
+   ],
+   "units": [
+    "c2/29",
+    "c10/50",
+    "c11/10",
+    "c16/51"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13375"
+   },
+   "point": {
+    "lon": 10.4,
+    "lat": 43.716666666667,
+    "featureId": "wikidata:Q13375",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "santa-cecilia",
+   "label": "Santa Cecilia",
+   "matchNames": [
+    "Santa Cecilia"
+   ],
+   "units": [
+    "c5/9",
+    "c5/23",
+    "c5/27",
+    "c5/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ispagna",
+   "label": "Ispagna",
+   "matchNames": [
+    "Ispagna"
+   ],
+   "units": [
+    "c2/14",
+    "c7/53",
+    "c12/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "levante",
+   "label": "Levante",
+   "matchNames": [
+    "Levante"
+   ],
+   "units": [
+    "c5/53",
+    "c7/18",
+    "c18/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lombardia",
+   "label": "Lombardia",
+   "matchNames": [
+    "Lombardia"
+   ],
+   "units": [
+    "c3/10",
+    "c4/33",
+    "c4/34"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q25617977"
+   },
+   "point": {
+    "lon": 9.95,
+    "lat": 45.65,
+    "featureId": "wikidata:Q25617977",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ponte-sisto",
+   "label": "Ponte Sisto",
+   "matchNames": [
+    "Ponte Sisto"
+   ],
+   "units": [
+    "c5/8",
+    "c5/9",
+    "c5/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "puglia",
+   "label": "Puglia",
+   "matchNames": [
+    "Puglia"
+   ],
+   "units": [
+    "c8/10",
+    "c10/7",
+    "c18/47"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1447"
+   },
+   "point": {
+    "lon": 16.512777777778,
+    "lat": 41.008611111111,
+    "featureId": "wikidata:Q1447",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "quarato",
+   "label": "Quarato",
+   "matchNames": [
+    "Quarato"
+   ],
+   "units": [
+    "c12/29",
+    "c17/83",
+    "c19/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-marco",
+   "label": "San Marco",
+   "matchNames": [
+    "San Marco"
+   ],
+   "units": [
+    "c10/14",
+    "c10/29",
+    "c17/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toscana",
+   "label": "Toscana",
+   "matchNames": [
+    "Toscana"
+   ],
+   "units": [
+    "c3/10",
+    "c4/42",
+    "c7/53"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1273"
+   },
+   "point": {
+    "lon": 11.2,
+    "lat": 43.45,
+    "featureId": "wikidata:Q1273",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bari",
+   "label": "Bari",
+   "matchNames": [
+    "Bari"
+   ],
+   "units": [
+    "c12/39",
+    "c17/83"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3519"
+   },
+   "point": {
+    "lon": 16.866666666667,
+    "lat": 41.125277777778,
+    "featureId": "wikidata:Q3519",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "benevento",
+   "label": "Benevento",
+   "matchNames": [
+    "Benevento"
+   ],
+   "units": [
+    "c2/22",
+    "c2/28"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13437"
+   },
+   "point": {
+    "lon": 14.783333333333,
+    "lat": 41.133333333333,
+    "featureId": "wikidata:Q13437",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "egitto",
+   "label": "Egitto",
+   "matchNames": [
+    "Egitto"
+   ],
+   "units": [
+    "c9/26",
+    "c11/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "forlì",
+   "label": "Forlì",
+   "matchNames": [
+    "Forlì"
+   ],
+   "units": [
+    "c4/16",
+    "c7/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "granata",
+   "label": "Granata",
+   "matchNames": [
+    "Granata"
+   ],
+   "units": [
+    "c11/32",
+    "c12/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "messina",
+   "label": "Messina",
+   "matchNames": [
+    "Messina"
+   ],
+   "units": [
+    "c5/41",
+    "c5/48"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13666"
+   },
+   "point": {
+    "lon": 15.554166666666667,
+    "lat": 38.19361111111111,
+    "featureId": "wikidata:Q13666",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "monte-gargano",
+   "label": "monte Gargano",
+   "matchNames": [
+    "monte Gargano"
+   ],
+   "units": [
+    "c1/3",
+    "c8/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ostia",
+   "label": "Ostia",
+   "matchNames": [
+    "Ostia"
+   ],
+   "units": [
+    "c4/44",
+    "c5/41"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "piemonte",
+   "label": "Piemonte",
+   "matchNames": [
+    "Piemonte"
+   ],
+   "units": [
+    "c6/34",
+    "conclusione/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "regno",
+   "label": "Regno",
+   "matchNames": [
+    "Regno"
+   ],
+   "units": [
+    "c7/26",
+    "c7/53"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ripa-grande",
+   "label": "Ripa grande",
+   "matchNames": [
+    "Ripa grande"
+   ],
+   "units": [
+    "c4/44",
+    "c5/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-bacolo",
+   "label": "San Bacolo",
+   "matchNames": [
+    "San Bacolo"
+   ],
+   "units": [
+    "c3/22",
+    "c4/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-pietro",
+   "label": "San Pietro",
+   "matchNames": [
+    "San Pietro"
+   ],
+   "units": [
+    "c16/21",
+    "c16/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "venezia",
+   "label": "Venezia",
+   "matchNames": [
+    "Venezia"
+   ],
+   "units": [
+    "c10/30",
+    "c15/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q641"
+   },
+   "point": {
+    "lon": 12.331944444444,
+    "lat": 45.439722222222,
+    "featureId": "wikidata:Q641",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "asti",
+   "label": "Asti",
+   "matchNames": [
+    "Asti"
+   ],
+   "units": [
+    "c6/34"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6122"
+   },
+   "point": {
+    "lon": 8.2069444444444,
+    "lat": 44.9,
+    "featureId": "wikidata:Q6122",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "babillona",
+   "label": "Babillona",
+   "matchNames": [
+    "Babillona"
+   ],
+   "units": [
+    "c15/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "babilonia",
+   "label": "Babilonia",
+   "matchNames": [
+    "Babilonia"
+   ],
+   "units": [
+    "c15/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "banchi-alla-chiavica",
+   "label": "Banchi alla chiavica",
+   "matchNames": [
+    "Banchi alla chiavica"
+   ],
+   "units": [
+    "c4/44"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "belfiore",
+   "label": "Belfiore",
+   "matchNames": [
+    "Belfiore"
+   ],
+   "units": [
+    "c10/42"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "biselli",
+   "label": "Biselli",
+   "matchNames": [
+    "Biselli"
+   ],
+   "units": [
+    "c16/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "borghese",
+   "label": "Borghese",
+   "matchNames": [
+    "Borghese"
+   ],
+   "units": [
+    "c16/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bracciano",
+   "label": "Bracciano",
+   "matchNames": [
+    "Bracciano"
+   ],
+   "units": [
+    "c16/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q30023089"
+   },
+   "point": {
+    "lon": 12.16565,
+    "lat": 42.10271,
+    "featureId": "wikidata:Q30023089",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "camerino",
+   "label": "Camerino",
+   "matchNames": [
+    "Camerino"
+   ],
+   "units": [
+    "c7/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q136340006"
+   },
+   "point": {
+    "lon": 13.068764,
+    "lat": 43.140369,
+    "featureId": "wikidata:Q136340006",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "campagna-di-roma",
+   "label": "Campagna di Roma",
+   "matchNames": [
+    "Campagna di Roma"
+   ],
+   "units": [
+    "c6/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cartagena",
+   "label": "Cartagena",
+   "matchNames": [
+    "Cartagena"
+   ],
+   "units": [
+    "c2/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q162615"
+   },
+   "point": {
+    "lon": -0.9841666666666666,
+    "lat": 37.60194444444444,
+    "featureId": "wikidata:Q162615",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "castel-dell-uovo",
+   "label": "Castel dell'Uovo",
+   "matchNames": [
+    "Castel dell'Uovo"
+   ],
+   "units": [
+    "c11/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "castello-di-bracciano",
+   "label": "castello di Bracciano",
+   "matchNames": [
+    "castello di Bracciano"
+   ],
+   "units": [
+    "c4/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "castiglia",
+   "label": "Castiglia",
+   "matchNames": [
+    "Castiglia"
+   ],
+   "units": [
+    "c12/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caucaso",
+   "label": "Caucaso",
+   "matchNames": [
+    "Caucaso"
+   ],
+   "units": [
+    "c8/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cesena",
+   "label": "Cesena",
+   "matchNames": [
+    "Cesena"
+   ],
+   "units": [
+    "c7/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q30024628"
+   },
+   "point": {
+    "lon": 12.24315,
+    "lat": 44.1391,
+    "featureId": "wikidata:Q30024628",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cipri",
+   "label": "Cipri",
+   "matchNames": [
+    "Cipri"
+   ],
+   "units": [
+    "c5/50"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "citerna",
+   "label": "Citerna",
+   "matchNames": [
+    "Citerna"
+   ],
+   "units": [
+    "c4/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "coliseo",
+   "label": "Coliseo",
+   "matchNames": [
+    "Coliseo"
+   ],
+   "units": [
+    "c4/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "europa",
+   "label": "Europa",
+   "matchNames": [
+    "Europa"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "faenza",
+   "label": "Faenza",
+   "matchNames": [
+    "Faenza"
+   ],
+   "units": [
+    "c7/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "faro",
+   "label": "Faro",
+   "matchNames": [
+    "Faro"
+   ],
+   "units": [
+    "c12/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fermo",
+   "label": "Fermo",
+   "matchNames": [
+    "Fermo"
+   ],
+   "units": [
+    "c16/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13139"
+   },
+   "point": {
+    "lon": 13.718397,
+    "lat": 43.161284,
+    "featureId": "wikidata:Q13139",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "focognano",
+   "label": "Focognano",
+   "matchNames": [
+    "Focognano"
+   ],
+   "units": [
+    "c10/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fornovo",
+   "label": "Fornovo",
+   "matchNames": [
+    "Fornovo"
+   ],
+   "units": [
+    "c2/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gaeta",
+   "label": "Gaeta",
+   "matchNames": [
+    "Gaeta"
+   ],
+   "notNames": [
+    "segnora de Gaeta"
+   ],
+   "units": [
+    "c5/41"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q128089"
+   },
+   "point": {
+    "lon": 13.566666666667,
+    "lat": 41.216666666667,
+    "featureId": "wikidata:Q128089",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gravina",
+   "label": "Gravina",
+   "matchNames": [
+    "Gravina"
+   ],
+   "units": [
+    "c16/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indie-occidentali",
+   "label": "Indie occidentali",
+   "matchNames": [
+    "Indie occidentali"
+   ],
+   "units": [
+    "c12/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "leone",
+   "label": "Leone",
+   "matchNames": [
+    "Leone"
+   ],
+   "units": [
+    "c12/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "libano",
+   "label": "Libano",
+   "matchNames": [
+    "Libano"
+   ],
+   "units": [
+    "c9/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lodi",
+   "label": "Lodi",
+   "matchNames": [
+    "Lodi"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "longara",
+   "label": "Longara",
+   "matchNames": [
+    "Longara"
+   ],
+   "units": [
+    "c5/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "magliana",
+   "label": "Magliana",
+   "matchNames": [
+    "Magliana"
+   ],
+   "units": [
+    "c5/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "malagrotta",
+   "label": "Malagrotta",
+   "matchNames": [
+    "Malagrotta"
+   ],
+   "units": [
+    "c10/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marca",
+   "label": "Marca",
+   "matchNames": [
+    "Marca"
+   ],
+   "units": [
+    "c7/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marino",
+   "label": "Marino",
+   "matchNames": [
+    "Marino"
+   ],
+   "units": [
+    "c4/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "monte-giordano",
+   "label": "monte Giordano",
+   "matchNames": [
+    "monte Giordano"
+   ],
+   "units": [
+    "c16/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "normandia",
+   "label": "Normandia",
+   "matchNames": [
+    "Normandia"
+   ],
+   "units": [
+    "c12/45"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orvieto",
+   "label": "Orvieto",
+   "matchNames": [
+    "Orvieto"
+   ],
+   "units": [
+    "c4/42"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q541"
+   },
+   "point": {
+    "lon": 12.10826941,
+    "lat": 42.71820031,
+    "featureId": "wikidata:Q541",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "palermo",
+   "label": "Palermo",
+   "matchNames": [
+    "Palermo"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2656"
+   },
+   "point": {
+    "lon": 13.361261944444445,
+    "lat": 38.115658055555556,
+    "featureId": "wikidata:Q2656",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "palestrina",
+   "label": "Palestrina",
+   "matchNames": [
+    "Palestrina"
+   ],
+   "units": [
+    "c4/28"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2107419"
+   },
+   "point": {
+    "lon": 12.892531,
+    "lat": 41.840422,
+    "featureId": "wikidata:Q2107419",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pamplona",
+   "label": "Pamplona",
+   "matchNames": [
+    "Pamplona"
+   ],
+   "units": [
+    "c11/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parma",
+   "label": "Parma",
+   "matchNames": [
+    "Parma"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2683"
+   },
+   "point": {
+    "lon": 10.328,
+    "lat": 44.801472222222,
+    "featureId": "wikidata:Q2683",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "passo-del-traditore",
+   "label": "Passo del traditore",
+   "matchNames": [
+    "Passo del traditore"
+   ],
+   "units": [
+    "c19/66"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pavia",
+   "label": "Pavia",
+   "matchNames": [
+    "Pavia"
+   ],
+   "units": [
+    "c2/32"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6259"
+   },
+   "point": {
+    "lon": 9.155,
+    "lat": 45.185280555556,
+    "featureId": "wikidata:Q6259",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "persia",
+   "label": "Persia",
+   "matchNames": [
+    "Persia"
+   ],
+   "units": [
+    "c9/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "piazza-di-san-pietro",
+   "label": "piazza di San Pietro",
+   "matchNames": [
+    "piazza di San Pietro"
+   ],
+   "units": [
+    "c5/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "piazza-farnese",
+   "label": "piazza Farnese",
+   "matchNames": [
+    "piazza Farnese"
+   ],
+   "units": [
+    "c4/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "porta-san-giovanni",
+   "label": "porta San Giovanni",
+   "matchNames": [
+    "porta San Giovanni"
+   ],
+   "units": [
+    "c4/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prati",
+   "label": "Prati",
+   "matchNames": [
+    "Prati"
+   ],
+   "units": [
+    "c4/42"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "provenza",
+   "label": "Provenza",
+   "matchNames": [
+    "Provenza"
+   ],
+   "units": [
+    "c8/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "raona",
+   "label": "Raona",
+   "matchNames": [
+    "Raona"
+   ],
+   "units": [
+    "c4/33"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reame",
+   "label": "Reame",
+   "matchNames": [
+    "Reame"
+   ],
+   "units": [
+    "c8/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reggio",
+   "label": "Reggio",
+   "matchNames": [
+    "Reggio"
+   ],
+   "units": [
+    "c17/83"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ripa",
+   "label": "Ripa",
+   "matchNames": [
+    "Ripa"
+   ],
+   "units": [
+    "c5/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ripetta",
+   "label": "Ripetta",
+   "matchNames": [
+    "Ripetta"
+   ],
+   "units": [
+    "c7/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sabina",
+   "label": "Sabina",
+   "matchNames": [
+    "Sabina"
+   ],
+   "units": [
+    "c10/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q779478"
+   },
+   "point": {
+    "lon": 12.856666666666667,
+    "lat": 42.40416666666667,
+    "featureId": "wikidata:Q779478",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "san-nicandro",
+   "label": "San Nicandro",
+   "matchNames": [
+    "San Nicandro"
+   ],
+   "units": [
+    "c4/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santa-fosca",
+   "label": "Santa Fosca",
+   "matchNames": [
+    "Santa Fosca"
+   ],
+   "units": [
+    "c9/42"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santo-sepolcro",
+   "label": "Santo Sepolcro",
+   "matchNames": [
+    "Santo Sepolcro"
+   ],
+   "units": [
+    "c9/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sicilia",
+   "label": "Sicilia",
+   "matchNames": [
+    "Sicilia"
+   ],
+   "units": [
+    "c14/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sinigaglia",
+   "label": "Sinigaglia",
+   "matchNames": [
+    "Sinigaglia"
+   ],
+   "units": [
+    "c7/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "siria",
+   "label": "Siria",
+   "matchNames": [
+    "Siria"
+   ],
+   "units": [
+    "c9/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "strada-julia",
+   "label": "strada Julia",
+   "matchNames": [
+    "strada Julia"
+   ],
+   "units": [
+    "c4/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tartaro",
+   "label": "Tartaro",
+   "matchNames": [
+    "Tartaro"
+   ],
+   "units": [
+    "c15/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "terra-di-babilonia",
+   "label": "TERRA DI BABILONIA",
+   "matchNames": [
+    "TERRA DI BABILONIA"
+   ],
+   "units": [
+    "c15/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tevere",
+   "label": "Tevere",
+   "matchNames": [
+    "Tevere"
+   ],
+   "units": [
+    "c7/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toledo",
+   "label": "Toledo",
+   "matchNames": [
+    "Toledo"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tor",
+   "label": "Tor",
+   "matchNames": [
+    "Tor"
+   ],
+   "units": [
+    "c11/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "torre-di-nona",
+   "label": "Torre di Nona",
+   "matchNames": [
+    "Torre di Nona"
+   ],
+   "units": [
+    "c5/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "trastevere",
+   "label": "Trastevere",
+   "matchNames": [
+    "Trastevere"
+   ],
+   "units": [
+    "c5/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q914255"
+   },
+   "point": {
+    "lon": 12.465555555556,
+    "lat": 41.887222222222,
+    "featureId": "wikidata:Q914255",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "troja",
+   "label": "Troja",
+   "matchNames": [
+    "Troja"
+   ],
+   "units": [
+    "c4/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turchi",
+   "label": "Turchi",
+   "matchNames": [
+    "Turchi"
+   ],
+   "units": [
+    "c7/40"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "urbino",
+   "label": "Urbino",
+   "matchNames": [
+    "Urbino"
+   ],
+   "units": [
+    "c7/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2759"
+   },
+   "point": {
+    "lon": 12.6372,
+    "lat": 43.725238888889,
+    "featureId": "wikidata:Q2759",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "valmontona",
+   "label": "Valmontona",
+   "matchNames": [
+    "Valmontona"
+   ],
+   "units": [
+    "c4/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "velletri",
+   "label": "Velletri",
+   "matchNames": [
+    "Velletri"
+   ],
+   "units": [
+    "c4/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "via-julia",
+   "label": "via Julia",
+   "matchNames": [
+    "via Julia"
+   ],
+   "units": [
+    "c5/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vinegia",
+   "label": "Vinegia",
+   "matchNames": [
+    "Vinegia"
+   ],
+   "units": [
+    "c5/50"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "quadrato",
+   "label": "Quadrato",
+   "matchNames": [
+    "Quadrato"
+   ],
+   "units": [
+    "conclusione/44"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "siena",
+   "label": "Siena",
+   "matchNames": [
+    "Siena"
+   ],
+   "units": [
+    "c16/12"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "francesi",
+   "label": "Francesi",
+   "matchNames": [
+    "Francesi"
+   ],
+   "units": [
+    "c1/2",
+    "c1/8",
+    "c2/27",
+    "c2/28",
+    "c2/29",
+    "c3/11",
+    "c4/24",
+    "c4/26",
+    "c4/40",
+    "c4/43",
+    "c4/44",
+    "c4/48",
+    "c5/41",
+    "c5/44",
+    "c5/46",
+    "c6/1",
+    "c6/24",
+    "c6/32",
+    "c6/34",
+    "c7/8",
+    "c7/56",
+    "c7/57",
+    "c7/59",
+    "c8/38",
+    "c8/49",
+    "c8/50",
+    "c11/34",
+    "c11/35",
+    "c12/6",
+    "c12/24",
+    "c12/29",
+    "c12/38",
+    "c13/8",
+    "c13/17",
+    "c14/12",
+    "c14/38",
+    "c15/10",
+    "c15/40",
+    "c17/83",
+    "c17/84",
+    "c17/88",
+    "c17/89",
+    "c18/1",
+    "c18/2",
+    "c18/45",
+    "c18/47",
+    "c18/78",
+    "c19/8",
+    "c19/22",
+    "c19/37",
+    "c19/47",
+    "c19/48",
+    "c19/56",
+    "c19/57",
+    "c19/58",
+    "c19/61",
+    "c19/68",
+    "conclusione/41",
+    "conclusione/44"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spagnuoli",
+   "label": "Spagnuoli",
+   "matchNames": [
+    "Spagnuoli"
+   ],
+   "units": [
+    "c1/1",
+    "c1/43",
+    "c2/2",
+    "c2/11",
+    "c2/36",
+    "c2/43",
+    "c2/49",
+    "c2/51",
+    "c4/1",
+    "c4/26",
+    "c5/44",
+    "c7/53",
+    "c8/38",
+    "c12/21",
+    "c12/38",
+    "c12/41",
+    "c12/43",
+    "c13/12",
+    "c13/18",
+    "c13/41",
+    "c15/10",
+    "c17/83",
+    "c17/84",
+    "c17/87",
+    "c17/88",
+    "c17/89",
+    "c18/1",
+    "c18/2",
+    "c18/45"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "italiani",
+   "label": "Italiani",
+   "matchNames": [
+    "Italiani"
+   ],
+   "units": [
+    "c2/28",
+    "c2/29",
+    "c2/49",
+    "c2/51",
+    "c2/58",
+    "c2/63",
+    "c4/1",
+    "c4/8",
+    "c10/64",
+    "c12/2",
+    "c12/21",
+    "c12/29",
+    "c17/83",
+    "c18/15",
+    "c18/47",
+    "c19/3",
+    "c19/4",
+    "c19/33",
+    "c19/47",
+    "c19/52",
+    "c19/56",
+    "c19/58",
+    "c19/60",
+    "conclusione/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "italiano",
+   "label": "Italiano",
+   "matchNames": [
+    "Italiano"
+   ],
+   "units": [
+    "c2/37",
+    "c2/38",
+    "c2/51",
+    "c3/19",
+    "c5/44",
+    "c6/39",
+    "c19/33"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fiorentini",
+   "label": "Fiorentini",
+   "matchNames": [
+    "Fiorentini"
+   ],
+   "units": [
+    "c2/29",
+    "c7/53",
+    "c10/49",
+    "c10/53"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mori",
+   "label": "Mori",
+   "matchNames": [
+    "Mori"
+   ],
+   "units": [
+    "c2/18",
+    "c2/21",
+    "c2/22",
+    "c15/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "casa-colonna",
+   "label": "casa Colonna",
+   "matchNames": [
+    "casa Colonna"
+   ],
+   "units": [
+    "c7/31",
+    "c14/24",
+    "c18/61"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santa-chiesa",
+   "label": "Santa Chiesa",
+   "matchNames": [
+    "Santa Chiesa"
+   ],
+   "units": [
+    "c7/6",
+    "c8/39",
+    "c17/33"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "svizzeri",
+   "label": "Svizzeri",
+   "matchNames": [
+    "Svizzeri"
+   ],
+   "units": [
+    "c4/38",
+    "c4/41",
+    "c10/64"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "viva-italia",
+   "label": "Viva Italia",
+   "matchNames": [
+    "Viva Italia"
+   ],
+   "units": [
+    "c19/23",
+    "c19/50",
+    "c19/57"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "argonauti",
+   "label": "Argonauti",
+   "matchNames": [
+    "Argonauti"
+   ],
+   "units": [
+    "c15/5",
+    "c15/7"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "catalani",
+   "label": "Catalani",
+   "matchNames": [
+    "Catalani"
+   ],
+   "units": [
+    "c10/15",
+    "c10/62"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orsini",
+   "label": "Orsini",
+   "matchNames": [
+    "Orsini"
+   ],
+   "units": [
+    "c16/14",
+    "c18/46"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "romani",
+   "label": "Romani",
+   "matchNames": [
+    "Romani"
+   ],
+   "units": [
+    "c3/22",
+    "c19/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tedeschi",
+   "label": "Tedeschi",
+   "matchNames": [
+    "Tedeschi"
+   ],
+   "units": [
+    "c2/28",
+    "c10/64"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "viniziani",
+   "label": "Viniziani",
+   "matchNames": [
+    "Viniziani"
+   ],
+   "units": [
+    "c5/52",
+    "c7/53"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "albanesi",
+   "label": "Albanesi",
+   "matchNames": [
+    "Albanesi"
+   ],
+   "units": [
+    "c10/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arabi",
+   "label": "Arabi",
+   "matchNames": [
+    "Arabi"
+   ],
+   "units": [
+    "c13/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "casa-d-anjou",
+   "label": "casa d'Anjou",
+   "matchNames": [
+    "casa d'Anjou"
+   ],
+   "units": [
+    "c8/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "co-giordano",
+   "label": "Co. Giordano",
+   "matchNames": [
+    "Co. Giordano"
+   ],
+   "units": [
+    "c16/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frangipani",
+   "label": "Frangipani",
+   "matchNames": [
+    "Frangipani"
+   ],
+   "units": [
+    "c6/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gli-orazi",
+   "label": "gli Orazi",
+   "matchNames": [
+    "gli Orazi"
+   ],
+   "units": [
+    "c3/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lombardi",
+   "label": "Lombardi",
+   "matchNames": [
+    "Lombardi"
+   ],
+   "units": [
+    "c19/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martelli",
+   "label": "Martelli",
+   "matchNames": [
+    "Martelli"
+   ],
+   "units": [
+    "c13/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "napoletani",
+   "label": "Napoletani",
+   "matchNames": [
+    "Napoletani"
+   ],
+   "units": [
+    "c19/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "piagnoni",
+   "label": "Piagnoni",
+   "matchNames": [
+    "Piagnoni"
+   ],
+   "units": [
+    "c17/29"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "piemontesi",
+   "label": "Piemontesi",
+   "matchNames": [
+    "Piemontesi"
+   ],
+   "units": [
+    "conclusione/44"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pisani",
+   "label": "Pisani",
+   "matchNames": [
+    "Pisani"
+   ],
+   "units": [
+    "c7/53"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pontaniana",
+   "label": "Pontaniana",
+   "matchNames": [
+    "Pontaniana"
+   ],
+   "units": [
+    "c3/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "repubblica",
+   "label": "Repubblica",
+   "matchNames": [
+    "Repubblica"
+   ],
+   "units": [
+    "c10/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "repubblica-di-firenze",
+   "label": "Repubblica di Firenze",
+   "matchNames": [
+    "Repubblica di Firenze"
+   ],
+   "units": [
+    "c7/53"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-yago",
+   "label": "San Yago",
+   "matchNames": [
+    "San Yago"
+   ],
+   "units": [
+    "c11/23"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saracini",
+   "label": "Saracini",
+   "matchNames": [
+    "Saracini"
+   ],
+   "units": [
+    "c3/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scalzi",
+   "label": "Scalzi",
+   "matchNames": [
+    "Scalzi"
+   ],
+   "units": [
+    "c7/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "siciliani",
+   "label": "Siciliani",
+   "matchNames": [
+    "Siciliani"
+   ],
+   "units": [
+    "c19/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stati-d-italia",
+   "label": "Stati d'Italia",
+   "matchNames": [
+    "Stati d'Italia"
+   ],
+   "units": [
+    "c10/49"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "veneziani",
+   "label": "Veneziani",
+   "matchNames": [
+    "Veneziani"
+   ],
+   "units": [
+    "c4/40"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Capitano di Spagna",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Airone",
+   "kind": "other"
+  },
+  {
+   "label": "Castello",
+   "kind": "no name"
+  },
+  {
+   "label": "chiesetta della Cerignola",
+   "kind": "no name"
+  },
+  {
+   "label": "Cid",
+   "kind": "other"
+  },
+  {
+   "label": "Cristianissimo",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Damasco",
+   "kind": "other"
+  },
+  {
+   "label": "Fiorentino",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Francese",
+   "kind": "other"
+  },
+  {
+   "label": "Hija de mi alma",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "La bella Franceschina",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "marchese di Pescara",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "re Cristianissimo",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Regola",
+   "kind": "no name"
+  },
+  {
+   "label": "San Giovanni",
+   "kind": "other"
+  },
+  {
+   "label": "San Jago",
+   "kind": "other"
+  },
+  {
+   "label": "Sant'Andrea",
+   "kind": "other"
+  },
+  {
+   "label": "Saracina",
+   "kind": "other"
+  },
+  {
+   "label": "segnora de Gaeta",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Spahis turchi",
+   "kind": "no name"
+  },
+  {
+   "label": "Stradiotti",
+   "kind": "no name"
+  },
+  {
+   "label": "Tedesco",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Turco",
+   "kind": "other"
+  },
+  {
+   "label": "Prospero",
+   "kind": "not a name of Prospero Colonna"
+  },
+  {
+   "label": "Mariano",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Candia",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Michele da Corrella",
+   "kind": "printed only inside a longer name"
+  }
+ ]
+}
